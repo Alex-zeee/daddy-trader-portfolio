@@ -1,14 +1,13 @@
 {
- "updated": "29-11-2026 14:46 PKT",
+ "updated": "29-11-2026 15:01 PKT",
  "gold": {
-  "price": 3654.54,
+  "price": 3654.48,
   "open": 3654.49,
   "high": 3654.68,
   "low": 3654.44,
-  "chg": 0.0,
+  "chg": -0.0,
   "src": "XAUUSD Spot",
   "spark": [
-   3654.59,
    3654.59,
    3654.56,
    3654.49,
@@ -55,7 +54,8 @@
    3654.54,
    3654.48,
    3654.58,
-   3654.54
+   3654.59,
+   3654.48
   ]
  },
  "markets": [
@@ -85,34 +85,6 @@
     40.76,
     40.052,
     43.702
-   ]
-  },
-  {
-   "name": "Dollar Index",
-   "price": 104.01,
-   "chg": 0.33,
-   "spark": [
-    102.04,
-    101.88,
-    101.75,
-    101.87,
-    101.51,
-    101.55,
-    102.3,
-    101.65,
-    102.23,
-    102.91,
-    103.17,
-    103.41,
-    103.55,
-    103.49,
-    103.86,
-    103.9,
-    103.81,
-    104.32,
-    103.81,
-    103.67,
-    104.01
    ]
   },
   {
@@ -261,10 +233,9 @@
   },
   {
    "name": "Ethereum",
-   "price": 1617.52,
-   "chg": -1.73,
+   "price": 1618.31,
+   "chg": -1.69,
    "spark": [
-    1727.72,
     1721.84,
     1722.86,
     1722.44,
@@ -311,15 +282,15 @@
     1648.55,
     1647.33,
     1624.47,
-    1617.57
+    1620.04,
+    1618.31
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 58501.2,
-   "chg": -1.39,
+   "price": 58566.6,
+   "chg": -1.28,
    "spark": [
-    61592.1,
     61577.2,
     61559.1,
     61398.4,
@@ -366,7 +337,8 @@
     59419.1,
     59327.4,
     58670.5,
-    58495.3
+    58592.9,
+    58567.5
    ]
   }
  ],
@@ -439,32 +411,32 @@
  "cal_mode": "upcoming",
  "news": [
   {
-   "ts": 1795945606.120501,
+   "ts": 1795946504.763861,
    "title": "From bonds to gold: UBS outlines how to build resilient portfolios for 2027",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/from-bonds-to-gold-ubs-outlines-how-to-build-resilient-portfolios-for-2027-5054313",
-   "t": "29 Nov \u00b7 02:46 PM"
+   "t": "29 Nov \u00b7 03:01 PM"
   },
   {
-   "ts": 1795945606.120501,
+   "ts": 1795946504.763861,
    "title": "US disables ship trying to leave Iran, as Tehran vows to confront blockade",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/us-disables-ship-trying-to-leave-iran-as-tehran-vows-to-confront-blockade-5053767",
-   "t": "29 Nov \u00b7 02:46 PM"
+   "t": "29 Nov \u00b7 03:01 PM"
   },
   {
-   "ts": 1795945606.120501,
+   "ts": 1795946504.763861,
    "title": "Gold jumps 3% after hitting 15-month low earlier this week",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-steadies-near-15month-low-as-fed-hike-bets-offset-techled-rally-5052805",
-   "t": "29 Nov \u00b7 02:46 PM"
+   "t": "29 Nov \u00b7 03:01 PM"
   },
   {
-   "ts": 1795945606.120501,
+   "ts": 1795946504.763861,
    "title": "Has silver fallen too far? UBS sees buying opportunity after sharp selloff",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/has-silver-fallen-too-far-ubs-sees-buying-opportunity-after-sharp-selloff-5053590",
-   "t": "29 Nov \u00b7 02:46 PM"
+   "t": "29 Nov \u00b7 03:01 PM"
   },
   {
    "ts": 1795784003.0,
@@ -613,6 +585,7 @@
   "FXStreet: HTTP Error 403: Forbidden",
   "article: 4/10 no body",
   "ff-tweets https://www.forexfactory.com/rss: not well-formed (invalid token): line 1, column 2197",
-  "ff-tweets https://www.forexfactory.com/news/rss: not well-formed (invalid token): line 1, column 2282"
+  "ff-tweets https://www.forexfactory.com/news/rss: not well-formed (invalid token): line 1, column 2282",
+  "ff-tweets google-news: HTTP Error 429: Too Many Requests"
  ]
 }
