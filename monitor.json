@@ -1,14 +1,13 @@
 {
- "updated": "29-11-2026 21:46 PKT",
+ "updated": "29-11-2026 22:01 PKT",
  "gold": {
-  "price": 3658.61,
+  "price": 3658.69,
   "open": 3654.51,
   "high": 3659.38,
   "low": 3652.76,
   "chg": 0.11,
   "src": "XAUUSD Spot",
   "spark": [
-   3654.49,
    3654.51,
    3654.58,
    3654.57,
@@ -55,14 +54,15 @@
    3658.61,
    3658.68,
    3658.69,
-   3658.61
+   3658.67,
+   3658.69
   ]
  },
  "markets": [
   {
    "name": "Silver (fut)",
-   "price": 43.167,
-   "chg": 7.78,
+   "price": 43.702,
+   "chg": 9.11,
    "spark": [
     52.191,
     49.097,
@@ -84,7 +84,7 @@
     43.147,
     40.76,
     40.052,
-    43.167
+    43.702
    ]
   },
   {
@@ -261,10 +261,9 @@
   },
   {
    "name": "Ethereum",
-   "price": 1662.1,
-   "chg": 0.97,
+   "price": 1663.88,
+   "chg": 1.08,
    "spark": [
-    1670.87,
     1669.7,
     1669.53,
     1665.79,
@@ -311,15 +310,15 @@
     1652.55,
     1656.37,
     1658.39,
-    1662.1
+    1663.02,
+    1663.88
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 59985.9,
-   "chg": 1.12,
+   "price": 60072.1,
+   "chg": 1.26,
    "spark": [
-    59878.6,
     59859.5,
     59846.3,
     59742.4,
@@ -366,7 +365,8 @@
     59627.7,
     59875.3,
     59921.1,
-    59985.9
+    60048.4,
+    60072.1
    ]
   }
  ],
@@ -439,25 +439,25 @@
  "cal_mode": "upcoming",
  "news": [
   {
-   "ts": 1795970805.30995,
+   "ts": 1795971702.470296,
    "title": "From bonds to gold: UBS outlines how to build resilient portfolios for 2027",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/from-bonds-to-gold-ubs-outlines-how-to-build-resilient-portfolios-for-2027-5054313",
-   "t": "29 Nov \u00b7 09:46 PM"
+   "t": "29 Nov \u00b7 10:01 PM"
   },
   {
-   "ts": 1795970805.30995,
+   "ts": 1795971702.470296,
    "title": "US disables ship trying to leave Iran, as Tehran vows to confront blockade",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/us-disables-ship-trying-to-leave-iran-as-tehran-vows-to-confront-blockade-5053767",
-   "t": "29 Nov \u00b7 09:46 PM"
+   "t": "29 Nov \u00b7 10:01 PM"
   },
   {
-   "ts": 1795970805.30995,
+   "ts": 1795971702.470296,
    "title": "Gold jumps 3% after hitting 15-month low earlier this week",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-steadies-near-15month-low-as-fed-hike-bets-offset-techled-rally-5052805",
-   "t": "29 Nov \u00b7 09:46 PM"
+   "t": "29 Nov \u00b7 10:01 PM"
   },
   {
    "ts": 1795784003.0,
@@ -624,6 +624,7 @@
   "FXStreet: HTTP Error 403: Forbidden",
   "article: 3/10 no body",
   "ff-tweets https://www.forexfactory.com/rss: not well-formed (invalid token): line 1, column 2197",
-  "ff-tweets https://www.forexfactory.com/news/rss: not well-formed (invalid token): line 1, column 2282"
+  "ff-tweets https://www.forexfactory.com/news/rss: not well-formed (invalid token): line 1, column 2282",
+  "ff-tweets google-news: HTTP Error 429: Too Many Requests"
  ]
 }
