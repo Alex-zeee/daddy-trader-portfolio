@@ -1,14 +1,13 @@
 {
- "updated": "30-11-2026 17:01 PKT",
+ "updated": "30-11-2026 17:16 PKT",
  "gold": {
-  "price": 3651.13,
+  "price": 3645.34,
   "open": 3654.51,
   "high": 3703.98,
-  "low": 3647.14,
-  "chg": -0.09,
+  "low": 3640.73,
+  "chg": -0.25,
   "src": "XAUUSD Spot",
   "spark": [
-   3680.7,
    3674.07,
    3689.8,
    3676.29,
@@ -55,14 +54,15 @@
    3662.35,
    3655.16,
    3651.61,
-   3651.13
+   3644.8,
+   3645.34
   ]
  },
  "markets": [
   {
    "name": "Silver (fut)",
-   "price": 44.115,
-   "chg": 2.2,
+   "price": 43.915,
+   "chg": 1.73,
    "spark": [
     49.097,
     50.72,
@@ -84,12 +84,12 @@
     40.76,
     40.052,
     43.167,
-    44.115
+    43.915
    ]
   },
   {
    "name": "Dollar Index",
-   "price": 104.27,
+   "price": 104.267,
    "chg": 0.25,
    "spark": [
     101.88,
@@ -112,13 +112,13 @@
     103.81,
     103.67,
     104.01,
-    104.27
+    104.267
    ]
   },
   {
    "name": "Oil WTI",
-   "price": 83.66,
-   "chg": 0.7,
+   "price": 83.45,
+   "chg": 0.45,
    "spark": [
     104.12,
     96.46,
@@ -140,7 +140,7 @@
     82.05,
     83.68,
     83.08,
-    83.66
+    83.45
    ]
   },
   {
@@ -173,9 +173,38 @@
    ]
   },
   {
+   "name": "EUR/USD",
+   "price": 1.0909,
+   "chg": -0.58,
+   "spark": [
+    1.1183,
+    1.1157,
+    1.1192,
+    1.1207,
+    1.1235,
+    1.1228,
+    1.1147,
+    1.1222,
+    1.1169,
+    1.1095,
+    1.105,
+    1.1025,
+    1.0998,
+    1.0993,
+    1.0972,
+    1.097,
+    1.0972,
+    1.0908,
+    1.0962,
+    1.097,
+    1.0972,
+    1.0909
+   ]
+  },
+  {
    "name": "GBP/USD",
-   "price": 1.306,
-   "chg": -0.36,
+   "price": 1.3059,
+   "chg": -0.37,
    "spark": [
     1.3379,
     1.3386,
@@ -198,13 +227,13 @@
     1.3112,
     1.3113,
     1.3107,
-    1.306
+    1.3059
    ]
   },
   {
    "name": "USD/JPY",
-   "price": 159.617,
-   "chg": 0.21,
+   "price": 159.659,
+   "chg": 0.24,
    "spark": [
     157.804,
     157.677,
@@ -227,13 +256,13 @@
     159.262,
     159.215,
     159.281,
-    159.617
+    159.659
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1651.77,
-   "chg": -0.17,
+   "price": 1649.6,
+   "chg": -0.3,
    "spark": [
     1639.98,
     1646.56,
@@ -282,13 +311,13 @@
     1647.31,
     1663.44,
     1653.45,
-    1651.77
+    1649.6
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 59252.7,
-   "chg": -1.17,
+   "price": 59235.2,
+   "chg": -1.2,
    "spark": [
     59051.6,
     59269.3,
@@ -337,7 +366,7 @@
     59205.4,
     59622.5,
     59311.9,
-    59252.7
+    59243.4
    ]
   }
  ],
@@ -410,25 +439,46 @@
  "cal_mode": "upcoming",
  "news": [
   {
-   "ts": 1796040103.384263,
+   "ts": 1796041010.220545,
    "title": "Gold edges higher but remains on track for third straight monthly loss",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-extends-recovery-as-investors-await-us-jobs-data-and-fed-rate-clues-5054852",
-   "t": "30 Nov \u00b7 05:01 PM"
+   "t": "30 Nov \u00b7 05:16 PM"
   },
   {
-   "ts": 1796040103.384263,
+   "ts": 1796041010.220545,
    "title": "OPEC+ delays 2027 output and capacity decisions until mid-year amid Iran war",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/opec-set-to-keep-q1-2027-oil-output-targets-unchanged--reuters-5054554",
-   "t": "30 Nov \u00b7 05:01 PM"
+   "t": "30 Nov \u00b7 05:16 PM"
   },
   {
-   "ts": 1796040103.384263,
+   "ts": 1796041010.220545,
    "title": "From bonds to gold: UBS outlines how to build resilient portfolios for 2027",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/from-bonds-to-gold-ubs-outlines-how-to-build-resilient-portfolios-for-2027-5054313",
-   "t": "30 Nov \u00b7 05:01 PM"
+   "t": "30 Nov \u00b7 05:16 PM"
+  },
+  {
+   "ts": 1796037441.0,
+   "title": "FX chart of the day: USD/JPY knocks on the door of 160 again, but at what risk?",
+   "src": "investingLive",
+   "link": "https://investinglive.com/technical-analysis/fx-chart-of-the-day-usd-jpy-knocks-on-the-door-of-160-again-but-at-what-risk/",
+   "t": "30 Nov \u00b7 04:17 PM",
+   "body": [
+    "Well, the dollar doesn't seem to have received the memo about the improving risk mood. The greenback continues to hold its own today, pushing slight gains against the rest of the major currencies as we start to draw the curtains on November trading. That sees USD/JPY start to inch closer back towards the 160.00 mark once again.",
+    "The dollar's resilience is an interesting one as it continues to run against the recovery in the broader risk mood since the end of last week. Is there an element of month-end demand in all of this though? Quite possibly. Credit Agricole is one to suggest that month-end rebalancing flows are likely to favour the dollar this month. So, just be wary of reading too much into the dollar's resilience today until we get into December trading tomorrow and later in the week.",
+    "USD/JPY is once again inching towards a familiar sticking point. The pair is trading around 159.70 currently, with the 160.00-20 region having repeatedly frustrated buyers since September.",
+    "The shallower pullbacks since then is something to take note of though, with a rather textbook ascending triangle pattern beginning to take shape. If anything, it signals that buyers are stepping in at progressively higher levels while sellers continue to defend roughly the same ceiling level.",
+    "Under normal circumstances, that would suggest a growing likelihood of an eventual upside break. If buyers can establish a foothold above the resistance region above, then the July highs near 164.00 could come back into the technical conversation.",
+    "But here's the catch. We're not dealing with just any normal currency pair here. In trading USD/JPY, one must also account for the risk of Tokyo getting involved.",
+    "The 160.00 mark is a key psychological level and one that previously has seen Japanese officials step in more frequently with verbal intervention. So, there is that to consider as price action continues to lurk nearby.",
+    "That being said, they have tend to take issue with the speed and nature of currency moves rather than any officially designated line in the sand. But even so, that doesn't mean that they are not keeping a watchful eye on how things are playing out with USD/JPY at the moment.",
+    "As things stand, the manner in which USD/JPY approaches a potential breakout is just as important as the breakout itself - even if some of the dollar demand we're seeing today is merely a function of month-end flows.",
+    "The chart might be inviting buyers to go in search of the next leg higher, but I'm not so sure if Tokyo shares that same enthusiasm. So, do keep an eye out for any verbal intervention efforts by Japanese officials and how stern and/or frequent those warnings might be. That will provide a better indication of how close buyers are to test the limits in triggering actual intervention action in the market.",
+    "For now, things are a bit quieter but let's not mistake the calm in the water to mean that the sharks aren't circling around.",
+    "Unless the dollar has a much stronger reason to break out across the board, it will be tough for USD/JPY to keep chasing further upside when intervention risks are in play. That is my take on the currency pair at this juncture."
+   ]
   },
   {
    "ts": 1796036792.0,
@@ -531,29 +581,6 @@
     "Should the metric reach 3%, it will be the highest core inflation that Japan has seen since November 2025.",
     "Core inflation is currently forecast to come in at 2.5% for the 2026 financial year, but Ueda said that \"consumer prices across a wide range of items are expected to continue increasing for the time being,\" leading to his forecast.",
     "The Bank of Japan most recently in October declared its 2% inflation target met, the first time after 13 years."
-   ]
-  },
-  {
-   "ts": 1796003833.0,
-   "title": "Gold futures outlook: Bulls regain momentum, but can $3,731 break?",
-   "src": "investingLive",
-   "link": "https://investinglive.com/commodities/gold-futures-outlook-bulls-regain-momentum-but-can-3-731-break/",
-   "t": "30 Nov \u00b7 06:57 AM",
-   "body": [
-    "On Wedensday, I stated my opinion that gold bulls may have waited months for a gold chart like this.",
-    "Gold has recovered sharply from last Wednesday's low of $3,425.20. I am increasingly bullish on the short-term picture, but $3,731.30 is the next test for buyers.",
-    "Gold futures are starting the new trading week on a positive note, trading around $3,719.50 early Monday. My directional bias for the next one to three trading sessions is +6 out of 10 (bullish), although I would still like to see how buyers handle the next resistance level.",
-    "There are a few reasons why I am becoming more constructive on gold.",
-    "Wednesday's daily candle caught my attention. Gold recovered $163.20 from its low of $3,425.20, closing just 50 cents below the session's high.",
-    "I also find the comparison between the last two Fridays interesting:",
-    "Friday, November 20: Gold declined $94.80 from its daily open to close.",
-    "Friday, November 27: Gold gained $61.30 from its daily open to close.",
-    "Gold finished last week approximately 4% higher than the previous week's close. Granted, it was a Thanksgiving-shortened trading week, but the change in price behavior is encouraging.",
-    "As we also discussed in Friday's gold analysis, short covering may have contributed to the broader recovery. I would like to see whether buyers can sustain the move beyond that initial rebound.",
-    "The first two completed hourly candles of the new trading week closed above last week's high of $3,712.80. Gold subsequently reached $3,731.30, although the initial bullish momentum has slowed somewhat.",
-    "$3,731.30: Sustained trading above this level could open the way toward $3,759.50 and $3,771.50.",
-    "$3,695 to $3,705: The first area where I would watch for buyers on a pullback.",
-    "$3,675 to $3,686: A particularly interesting support zone. If buyers defend it, I would remain constructive."
    ]
   }
  ],
