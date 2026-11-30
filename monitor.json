@@ -1,14 +1,13 @@
 {
- "updated": "30-11-2026 11:16 PKT",
+ "updated": "30-11-2026 11:31 PKT",
  "gold": {
-  "price": 3667.2,
+  "price": 3661.14,
   "open": 3654.51,
   "high": 3703.98,
   "low": 3647.14,
-  "chg": 0.35,
+  "chg": 0.18,
   "src": "XAUUSD Spot",
   "spark": [
-   3659.7,
    3659.63,
    3661.45,
    3654.65,
@@ -55,14 +54,15 @@
    3650.17,
    3660.46,
    3668.53,
-   3667.2
+   3661.79,
+   3661.14
   ]
  },
  "markets": [
   {
    "name": "Silver (fut)",
-   "price": 44.77,
-   "chg": 3.71,
+   "price": 44.72,
+   "chg": 3.6,
    "spark": [
     49.097,
     50.72,
@@ -84,7 +84,7 @@
     40.76,
     40.052,
     43.167,
-    44.77
+    44.72
    ]
   },
   {
@@ -117,8 +117,8 @@
   },
   {
    "name": "Oil WTI",
-   "price": 84.15,
-   "chg": 1.29,
+   "price": 84.28,
+   "chg": 1.44,
    "spark": [
     104.12,
     96.46,
@@ -140,7 +140,7 @@
     82.05,
     83.68,
     83.08,
-    84.15
+    84.28
    ]
   },
   {
@@ -174,8 +174,8 @@
   },
   {
    "name": "EUR/USD",
-   "price": 1.0921,
-   "chg": -0.47,
+   "price": 1.0918,
+   "chg": -0.49,
    "spark": [
     1.1183,
     1.1157,
@@ -198,13 +198,13 @@
     1.0962,
     1.097,
     1.0972,
-    1.0921
+    1.0918
    ]
   },
   {
    "name": "GBP/USD",
-   "price": 1.3085,
-   "chg": -0.17,
+   "price": 1.3079,
+   "chg": -0.21,
    "spark": [
     1.3379,
     1.3386,
@@ -227,13 +227,13 @@
     1.3112,
     1.3113,
     1.3107,
-    1.3085
+    1.3079
    ]
   },
   {
    "name": "USD/JPY",
-   "price": 159.591,
-   "chg": 0.19,
+   "price": 159.703,
+   "chg": 0.26,
    "spark": [
     157.804,
     157.677,
@@ -256,13 +256,13 @@
     159.262,
     159.215,
     159.281,
-    159.591
+    159.703
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1666.63,
-   "chg": 0.73,
+   "price": 1672.62,
+   "chg": 1.09,
    "spark": [
     1656.56,
     1651.38,
@@ -311,13 +311,13 @@
     1673.11,
     1677.77,
     1672.26,
-    1666.63
+    1672.37
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 59925.1,
-   "chg": -0.05,
+   "price": 60069.6,
+   "chg": 0.19,
    "spark": [
     59781.5,
     59514.6,
@@ -366,7 +366,7 @@
     60365.7,
     60268.3,
     60040.2,
-    59925.1
+    60069.6
    ]
   }
  ],
@@ -439,32 +439,32 @@
  "cal_mode": "upcoming",
  "news": [
   {
-   "ts": 1796019406.587482,
+   "ts": 1796020309.889994,
    "title": "Gold extends recovery as investors await U.S. jobs data and Fed rate clues",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-extends-recovery-as-investors-await-us-jobs-data-and-fed-rate-clues-5054852",
-   "t": "30 Nov \u00b7 11:16 AM"
+   "t": "30 Nov \u00b7 11:31 AM"
   },
   {
-   "ts": 1796019406.587482,
+   "ts": 1796020309.889994,
    "title": "OPEC+ delays 2027 output and capacity decisions until mid-year amid Iran war",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/opec-set-to-keep-q1-2027-oil-output-targets-unchanged--reuters-5054554",
-   "t": "30 Nov \u00b7 11:16 AM"
+   "t": "30 Nov \u00b7 11:31 AM"
   },
   {
-   "ts": 1796019406.587482,
+   "ts": 1796020309.889994,
    "title": "From bonds to gold: UBS outlines how to build resilient portfolios for 2027",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/from-bonds-to-gold-ubs-outlines-how-to-build-resilient-portfolios-for-2027-5054313",
-   "t": "30 Nov \u00b7 11:16 AM"
+   "t": "30 Nov \u00b7 11:31 AM"
   },
   {
-   "ts": 1796019406.587482,
+   "ts": 1796020309.889994,
    "title": "US disables ship trying to leave Iran, as Tehran vows to confront blockade",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/us-disables-ship-trying-to-leave-iran-as-tehran-vows-to-confront-blockade-5053767",
-   "t": "30 Nov \u00b7 11:16 AM"
+   "t": "30 Nov \u00b7 11:31 AM"
   },
   {
    "ts": 1796012443.0,
@@ -620,6 +620,7 @@
   "FXStreet: HTTP Error 403: Forbidden",
   "article: 4/10 no body",
   "ff-tweets https://www.forexfactory.com/rss: not well-formed (invalid token): line 1, column 2197",
-  "ff-tweets https://www.forexfactory.com/news/rss: not well-formed (invalid token): line 1, column 2282"
+  "ff-tweets https://www.forexfactory.com/news/rss: not well-formed (invalid token): line 1, column 2282",
+  "ff-tweets google-news: HTTP Error 429: Too Many Requests"
  ]
 }
