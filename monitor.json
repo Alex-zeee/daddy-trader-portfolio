@@ -1,14 +1,13 @@
 {
- "updated": "01-12-2026 04:31 PKT",
+ "updated": "01-12-2026 04:46 PKT",
  "gold": {
-  "price": 3629.79,
-  "open": 3691.4,
+  "price": 3626.43,
+  "open": 3692.17,
   "high": 3700.96,
   "low": 3609.2,
-  "chg": -1.67,
+  "chg": -1.78,
   "src": "XAUUSD Spot",
   "spark": [
-   3651.61,
    3644.8,
    3653.23,
    3649.86,
@@ -55,38 +54,11 @@
    3627.99,
    3631.37,
    3630.46,
-   3629.79
+   3627.51,
+   3626.43
   ]
  },
  "markets": [
-  {
-   "name": "Silver (fut)",
-   "price": 43.325,
-   "chg": 0.37,
-   "spark": [
-    49.097,
-    50.72,
-    49.587,
-    52.12,
-    52.233,
-    51.803,
-    52.564,
-    51.101,
-    51.881,
-    49.972,
-    49.031,
-    46.785,
-    47.288,
-    44.999,
-    44.318,
-    41.035,
-    43.147,
-    40.76,
-    40.052,
-    43.167,
-    43.325
-   ]
-  },
   {
    "name": "Dollar Index",
    "price": 104.423,
@@ -172,9 +144,38 @@
    ]
   },
   {
+   "name": "EUR/USD",
+   "price": 1.0887,
+   "chg": -0.77,
+   "spark": [
+    1.1183,
+    1.1157,
+    1.1192,
+    1.1207,
+    1.1235,
+    1.1228,
+    1.1147,
+    1.1222,
+    1.1169,
+    1.1095,
+    1.105,
+    1.1025,
+    1.0998,
+    1.0993,
+    1.0972,
+    1.097,
+    1.0972,
+    1.0908,
+    1.0962,
+    1.097,
+    1.0972,
+    1.0887
+   ]
+  },
+  {
    "name": "GBP/USD",
-   "price": 1.3043,
-   "chg": -0.49,
+   "price": 1.3042,
+   "chg": -0.5,
    "spark": [
     1.3379,
     1.3386,
@@ -197,13 +198,13 @@
     1.3112,
     1.3113,
     1.3107,
-    1.3043
+    1.3042
    ]
   },
   {
    "name": "USD/JPY",
-   "price": 159.604,
-   "chg": 0.2,
+   "price": 159.608,
+   "chg": 0.21,
    "spark": [
     157.804,
     157.677,
@@ -226,13 +227,13 @@
     159.262,
     159.215,
     159.281,
-    159.604
+    159.608
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1662.92,
-   "chg": 0.51,
+   "price": 1664.59,
+   "chg": 0.61,
    "spark": [
     1641.16,
     1640.94,
@@ -281,13 +282,13 @@
     1629.0,
     1644.7,
     1658.45,
-    1662.92
+    1664.59
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 59473.7,
-   "chg": -0.8,
+   "price": 59608.4,
+   "chg": -0.58,
    "spark": [
     59192.8,
     59194.2,
@@ -336,7 +337,7 @@
     58258.6,
     58947.0,
     59244.5,
-    59473.7
+    59602.4
    ]
   }
  ],
@@ -409,11 +410,11 @@
  "cal_mode": "upcoming",
  "news": [
   {
-   "ts": 1796081500.61831,
+   "ts": 1796082407.008959,
    "title": "Gold posts third straight monthly loss as dollar continue to stay strong",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-extends-recovery-as-investors-await-us-jobs-data-and-fed-rate-clues-5054852",
-   "t": "01 Dec \u00b7 04:31 AM"
+   "t": "01 Dec \u00b7 04:46 AM"
   },
   {
    "ts": 1796074889.0,
@@ -567,6 +568,12 @@
  ],
  "tweets": [
   {
+   "ts": 1796069614.0,
+   "title": "US Non-Farm Employment Change",
+   "src": "ForexFactory",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5PT29lamhYUmRRaVpSY2tDam1zREtkMDJZbmxCcDdGMzByV3ctaGVadXU4bUVaVC14OXF1ZXJrNVBwSS1Zdi1YS2dfVmdCQ1pyazRtUjd0RUt4Q1hSNGdIbEdUS1o4ZHByYklWYXdmRm9tS0pIZHlVQmpn?oc=5"
+  },
+  {
    "ts": 1796027481.0,
    "title": "Swiss KOF Economic Barometer declines, yet outlook remains steady",
    "src": "ForexFactory",
@@ -595,12 +602,6 @@
    "title": "AU Financial Aggregates October 2026",
    "src": "ForexFactory",
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPU1ZwU1pjeE5EbElQcGw3cl9zTkZYMXNya2JJR1BXNDhKUEZJUDRSWVdCS1prdWJmNm0xaGVBYkR2a1o1ZVZCLVRyUFJvSm0zLVd5LXV0dU1IbDdGX2JwUXBIeGQ2d2pLTS11eHE1WWZzZ1Q1OEJyUjZBZk84UGpLLWNYX2vSAYoBQVVfeXFMT1E1NHpzRVk0TDdVc1VuM2d2aW5oUEs1cEVJVkl3TGVhdmdoMlQwS2k1RTU1di1vbFktdlZrNGNhMnFtbWtmbGsycDZaMzhPVXgtdWE2ZkFUZElPNE1kTG5xbEd1ZHlsWFNkX1dUcjMxb1JBN2Z6OFBMU1pJcDdUbzVWTTVpZlVCcXJR?oc=5"
-  },
-  {
-   "ts": 1796000837.0,
-   "title": "BoJ's Ueda: Speech at a Meeting with Business Leaders in Nagoya",
-   "src": "ForexFactory",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUktrdnhISUYtVlA1dzN2STdlaW1BR044NzA2VDIwLXFWc0UzNHdyeWlQcW4zV2Vpd1E1eFl0Wi1NYzltSjlUSHdsYjlETjFzYUxyUWRkQWxnUm15blhxaHZyekM3ZVB2SEUzWFRNTHVoQTFCMVVETXRaanNXcFRwVmhoTWI4Q1JHV1pTRGx30gGTAUFVX3lxTE1ycDlwVUZwaXpUWnNFT3ZPNXQwbmJabmVEZW1HQlpZQ1gyelNkaURNRU1Ocl9HVnpoOWdMLVExX0pTeTlFdE5QT0hkeHNocVhXMmo3MmdHZWp0dE5tVGdjUlRZeVd0RXpycUstODVOMTlJbWJoSTlVOVpVdmZUZE9sNmlzX1pwSmpSY0RXQzNFbExxYw?oc=5"
   }
  ],
  "sentiment": {
