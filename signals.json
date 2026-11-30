@@ -1,13 +1,13 @@
 {
- "updated": "30-11-2026 18:16 PKT",
+ "updated": "30-11-2026 18:31 PKT",
  "market": "open",
  "src": "XAUUSD-spot",
  "err": null,
  "bias": {
   "dir": "SELL",
   "strength": 100,
-  "price": 3645.5,
-  "rsi": 42,
+  "price": 3637.86,
+  "rsi": 39,
   "tf": "M15"
  },
  "liq": {
@@ -17,9 +17,8 @@
    3666.5
   ],
   "below": [
-   3640.73,
-   3638.02,
-   3629.68
+   3629.68,
+   3617.16
   ]
  },
  "idea": null,
@@ -33,8 +32,9 @@
    "entry": 3656.99,
    "sl": 3667.1,
    "tp": 3636.78,
-   "status": "Active",
-   "note": "ICT Liquidity Hunt + CISD: PDH liquidity hunt -> CISD"
+   "status": "TP Hit",
+   "note": "ICT Liquidity Hunt + CISD: PDH liquidity hunt -> CISD",
+   "hit": "30-11-2026 18:30 PKT"
   },
   {
    "id": "2026-11-30T08:45:00+00:00",
@@ -57,7 +57,7 @@
    "entry": 3653.23,
    "sl": 3640.08,
    "tp": 3700.96,
-   "status": "Active",
+   "status": "SL Hit",
    "note": "ICT Liquidity Hunt + CISD: LONDON Low liquidity hunt -> CISD"
   }
  ],
@@ -139,6 +139,19 @@
    "status": "TP Hit",
    "note": "ICT Liquidity Hunt + CISD: LONDON High liquidity hunt -> CISD",
    "hit": "24-11-2026 20:50 PKT"
+  },
+  {
+   "id": "2026-11-30T07:35:00+00:00",
+   "ts": "2026-11-30T07:35:00+00:00",
+   "date": "30-11-2026 12:35 PKT",
+   "pair": "XAUUSD",
+   "type": "SELL",
+   "entry": 3656.99,
+   "sl": 3667.1,
+   "tp": 3636.78,
+   "status": "TP Hit",
+   "note": "ICT Liquidity Hunt + CISD: PDH liquidity hunt -> CISD",
+   "hit": "30-11-2026 18:30 PKT"
   }
  ]
 }
