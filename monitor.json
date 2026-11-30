@@ -1,14 +1,13 @@
 {
- "updated": "30-11-2026 21:01 PKT",
+ "updated": "30-11-2026 21:16 PKT",
  "gold": {
-  "price": 3640.73,
+  "price": 3636.7,
   "open": 3658.62,
   "high": 3703.98,
   "low": 3609.2,
-  "chg": -0.49,
+  "chg": -0.6,
   "src": "XAUUSD Spot",
   "spark": [
-   3666.21,
    3672.89,
    3673.67,
    3668.77,
@@ -55,14 +54,15 @@
    3638.38,
    3634.67,
    3642.13,
-   3640.73
+   3637.51,
+   3636.7
   ]
  },
  "markets": [
   {
    "name": "Silver (fut)",
-   "price": 43.22,
-   "chg": 0.12,
+   "price": 43.25,
+   "chg": 0.19,
    "spark": [
     49.097,
     50.72,
@@ -84,12 +84,12 @@
     40.76,
     40.052,
     43.167,
-    43.22
+    43.25
    ]
   },
   {
    "name": "Dollar Index",
-   "price": 104.509,
+   "price": 104.513,
    "chg": 0.48,
    "spark": [
     101.88,
@@ -112,13 +112,13 @@
     103.81,
     103.67,
     104.01,
-    104.509
+    104.513
    ]
   },
   {
    "name": "Oil WTI",
-   "price": 84.2,
-   "chg": 1.35,
+   "price": 84.03,
+   "chg": 1.14,
    "spark": [
     104.12,
     96.46,
@@ -140,13 +140,13 @@
     82.05,
     83.68,
     83.08,
-    84.2
+    84.03
    ]
   },
   {
    "name": "US 10Y Yield",
-   "price": 4.976,
-   "chg": 0.81,
+   "price": 4.98,
+   "chg": 0.89,
    "spark": [
     4.929,
     4.894,
@@ -168,13 +168,13 @@
     4.904,
     4.848,
     4.936,
-    4.976
+    4.98
    ]
   },
   {
    "name": "EUR/USD",
-   "price": 1.0881,
-   "chg": -0.83,
+   "price": 1.0877,
+   "chg": -0.87,
    "spark": [
     1.1183,
     1.1157,
@@ -197,13 +197,13 @@
     1.0962,
     1.097,
     1.0972,
-    1.0881
+    1.0877
    ]
   },
   {
    "name": "GBP/USD",
-   "price": 1.3031,
-   "chg": -0.59,
+   "price": 1.3026,
+   "chg": -0.62,
    "spark": [
     1.3379,
     1.3386,
@@ -226,13 +226,13 @@
     1.3112,
     1.3113,
     1.3107,
-    1.3031
+    1.3026
    ]
   },
   {
    "name": "USD/JPY",
-   "price": 159.729,
-   "chg": 0.28,
+   "price": 159.682,
+   "chg": 0.25,
    "spark": [
     157.804,
     157.677,
@@ -255,13 +255,13 @@
     159.262,
     159.215,
     159.281,
-    159.729
+    159.682
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1632.77,
-   "chg": -1.32,
+   "price": 1638.28,
+   "chg": -0.98,
    "spark": [
     1643.99,
     1647.38,
@@ -310,13 +310,13 @@
     1636.9,
     1638.06,
     1632.81,
-    1632.77
+    1638.27
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 58839.9,
-   "chg": -1.86,
+   "price": 59031.6,
+   "chg": -1.54,
    "spark": [
     59363.0,
     59433.4,
@@ -365,7 +365,7 @@
     59097.8,
     59035.7,
     58832.0,
-    58839.9
+    59030.7
    ]
   }
  ],
@@ -438,18 +438,24 @@
  "cal_mode": "upcoming",
  "news": [
   {
-   "ts": 1796054508.526678,
+   "ts": 1796055406.537259,
    "title": "Gold on track for third straight monthly loss",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-extends-recovery-as-investors-await-us-jobs-data-and-fed-rate-clues-5054852",
-   "t": "30 Nov \u00b7 09:01 PM"
+   "t": "30 Nov \u00b7 09:16 PM"
   },
   {
-   "ts": 1796054508.526678,
-   "title": "OPEC+ delays 2027 output and capacity decisions until mid-year amid Iran war",
-   "src": "Investing.com",
-   "link": "https://www.investing.com/news/commodities-news/opec-set-to-keep-q1-2027-oil-output-targets-unchanged--reuters-5054554",
-   "t": "30 Nov \u00b7 09:01 PM"
+   "ts": 1796053225.0,
+   "title": "Dallas Fed November manufacturing index 6.8 vs 13.4 prior",
+   "src": "investingLive",
+   "link": "https://investinglive.com/news/dallas-fed-november-manufacturing-index-6-8-vs-13-4-prior/",
+   "t": "30 Nov \u00b7 08:40 PM",
+   "body": [
+    "This survey lost momentum across the board. New orders turned negative for the first time in this run, and the production index is at a level the Dallas Fed calls below-average growth. The company outlook index fell nearly 13 points, and uncertainty rose back above its long-run average.",
+    "Hiring is holding up so far. Employment was steady and hours worked rose, which suggests firms aren't cutting staff yet.",
+    "Input prices are the good news. The raw materials index fell 14 points, its biggest move this month. Finished goods prices stayed near 30, though, and wage pressure picked up, so margins and inflation pass-through are still a concern. Six-month expectations fell but remain solidly positive.",
+    "Regional Fed surveys have been mixed lately. This one adds to signs that manufacturing is slowing heading into year-end."
+   ]
   },
   {
    "ts": 1796043608.0,
@@ -559,23 +565,6 @@
    ]
   },
   {
-   "ts": 1796022026.0,
-   "title": "Germany's inflation woes deepen as import prices jump 12.2% in October",
-   "src": "investingLive",
-   "link": "https://investinglive.com/news/germany-s-inflation-woes-deepen-as-import-prices-jump-12-2-in-october/",
-   "t": "30 Nov \u00b7 12:00 PM",
-   "body": [
-    "German import prices continue to push up in October, with the annual estimate now topping 12% compared to the same month last year. This marks the strongest year-on-year increase since November 2022 (+12.3% compared to November 2021).",
-    "As has been the case in the months before, the greatest impact on the overall development of import prices was again the increase in energy prices. In October, energy prices were up 8.3% on the month and 77.9% higher compared to the same month last year. Meanwhile, there was also another marked increase in the price of intermediate goods too - up 0.7% on the month and 10.9% higher compared to the same month last year.",
-    "The key reason driving up those prices is once again the effect of the conflict in the Middle East, noticeably pushing up the prices of petroleum products (+90.9%), crude oil (+87.2%), and natural gas (+65.5%).",
-    "If excluding energy prices, import prices were still up by 0.8% in October compared to the month before and 6.1% higher compared to October last year.",
-    "All in all, it continues to reaffirm that price pressures that are being fed to the German economy remain robust to start the final quarter of the year. And if the trend keeps up, eventually businesses will have to find ways to manage this either by absorbing the costs or passing them on to consumers.",
-    "At this point, neither option is particularly appealing when domestic demand is already struggling to find its feet.",
-    "And this is also where things get tricky for the ECB. Import price inflation doesn't necessarily translate into consumer inflation on a one-for-one basis. But the longer these cost pressures persist, the harder it becomes for businesses to shield consumers from them.",
-    "The ECB can't bring down the global price of oil by raising interest rates. What it can try to prevent, though, is that initial price shock turning into more persistent inflation across the economy. For now though, Germany's import price figures offer little reassurance on that front."
-   ]
-  },
-  {
    "ts": 1796020994.0,
    "title": "Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations",
    "src": "CNBC",
@@ -642,7 +631,7 @@
  },
  "err": [
   "FXStreet: HTTP Error 403: Forbidden",
-  "article: 2/10 no body",
+  "article: 1/9 no body",
   "ff-tweets https://www.forexfactory.com/rss: not well-formed (invalid token): line 1, column 2197",
   "ff-tweets https://www.forexfactory.com/news/rss: not well-formed (invalid token): line 1, column 2282"
  ]
