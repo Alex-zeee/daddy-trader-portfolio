@@ -1,14 +1,13 @@
 {
- "updated": "30-11-2026 23:01 PKT",
+ "updated": "30-11-2026 23:16 PKT",
  "gold": {
-  "price": 3643.88,
+  "price": 3634.41,
   "open": 3659.65,
   "high": 3703.98,
   "low": 3609.2,
-  "chg": -0.43,
+  "chg": -0.69,
   "src": "XAUUSD Spot",
   "spark": [
-   3661.79,
    3656.9,
    3658.4,
    3662.33,
@@ -55,14 +54,15 @@
    3633.73,
    3635.64,
    3640.53,
-   3643.88
+   3635.14,
+   3634.41
   ]
  },
  "markets": [
   {
    "name": "Silver (fut)",
-   "price": 43.45,
-   "chg": 0.66,
+   "price": 43.38,
+   "chg": 0.49,
    "spark": [
     49.097,
     50.72,
@@ -84,13 +84,41 @@
     40.76,
     40.052,
     43.167,
-    43.45
+    43.38
+   ]
+  },
+  {
+   "name": "Dollar Index",
+   "price": 104.497,
+   "chg": 0.47,
+   "spark": [
+    101.88,
+    101.75,
+    101.87,
+    101.51,
+    101.55,
+    102.3,
+    101.65,
+    102.23,
+    102.91,
+    103.17,
+    103.41,
+    103.55,
+    103.49,
+    103.86,
+    103.9,
+    103.81,
+    104.32,
+    103.81,
+    103.67,
+    104.01,
+    104.497
    ]
   },
   {
    "name": "Oil WTI",
-   "price": 83.51,
-   "chg": 0.52,
+   "price": 83.22,
+   "chg": 0.17,
    "spark": [
     104.12,
     96.46,
@@ -112,13 +140,13 @@
     82.05,
     83.68,
     83.08,
-    83.51
+    83.22
    ]
   },
   {
    "name": "US 10Y Yield",
-   "price": 4.96,
-   "chg": 0.49,
+   "price": 4.952,
+   "chg": 0.32,
    "spark": [
     4.929,
     4.894,
@@ -140,13 +168,13 @@
     4.904,
     4.848,
     4.936,
-    4.96
+    4.952
    ]
   },
   {
    "name": "EUR/USD",
-   "price": 1.0879,
-   "chg": -0.85,
+   "price": 1.088,
+   "chg": -0.84,
    "spark": [
     1.1183,
     1.1157,
@@ -169,13 +197,13 @@
     1.0962,
     1.097,
     1.0972,
-    1.0879
+    1.088
    ]
   },
   {
    "name": "GBP/USD",
-   "price": 1.3031,
-   "chg": -0.59,
+   "price": 1.3032,
+   "chg": -0.58,
    "spark": [
     1.3379,
     1.3386,
@@ -198,12 +226,12 @@
     1.3112,
     1.3113,
     1.3107,
-    1.3031
+    1.3032
    ]
   },
   {
    "name": "USD/JPY",
-   "price": 159.667,
+   "price": 159.671,
    "chg": 0.24,
    "spark": [
     157.804,
@@ -227,13 +255,13 @@
     159.262,
     159.215,
     159.281,
-    159.667
+    159.671
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1640.12,
-   "chg": -0.87,
+   "price": 1634.45,
+   "chg": -1.21,
    "spark": [
     1645.71,
     1645.29,
@@ -282,13 +310,13 @@
     1632.81,
     1633.79,
     1643.74,
-    1640.12
+    1635.25
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 58720.2,
-   "chg": -2.06,
+   "price": 58480.1,
+   "chg": -2.46,
    "spark": [
     59296.9,
     59259.5,
@@ -337,7 +365,7 @@
     58832.0,
     58889.7,
     58862.3,
-    58720.2
+    58480.1
    ]
   }
  ],
@@ -410,11 +438,18 @@
  "cal_mode": "upcoming",
  "news": [
   {
-   "ts": 1796061717.535958,
+   "ts": 1796062607.586348,
    "title": "Gold on track for third straight monthly loss",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-extends-recovery-as-investors-await-us-jobs-data-and-fed-rate-clues-5054852",
-   "t": "30 Nov \u00b7 11:01 PM"
+   "t": "30 Nov \u00b7 11:16 PM"
+  },
+  {
+   "ts": 1796061155.0,
+   "title": "European stocks close mostly lower as German inflation cools and the euro extends losses",
+   "src": "investingLive",
+   "link": "https://investinglive.com/stocks/european-stocks-close-mostly-lower-as-german-inflation-cools-and-the-euro-extends-losses/",
+   "t": "30 Nov \u00b7 10:52 PM"
   },
   {
    "ts": 1796057629.0,
@@ -551,23 +586,6 @@
     "For the ECB, this doesn't change the outlook all too much. Price pressures remain stubborn in general across the region, even though there are some signs of cooling in November.",
     "The pressure is still on for policymakers to act in December again in trying to mitigate the risk of price pressures accelerating further, although further tightening risks sending the euro area economy over the edge. So, it's a tough balancing act all around."
    ]
-  },
-  {
-   "ts": 1796028076.0,
-   "title": "Gold's rebound pauses as traders shift focus to key US data and the FOMC decision",
-   "src": "investingLive",
-   "link": "https://investinglive.com/commodities/gold-s-rebound-pauses-as-traders-shift-focus-to-key-us-data-and-the-fomc-decision/",
-   "t": "30 Nov \u00b7 01:41 PM",
-   "body": [
-    "Gold rebounded in the final part of last week as forced liquidations from the stock market selloff eased after an improvement in risk sentiment. There was no catalyst backing the move, so it was likely just broad short-covering ahead of the key US data and the FOMC decision next week.",
-    "The fundamental backdrop remains tricky for gold because selloffs in the stock market continue to drag it lower through forced liquidations, while improvements in risk sentiment limit its upside as the US dollar and real yields find support from the hawkish repricing.",
-    "The dovish repricing we've seen over the past two weeks has been driven by heightened growth concerns amid the global stock market rout. The declines in the US dollar, Treasury yields, oil prices and so on were all connected to growth fears, rather than an improvement in the inflation outlook. That's why the Fed and the US-Iran war continue to be the most important factors.",
-    "Looking ahead, gold will likely need support from a dovish repricing in interest rate expectations either from weaker data, dovish Fed commentary or an end to the Iran war. But buyers will also need to be aware that a dovish repricing from renewed stock market selloff could lead to more liquidations.",
-    "On the daily chart, we can see that gold (CFD contract) bounced from the 3,500 level and it\u2019s now finding some resistance around the 3,700 level. The natural target for the buyers should be the downward trendline near the 4,000 level. If the price gets there, we can expect the sellers to lean on the trendline, with a defined risk above it, to position for a drop into the 3,100 level. The buyers, on the other hand, will want to see the price breaking higher to increase the bullish bets into the 4,700 level next.",
-    "On the 4 hour chart, we have a resistance zone around the 3,680 level. The sellers will likely continue to step in around the resistance, with a defined risk above it, to position for a drop into the 3,100 level. The buyers, on the other hand, will want to see the price breaking higher to increase the bullish bets into the downward trendline next.",
-    "On the 1 hour chart, we have a minor support zone around the 3,610 level. If we get a pullback from the resistance, we can expect the buyers to step in around the support, with a defined risk below it, to keep targeting a break above the resistance. The sellers, on the other hand, will look for a break lower to increase the bearish bets into the 3,100 level next. The red lines define the average daily range for today.",
-    "Tomorrow we get the US ISM Manufacturing PMI and the US Job Openings data. On Wednesday, we have the US ADP report. On Thursday, we get the US Jobless Claims figures and the US ISM Services PMI. On Friday, we conclude the week with the US NFP report and the University of Michigan Consumer Sentiment survey."
-   ]
   }
  ],
  "tweets": [
@@ -590,12 +608,6 @@
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNUFsSlhSMHN2YmxGX3IyQl9xR0hNaWJTdUpCQ0JGN1B2VGVaQ1E1NVFLYjlnSjVFNnBsdENPUW8xVXFSZmNWbmcxd1EwYzJKUW1VYks2MWh6aWFGbmxOR0ozTUViamFxdl9neF81U0NNeWczNTFlbXJ5WmlxQTRtOTVtT0ZfODlFS0lYVnlHNmlCZ2tGbHA5NS1EeVIwa2dI0gGmAUFVX3lxTE1fdjIyRi1kMktLM29DTGZXZXR1enBGbm1TVzBWZ3Y2bmRyUzlpM0xTVGoxV1VYd3ItRnVmUmZUMlFFdG90NjNETTVwdGhkUkJqSVN1NlZhRk9BZWNOeVpMOUl0UTZyUHVlTnc4cXRMNWxqVFdYSE1rMUJCU2xBUjJJZEhlQ2hMcG9hYnhFZW5XSE9tR3NRakJqV2dPQ2J4SGphZXpYVnc?oc=5"
   },
   {
-   "ts": 1796024554.0,
-   "title": "German import prices in October 2026: +12.2% on October 2025",
-   "src": "ForexFactory",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSGk2YXVIU3VqY2U1MlJZSUoyT2R5MWxDRlFYLXpjYmdMckkwOW00WFNpVzRoNHN4eUJOQmxONE5XRU5rOU1oVUpFRTdGaEluNm56bEhUcXhaaExPS0tCbURlemdEUkhuTXMxcHhjamNTbzBnZXpPdnpjS0NjbDZNaWtQcnZabTNHdUJiN25B0gGTAUFVX3lxTFBwZDBwWERLZG02NDhvR2M5ZG9IdEYxQVJSUnBPY21WdHI4QUU4T3ctRTFyM0prZ2NpOXdZQkNzMTlzM2d6Z3Q0bFZZYU1jOEhBR3V5bzVUdUlxQ2tGY0xDLXkxcngyeENxMWcybmZRRmRPaGxaYV85T05UWnVyLWhHWXRUd0JUM1lOU3d1cS1PYXgtaw?oc=5"
-  },
-  {
    "ts": 1796021820.0,
    "title": "China's yuan hovers at 4-week high, set for 5th straight monthly rise",
    "src": "ForexFactory",
@@ -606,6 +618,12 @@
    "title": "RBA Interest Rate Forecast: Inflation Rises as Australian Growth Slows",
    "src": "ForexFactory",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVXUyekxUQ3FGQndFSTFtZ2RSc3Y5N2FvQk9YTVBYVHFzaG5hX08xaF9fZlJuN0w0Nm9CR1kyQXpncFhER1NraVFrcHp6ZGVGR2QydzZUbzRoQmpGZUtLQ0o1ZzdEMk9EVl9jYkl6cmJaRzhJOVBpTHJRSERUcXlNZnZCUGtfT2tQUVMtalZacmdRTzlfRGNNaHU2YXFuOEHSAaQBQVVfeXFMTjhoUko4Wk96OUVUSHR6dzhBS1VKYjh6TjRRcUJOQVFwY3pSaWNKcHRLc1V5QW96RW1tSHNyY2ZsY3haZ2J1WXNZOXl0WkFPQ190OXlBMWhGRGdBSmYzc2w4aC02RVJ0bWljbUltVHhZdERDQThxendXVmwwcUg0dW5wc0V3MW5HTi1YeWVoUkdxUlFfVEdvVlg0ckNoYkxkOExiSlk?oc=5"
+  },
+  {
+   "ts": 1796000878.0,
+   "title": "Gold with No Drama",
+   "src": "ForexFactory",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9rZTNiUlhCSURoU2QydlZFMlA4bUdUeFlUVFZlYklXRFd6YkNIUWRrSTdZWWlMM19RdnJNQ0JZNll1NUg0S1NMNlFPajNabUhnRzRySGFaR1ZpSXJCVEE?oc=5"
   }
  ],
  "sentiment": {
@@ -614,9 +632,8 @@
  },
  "err": [
   "FXStreet: HTTP Error 403: Forbidden",
-  "article: 1/10 no body",
+  "article: 2/10 no body",
   "ff-tweets https://www.forexfactory.com/rss: not well-formed (invalid token): line 1, column 2197",
-  "ff-tweets https://www.forexfactory.com/news/rss: not well-formed (invalid token): line 1, column 2282",
-  "ff-tweets google-news: HTTP Error 429: Too Many Requests"
+  "ff-tweets https://www.forexfactory.com/news/rss: not well-formed (invalid token): line 1, column 2282"
  ]
 }
