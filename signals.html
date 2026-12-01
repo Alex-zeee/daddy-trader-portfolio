@@ -699,7 +699,7 @@ body{background-color:#07080d;
 <section class="sheet sec" id="tp-record" aria-labelledby="tpr-h" hidden>
   <div class="sec-head"><div>
     <h2 class="h2" id="tpr-h"><span class="grad-text">TP Hit</span> record</h2>
-    <p class="lead">So far <b id="tpr-count">0</b> signals have hit take profit &mdash; the full record is below and is never deleted.</p>
+    <p class="lead">So far <b id="tpr-count">0</b> signals have hit take profit &mdash; recent hits are shown above, older ones below; the record is never deleted.</p>
   </div></div>
   <div class="sig-grid" id="tpRecordGrid" aria-live="polite"></div>
 </section>
@@ -935,6 +935,8 @@ body{background-color:#07080d;
       // TP hit wale har trade ka alag sunehra card (date + time ke saath)
       const shown = new Set(sigs.filter(s => /tp/i.test(s.status || '')).map(s => s.id).filter(Boolean));
       const hits = (data.tp_hits || []).filter(h => !shown.has(h.id)).slice().reverse();
+      // board pe dikhne wale har trade ki id — TP Hit record inhein dobara na dikhaye
+      window.__dtShownIds = new Set(sigs.map(s => s.id).concat(hits.map(h => h.id)).filter(Boolean));
       if (hits.length && window.DTSig){
         html += '<h3 class="sig-sub">Targets hit</h3>' +
           hits.map(h => DTSig.hit(h)).join('');
@@ -964,27 +966,33 @@ body{background-color:#07080d;
     }
   }
   // TP Hit ka mustaqil record (signals-history.json — kabhi delete nahi hota)
+  // board ke upar dikh chuke trades yahan dobara nahi aate — har trade page pe sirf aik dafa
   async function loadHistory(){
     const sec = document.getElementById('tp-record');
     const grid = document.getElementById('tpRecordGrid');
     if (!sec || !grid) return;
     try{
+      try { await (window.__dtSignalsReady || Promise.resolve()); } catch(e){}
       const res = await fetch('signals-history.json?t=' + Date.now());
       if (!res.ok) return;
       const data = await res.json();
-      const hits = (data.tp_hits || []).slice().reverse();
-      if (!hits.length) return;
-      document.getElementById('tpr-count').textContent = data.count || hits.length;
-      grid.innerHTML = hits.map(h => window.DTSig ? DTSig.hit(h) : '').join('');
+      const all = (data.tp_hits || []).slice().reverse();
+      if (!all.length) return;
+      document.getElementById('tpr-count').textContent = data.count || all.length;
+      const shownIds = window.__dtShownIds || new Set();
+      const hits = all.filter(h => !shownIds.has(h.id));
+      grid.innerHTML = hits.length
+        ? hits.map(h => window.DTSig ? DTSig.hit(h) : '').join('')
+        : '<p class="wide" style="margin:0;color:var(--muted)">All ' + all.length + ' TP hits are shown above for now — older ones will appear here as they age out of the live list.</p>';
       sec.hidden = false;
       if (window.DTSig) DTSig.refresh();
     }catch(e){}
   }
 
-  loadSignals();
+  window.__dtSignalsReady = loadSignals();
   if (window.DTSig) DTSig.loadPrice();
   loadHistory();
-  setInterval(function(){ loadSignals(); loadHistory(); }, 60000);
+  setInterval(function(){ window.__dtSignalsReady = loadSignals(); window.__dtSignalsReady.then(loadHistory); }, 60000);
 
   // Trading sessions clock (PKT = UTC+5)
   function renderSessions(){
@@ -1333,12 +1341,16 @@ body{background-color:#07080d;
 
   // Reveal animation
   const revealEls = document.querySelectorAll('.reveal');
-  const io = new IntersectionObserver((entries) => {
-    entries.forEach(e => {
-      if (e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); }
-    });
-  }, { threshold: 0.15 });
-  revealEls.forEach(el => io.observe(el));
+  if ('IntersectionObserver' in window){
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); }
+      });
+    }, { threshold: 0.15 });
+    revealEls.forEach(el => io.observe(el));
+  } else {
+    revealEls.forEach(el => el.classList.add('in'));
+  }
 
   // ---- Live candlestick chart (hero) ----
   (function(){

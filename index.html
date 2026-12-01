@@ -591,9 +591,9 @@
 
   // ---- Gold live price (monitor.json) ----
   function fmt(n){ return (+n).toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 }); }
-  window.DTSig.loadPrice().then(function(m){
-    if (!m || !m.gold) return;
-    var g = m.gold;
+  function paintHero(g){
+    if (!g || g.price == null) return;
+    $('spPx').textContent = fmt(g.price);
     // small spark chart
     var sp = (g.spark || []).map(Number).filter(isFinite);
     if (sp.length > 2){
@@ -604,8 +604,15 @@
       col = '#f5b82e';
       $('spark').innerHTML = '<defs><linearGradient id="spg" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="' + col + '" stop-opacity=".4"/><stop offset="1" stop-color="' + col + '" stop-opacity="0"/></linearGradient></defs>' +
         '<path d="' + line + ' L300 90 L0 90 Z" fill="url(#spg)"/><path d="' + line + '" fill="none" stroke="' + col + '" stroke-width="2.2" vector-effect="non-scaling-stroke"/>';
-      $('spPx').textContent = fmt(g.price);
     }
+  }
+  // cache se foran qeemat dikhao, phir background mein taaza data
+  try {
+    var _mc = JSON.parse(localStorage.getItem('dt-monitor-cache') || 'null');
+    if (_mc && _mc.gold) paintHero(_mc.gold);
+  } catch (e) {}
+  window.DTSig.loadPrice().then(function(m){
+    if (m && m.gold) paintHero(m.gold);
   });
 
   // ---- Back Testing mini candles ----
@@ -625,7 +632,7 @@
   })();
 
   // ---- Fundamental preview: hot story, latest stories, tweets (monitor.json) ----
-  fetch('monitor.json?t=' + Date.now()).then(function(r){ return r.json(); }).then(function(m){
+  function renderHomeFund(m){
     var news = m.news || [];
     var hot = $('hotStory'), rows = $('newsRows'), tw = $('twList');
     if (news.length && hot){
@@ -645,11 +652,19 @@
         return '<li><a href="' + esc(t.link || '#') + '" target="_blank" rel="noopener">' + esc(t.title) + '</a></li>';
       }).join('');
     }
+  }
+  // cache se foran dikhao, phir background mein taaza data
+  try {
+    var _mc2 = JSON.parse(localStorage.getItem('dt-monitor-cache') || 'null');
+    if (_mc2) renderHomeFund(_mc2);
+  } catch (e) {}
+  fetch('monitor.json?t=' + Date.now()).then(function(r){ return r.json(); }).then(function(m){
+    renderHomeFund(m);
   }).catch(function(){});
 
   // ---- signals ----
   var ALERT = '<a class="sig-alert" href="https://whatsapp.com/channel/0029Vb8tas7BFLga0KUzOI0A" target="_blank" rel="noopener">Join the WhatsApp channel for signals</a>';
-  fetch('signals.json?t=' + Date.now()).then(function(r){ return r.json(); }).then(function(d){
+  function renderHomeSignals(d){
     var sigs = (d.signals || []).slice().reverse();
     var box = $('sigGrid'), html = '';
     var latest = sigs.slice(0, 2);
@@ -662,7 +677,17 @@
     box.innerHTML = html;
     DTSig.refresh();
     if (d.updated) $('sigMeta').textContent = 'Last robot scan: ' + d.updated;
+  }
+  // cache se foran signals dikhao, phir background mein taaza data
+  try {
+    var _sc = JSON.parse(localStorage.getItem('dt-signals-cache') || 'null');
+    if (_sc) { renderHomeSignals(_sc); $('sigGrid').dataset.cached = '1'; }
+  } catch (e) {}
+  fetch('signals.json?t=' + Date.now()).then(function(r){ return r.json(); }).then(function(d){
+    try { localStorage.setItem('dt-signals-cache', JSON.stringify(d)); } catch (e) {}
+    renderHomeSignals(d);
   }).catch(function(){
+    if ($('sigGrid').dataset.cached) return; // cache dikh raha hai — error se overwrite na karo
     $('sigGrid').innerHTML = '<p class="wide" style="margin:0;color:var(--muted)">Signals could not load. Check your internet and refresh the page.</p>';
   });
 

@@ -58,13 +58,22 @@
     tag.innerHTML = '<rect x="0" y="-19" width="150" height="38" rx="9"/><text class="px" x="13" y="7"></text>';
     svg.appendChild(tag);
     var px = tag.querySelector('.px'), rc = tag.querySelector('rect');
+    function paint(p) {
+      px.textContent = 'XAU ' + Number(p).toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+      try { rc.setAttribute('width', (13 + px.getComputedTextLength() + 13).toFixed(1)); } catch (e) {}
+      tag.style.opacity = '1';
+    }
+    // hero wali qeemat hi dikhao — monitor.json (Daddy Trader bot); gold-api.com sirf backup
     function fill() {
-      fetch('https://api.gold-api.com/price/XAU', { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (g) {
-        if (!g || g.price == null) return;
-        px.textContent = 'XAU ' + Number(g.price).toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
-        try { rc.setAttribute('width', (13 + px.getComputedTextLength() + 13).toFixed(1)); } catch (e) {}
-        tag.style.opacity = '1';
-      }).catch(function () {});
+      fetch('monitor.json?t=' + Date.now(), { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (m) {
+        if (m && m.gold && m.gold.price != null) { paint(m.gold.price); return; }
+        throw new Error('no price');
+      }).catch(function () {
+        fetch('https://api.gold-api.com/price/XAU', { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (g) {
+          if (!g || g.price == null) return;
+          paint(g.price);
+        }).catch(function () {});
+      });
     }
     fill(); setInterval(fill, 30000);
     function follow() { var y = Math.max(10, parseFloat(body.getAttribute('y')) || 32); tag.setAttribute('transform', 'translate(666 ' + y.toFixed(1) + ')'); requestAnimationFrame(follow); }
