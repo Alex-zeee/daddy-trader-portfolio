@@ -1,14 +1,13 @@
 {
- "updated": "01-12-2026 20:01 PKT",
+ "updated": "01-12-2026 20:16 PKT",
  "gold": {
-  "price": 3658.19,
-  "open": 3638.91,
+  "price": 3621.4,
+  "open": 3638.6,
   "high": 3677.28,
   "low": 3588.6,
-  "chg": 0.53,
+  "chg": -0.47,
   "src": "XAUUSD Spot",
   "spark": [
-   3614.73,
    3628.94,
    3639.38,
    3633.55,
@@ -55,14 +54,15 @@
    3637.56,
    3635.74,
    3651.31,
-   3658.19
+   3621.66,
+   3621.4
   ]
  },
  "markets": [
   {
    "name": "Silver (fut)",
-   "price": 43.99,
-   "chg": 2.5,
+   "price": 43.54,
+   "chg": 1.45,
    "spark": [
     50.72,
     49.587,
@@ -84,13 +84,13 @@
     40.052,
     43.167,
     42.918,
-    43.99
+    43.54
    ]
   },
   {
    "name": "Dollar Index",
-   "price": 104.445,
-   "chg": 0.05,
+   "price": 104.678,
+   "chg": 0.28,
    "spark": [
     101.75,
     101.87,
@@ -112,13 +112,13 @@
     103.67,
     104.01,
     104.39,
-    104.445
+    104.678
    ]
   },
   {
    "name": "Oil WTI",
-   "price": 86.18,
-   "chg": 4.59,
+   "price": 86.59,
+   "chg": 5.08,
    "spark": [
     96.46,
     96.09,
@@ -140,13 +140,13 @@
     83.68,
     83.08,
     82.4,
-    86.18
+    86.59
    ]
   },
   {
    "name": "US 10Y Yield",
-   "price": 4.992,
-   "chg": 1.4,
+   "price": 5.012,
+   "chg": 1.81,
    "spark": [
     4.894,
     4.952,
@@ -168,13 +168,13 @@
     4.848,
     4.936,
     4.923,
-    4.992
+    5.012
    ]
   },
   {
    "name": "EUR/USD",
-   "price": 1.088,
-   "chg": -0.49,
+   "price": 1.0862,
+   "chg": -0.65,
    "spark": [
     1.1157,
     1.1192,
@@ -197,13 +197,13 @@
     1.097,
     1.0972,
     1.0933,
-    1.088
+    1.0862
    ]
   },
   {
    "name": "GBP/USD",
-   "price": 1.303,
-   "chg": -0.51,
+   "price": 1.3015,
+   "chg": -0.62,
    "spark": [
     1.3386,
     1.341,
@@ -226,13 +226,13 @@
     1.3113,
     1.3107,
     1.3096,
-    1.303
+    1.3015
    ]
   },
   {
    "name": "USD/JPY",
-   "price": 159.992,
-   "chg": 0.27,
+   "price": 160.057,
+   "chg": 0.31,
    "spark": [
     157.677,
     157.915,
@@ -255,13 +255,13 @@
     159.215,
     159.281,
     159.561,
-    159.992
+    160.057
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1699.19,
-   "chg": 2.15,
+   "price": 1688.73,
+   "chg": 1.52,
    "spark": [
     1663.02,
     1656.15,
@@ -310,13 +310,13 @@
     1714.93,
     1701.92,
     1706.9,
-    1699.19
+    1688.41
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 60785.7,
-   "chg": 2.1,
+   "price": 60460.2,
+   "chg": 1.55,
    "spark": [
     60048.4,
     60002.5,
@@ -365,7 +365,7 @@
     61142.9,
     60586.4,
     61035.2,
-    60775.4
+    60476.8
    ]
   }
  ],
@@ -438,32 +438,58 @@
  "cal_mode": "upcoming",
  "news": [
   {
-   "ts": 1796137313.065686,
+   "ts": 1796138208.143049,
+   "title": "Gold steadies with U.S. data deluge this week in focus",
+   "src": "Investing.com",
+   "link": "https://www.investing.com/news/commodities-news/gold-extends-recovery-as-investors-await-us-jobs-data-and-fed-rate-clues-5054852",
+   "t": "01 Dec \u00b7 08:16 PM"
+  },
+  {
+   "ts": 1796138208.143049,
+   "title": "UN chief says Trump attack on Iran was miscalculation",
+   "src": "Investing.com",
+   "link": "https://www.investing.com/news/commodities-news/un-chief-says-trump-attack-on-iran-was-miscalculation-5059031",
+   "t": "01 Dec \u00b7 08:16 PM"
+  },
+  {
+   "ts": 1796138208.143049,
+   "title": "Gold\u2019s rebound: what the data says ahead of the December FOMC",
+   "src": "Investing.com",
+   "link": "https://www.investing.com/news/commodities-news/golds-rebound-what-the-data-says-ahead-of-the-december-fomc-93CH-5059013",
+   "t": "01 Dec \u00b7 08:16 PM"
+  },
+  {
+   "ts": 1796138208.143049,
    "title": "What is driving bond yields higher in the US, Germany and the UK",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/what-is-driving-bond-yields-higher-in-the-us-germany-and-the-uk-93CH-5058654",
-   "t": "01 Dec \u00b7 08:01 PM"
+   "t": "01 Dec \u00b7 08:16 PM"
   },
   {
-   "ts": 1796137313.065686,
-   "title": "Gold steadies ahead of key U.S. employment, business activity data",
-   "src": "Investing.com",
-   "link": "https://www.investing.com/news/commodities-news/gold-extends-recovery-as-investors-await-us-jobs-data-and-fed-rate-clues-5054852",
-   "t": "01 Dec \u00b7 08:01 PM"
-  },
-  {
-   "ts": 1796137313.065686,
+   "ts": 1796138208.143049,
    "title": "UBS cuts gold price forecasts to reflect \"a disappointing year\"",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/ubs-cuts-gold-price-forecasts-to-reflect-a-disappointing-year-5057933",
-   "t": "01 Dec \u00b7 08:01 PM"
+   "t": "01 Dec \u00b7 08:16 PM"
   },
   {
-   "ts": 1796137313.065686,
-   "title": "Gold Reserve asks US court to reopen Citgo auction to new bids",
-   "src": "Investing.com",
-   "link": "https://www.investing.com/news/commodities-news/gold-reserve-asks-us-court-to-reopen-citgo-auction-to-new-bids-5057153",
-   "t": "01 Dec \u00b7 08:01 PM"
+   "ts": 1796136858.0,
+   "title": "Gold moves higher despite rising yields. Can buyers clear $3,700?",
+   "src": "investingLive",
+   "link": "https://investinglive.com/commodities/gold-moves-higher-despite-rising-yields-can-buyers-clear-3-700/",
+   "t": "01 Dec \u00b7 07:54 PM",
+   "body": [
+    "Gold tends to come under pressure when U.S. Treasury yields rise. Gold pays no interest, so when Treasuries offer a higher return, investors give up more potential income by holding gold. All else equal, that makes gold less attractive relative to Treasuries.",
+    "Today, gold and yields are both moving higher. So what may be happening? The daily chart offers one explanation. Gold fell into a key support area last week, sellers failed to push through it, and buyers have been able to build on the bounce. The hourly chart now gives us some levels to define how much control those buyers have and where that control could start to slip.",
+    "On the daily chart above, the $3,425 to $3,500 area was home to a series of swing highs from April through August 2025. That area acted as a ceiling before gold broke higher in August and eventually extended the rally to $5,598 in January 2026.",
+    "The move down from that high has been volatile. On November 25, gold traded as low as $3,428.92, putting it within a few dollars of the lower edge of that old ceiling. Sellers had a chance to extend the decline through $3,425. Instead, the price turned higher.",
+    "That reaction is important because it gives buyers a place to define risk on the daily chart. As long as the lower end of that swing area holds, buyers have a level to lean against. A move below it would put sellers back in position to extend the decline.",
+    "Since last week\u2019s low, gold has worked its way higher in steps. The price has traded on both sides of the 200-hour moving average, while the 100-hour moving average helped stall Monday\u2019s pullback. On the chart below, the 100-hour moving average is the blue line and the 200-hour moving average is the green line.",
+    "The 200-hour moving average is now near $3,616.34, with the 100-hour moving average just below at $3,605.27. Those levels define the close risk for buyers. Stay above both and the short-term tilt remains to the upside. A move below the 200-hour moving average would put Monday\u2019s support at the 100-hour moving average back in focus. A break below both would give sellers more room to push back. I would expect prices to reverse lower and the buyers to give up, if those levels are broken.",
+    "On the topside, the underside of the broken channel trendline continues to attract sellers (see the hourly chart above). On Monday, gold stalled near that line and the 38.2% retracement of the decline from the November high to the November low. Both were near $3,700 at the time.",
+    "The trendline has since moved down to around $3,680. That\u2019s the first hurdle. Get and stay above it, and the focus shifts to the high from Monday AND the 38.2% retracement at $3,701.17. A sustained move above both would give buyers a stronger case that the recovery has room to run. If the price stalls again, sellers still have resistance to lean against.",
+    "For now, the daily chart explains where the bounce started and the hourly chart gives traders levels to judge whether it can continue. Above $3,605.27\u2013$3,616.34, buyers have the short-term advantage. The next step is to take out $3,680 and then hold above $3,701.17. If that can happen, there is room to roam to higher levels."
+   ]
   },
   {
    "ts": 1796132832.0,
@@ -522,35 +548,6 @@
     "Ahead of Tuesday's inflation print, money markets were pricing in around a 96% probability of another hike in December. That was despite the ECB saying at its October meeting that it did not currently see price pressures translating into underlying inflation in areas such as wages.",
     "Core inflation, which strips out energy, food, alcohol, and tobacco, fell to 2.4% in November from 2.6% in October."
    ]
-  },
-  {
-   "ts": 1796119214.0,
-   "title": "Eurozone November preliminary CPI +3.7% vs +3.9% y/y expected",
-   "src": "investingLive",
-   "link": "https://investinglive.com/news/eurozone-november-preliminary-cpi-3-7-vs-3-9-y-y-expected/",
-   "t": "01 Dec \u00b7 03:00 PM",
-   "body": [
-    "Eurozone annual inflation is expected to have eased to 3.7% in November, down from 4.0% in October amid lower energy prices. Looking at the main components, energy inflation is expected to have slowed to 18.1% from 21.0% in October. Services inflation also moderated, easing to 3.1% from 3.3%, while non-energy industrial goods inflation edged lower to 1.1% from 1.2%.",
-    "Food, alcohol and tobacco inflation moved in the opposite direction, increasing to 1.7% from 1.5% in October, partially offsetting the moderation in the other components.",
-    "As mentioned, the decline in headline inflation was primarily driven by a slowdown in energy price pressures, alongside modest easing in services and non-energy industrial goods inflation. However, the persistence of elevated energy inflation remains a source of uncertainty for the overall inflation outlook. For the ECB, the data should offer some relief, especially considering that the energy shock seem to have generated only limited second-round effects.",
-    "A 25 bps rate hike at the upcoming ECB meeting is a done deal, but the market's expectation of another rate hike in 2027 may be mispriced."
-   ]
-  },
-  {
-   "ts": 1796114439.0,
-   "title": "RBA Governor Bullock sees significant growth slowdown as markets expect two rate cuts in 2027",
-   "src": "investingLive",
-   "link": "https://investinglive.com/central-banks/rba-governor-bullock-sees-significant-growth-slowdown-as-markets-expect-two-rate-cuts-in-2027/",
-   "t": "01 Dec \u00b7 01:40 PM",
-   "body": [
-    "In her latest remarks, RBA Governor Michele Bullock highlighted persistent inflation concerns while acknowledging that economic growth is set to slow significantly. Markets have shifted towards a more dovish outlook for monetary policy, with traders now pricing in two rate cuts from the RBA next year following a significant softening in Australian PMIs and labour market data despite higher inflation.",
-    "Bullock reiterated that inflation remains too high, with October's reading described as \"uncomfortably high\". She also expressed concern that inflation is not coming down as quickly as the central bank would like, warning that inflation expectations could become entrenched. This remains a key concern for policymakers after many years of high inflation, given the risk that elevated inflation expectations could make it harder to bring inflation back towards target.",
-    "She also acknowledged the deterioration in the growth and employment outlook. She noted that unemployment has surprised to the upside, although it remains relatively low by historical standards. She added that subdued demand growth implies the unemployment rate is likely to rise further.",
-    "Bullock said that a recession is not the RBA's central case, but warned that growth is likely to slow considerably. She also reiterated that monetary policy remains restrictive, while stressing that the uncertain outlook requires the central bank to remain agile.",
-    "Inflation remains too high to give the RBA much comfort about easing monetary policy too early, but the deterioration in economic activity is increasingly shifting the balance of risks towards weaker growth and a softer labour market.",
-    "This is also reflected in recent market pricing. Australian PMIs and labour market indicators have softened significantly, prompting traders to scale back expectations for further monetary tightening and increasingly price in two rate cuts next year.",
-    "For now, Bullock is not signalling any change in monetary policy . However, the combination of restrictive monetary policy, weakening economic momentum and a deteriorating labour market show that the debate over when the RBA can begin easing is likely to intensify over the coming months."
-   ]
   }
  ],
  "tweets": [
@@ -573,12 +570,6 @@
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTGUzQjFJTzFvUEN0OWVPczNGZHViTGZfTHhWUTVaMksyVkQ4U2NLNFRkVTRrd2x5SENROVVTT3VHSUJaUVBvYldlLS1KZzVjX09JTE9PUXJzb2hLcXZ2RE04RkVFWkRwR0tKVUpEdGlrZXJOZ1k3V3JxRnptM1Vlb3RxaUFDLXJqY2lZUVU5ZUplQkXSAZgBQVVfeXFMTlAycEpPWUN5NW1kSldzSDMxQmpidXdpR19QclZZNEc1amRLZjVMenM4Zk43Q2ZXM041REpMdjcybktlZ2lBMW5OZndxM3JiQVVhM3RxVHpVNGVqVndaYm50Qk9oQW9xYVJEamJ3R3ZrVW9VeFRZMjNnbVljTzR4d0NIUjZ5U1NEbFpMWWNKVGZpWi00SFd6VTg?oc=5"
   },
   {
-   "ts": 1796108467.0,
-   "title": "US Non-Farm Employment Change",
-   "src": "ForexFactory",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5PT29lamhYUmRRaVpSY2tDam1zREtkMDJZbmxCcDdGMzByV3ctaGVadXU4bUVaVC14OXF1ZXJrNVBwSS1Zdi1YS2dfVmdCQ1pyazRtUjd0RUt4Q1hSNGdIbEdUS1o4ZHByYklWYXdmRm9tS0pIZHlVQmpn?oc=5"
-  },
-  {
    "ts": 1796070855.0,
    "title": "Bessent: 3 million rials to the dollar. Congratulations to the IRGC and the politicians whose decisions pushed the rial to an all-time-low",
    "src": "ForexFactory",
@@ -589,6 +580,12 @@
    "title": "Swiss KOF Economic Barometer declines, yet outlook remains steady",
    "src": "ForexFactory",
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNUFsSlhSMHN2YmxGX3IyQl9xR0hNaWJTdUpCQ0JGN1B2VGVaQ1E1NVFLYjlnSjVFNnBsdENPUW8xVXFSZmNWbmcxd1EwYzJKUW1VYks2MWh6aWFGbmxOR0ozTUViamFxdl9neF81U0NNeWczNTFlbXJ5WmlxQTRtOTVtT0ZfODlFS0lYVnlHNmlCZ2tGbHA5NS1EeVIwa2dI0gGmAUFVX3lxTE1fdjIyRi1kMktLM29DTGZXZXR1enBGbm1TVzBWZ3Y2bmRyUzlpM0xTVGoxV1VYd3ItRnVmUmZUMlFFdG90NjNETTVwdGhkUkJqSVN1NlZhRk9BZWNOeVpMOUl0UTZyUHVlTnc4cXRMNWxqVFdYSE1rMUJCU2xBUjJJZEhlQ2hMcG9hYnhFZW5XSE9tR3NRakJqV2dPQ2J4SGphZXpYVnc?oc=5"
+  },
+  {
+   "ts": 1796021820.0,
+   "title": "China's yuan hovers at 4-week high, set for 5th straight monthly rise",
+   "src": "ForexFactory",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPOVp3OVlpWV9VRVdMcXRzTWY4RFNoc2paaTlTeEEzX0NWTGNnay1MWU5xS2xjQjVMN0VQOENhd0k2T0RrYjlVaGRldW9lTGFZWUQ0MnNSNG9XaHVDajczNi1zQkVvSFJhZjhLQlFFMlU4MjAzdEt6YThoa1VGNjFpaUc1N0h6N1FmbEdj0gGQAUFVX3lxTE9lSWNQQ0VZcUxhWVVpekdPMENScUUxZ2ZJTTJtNUt5MXdlRUdZbkZ4UHVBQnVUNXBvWkRyM2wyRjdYU3JuOHVWWWprU0gzTlpGU2hDSmY1YjNibnVJLTBkUm9UZEpTX0Z5dkJyYUcxYURKVGwxanFmd3h1WHlDRllvSWxMck9tZGllUFRpVW5TaA?oc=5"
   }
  ],
  "sentiment": {
@@ -597,7 +594,7 @@
  },
  "err": [
   "FXStreet: HTTP Error 403: Forbidden",
-  "article: 4/10 no body",
+  "article: 5/10 no body",
   "ff-tweets https://www.forexfactory.com/rss: not well-formed (invalid token): line 1, column 2197",
   "ff-tweets https://www.forexfactory.com/news/rss: not well-formed (invalid token): line 1, column 2282"
  ]
