@@ -1,14 +1,13 @@
 {
- "updated": "01-12-2026 05:01 PKT",
+ "updated": "01-12-2026 05:16 PKT",
  "gold": {
-  "price": 3619.13,
-  "open": 3688.43,
+  "price": 3612.31,
+  "open": 3682.27,
   "high": 3700.96,
-  "low": 3609.2,
-  "chg": -1.88,
+  "low": 3604.29,
+  "chg": -1.9,
   "src": "XAUUSD Spot",
   "spark": [
-   3653.23,
    3649.86,
    3647.41,
    3645.5,
@@ -55,14 +54,15 @@
    3630.46,
    3627.51,
    3620.01,
-   3619.13
+   3613.6,
+   3612.31
   ]
  },
  "markets": [
   {
    "name": "Silver (fut)",
-   "price": 43.18,
-   "chg": 0.03,
+   "price": 43.095,
+   "chg": -0.17,
    "spark": [
     49.097,
     50.72,
@@ -84,7 +84,7 @@
     40.76,
     40.052,
     43.167,
-    43.18
+    43.095
    ]
   },
   {
@@ -117,8 +117,8 @@
   },
   {
    "name": "Oil WTI",
-   "price": 82.36,
-   "chg": -0.87,
+   "price": 82.44,
+   "chg": -0.77,
    "spark": [
     104.12,
     96.46,
@@ -140,41 +140,13 @@
     82.05,
     83.68,
     83.08,
-    82.36
-   ]
-  },
-  {
-   "name": "US 10Y Yield",
-   "price": 4.923,
-   "chg": -0.26,
-   "spark": [
-    4.929,
-    4.894,
-    4.952,
-    4.894,
-    4.837,
-    4.859,
-    4.864,
-    4.983,
-    4.998,
-    5.103,
-    5.154,
-    5.121,
-    5.103,
-    5.066,
-    5.052,
-    4.912,
-    4.918,
-    4.904,
-    4.848,
-    4.936,
-    4.923
+    82.44
    ]
   },
   {
    "name": "EUR/USD",
-   "price": 1.0887,
-   "chg": -0.77,
+   "price": 1.0886,
+   "chg": -0.43,
    "spark": [
     1.1157,
     1.1192,
@@ -196,13 +168,14 @@
     1.0962,
     1.097,
     1.0972,
-    1.0887
+    1.0933,
+    1.0886
    ]
   },
   {
    "name": "GBP/USD",
-   "price": 1.3042,
-   "chg": -0.5,
+   "price": 1.3041,
+   "chg": -0.42,
    "spark": [
     1.3386,
     1.341,
@@ -224,13 +197,14 @@
     1.3112,
     1.3113,
     1.3107,
-    1.3042
+    1.3096,
+    1.3041
    ]
   },
   {
    "name": "USD/JPY",
-   "price": 159.626,
-   "chg": 0.22,
+   "price": 159.545,
+   "chg": -0.01,
    "spark": [
     157.677,
     157.915,
@@ -252,13 +226,14 @@
     159.262,
     159.215,
     159.281,
-    159.626
+    159.561,
+    159.545
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1661.11,
-   "chg": -0.14,
+   "price": 1659.82,
+   "chg": -0.22,
    "spark": [
     1640.94,
     1644.53,
@@ -307,13 +282,13 @@
     1644.7,
     1658.45,
     1663.45,
-    1661.11
+    1659.82
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 59443.3,
-   "chg": -0.16,
+   "price": 59471.6,
+   "chg": -0.11,
    "spark": [
     59194.2,
     59297.9,
@@ -362,7 +337,7 @@
     58947.0,
     59244.5,
     59538.0,
-    59443.3
+    59471.6
    ]
   }
  ],
@@ -435,11 +410,18 @@
  "cal_mode": "upcoming",
  "news": [
   {
-   "ts": 1796083304.81179,
+   "ts": 1796084206.30196,
+   "title": "Gold Reserve asks US court to reopen Citgo auction to new bids",
+   "src": "Investing.com",
+   "link": "https://www.investing.com/news/commodities-news/gold-reserve-asks-us-court-to-reopen-citgo-auction-to-new-bids-5057153",
+   "t": "01 Dec \u00b7 05:16 AM"
+  },
+  {
+   "ts": 1796084206.30196,
    "title": "Gold posts third straight monthly loss as dollar continue to stay strong",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-extends-recovery-as-investors-await-us-jobs-data-and-fed-rate-clues-5054852",
-   "t": "01 Dec \u00b7 05:01 AM"
+   "t": "01 Dec \u00b7 05:16 AM"
   },
   {
    "ts": 1796074889.0,
@@ -568,30 +550,15 @@
     "Overall, the figures point to some easing in inflationary pressures, particularly in the underlying components. However, energy prices remain a significant source of volatility for the headline reading. For the ECB, the German data doesn't change much but they will provide another input into its assessment of the inflation outlook.",
     "As a reminder, the market is pricing in a 97% chance of an ECB rate hike in December and another one coming in June 2027, with interest rates then staying high for the rest of the year. All else being equal, I would expect the ECB to start cutting rates next year as prior monetary tightening and a slowdown in the economy put downward pressure on inflation."
    ]
-  },
-  {
-   "ts": 1796037441.0,
-   "title": "FX chart of the day: USD/JPY knocks on the door of 160 again, but at what risk?",
-   "src": "investingLive",
-   "link": "https://investinglive.com/technical-analysis/fx-chart-of-the-day-usd-jpy-knocks-on-the-door-of-160-again-but-at-what-risk/",
-   "t": "30 Nov \u00b7 04:17 PM",
-   "body": [
-    "Well, the dollar doesn't seem to have received the memo about the improving risk mood. The greenback continues to hold its own today, pushing slight gains against the rest of the major currencies as we start to draw the curtains on November trading. That sees USD/JPY start to inch closer back towards the 160.00 mark once again.",
-    "The dollar's resilience is an interesting one as it continues to run against the recovery in the broader risk mood since the end of last week. Is there an element of month-end demand in all of this though? Quite possibly. Credit Agricole is one to suggest that month-end rebalancing flows are likely to favour the dollar this month. So, just be wary of reading too much into the dollar's resilience today until we get into December trading tomorrow and later in the week.",
-    "USD/JPY is once again inching towards a familiar sticking point. The pair is trading around 159.70 currently, with the 160.00-20 region having repeatedly frustrated buyers since September.",
-    "The shallower pullbacks since then is something to take note of though, with a rather textbook ascending triangle pattern beginning to take shape. If anything, it signals that buyers are stepping in at progressively higher levels while sellers continue to defend roughly the same ceiling level.",
-    "Under normal circumstances, that would suggest a growing likelihood of an eventual upside break. If buyers can establish a foothold above the resistance region above, then the July highs near 164.00 could come back into the technical conversation.",
-    "But here's the catch. We're not dealing with just any normal currency pair here. In trading USD/JPY, one must also account for the risk of Tokyo getting involved.",
-    "The 160.00 mark is a key psychological level and one that previously has seen Japanese officials step in more frequently with verbal intervention. So, there is that to consider as price action continues to lurk nearby.",
-    "That being said, they have tend to take issue with the speed and nature of currency moves rather than any officially designated line in the sand. But even so, that doesn't mean that they are not keeping a watchful eye on how things are playing out with USD/JPY at the moment.",
-    "As things stand, the manner in which USD/JPY approaches a potential breakout is just as important as the breakout itself - even if some of the dollar demand we're seeing today is merely a function of month-end flows.",
-    "The chart might be inviting buyers to go in search of the next leg higher, but I'm not so sure if Tokyo shares that same enthusiasm. So, do keep an eye out for any verbal intervention efforts by Japanese officials and how stern and/or frequent those warnings might be. That will provide a better indication of how close buyers are to test the limits in triggering actual intervention action in the market.",
-    "For now, things are a bit quieter but let's not mistake the calm in the water to mean that the sharks aren't circling around.",
-    "Unless the dollar has a much stronger reason to break out across the board, it will be tough for USD/JPY to keep chasing further upside when intervention risks are in play. That is my take on the currency pair at this juncture."
-   ]
   }
  ],
  "tweets": [
+  {
+   "ts": 1796069614.0,
+   "title": "US Non-Farm Employment Change",
+   "src": "ForexFactory",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5PT29lamhYUmRRaVpSY2tDam1zREtkMDJZbmxCcDdGMzByV3ctaGVadXU4bUVaVC14OXF1ZXJrNVBwSS1Zdi1YS2dfVmdCQ1pyazRtUjd0RUt4Q1hSNGdIbEdUS1o4ZHByYklWYXdmRm9tS0pIZHlVQmpn?oc=5"
+  },
   {
    "ts": 1796027481.0,
    "title": "Swiss KOF Economic Barometer declines, yet outlook remains steady",
@@ -621,12 +588,6 @@
    "title": "AU Financial Aggregates October 2026",
    "src": "ForexFactory",
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPU1ZwU1pjeE5EbElQcGw3cl9zTkZYMXNya2JJR1BXNDhKUEZJUDRSWVdCS1prdWJmNm0xaGVBYkR2a1o1ZVZCLVRyUFJvSm0zLVd5LXV0dU1IbDdGX2JwUXBIeGQ2d2pLTS11eHE1WWZzZ1Q1OEJyUjZBZk84UGpLLWNYX2vSAYoBQVVfeXFMT1E1NHpzRVk0TDdVc1VuM2d2aW5oUEs1cEVJVkl3TGVhdmdoMlQwS2k1RTU1di1vbFktdlZrNGNhMnFtbWtmbGsycDZaMzhPVXgtdWE2ZkFUZElPNE1kTG5xbEd1ZHlsWFNkX1dUcjMxb1JBN2Z6OFBMU1pJcDdUbzVWTTVpZlVCcXJR?oc=5"
-  },
-  {
-   "ts": 1796000837.0,
-   "title": "BoJ's Ueda: Speech at a Meeting with Business Leaders in Nagoya",
-   "src": "ForexFactory",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUktrdnhISUYtVlA1dzN2STdlaW1BR044NzA2VDIwLXFWc0UzNHdyeWlQcW4zV2Vpd1E1eFl0Wi1NYzltSjlUSHdsYjlETjFzYUxyUWRkQWxnUm15blhxaHZyekM3ZVB2SEUzWFRNTHVoQTFCMVVETXRaanNXcFRwVmhoTWI4Q1JHV1pTRGx30gGTAUFVX3lxTE1ycDlwVUZwaXpUWnNFT3ZPNXQwbmJabmVEZW1HQlpZQ1gyelNkaURNRU1Ocl9HVnpoOWdMLVExX0pTeTlFdE5QT0hkeHNocVhXMmo3MmdHZWp0dE5tVGdjUlRZeVd0RXpycUstODVOMTlJbWJoSTlVOVpVdmZUZE9sNmlzX1pwSmpSY0RXQzNFbExxYw?oc=5"
   }
  ],
  "sentiment": {
@@ -635,7 +596,7 @@
  },
  "err": [
   "FXStreet: HTTP Error 403: Forbidden",
-  "article: 1/10 no body",
+  "article: 2/10 no body",
   "ff-tweets https://www.forexfactory.com/rss: not well-formed (invalid token): line 1, column 2197",
   "ff-tweets https://www.forexfactory.com/news/rss: not well-formed (invalid token): line 1, column 2282"
  ]
