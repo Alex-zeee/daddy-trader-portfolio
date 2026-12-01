@@ -1,14 +1,13 @@
 {
- "updated": "01-12-2026 12:31 PKT",
+ "updated": "01-12-2026 12:46 PKT",
  "gold": {
-  "price": 3639.12,
-  "open": 3656.94,
+  "price": 3647.18,
+  "open": 3654.2,
   "high": 3665.82,
   "low": 3588.6,
-  "chg": -0.49,
+  "chg": -0.19,
   "src": "XAUUSD Spot",
   "spark": [
-   3630.81,
    3629.95,
    3628.37,
    3629.46,
@@ -55,14 +54,15 @@
    3644.6,
    3644.32,
    3639.17,
-   3639.12
+   3647.28,
+   3647.18
   ]
  },
  "markets": [
   {
    "name": "Silver (fut)",
-   "price": 43.705,
-   "chg": 1.83,
+   "price": 43.875,
+   "chg": 2.23,
    "spark": [
     50.72,
     49.587,
@@ -84,13 +84,13 @@
     40.052,
     43.167,
     42.918,
-    43.705
+    43.875
    ]
   },
   {
    "name": "Dollar Index",
-   "price": 104.382,
-   "chg": -0.01,
+   "price": 104.308,
+   "chg": -0.08,
    "spark": [
     101.75,
     101.87,
@@ -112,13 +112,13 @@
     103.67,
     104.01,
     104.39,
-    104.382
+    104.308
    ]
   },
   {
    "name": "Oil WTI",
-   "price": 84.17,
-   "chg": 2.15,
+   "price": 84.05,
+   "chg": 2.0,
    "spark": [
     96.46,
     96.09,
@@ -140,13 +140,41 @@
     83.68,
     83.08,
     82.4,
-    84.17
+    84.05
+   ]
+  },
+  {
+   "name": "US 10Y Yield",
+   "price": 4.923,
+   "chg": -0.26,
+   "spark": [
+    4.929,
+    4.894,
+    4.952,
+    4.894,
+    4.837,
+    4.859,
+    4.864,
+    4.983,
+    4.998,
+    5.103,
+    5.154,
+    5.121,
+    5.103,
+    5.066,
+    5.052,
+    4.912,
+    4.918,
+    4.904,
+    4.848,
+    4.936,
+    4.923
    ]
   },
   {
    "name": "EUR/USD",
-   "price": 1.09,
-   "chg": -0.3,
+   "price": 1.091,
+   "chg": -0.21,
    "spark": [
     1.1157,
     1.1192,
@@ -169,13 +197,13 @@
     1.097,
     1.0972,
     1.0933,
-    1.09
+    1.091
    ]
   },
   {
    "name": "GBP/USD",
-   "price": 1.3055,
-   "chg": -0.32,
+   "price": 1.3063,
+   "chg": -0.26,
    "spark": [
     1.3386,
     1.341,
@@ -198,13 +226,13 @@
     1.3113,
     1.3107,
     1.3096,
-    1.3055
+    1.3063
    ]
   },
   {
    "name": "USD/JPY",
-   "price": 159.84,
-   "chg": 0.17,
+   "price": 159.808,
+   "chg": 0.15,
    "spark": [
     157.677,
     157.915,
@@ -227,13 +255,13 @@
     159.215,
     159.281,
     159.561,
-    159.84
+    159.808
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1698.47,
-   "chg": 2.1,
+   "price": 1698.08,
+   "chg": 2.08,
    "spark": [
     1624.47,
     1620.04,
@@ -282,13 +310,13 @@
     1697.85,
     1695.79,
     1696.12,
-    1698.47
+    1698.08
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 60501.9,
-   "chg": 1.62,
+   "price": 60541.6,
+   "chg": 1.69,
    "spark": [
     58670.5,
     58592.9,
@@ -337,7 +365,7 @@
     60473.8,
     60375.9,
     60502.5,
-    60501.9
+    60541.6
    ]
   }
  ],
@@ -410,18 +438,18 @@
  "cal_mode": "upcoming",
  "news": [
   {
-   "ts": 1796110306.14202,
+   "ts": 1796111206.524898,
    "title": "Gold steadies as spot prices edge higher, futures slip",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-extends-recovery-as-investors-await-us-jobs-data-and-fed-rate-clues-5054852",
-   "t": "01 Dec \u00b7 12:31 PM"
+   "t": "01 Dec \u00b7 12:46 PM"
   },
   {
-   "ts": 1796110306.14202,
+   "ts": 1796111206.524898,
    "title": "Gold Reserve asks US court to reopen Citgo auction to new bids",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-reserve-asks-us-court-to-reopen-citgo-auction-to-new-bids-5057153",
-   "t": "01 Dec \u00b7 12:31 PM"
+   "t": "01 Dec \u00b7 12:46 PM"
   },
   {
    "ts": 1796083671.0,
@@ -603,7 +631,6 @@
   "FXStreet: HTTP Error 403: Forbidden",
   "article: 2/10 no body",
   "ff-tweets https://www.forexfactory.com/rss: not well-formed (invalid token): line 1, column 2197",
-  "ff-tweets https://www.forexfactory.com/news/rss: not well-formed (invalid token): line 1, column 2282",
-  "ff-tweets google-news: HTTP Error 429: Too Many Requests"
+  "ff-tweets https://www.forexfactory.com/news/rss: not well-formed (invalid token): line 1, column 2282"
  ]
 }
