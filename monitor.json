@@ -1,14 +1,13 @@
 {
- "updated": "01-12-2026 16:16 PKT",
+ "updated": "01-12-2026 16:31 PKT",
  "gold": {
-  "price": 3659.3,
-  "open": 3662.15,
-  "high": 3664.5,
+  "price": 3664.44,
+  "open": 3655.98,
+  "high": 3664.8,
   "low": 3588.6,
-  "chg": -0.08,
+  "chg": 0.23,
   "src": "XAUUSD Spot",
   "spark": [
-   3627.51,
    3620.01,
    3613.6,
    3610.75,
@@ -55,14 +54,15 @@
    3652.08,
    3653.33,
    3656.84,
-   3659.3
+   3663.75,
+   3664.44
   ]
  },
  "markets": [
   {
    "name": "Silver (fut)",
-   "price": 44.28,
-   "chg": 3.17,
+   "price": 44.53,
+   "chg": 3.76,
    "spark": [
     50.72,
     49.587,
@@ -84,13 +84,13 @@
     40.052,
     43.167,
     42.918,
-    44.28
+    44.53
    ]
   },
   {
    "name": "Dollar Index",
-   "price": 104.184,
-   "chg": -0.2,
+   "price": 104.191,
+   "chg": -0.19,
    "spark": [
     101.75,
     101.87,
@@ -112,13 +112,13 @@
     103.67,
     104.01,
     104.39,
-    104.184
+    104.191
    ]
   },
   {
    "name": "Oil WTI",
-   "price": 83.15,
-   "chg": 0.91,
+   "price": 83.41,
+   "chg": 1.23,
    "spark": [
     96.46,
     96.09,
@@ -140,7 +140,7 @@
     83.68,
     83.08,
     82.4,
-    83.15
+    83.41
    ]
   },
   {
@@ -173,8 +173,8 @@
   },
   {
    "name": "EUR/USD",
-   "price": 1.0921,
-   "chg": -0.12,
+   "price": 1.0923,
+   "chg": -0.09,
    "spark": [
     1.1157,
     1.1192,
@@ -197,7 +197,7 @@
     1.097,
     1.0972,
     1.0933,
-    1.0921
+    1.0923
    ]
   },
   {
@@ -230,38 +230,9 @@
    ]
   },
   {
-   "name": "USD/JPY",
-   "price": 159.773,
-   "chg": 0.13,
-   "spark": [
-    157.677,
-    157.915,
-    158.469,
-    158.357,
-    157.498,
-    158.292,
-    157.983,
-    158.705,
-    159.734,
-    159.875,
-    159.78,
-    159.523,
-    159.504,
-    159.381,
-    159.707,
-    158.931,
-    159.009,
-    159.262,
-    159.215,
-    159.281,
-    159.561,
-    159.773
-   ]
-  },
-  {
    "name": "Ethereum",
-   "price": 1710.97,
-   "chg": 2.85,
+   "price": 1710.53,
+   "chg": 2.83,
    "spark": [
     1632.65,
     1652.55,
@@ -310,13 +281,13 @@
     1700.96,
     1701.8,
     1709.6,
-    1711.11
+    1710.53
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 61262.7,
-   "chg": 2.9,
+   "price": 61242.5,
+   "chg": 2.86,
    "spark": [
     58909.1,
     59627.7,
@@ -365,7 +336,7 @@
     60829.8,
     60888.6,
     61234.1,
-    61262.7
+    61242.0
    ]
   }
  ],
@@ -438,25 +409,32 @@
  "cal_mode": "upcoming",
  "news": [
   {
-   "ts": 1796123805.717445,
-   "title": "Gold steadies as spot prices edge higher, futures slip",
+   "ts": 1796124702.1919,
+   "title": "Gold steadies ahead of key employment, business activity data this week",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-extends-recovery-as-investors-await-us-jobs-data-and-fed-rate-clues-5054852",
-   "t": "01 Dec \u00b7 04:16 PM"
+   "t": "01 Dec \u00b7 04:31 PM"
   },
   {
-   "ts": 1796123805.717445,
+   "ts": 1796124702.1919,
+   "title": "UBS cuts gold price forecasts to reflect \"a disappointing year\"",
+   "src": "Investing.com",
+   "link": "https://www.investing.com/news/commodities-news/ubs-cuts-gold-price-forecasts-to-reflect-a-disappointing-year-5057933",
+   "t": "01 Dec \u00b7 04:31 PM"
+  },
+  {
+   "ts": 1796124702.1919,
    "title": "Gold Reserve asks US court to reopen Citgo auction to new bids",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-reserve-asks-us-court-to-reopen-citgo-auction-to-new-bids-5057153",
-   "t": "01 Dec \u00b7 04:16 PM"
+   "t": "01 Dec \u00b7 04:31 PM"
   },
   {
-   "ts": 1796123564.0,
+   "ts": 1796124198.0,
    "title": "Euro zone inflation eases from three-year high \u2014 but rate hike still looms",
    "src": "CNBC",
    "link": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html",
-   "t": "01 Dec \u00b7 04:12 PM",
+   "t": "01 Dec \u00b7 04:23 PM",
    "body": [
     "Inflation in the euro area eased to 3.7% in November from 4% in October, statistics agency Eurostat said Tuesday.",
     "Economists polled by Reuters expected a print of 3.9%, after headline price rises in the 21-nation bloc hit the highest level in three years last month.",
@@ -562,22 +540,6 @@
     "Admittedly on November 25, the low price did break below that level falling to a low at 0.6558, but rallied into the close and reestablished the low ahead of the level today.",
     "If the price were to break below, I would expect the buyers turn to sellers. Until then, the dip buyers against the level will look for a break of the 100 hour MA at 0.6628 and then the 200 hour MA at 0.66437 to likely get more buying momentum off the low (see chart below)."
    ]
-  },
-  {
-   "ts": 1796063756.0,
-   "title": "Trump and Netanyahu have been talking about Iran",
-   "src": "investingLive",
-   "link": "https://investinglive.com/news/trump-and-netanyahu-have-been-talking-about-iran/",
-   "t": "30 Nov \u00b7 11:35 PM",
-   "body": [
-    "I don't trust any reporting about the Iran war anymore, as virtually every source has proven themselves to be wrong or some kind of mouthpiece for an agenda.",
-    "That said, the Iran war has grinded to a stalemate that I don't think anyone wants. Iran is firing on ships and today, the US evidently struck launch sites in Southern Iran. Ships are being hit daily and Iran's talk of breaking the blockade didn't amount to much. Keep an eye on the latest strikes in case there is escalation.",
-    "The war is extremely unpopular in the US but the White House has a bit of latitude right now because oil prices have inched down. The new Congress will arrive in January and that also leaves somewhat of a window, even if Republicans are trying to distance themselves from it.",
-    "Meanwhile, Israeli PM Netanyahu is fighting for his political life and that's where today's leaks come from. Israel's N12 reports -- citing a senior US official -- who said that if Netanyahu launches an attack on Iran without American approval, it wil lbe the end of the relationship with Trump.",
-    "The wrangling around coalitions in Israel continues but it looks like Netanyahu hasn't been able to find a way to stay in power or to shuffle the deck on Iran in a way that could benefit him. That said, he's found a way to get his way so many times that you can never underestimate him.",
-    "In truth, the whole war has fallen off the front pages and markets aren't moving on it anymore. That's almost unimaginable given the amount of oil and natural gas at stake but that's how headline are being treated.",
-    "WTI crude oil rose as high as $84.85 today but has sagged back to $83.26 as the oil continues to flow."
-   ]
   }
  ],
  "tweets": [
@@ -624,7 +586,7 @@
  },
  "err": [
   "FXStreet: HTTP Error 403: Forbidden",
-  "article: 2/10 no body",
+  "article: 3/10 no body",
   "ff-tweets https://www.forexfactory.com/rss: not well-formed (invalid token): line 1, column 2197",
   "ff-tweets https://www.forexfactory.com/news/rss: not well-formed (invalid token): line 1, column 2282"
  ]
