@@ -1,14 +1,13 @@
 {
- "updated": "01-12-2026 10:16 PKT",
+ "updated": "01-12-2026 10:31 PKT",
  "gold": {
-  "price": 3635.34,
-  "open": 3663.44,
+  "price": 3633.31,
+  "open": 3649.9,
   "high": 3673.9,
   "low": 3588.6,
-  "chg": -0.77,
+  "chg": -0.45,
   "src": "XAUUSD Spot",
   "spark": [
-   3635.64,
    3640.53,
    3635.14,
    3639.86,
@@ -55,14 +54,15 @@
    3641.06,
    3642.4,
    3636.89,
-   3635.34
+   3636.58,
+   3633.31
   ]
  },
  "markets": [
   {
    "name": "Silver (fut)",
-   "price": 43.735,
-   "chg": 1.9,
+   "price": 43.675,
+   "chg": 1.76,
    "spark": [
     50.72,
     49.587,
@@ -84,13 +84,13 @@
     40.052,
     43.167,
     42.918,
-    43.735
+    43.675
    ]
   },
   {
    "name": "Dollar Index",
-   "price": 104.377,
-   "chg": -0.01,
+   "price": 104.385,
+   "chg": -0.0,
    "spark": [
     101.75,
     101.87,
@@ -112,7 +112,35 @@
     103.67,
     104.01,
     104.39,
-    104.377
+    104.385
+   ]
+  },
+  {
+   "name": "Oil WTI",
+   "price": 83.75,
+   "chg": 1.64,
+   "spark": [
+    96.46,
+    96.09,
+    88.12,
+    90.52,
+    90.83,
+    86.85,
+    86.04,
+    86.53,
+    88.74,
+    88.56,
+    85.72,
+    86.01,
+    83.26,
+    83.21,
+    83.98,
+    80.17,
+    82.05,
+    83.68,
+    83.08,
+    82.4,
+    83.75
    ]
   },
   {
@@ -145,8 +173,8 @@
   },
   {
    "name": "EUR/USD",
-   "price": 1.0894,
-   "chg": -0.36,
+   "price": 1.0893,
+   "chg": -0.37,
    "spark": [
     1.1157,
     1.1192,
@@ -169,13 +197,13 @@
     1.097,
     1.0972,
     1.0933,
-    1.0894
+    1.0893
    ]
   },
   {
    "name": "GBP/USD",
-   "price": 1.3052,
-   "chg": -0.34,
+   "price": 1.305,
+   "chg": -0.35,
    "spark": [
     1.3386,
     1.341,
@@ -198,12 +226,12 @@
     1.3113,
     1.3107,
     1.3096,
-    1.3052
+    1.305
    ]
   },
   {
    "name": "USD/JPY",
-   "price": 159.747,
+   "price": 159.754,
    "chg": 0.12,
    "spark": [
     157.677,
@@ -227,13 +255,13 @@
     159.215,
     159.281,
     159.561,
-    159.747
+    159.754
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1697.57,
-   "chg": 2.05,
+   "price": 1696.41,
+   "chg": 1.98,
    "spark": [
     1648.55,
     1647.33,
@@ -282,13 +310,13 @@
     1688.0,
     1704.1,
     1697.85,
-    1697.57
+    1697.01
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 60534.0,
-   "chg": 1.67,
+   "price": 60477.7,
+   "chg": 1.58,
    "spark": [
     59419.1,
     59327.4,
@@ -337,7 +365,7 @@
     60143.5,
     60490.8,
     60473.8,
-    60534.0
+    60478.0
    ]
   }
  ],
@@ -410,18 +438,18 @@
  "cal_mode": "upcoming",
  "news": [
   {
-   "ts": 1796102215.030938,
+   "ts": 1796103102.628041,
    "title": "Gold extends recovery as investors await U.S. jobs data and Fed rate clues",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-extends-recovery-as-investors-await-us-jobs-data-and-fed-rate-clues-5054852",
-   "t": "01 Dec \u00b7 10:16 AM"
+   "t": "01 Dec \u00b7 10:31 AM"
   },
   {
-   "ts": 1796102215.030938,
+   "ts": 1796103102.628041,
    "title": "Gold Reserve asks US court to reopen Citgo auction to new bids",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-reserve-asks-us-court-to-reopen-citgo-auction-to-new-bids-5057153",
-   "t": "01 Dec \u00b7 10:16 AM"
+   "t": "01 Dec \u00b7 10:31 AM"
   },
   {
    "ts": 1796083671.0,
@@ -559,7 +587,7 @@
  ],
  "tweets": [
   {
-   "ts": 1796078157.0,
+   "ts": 1796069614.0,
    "title": "US Non-Farm Employment Change",
    "src": "ForexFactory",
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5PT29lamhYUmRRaVpSY2tDam1zREtkMDJZbmxCcDdGMzByV3ctaGVadXU4bUVaVC14OXF1ZXJrNVBwSS1Zdi1YS2dfVmdCQ1pyazRtUjd0RUt4Q1hSNGdIbEdUS1o4ZHByYklWYXdmRm9tS0pIZHlVQmpn?oc=5"
