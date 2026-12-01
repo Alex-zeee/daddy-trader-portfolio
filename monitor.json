@@ -1,14 +1,13 @@
 {
- "updated": "01-12-2026 18:16 PKT",
+ "updated": "01-12-2026 18:31 PKT",
  "gold": {
-  "price": 3663.71,
-  "open": 3637.95,
+  "price": 3653.42,
+  "open": 3629.26,
   "high": 3677.28,
   "low": 3588.6,
-  "chg": 0.71,
+  "chg": 0.67,
   "src": "XAUUSD Spot",
   "spark": [
-   3607.17,
    3592.36,
    3592.55,
    3602.02,
@@ -55,14 +54,15 @@
    3666.35,
    3663.67,
    3664.97,
-   3663.71
+   3652.63,
+   3653.42
   ]
  },
  "markets": [
   {
    "name": "Silver (fut)",
-   "price": 44.415,
-   "chg": 3.49,
+   "price": 44.335,
+   "chg": 3.3,
    "spark": [
     50.72,
     49.587,
@@ -84,13 +84,13 @@
     40.052,
     43.167,
     42.918,
-    44.415
+    44.335
    ]
   },
   {
    "name": "Dollar Index",
-   "price": 104.296,
-   "chg": -0.09,
+   "price": 104.283,
+   "chg": -0.1,
    "spark": [
     101.75,
     101.87,
@@ -112,13 +112,13 @@
     103.67,
     104.01,
     104.39,
-    104.296
+    104.283
    ]
   },
   {
    "name": "Oil WTI",
-   "price": 84.34,
-   "chg": 2.35,
+   "price": 84.66,
+   "chg": 2.74,
    "spark": [
     96.46,
     96.09,
@@ -140,7 +140,7 @@
     83.68,
     83.08,
     82.4,
-    84.34
+    84.66
    ]
   },
   {
@@ -148,7 +148,6 @@
    "price": 4.923,
    "chg": -0.26,
    "spark": [
-    4.929,
     4.894,
     4.952,
     4.894,
@@ -173,8 +172,8 @@
   },
   {
    "name": "EUR/USD",
-   "price": 1.0912,
-   "chg": -0.19,
+   "price": 1.0906,
+   "chg": -0.25,
    "spark": [
     1.1157,
     1.1192,
@@ -197,13 +196,13 @@
     1.097,
     1.0972,
     1.0933,
-    1.0912
+    1.0906
    ]
   },
   {
    "name": "GBP/USD",
-   "price": 1.3055,
-   "chg": -0.32,
+   "price": 1.3048,
+   "chg": -0.37,
    "spark": [
     1.3386,
     1.341,
@@ -226,13 +225,13 @@
     1.3113,
     1.3107,
     1.3096,
-    1.3055
+    1.3048
    ]
   },
   {
    "name": "USD/JPY",
-   "price": 159.835,
-   "chg": 0.17,
+   "price": 159.877,
+   "chg": 0.2,
    "spark": [
     157.677,
     157.915,
@@ -255,13 +254,13 @@
     159.215,
     159.281,
     159.561,
-    159.835
+    159.877
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1710.22,
-   "chg": 2.81,
+   "price": 1706.75,
+   "chg": 2.6,
    "spark": [
     1656.37,
     1658.39,
@@ -310,13 +309,13 @@
     1709.6,
     1707.45,
     1714.93,
-    1710.22
+    1707.44
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 60928.7,
-   "chg": 2.34,
+   "price": 60853.2,
+   "chg": 2.21,
    "spark": [
     59875.3,
     59921.1,
@@ -365,7 +364,7 @@
     61234.1,
     61155.9,
     61142.9,
-    60928.7
+    60858.1
    ]
   }
  ],
@@ -438,25 +437,37 @@
  "cal_mode": "upcoming",
  "news": [
   {
-   "ts": 1796131005.238713,
+   "ts": 1796131905.837118,
    "title": "Gold steadies ahead of key U.S. employment, business activity data",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-extends-recovery-as-investors-await-us-jobs-data-and-fed-rate-clues-5054852",
-   "t": "01 Dec \u00b7 06:16 PM"
+   "t": "01 Dec \u00b7 06:31 PM"
   },
   {
-   "ts": 1796131005.238713,
+   "ts": 1796131905.837118,
    "title": "UBS cuts gold price forecasts to reflect \"a disappointing year\"",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/ubs-cuts-gold-price-forecasts-to-reflect-a-disappointing-year-5057933",
-   "t": "01 Dec \u00b7 06:16 PM"
+   "t": "01 Dec \u00b7 06:31 PM"
   },
   {
-   "ts": 1796131005.238713,
+   "ts": 1796131905.837118,
    "title": "Gold Reserve asks US court to reopen Citgo auction to new bids",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-reserve-asks-us-court-to-reopen-citgo-auction-to-new-bids-5057153",
-   "t": "01 Dec \u00b7 06:16 PM"
+   "t": "01 Dec \u00b7 06:31 PM"
+  },
+  {
+   "ts": 1796128076.0,
+   "title": "investingLive European news wrap: RBA Bullock expects economic slowdown; Eurozone CPI eases",
+   "src": "investingLive",
+   "link": "https://investinglive.com/news/investinglive-european-news-wrap-rba-bullock-expects-economic-slowdown-eurozone-cpi-eases/",
+   "t": "01 Dec \u00b7 05:27 PM",
+   "body": [
+    "The highlight of the session was the Eurozone CPI report. Eurozone headline inflation eased more than expected to 3.7% in November, with core inflation also slowing to 2.4% from 2.6%, pointing to limited second-round effects from the energy shock. The data should offer some relief to the ECB, although energy inflation remains elevated. While a 25 bps rate hike at the upcoming meeting is fully priced in, markets may be overestimating the need for another hike in 2027.",
+    "RBA Governor Bullock acknowledged that Australia's economic growth is set to slow significantly and unemployment is likely to rise, but stressed that inflation remains too high and risks becoming entrenched. While the RBA remains cautious about easing policy, softer PMIs and labour market data have already prompted markets to price in two rate cuts next year. The central bank faces a difficult balancing act between persistent inflation pressures and weakening economic momentum, with the debate over the timing of monetary easing likely to intensify in the coming months.",
+    "Lastly, the Semafor reported that senior White House officials and advisers believe that the possibility of the Trump administration taking a stake in Nvidia should be taken seriously. NVDA shares rose in pre-market trading, although this wasn't a fresh news. Trump already told the New York Post last week that he had considered the idea of the US government taking a stake in Nvidia, similar to the Intel deal in 2025."
+   ]
   },
   {
    "ts": 1796125454.0,
@@ -554,27 +565,6 @@
     "A stronger jobs report could push Treasury yields higher and start to make life tougher for gold again, especially if risk sentiment takes a knock lower as well.",
     "For now, I'd give buyers credit for defending the $3,500 level. But until they can make a convincing break above $3,700, the meandering here is very much akin to just stopping the bleeding and not yet healing the wound in the bigger picture."
    ]
-  },
-  {
-   "ts": 1796074889.0,
-   "title": "investingLive Americas FX news wrap 30 Nov: AI stocks lift Nasdaq as the dollar and yields rise",
-   "src": "investingLive",
-   "link": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-30-nov-ai-stocks-lift-nasdaq-as-the-dollar-and-yields-rise/",
-   "t": "01 Dec \u00b7 02:41 AM",
-   "body": [
-    "Buyers came back to AI and data-center names on Monday, extending last week\u2019s rebound. The Nasdaq Composite was up 1.45% in the late U.S. snapshot, more than double the S&P 500\u2019s 0.65% gain, while the Russell 2000 was almost flat. Power, storage and optical networking shares were among the standouts.",
-    "The dollar gained against all seven major currencies tracked here, and the 2-year yield rose 5.57 basis points. The Nasdaq held its gains as short-term yields moved higher. Gold and Bitcoin went the other way, and crude oil gave back an earlier move above $84.",
-    "The USD gained the most against the New Zealand dollar and the least against the Japanese yen. NZDUSD fell 0.64% to 0.5426 and AUDUSD slipped 0.56% to 0.6611. USDCHF rose 0.62% to 0.8413 after Swiss GDP disappointed. EURUSD fell 0.46% to 1.0884 after softer German headline inflation, and GBPUSD fell 0.44% to 1.3038. USDCAD rose 0.23% to 1.4281, while USDJPY edged up 0.02% to 159.58. investinglive.com",
-    "The 2-year rose nearly 4 basis points more than the 10-year, flattening that part of the curve. The move was consistent with traders keeping a December Fed hike priced in heading into Friday\u2019s payrolls report.",
-    "Bloom Energy jumped 18.03% to $192.42 after a report that SpaceX plans to deploy Bloom\u2019s power systems at its Texas data center. The gains reached across several parts of the data-center buildout. Western Digital rose 10.11%, CoreWeave gained 8.63%, and optical names Coherent and Lumentum added 8.42% and 7.02%, respectively. Anthropic rose 15.86% to $106.45, putting it more than 28% above its $83 IPO price in the late snapshot.",
-    "Nvidia\u2019s move was more subdued. InvestingLive reported that the board was holding off on major changes, while separate reporting pointed to discounts on some Nvidia-powered servers and lower multiyear GPU rental rates. That leaves investors with two things to watch in the AI trade. Demand for power and networking can remain strong even as pricing comes under pressure in parts of the market for rented computing capacity. investinglive.com",
-    "Spain gave back most of a gain that reached about 1% after Sunday\u2019s election. Germany\u2019s DAX led the declines as German headline inflation cooled and retail sales missed expectations. investinglive.com",
-    "The Dallas Fed\u2019s November manufacturing index fell to 6.8 from 13.4, below the 10.2 estimate. Production slowed, new orders turned negative at \u22121.0 from +9.3, and the raw materials prices index eased to 41.7 from 55.7. That puts a little more focus on the new orders and prices components of Tuesday\u2019s national ISM report. In Europe, German headline CPI slowed to 2.6% from 2.8%, while core CPI edged up to 2.2% from 2.1%. investinglive.com",
-    "WTI traded at $82.66 late in the session, down $0.42 or 0.51%, after reaching $84.85 earlier. InvestingLive reported on Trump and Netanyahu\u2019s discussions about Iran and continued risks to shipping, while noting that oil was still flowing. The pullback in crude alongside the rise in the 2-year yield suggests oil was a secondary factor in Monday\u2019s rates move. investinglive.com",
-    "Spot gold fell $23.37, or 0.64%, to $3,628.96. A firmer dollar and higher Treasury yields were both headwinds for gold. Silver fell $0.70, or 1.60%, to $43.03, while copper futures slipped 0.90% to $5.55. Both metals with significant industrial uses weakened even as U.S. tech shares rallied. images.investinglive.com",
-    "Bitcoin fell $1,247, or 2.08%, to $58,695. The stronger dollar and higher short-term yields were consistent with pressure on crypto, while the equity buying was concentrated in AI and data-center shares. images.investinglive.com",
-    "Can the buying spread beyond tech if the 2-year yield keeps climbing? Tuesday\u2019s ISM prices and JOLTS openings will give traders a read on input costs and labor demand at the same time. That\u2019s the first test for the dollar and short-term yields before Friday\u2019s payrolls report. bls.gov"
-   ]
   }
  ],
  "tweets": [
@@ -591,16 +581,16 @@
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNOF95T2ZHRU9zYTN2X2pCM0M5bThDM2RDa1d1cGJJX0w2UU9JbDUteGdWcm9oX25kMkstZUVUd2M5VnJSREJrajFnUGNGbFl4cEk1Nl9wcGpuSDVGeVJzNHdZRElZQnpseEkxXzJFZkc2WGZuNjNCUktzZUR5dURvdkFwaFZGTWhObGhUS09tdGlkYTRUc0HSAZsBQVVfeXFMTjZuTDczTmtxUWlLODBzeUNMdWZlQl9aLUFWQThyWGxZZm9HSFpPd21FQU5ndFVoVGE0dk9jTGx4b1FsNWlXTXYyekNHUWt4Tkp6YmFLb2hPTi1aazY5RXpjM1N5Y2ljT25mZUI4N0d6UTFHVEJZa09CVEFucVF3STZCeVlzU3F5bkNRMmx6amtReEFVc1E1WWtrbVE?oc=5"
   },
   {
+   "ts": 1796111146.0,
+   "title": "BOJ officials are said to see high chance of December rate hike",
+   "src": "ForexFactory",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcDJ2Mm05d3NvbzZRaDNmd1I4cWNyLXppZkZfTXRpQ3dhSEI5TDI4M2ZfWVpWVHY5ZDJVWmdTamZHQnZMeTRYUlVGT0VCS2RHdlNOZ0w4eGJjbHJUSlRnV251ay1CTWFqLXhDMHljckJvdEd6dWJGUmF5dk8xek5lbk5PaFB4djQtRWNB0gGQAUFVX3lxTE5UUHBCY2RsNzNrVGdJWDg2RG9mcDNrdDlCbVpCSmhjaERXSnNwYWFLTUlYb3pKdXBGUWRKOVhIcjVjR2kzVVU3SXRZX05VT3Q2MGJYb042aW5vLUZZV3N5Tk1ZWnFSNkxEbmJIRFRUdGpPOEpNU0kwbFFyRFhQM2pRdFJmNFc0R3dTTV9FYmJOLQ?oc=5"
+  },
+  {
    "ts": 1796108680.0,
    "title": "UK annual house price growth stalls in November",
    "src": "ForexFactory",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTGUzQjFJTzFvUEN0OWVPczNGZHViTGZfTHhWUTVaMksyVkQ4U2NLNFRkVTRrd2x5SENROVVTT3VHSUJaUVBvYldlLS1KZzVjX09JTE9PUXJzb2hLcXZ2RE04RkVFWkRwR0tKVUpEdGlrZXJOZ1k3V3JxRnptM1Vlb3RxaUFDLXJqY2lZUVU5ZUplQkXSAZgBQVVfeXFMTlAycEpPWUN5NW1kSldzSDMxQmpidXdpR19QclZZNEc1amRLZjVMenM4Zk43Q2ZXM041REpMdjcybktlZ2lBMW5OZndxM3JiQVVhM3RxVHpVNGVqVndaYm50Qk9oQW9xYVJEamJ3R3ZrVW9VeFRZMjNnbVljTzR4d0NIUjZ5U1NEbFpMWWNKVGZpWi00SFd6VTg?oc=5"
-  },
-  {
-   "ts": 1796086337.0,
-   "title": "US Non-Farm Employment Change",
-   "src": "ForexFactory",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5PT29lamhYUmRRaVpSY2tDam1zREtkMDJZbmxCcDdGMzByV3ctaGVadXU4bUVaVC14OXF1ZXJrNVBwSS1Zdi1YS2dfVmdCQ1pyazRtUjd0RUt4Q1hSNGdIbEdUS1o4ZHByYklWYXdmRm9tS0pIZHlVQmpn?oc=5"
   },
   {
    "ts": 1796070855.0,
