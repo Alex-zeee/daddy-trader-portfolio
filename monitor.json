@@ -1,14 +1,13 @@
 {
- "updated": "01-12-2026 13:46 PKT",
+ "updated": "01-12-2026 14:01 PKT",
  "gold": {
-  "price": 3650.43,
-  "open": 3654.48,
+  "price": 3649.64,
+  "open": 3655.01,
   "high": 3665.82,
   "low": 3588.6,
-  "chg": -0.11,
+  "chg": -0.15,
   "src": "XAUUSD Spot",
   "spark": [
-   3629.17,
    3627.98,
    3627.39,
    3626.65,
@@ -55,14 +54,15 @@
    3644.09,
    3645.67,
    3650.74,
-   3650.43
+   3650.3,
+   3649.64
   ]
  },
  "markets": [
   {
    "name": "Silver (fut)",
-   "price": 44.18,
-   "chg": 2.94,
+   "price": 44.14,
+   "chg": 2.85,
    "spark": [
     50.72,
     49.587,
@@ -84,12 +84,12 @@
     40.052,
     43.167,
     42.918,
-    44.18
+    44.14
    ]
   },
   {
    "name": "Dollar Index",
-   "price": 104.197,
+   "price": 104.2,
    "chg": -0.18,
    "spark": [
     101.75,
@@ -112,7 +112,35 @@
     103.67,
     104.01,
     104.39,
-    104.197
+    104.2
+   ]
+  },
+  {
+   "name": "Oil WTI",
+   "price": 83.62,
+   "chg": 1.48,
+   "spark": [
+    96.46,
+    96.09,
+    88.12,
+    90.52,
+    90.83,
+    86.85,
+    86.04,
+    86.53,
+    88.74,
+    88.56,
+    85.72,
+    86.01,
+    83.26,
+    83.21,
+    83.98,
+    80.17,
+    82.05,
+    83.68,
+    83.08,
+    82.4,
+    83.62
    ]
   },
   {
@@ -145,8 +173,8 @@
   },
   {
    "name": "EUR/USD",
-   "price": 1.0919,
-   "chg": -0.13,
+   "price": 1.0918,
+   "chg": -0.14,
    "spark": [
     1.1157,
     1.1192,
@@ -169,13 +197,13 @@
     1.097,
     1.0972,
     1.0933,
-    1.0919
+    1.0918
    ]
   },
   {
    "name": "GBP/USD",
-   "price": 1.3072,
-   "chg": -0.18,
+   "price": 1.3075,
+   "chg": -0.16,
    "spark": [
     1.3386,
     1.341,
@@ -198,13 +226,13 @@
     1.3113,
     1.3107,
     1.3096,
-    1.3072
+    1.3075
    ]
   },
   {
    "name": "USD/JPY",
-   "price": 159.8,
-   "chg": 0.15,
+   "price": 159.764,
+   "chg": 0.13,
    "spark": [
     157.677,
     157.915,
@@ -227,15 +255,14 @@
     159.215,
     159.281,
     159.561,
-    159.8
+    159.764
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1698.29,
-   "chg": 2.09,
+   "price": 1702.93,
+   "chg": 2.37,
    "spark": [
-    1620.04,
     1614.25,
     1636.62,
     1632.65,
@@ -282,15 +309,15 @@
     1695.79,
     1696.12,
     1702.05,
-    1698.29
+    1700.96,
+    1702.93
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 60729.9,
-   "chg": 2.0,
+   "price": 60856.1,
+   "chg": 2.21,
    "spark": [
-    58592.9,
     58465.1,
     59041.0,
     58909.1,
@@ -337,7 +364,8 @@
     60375.9,
     60502.5,
     60626.9,
-    60729.9
+    60829.8,
+    60875.8
    ]
   }
  ],
@@ -410,18 +438,18 @@
  "cal_mode": "upcoming",
  "news": [
   {
-   "ts": 1796114808.459006,
+   "ts": 1796115704.190656,
    "title": "Gold steadies as spot prices edge higher, futures slip",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-extends-recovery-as-investors-await-us-jobs-data-and-fed-rate-clues-5054852",
-   "t": "01 Dec \u00b7 01:46 PM"
+   "t": "01 Dec \u00b7 02:01 PM"
   },
   {
-   "ts": 1796114808.459006,
+   "ts": 1796115704.190656,
    "title": "Gold Reserve asks US court to reopen Citgo auction to new bids",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-reserve-asks-us-court-to-reopen-citgo-auction-to-new-bids-5057153",
-   "t": "01 Dec \u00b7 01:46 PM"
+   "t": "01 Dec \u00b7 02:01 PM"
   },
   {
    "ts": 1796083671.0,
@@ -559,6 +587,18 @@
  ],
  "tweets": [
   {
+   "ts": 1796070855.0,
+   "title": "Bessent: 3 million rials to the dollar. Congratulations to the IRGC and the politicians whose decisions pushed the rial to an all-time-low",
+   "src": "ForexFactory",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNN3djd2x0ZlNlWng4c2xMSmFpaHplcEFBTWZtR0hwRHVLZmdaMDZzc2QxSndZcXF0Q0JIR3BPemlJbmdSa3lmcXo2QXUwSzZORVdRUFRiRkxrTWJubjR5eWkzaEFwQVpYR3dwWnljOVVzUDB0RTcxYVRfWnNoZlFHT2RSNU9qdGJTU2JuQmFTMUVVU250WTZoQWFnSdIBoAFBVV95cUxPUWg5MVhYZkN1UWlnMW94S2pQU1RZbW5NbEt4dE1Wc0Q5eUNtcm5wYlR2RlFJallscDAtd2VQNTZENW5GWTMzS1lvTkJyMWgyTmIzU0JHYjhFeU11NjJNOEpsSEpIdlV5Vk5fY3k5T3JGUnM5SnRzb0NsQW5wc1dSYkZqTGRKSl9aR2h2S3hyRDktTExEc1B4VUpvOVlQMzJQ?oc=5"
+  },
+  {
+   "ts": 1796068337.0,
+   "title": "US Non-Farm Employment Change",
+   "src": "ForexFactory",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5PT29lamhYUmRRaVpSY2tDam1zREtkMDJZbmxCcDdGMzByV3ctaGVadXU4bUVaVC14OXF1ZXJrNVBwSS1Zdi1YS2dfVmdCQ1pyazRtUjd0RUt4Q1hSNGdIbEdUS1o4ZHByYklWYXdmRm9tS0pIZHlVQmpn?oc=5"
+  },
+  {
    "ts": 1796035443.0,
    "title": "Trump To Axios: Israel Shouldn't Attack Iran Before New Government Is Formed",
    "src": "ForexFactory",
@@ -581,18 +621,6 @@
    "title": "RBA Interest Rate Forecast: Inflation Rises as Australian Growth Slows",
    "src": "ForexFactory",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVXUyekxUQ3FGQndFSTFtZ2RSc3Y5N2FvQk9YTVBYVHFzaG5hX08xaF9fZlJuN0w0Nm9CR1kyQXpncFhER1NraVFrcHp6ZGVGR2QydzZUbzRoQmpGZUtLQ0o1ZzdEMk9EVl9jYkl6cmJaRzhJOVBpTHJRSERUcXlNZnZCUGtfT2tQUVMtalZacmdRTzlfRGNNaHU2YXFuOEHSAaQBQVVfeXFMTjhoUko4Wk96OUVUSHR6dzhBS1VKYjh6TjRRcUJOQVFwY3pSaWNKcHRLc1V5QW96RW1tSHNyY2ZsY3haZ2J1WXNZOXl0WkFPQ190OXlBMWhGRGdBSmYzc2w4aC02RVJ0bWljbUltVHhZdERDQThxendXVmwwcUg0dW5wc0V3MW5HTi1YeWVoUkdxUlFfVEdvVlg0ckNoYkxkOExiSlk?oc=5"
-  },
-  {
-   "ts": 1796006911.0,
-   "title": "BoJ Governor Ueda: we are communicating closely through various channels on future rate hikes",
-   "src": "ForexFactory",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdFZiVWx2UzJZOEdFTjR5dWxFX2J6ZjYyS2laSFdnNGtmZ0VQY3p6ZzFRVTNCNG9ReC1UVnRfSDZNTkFyZDNiTDZEYUNhWjFFWlNBTEhGTWlPcDJQaHlaTzgyRjU5R3pzNlZhcXdOQklrdFl2Tk1Rb3R6Tl82U2FHc3FRUS1rc1BlY1hqVU8xTDlxdmlSc1hJMFZaWkjSAaIBQVVfeXFMTWIweWpBeU8xVkhCZGtXMnA3UXVYOXc2TnRFTzJJV3ZqWFh4V0JlUEJKcnZrd2x5SmV1TFpTVGdUeERzbHJjQ2VzWmUxRUJlWWZMU1Y3eGVIU3BfQzBJQ0h5NkFpcUJwX3E4RUViRmd5WXR4QWU2ZnpWUWJFWks0UkhGZWJOdFNFNW8tQm5wSUIxbVpRRG1XN1Vsd1c1Yk54X2NR?oc=5"
-  },
-  {
-   "ts": 1796005650.0,
-   "title": "Weekly Forex Forecast: Major Markets Face Key Technical and Economic Tests",
-   "src": "ForexFactory",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSzZPQ1dXV0Y2U1pZUjIzVHhNdjhXbHZ4a0dON1ZGN1ZmbkpHTzZLTHpVSG9PM1dNU1FOWUh5Qk9qMXEwVnRaTURWZHdVb3YwNHlHUnlSTEUzRkw4V0FGOVF4dGpsNWNsZjVsRmtfRTU0Z2pTR3NJSHRXNktLRXYwcmRqV2N4a2RkXzE3aVg3OGR1NVpjeVE0UHJzM3bSAaIBQVVfeXFMTUpFdlV5eVBzc0pZZkNEMk5Qc2ZLcTJlLUFWNFRQdnVzQjcyYnh1MU0yUDJaaHZ6czl3YXQ2eG9XUlQ1V2lwOVJIQVNqWG9WN2JkVWlYN0FQeGhZUlhKeU5oM0sxX2ozU1R2Mkk2bC1yaVJWS2hPMU9URG5tN3UwVmg1NHh1QzVabVpUYk95N1dHcmNycnBVcDJRdlhKSzk0R0J3?oc=5"
   }
  ],
  "sentiment": {
