@@ -205,6 +205,16 @@ section{padding:120px 0}
 
 /* ---------- monitor ---------- */
 .mon-updated{font-size:12.5px;color:var(--soft);letter-spacing:.04em;margin:0 0 18px;font-family:var(--mono)}
+/* live market ticker tape (monitor.json markets) — scrolls left, pauses on hover */
+.tape{overflow:hidden;border:1px solid var(--line);border-radius:14px;background:var(--card);margin:0 0 16px}
+.tape-track{display:flex;align-items:center;gap:28px;white-space:nowrap;width:max-content;padding:10px 16px;animation:tape-scroll 45s linear infinite}
+.tape:hover .tape-track{animation-play-state:paused}
+@keyframes tape-scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.tape-live{font:700 11px var(--mono);letter-spacing:.14em;color:#22c55e;flex:none}
+.tape-item{font-size:13px;color:var(--soft);flex:none}
+.tape-item b{color:var(--ink);font-weight:700;margin-left:6px;font-variant-numeric:tabular-nums}
+.tape-item em{font-style:normal;margin-left:6px;font-size:12px}
+.tape-item .chg-up{color:#3fbf86}.tape-item .chg-dn{color:#ff5d5d}
 .mon-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 .mon-card{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:24px;overflow:hidden;min-width:0}
 .mon-wide{grid-column:1/-1}
@@ -723,9 +733,13 @@ body{background-color:#07080d;
       <p class="lead">The latest gold news and tweets from X — fundamentals only, nothing else.</p>
     </div></div>
     <p class="mon-updated" id="mon-updated">Loading live market data…</p>
+    <div class="tape" aria-label="Live market prices"><div class="tape-track" id="tape-track"><span class="tape-item">Loading live market data…</span></div></div>
     <div class="mon-grid">
       <div class="mon-card mon-wide" id="gold-card"></div>
+      <div class="mon-card" id="mkt-card"><p class="mon-title"><span class="mon-dot">●</span>MARKETS</p><div id="mkt-box"><p class="mon-empty">Loading…</p></div></div>
+      <div class="mon-card" id="cal-card"><p class="mon-title"><span class="mon-dot">●</span>ECONOMIC CALENDAR</p><div id="cal-box"><p class="mon-empty">Loading…</p></div></div>
     </div>
+    <div id="latest-news"></div>
     <div class="sub-head"><h3><span class="grad-text">Gold</span> <em>news</em></h3><span class="mon-tag">AUTO-FEED</span></div>
     <div class="ff-news" id="newsx-box"><p class="mon-empty">Loading…</p></div>
 </section>
@@ -735,9 +749,9 @@ body{background-color:#07080d;
 <section class="sheet sec" id="tweets" aria-labelledby="twt-h">
     <div class="sec-head"><div>
       <h2 class="h2" id="twt-h"><span class="grad-text">Tweets</span></h2>
-      <p class="lead">ForexFactory's latest posts — gold and Forex news, shown here as cards.</p>
+      <p class="lead">ForexFactory's latest posts — gold and Forex news, one story per line.</p>
     </div></div>
-    <div class="newsx-grid" id="tweets-grid"><p class="mon-empty">Loading…</p></div>
+    <div class="ff-list" id="tweets-grid"><p class="mon-empty">Loading…</p></div>
 </section>
 </main>
 
@@ -1070,16 +1084,10 @@ body{background-color:#07080d;
     return Math.round(s / 86400) + 'd ago';
   }
   const NEWS_API = 'https://daddytrader-news.blankweb1.workers.dev/news';
-  async function loadMonitor(){
+  // monitor render — cache se foran, phir taaza data (ticker kabhi "Loading…" pe atka na rahe)
+  var _monRetry = null;
+  function renderMonitor(d){
     try{
-      const r = await fetch('monitor.json?ts=' + Date.now(), {cache: 'no-store'});
-      if (!r.ok) return;
-      const d = await r.json();
-      // tez news: Cloudflare news robot (khabar 1-2 minute mein); na chale to monitor.json wali news
-      try {
-        const nr = await fetch(NEWS_API + '?t=' + Math.floor(Date.now() / 30000), {cache: 'no-store', signal: AbortSignal.timeout(9000)});
-        if (nr.ok){ const nj = await nr.json(); if (nj.news && nj.news.length) d.news = nj.news; }
-      } catch(e){}
       const up = document.getElementById('mon-updated');
       if (up) up.textContent = d.updated ? ('News refreshes every minute · Market data every 15 minutes · Last update: ' + d.updated) : '';
 
@@ -1189,24 +1197,47 @@ body{background-color:#07080d;
         }
       }
 
-      // tweets — ForexFactory ki latest posts, news card jaisi card
+      // tweets — ForexFactory jaisi line-wise list (Latest Stories style)
       const tg = document.getElementById('tweets-grid');
       if (tg){
-        const tints = ['rgba(41,197,255,.18)','rgba(255,176,46,.18)','rgba(0,210,106,.15)','rgba(167,139,250,.18)'];
         tg.innerHTML = (d.tweets && d.tweets.length)
-          ? d.tweets.slice(0, 6).map((n, i) =>
-              '<a class="newsx-card" style="--tint:' + tints[i % 4] + '" href="' + esc(n.link) + '" target="_blank" rel="noopener">' +
-              '<span class="nx-num">' + String(i + 1).padStart(2, '0') + '</span>' +
-              '<span class="nx-arrow">\u2197</span>' +
-              '<span class="nx-title">' + esc(n.title) + '</span>' +
-              '<span class="nx-meta">' + esc(n.src || 'ForexFactory') + (n.ts ? ' \u00b7 ' + ago(n.ts) : '') + '</span></a>').join('')
-          : '<a class="newsx-card" href="https://x.com/ForexFactory" target="_blank" rel="noopener">' +
-            '<span class="nx-num">01</span><span class="nx-arrow">\u2197</span>' +
-            '<span class="nx-title">See @ForexFactory on X</span>' +
-            '<span class="nx-meta">x.com \u00b7 ForexFactory</span></a>';
+          ? '<p class="ff-list-head">Latest Stories</p>' + d.tweets.slice(0, 6).map((n, i) =>
+              '<a class="ff-row" href="' + esc(n.link || '#') + '" target="_blank" rel="noopener">' +
+              '<span class="ff-num">' + String(i + 1).padStart(2, '0') + '</span>' +
+              '<span class="ff-row-main"><span class="ff-row-title">' + esc(n.title) + '</span>' +
+              '<span class="ff-row-meta">' + esc(n.src || 'ForexFactory') + (n.ts ? ' \u00b7 ' + ago(n.ts) : '') + '</span></span>' +
+              '<span class="ff-arrow">\u2197</span></a>').join('')
+          : '<a class="ff-row" href="https://x.com/ForexFactory" target="_blank" rel="noopener">' +
+            '<span class="ff-num">01</span>' +
+            '<span class="ff-row-main"><span class="ff-row-title">See @ForexFactory on X</span>' +
+            '<span class="ff-row-meta">x.com \u00b7 ForexFactory</span></span>' +
+            '<span class="ff-arrow">\u2197</span></a>';
       }
     } catch(e){}
   }
+  async function loadMonitor(){
+    try{
+      const r = await fetch('monitor.json?ts=' + Date.now(), {cache: 'no-store'});
+      if (!r.ok) throw new Error('HTTP ' + r.status);
+      const d = await r.json();
+      // tez news: Cloudflare news robot (khabar 1-2 minute mein); na chale to monitor.json wali news
+      try {
+        const nr = await fetch(NEWS_API + '?t=' + Math.floor(Date.now() / 30000), {cache: 'no-store', signal: AbortSignal.timeout(9000)});
+        if (nr.ok){ const nj = await nr.json(); if (nj.news && nj.news.length) d.news = nj.news; }
+      } catch(e){}
+      try { localStorage.setItem('dt-monitor-cache', JSON.stringify(d)); } catch(e){}
+      renderMonitor(d);
+    } catch(e){
+      const up = document.getElementById('mon-updated');
+      if (up && /Loading/.test(up.textContent)) up.textContent = 'Market data unavailable — retrying…';
+      if (!_monRetry) _monRetry = setTimeout(function(){ _monRetry = null; loadMonitor(); }, 15000);
+    }
+  }
+  // cache se foran dikhao, phir background mein taaza data
+  try {
+    var _mc = JSON.parse(localStorage.getItem('dt-monitor-cache') || 'null');
+    if (_mc && _mc.gold) renderMonitor(_mc);
+  } catch(e){}
   loadMonitor();
   setInterval(loadMonitor, 60000);
 
@@ -1379,12 +1410,16 @@ body{background-color:#07080d;
 
   // Reveal animation
   const revealEls = document.querySelectorAll('.reveal');
-  const io = new IntersectionObserver((entries) => {
-    entries.forEach(e => {
-      if (e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); }
-    });
-  }, { threshold: 0.15 });
-  revealEls.forEach(el => io.observe(el));
+  if ('IntersectionObserver' in window){
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); }
+      });
+    }, { threshold: 0.15 });
+    revealEls.forEach(el => io.observe(el));
+  } else {
+    revealEls.forEach(el => el.classList.add('in'));
+  }
 
   // ---- Live candlestick chart (hero) ----
   (function(){

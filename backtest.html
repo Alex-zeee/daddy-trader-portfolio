@@ -62,7 +62,7 @@
   --line-2: #e0e3eb;
   --fg: #131722;
   --fg-2: #434651;
-  --muted: #6a6d78;
+  --muted: #565a66;
   --axis: #131722;
   --cross: #787b86;
   --cross-label: #131722;
@@ -105,6 +105,10 @@ button:focus-visible, input:focus-visible, select:focus-visible, label:focus-wit
 .tb.on, .tb[aria-pressed="true"] { color: var(--accent); }
 .tb.icon { width: 34px; padding: 0; justify-content: center; }
 .tb .caret { width: 10px; height: 10px; }
+/* site nav (Daddy Trader pages) — same links as the other pages, toolbar style */
+.site-nav { flex: none; display: flex; align-items: center; gap: 2px; }
+.site-nav a.tb { text-decoration: none; }
+.site-nav a.tb[aria-current="page"] { color: var(--accent); background: var(--accent-soft); }
 .tsep { flex: none; width: 1px; height: 22px; background: var(--line); margin: 0 4px; }
 .sym-btn b { font-weight: 600; }
 .tf-fav { display: flex; flex: none; }
@@ -279,11 +283,15 @@ td { font-variant-numeric: tabular-nums; }
 .mini { border: 1px solid var(--line-2); background: transparent; color: var(--fg); border-radius: 4px; padding: 2px 8px; font-size: 12px; cursor: pointer; }
 .mini:hover { border-color: var(--down); color: var(--down); }
 .empty { padding: 26px 16px; color: var(--muted); text-align: center; }
-.perf { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 1px; background: var(--line); border-bottom: 1px solid var(--line); }
+.perf { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; background: var(--line); border-bottom: 1px solid var(--line); }
+@media (max-width: 760px) { .perf { grid-template-columns: repeat(2, 1fr); } }
 .perf div { background: var(--panel); padding: 12px 14px; display: flex; flex-direction: column; gap: 3px; }
 .perf span { color: var(--muted); font-size: 12px; }
 .perf b { font-size: 16px; font-weight: 600; font-variant-numeric: tabular-nums; }
 #equityChart { position: relative; height: 100%; min-height: 160px; }
+.eq-sum { display: flex; flex-wrap: wrap; gap: 4px 18px; padding: 10px 14px; font-size: 12px; border-bottom: 1px solid var(--line); }
+.eq-sum span { color: var(--muted); }
+.eq-sum b { color: var(--fg); font-variant-numeric: tabular-nums; }
 
 /* right side */
 .rpanel { flex: none; width: 300px; background: var(--panel); border-radius: 6px; overflow: hidden; display: flex; flex-direction: column; min-height: 0; }
@@ -386,7 +394,9 @@ td { font-variant-numeric: tabular-nums; }
 .row .inp { width: 140px; }
 .row input[type="color"] { width: 44px; height: 30px; border: 1px solid var(--line-2); border-radius: 4px; background: var(--bg); padding: 2px; cursor: pointer; }
 .row select.inp { width: 180px; }
-.chk { display: inline-flex; align-items: center; gap: 8px; cursor: pointer; }
+.chk { display: inline-flex; align-items: center; gap: 8px; cursor: pointer; white-space: nowrap; }
+/* value text must always be the dark foreground colour, never pale grey (BUG 5) */
+.kv b, .acct-strip b, .perf b, td, .wl-row .r, .ot-row .name, .ind-item { color: var(--fg); }
 .chk input { width: 16px; height: 16px; accent-color: var(--accent); }
 .shot-img { width: 100%; border: 1px solid var(--line); border-radius: 4px; }
 .help-steps { margin: 0; padding-left: 20px; display: grid; gap: 6px; color: var(--fg-2); }
@@ -437,6 +447,15 @@ td { font-variant-numeric: tabular-nums; }
 <div class="app" id="app">
   <header class="topbar" aria-label="Chart toolbar">
     <a class="brand" href="./" title="Back to Daddy Trader website" style="text-decoration:none;color:inherit"><span class="logo" id="brandLogo"></span><span class="brand-name" id="brandName"></span></a>
+    <span class="tsep"></span>
+    <nav class="site-nav" aria-label="Daddy Trader pages">
+      <a class="tb" href="./">Home</a>
+      <a class="tb" href="signals.html">Signals</a>
+      <a class="tb" href="fundamental.html">Fundamental</a>
+      <a class="tb" href="premium.html">Premium</a>
+      <a class="tb" href="alexa.html">ALEXA</a>
+      <a class="tb" href="backtest.html" aria-current="page">Back Testing</a>
+    </nav>
     <span class="tsep"></span>
     <button class="tb sym-btn" id="symBtn" type="button" title="Data aur symbols">
       <svg class="i" viewBox="0 0 20 20"><circle cx="9" cy="9" r="5.5"/><path d="M13 13l4 4"/></svg>
@@ -542,7 +561,7 @@ td { font-variant-numeric: tabular-nums; }
           <div class="bpane" data-pane="orders" hidden></div>
           <div class="bpane" data-pane="history" hidden></div>
           <div class="bpane" data-pane="performance" hidden></div>
-          <div class="bpane" data-pane="equity" hidden><div id="equityChart"></div></div>
+          <div class="bpane" data-pane="equity" hidden><div class="eq-sum" id="eqSum"></div><div class="empty" id="eqEmpty" hidden>No trades yet. Place a trade and close it to see your equity curve here.</div><div id="equityChart"></div></div>
         </div>
       </section>
     </div>
@@ -867,9 +886,27 @@ td { font-variant-numeric: tabular-nums; }
   const curIdx = () => (S.replay ? S.cursor : S.base.length - 1);
   const curBar = () => S.base[curIdx()];
   const bid = () => curBar().close;
-  const ask = () => curBar().close + CFG.spread;
+  const ask = () => curBar().close + effSpread();
+  /* BUG 10: realistic spread per symbol. CFG.spread 0 = auto. spreadAuto tracks whether the user set it by hand. */
+  let spreadAuto = true;
+  function autoSpread() {
+    const sym = String(S.symbol || "");
+    if (sym.startsWith("XAU")) return 0.30;
+    if (sym.startsWith("XAG")) return 0.03;
+    const i = instr(), p = curBar() ? curBar().close : 0;
+    if (i.cat === "metals") return sym.startsWith("XAG") ? 0.03 : 0.30;
+    if (i.cat === "forex") return i.pip;
+    if (i.cat === "indices") return 2;
+    if (i.cat === "energy") return 0.02;
+    if (i.cat === "crypto") return +(p * 0.0005).toFixed(S.decimals);
+    return 0;
+  }
+  function effSpread() { return spreadAuto ? autoSpread() : CFG.spread; }
   function fmtPx(p) { return p == null || !isFinite(p) ? "–" : Number(p).toLocaleString("en-US", { minimumFractionDigits: S.decimals, maximumFractionDigits: S.decimals }); }
   function fmtRaw(p) { return p == null || !isFinite(p) ? "" : Number(p).toFixed(S.decimals); }
+  /* BUG 8: round floats at every boundary so fields never show 0.10000000149011612 / 3566.7548828125 */
+  function roundPx(p) { return p == null || !isFinite(p) ? p : +Number(p).toFixed(S.decimals); }
+  function roundLots(l) { return l == null || !isFinite(l) ? l : +Number(l).toFixed(2); }
   function fmtVol(v) { const a = Math.abs(v); return a >= 1e9 ? (v / 1e9).toFixed(2) + "B" : a >= 1e6 ? (v / 1e6).toFixed(2) + "M" : a >= 1e3 ? (v / 1e3).toFixed(2) + "K" : String(Math.round(v)); }
   function fmtMoney(v, signed) {
     if (v == null || !isFinite(v)) return "–";
@@ -1034,7 +1071,7 @@ td { font-variant-numeric: tabular-nums; }
   function createMain() {
     const [T, o] = seriesDef();
     const old = mainSeries;
-    mainSeries = chart.addSeries(T, Object.assign(o, { priceFormat: priceFmt(), priceLineVisible: true, priceLineStyle: LWC.LineStyle.Dotted, priceLineWidth: 1 }), 0);
+    mainSeries = chart.addSeries(T, Object.assign(o, { priceFormat: priceFmt(), priceLineVisible: true, priceLineStyle: LWC.LineStyle.Dotted, priceLineWidth: 1, lastValueVisible: false }), 0); // BUG 4: LWC has no dedupe for the last-price label vs tick labels, so hide it — the dotted price line + legend still show the price
     if (old) chart.removeSeries(old);
     markers = LWC.createSeriesMarkers(mainSeries, []);
   }
@@ -1251,7 +1288,7 @@ td { font-variant-numeric: tabular-nums; }
     ["O", "H", "L", "C"].forEach((k, j) => { const el = $("#lg" + k); el.textContent = fmtPx([b.open, b.high, b.low, b.close][j]); el.className = cls; });
     if (pb) { const ch = b.close - pb.close; const el = $("#lgChg"); el.textContent = (ch >= 0 ? "+" : "−") + fmtPx(Math.abs(ch)) + " (" + (ch >= 0 ? "+" : "−") + Math.abs(ch / pb.close * 100).toFixed(2) + "%)"; el.className = cls; }
     else $("#lgChg").textContent = "";
-    if (S.base.length) { $("#lgBid").textContent = fmtPx(bid()); $("#lgAsk").textContent = fmtPx(ask()); $("#lgSpr").textContent = (CFG.spread * Math.pow(10, S.decimals) / (S.decimals >= 3 ? 1 : 1)).toFixed(0); }
+    if (S.base.length) { $("#lgBid").textContent = fmtPx(bid()); $("#lgAsk").textContent = fmtPx(ask()); $("#lgSpr").textContent = (effSpread() * Math.pow(10, S.decimals) / (S.decimals >= 3 ? 1 : 1)).toFixed(0); }
     $$("#lgInds [data-ind]").forEach((row) => {
       const ind = IND.list.find((x) => x.id === +row.dataset.ind); if (!ind) return;
       $$(".lg-v", row).forEach((el) => {
@@ -1705,7 +1742,13 @@ td { font-variant-numeric: tabular-nums; }
     const p0 = st.reverse ? d.pts[0].p : d.pts[1].p, p1 = st.reverse ? d.pts[1].p : d.pts[0].p, span = p0 - p1;
     const ls = d.levels.filter((l) => l.on).sort((a, b) => a.v - b.v);
     ls.forEach((l, i) => { if (st.showFill && i < ls.length - 1) { const y0 = py(p0 - span * l.v), y1 = py(p0 - span * ls[i + 1].v); frect(L, Math.min(y0, y1), R - L, Math.abs(y1 - y0), hexA(ls[i + 1].c, st.fillOpacity)); } });
-    ls.forEach((l) => { const pr = p0 - span * l.v, y = py(pr); sl(L, y, R, y, l.c, o.w, o.ls); levelLabel(l, pr, st, L > 60 ? L - 6 : L + 6, y - (L > 60 ? 0 : 8), L > 60); });
+    // BUG 4: labels alternate between the fib's left and right edge; a label that would collide is hidden (the line stays)
+    const usedL = { y: -1e9 }, usedR = { y: -1e9 }, wide = R - L > 200;
+    ls.forEach((l) => {
+      const pr = p0 - span * l.v, y = py(pr); sl(L, y, R, y, l.c, o.w, o.ls);
+      if (Math.abs(y - usedL.y) >= 15) { levelLabel(l, pr, st, L > 60 ? L - 6 : L + 6, y - (L > 60 ? 0 : 8), L > 60); usedL.y = y; }
+      else if (wide && Math.abs(y - usedR.y) >= 15) { levelLabel(l, pr, st, R < pane.w - 60 ? R + 6 : R - 6, y - (R < pane.w - 60 ? 8 : 0), R >= pane.w - 60); usedR.y = y; }
+    });
     sl(A.x, A.y, B.x, B.y, hexA(TH.muted, 0.8), 1, 1);
   };
   DRAW.fibext = (d, P, st, pane, o) => {
@@ -1714,7 +1757,13 @@ td { font-variant-numeric: tabular-nums; }
     const C = P[2], span = d.pts[1].p - d.pts[0].p, L = st.extendLeft ? 0 : C.x, R = st.extendRight ? pane.w : C.x + Math.max(Math.abs(P[1].x - P[0].x), 60);
     const ls = d.levels.filter((l) => l.on).sort((a, b) => a.v - b.v);
     ls.forEach((l, i) => { if (st.showFill && i < ls.length - 1) { const y0 = py(d.pts[2].p + span * l.v), y1 = py(d.pts[2].p + span * ls[i + 1].v); frect(L, Math.min(y0, y1), R - L, Math.abs(y1 - y0), hexA(ls[i + 1].c, st.fillOpacity)); } });
-    ls.forEach((l) => { const pr = d.pts[2].p + span * l.v, y = py(pr); sl(L, y, R, y, l.c, o.w, o.ls); levelLabel(l, pr, st, L + 4, y - 8, false); });
+    // BUG 4: same label-collision rule as Fib Retracement (alternate edge, hide on collision)
+    const usedL = { y: -1e9 }, usedR = { y: -1e9 }, wide = R - L > 200;
+    ls.forEach((l) => {
+      const pr = d.pts[2].p + span * l.v, y = py(pr); sl(L, y, R, y, l.c, o.w, o.ls);
+      if (Math.abs(y - usedL.y) >= 15) { levelLabel(l, pr, st, L + 4, y - 8, false); usedL.y = y; }
+      else if (wide && Math.abs(y - usedR.y) >= 15) { levelLabel(l, pr, st, R < pane.w - 60 ? R + 6 : R - 6, y - (R < pane.w - 60 ? 8 : 0), R >= pane.w - 60); usedR.y = y; }
+    });
   };
   DRAW.fibchannel = (d, P, st, pane, o) => {
     if (P.length < 2) return; const [A, B] = P;
@@ -1723,7 +1772,9 @@ td { font-variant-numeric: tabular-nums; }
     const ls = d.levels.filter((l) => l.on).sort((a, b) => a.v - b.v);
     const seg = (v) => extendSeg({ x: A.x, y: A.y + off * v }, { x: B.x, y: B.y + off * v }, st.extendLeft, st.extendRight);
     ls.forEach((l, i) => { if (st.showFill && i < ls.length - 1) { const s0 = seg(l.v), s1 = seg(ls[i + 1].v); fpoly([{ x: s0[0], y: s0[1] }, { x: s0[2], y: s0[3] }, { x: s1[2], y: s1[3] }, { x: s1[0], y: s1[1] }], hexA(ls[i + 1].c, st.fillOpacity)); } });
-    ls.forEach((l) => { const s = seg(l.v); sl(s[0], s[1], s[2], s[3], l.c, o.w, o.ls); if (st.showLabels) { ctx.font = NUM_FONT; ctx.fillStyle = l.c; ctx.textAlign = "right"; ctx.textBaseline = "middle"; ctx.fillText(fmtLv(l.v), A.x - 6, A.y + off * l.v); } });
+    // BUG 4: hide a channel label that would print on top of the previous one
+    let lastCY = -1e9;
+    ls.forEach((l) => { const s = seg(l.v); sl(s[0], s[1], s[2], s[3], l.c, o.w, o.ls); if (st.showLabels) { const ly = A.y + off * l.v; if (Math.abs(ly - lastCY) >= 15) { ctx.font = NUM_FONT; ctx.fillStyle = l.c; ctx.textAlign = "right"; ctx.textBaseline = "middle"; ctx.fillText(fmtLv(l.v), A.x - 6, ly); lastCY = ly; } } });
     d._hp = [["p0", A.x, A.y], ["p1", B.x, B.y], ["p2", P[2].x, P[2].y]];
   };
   DRAW.fibtimezone = (d, P, st, pane, o) => {
@@ -2028,16 +2079,30 @@ td { font-variant-numeric: tabular-nums; }
   }
   function axisTags(d, pane, sel) {
     const H = area.clientHeight, tH = ts().height(), col = sel ? TH.accent : hexA(d.style.color, 1);
+    // BUG 4: keep anchor tags clear of the last-price label and of each other
+    const lastY = S.base.length ? py(bid()) : NaN;
+    const usedY = [], usedT = [];
     (d._ax || []).forEach(([x, y, t, p]) => {
-      if (isFinite(y) && y >= 0 && y <= pane.h) tag(fmtPx(p), pane.w + 1, y, col, "#fff", "left");
-      if (sel && isFinite(x) && x >= 0 && x <= pane.w) tag(fmtCross(t), x, H - tH / 2, col, "#fff", "center");
+      if (isFinite(y) && y >= 0 && y <= pane.h && Math.abs(y - lastY) >= 14 && !usedY.some((uy) => Math.abs(y - uy) < 14)) {
+        usedY.push(y);
+        tag(fmtPx(p), pane.w + 1, y, col, "#fff", "left");
+      }
+      if (sel && isFinite(x) && x >= 0 && x <= pane.w) {
+        const txt = fmtCross(t);
+        ctx.font = NUM_FONT;
+        const hw = ctx.measureText(txt).width / 2 + 4;
+        if (!usedT.some(([ux, uhw]) => x - hw < ux + uhw && ux - uhw < x + hw)) {
+          usedT.push([x, hw]);
+          tag(txt, x, H - tH / 2, col, "#fff", "center");
+        }
+      }
     });
   }
 
   /* ---------- trade lines (positions + pending orders) ---------- */
   function drawTrades(pane) {
     D.hits = [];
-    if (D.hideTrades) return;
+    if (D.hideTrades || D.hidden) return; // BUG 11d: trade lines hide together with drawings
     const live = S.trades.filter((t) => t.status === "open" || t.status === "pending");
     if (!live.length) return;
     ctx.save(); ctx.beginPath(); ctx.rect(0, 0, pane.w, pane.h); ctx.clip();
@@ -2183,7 +2248,18 @@ td { font-variant-numeric: tabular-nums; }
   }
   function loadDrawings(key) {
     D.key = "rd-drawings-" + key; D.list = []; D.undo = []; D.redo = []; D.sel = null; D.draft = null; D.hover = null; D.ruler = null;
-    try { const arr = JSON.parse(localStorage.getItem(D.key) || "[]"); if (Array.isArray(arr)) D.list = arr.map(normalize).filter(Boolean); } catch (e) { D.list = []; }
+    try {
+      const arr = JSON.parse(localStorage.getItem(D.key) || "[]");
+      if (Array.isArray(arr)) {
+        // BUG 9: drop duplicate registrations (same id, or same shape at the same points)
+        const ids = new Set(), shapes = new Set();
+        D.list = arr.map(normalize).filter(Boolean).filter((d) => {
+          const shape = d.type + "|" + JSON.stringify(d.pts);
+          if (ids.has(d.id) || shapes.has(shape)) return false;
+          ids.add(d.id); shapes.add(shape); return true;
+        });
+      }
+    } catch (e) { D.list = []; }
     D.nextId = D.list.reduce((m, d) => Math.max(m, d.id || 0), 0) + 1;
     setTool("cursor"); updateSelBar(); renderObjects();
   }
@@ -2193,7 +2269,10 @@ td { font-variant-numeric: tabular-nums; }
     if (type === "emoji") d.text = D.emoji;
     return d;
   }
-  function addDrawing(d) { pushUndo(); D.list.push(d); select(d); saveDrawings(); }
+  function addDrawing(d) {
+    if (D.list.some((x) => x.id === d.id)) return; // BUG 9: never register the same drawing twice
+    pushUndo(); D.list.push(d); select(d); saveDrawings();
+  }
   function afterCreate(d) {
     if (TOOLS[d.type].textNow) openTextEditor(d);
     if (CFG.stayDraw) { const t = D.tool; D.draft = null; D.downAt = null; setTool(t, true); }
@@ -2270,7 +2349,7 @@ td { font-variant-numeric: tabular-nums; }
     if (act === "magnet") { CFG.magnet = CFG.magnet === "off" ? "weak" : "off"; saveCfg(); }
     if (act === "stay") { CFG.stayDraw = !CFG.stayDraw; saveCfg(); toast(CFG.stayDraw ? "Keep drawing on: the tool stays selected after drawing." : "Keep drawing off."); }
     else if (act === "lock") { D.locked = !D.locked; toast(D.locked ? "All drawings locked." : "Drawings unlocked."); }
-    else if (act === "hide") { const any = D.hidden; D.hidden = !any; if (D.hidden) select(null); }
+    else if (act === "hide") { const any = D.hidden; D.hidden = !any; if (D.hidden) select(null); scheduleUI(); }
     else if (act === "remove") clearAll();
     renderLeftTools();
   });
@@ -2288,7 +2367,7 @@ td { font-variant-numeric: tabular-nums; }
         if (k === "trades") D.hideTrades = !D.hideTrades;
         if (k === "all") { const v = !(D.hidden && D.hideInds && D.hideTrades); D.hidden = v; D.hideTrades = v; setIndsHidden(v); }
         if (D.hidden) select(null);
-        renderLeftTools();
+        renderLeftTools(); scheduleUI();
       });
       return;
     }
@@ -3002,7 +3081,7 @@ td { font-variant-numeric: tabular-nums; }
   }
   function curTime() { return curBar().time; }
   function tkVals() {
-    return { lots: num($("#tkLots").value), slOn: $("#tkSlOn").checked, tpOn: $("#tkTpOn").checked, slD: num($("#tkSl").value), tpD: num($("#tkTp").value) };
+    return { lots: roundLots(num($("#tkLots").value)), slOn: $("#tkSlOn").checked, tpOn: $("#tkTpOn").checked, slD: num($("#tkSl").value), tpD: num($("#tkTp").value) };
   }
   function placeOrder(side) {
     if (S.selecting) { toast("First choose the candle where the replay starts."); return; }
@@ -3017,7 +3096,7 @@ td { font-variant-numeric: tabular-nums; }
       fill(t, side === "buy" ? ask() : bid(), curTime());
       S.trades.push(t);
     } else {
-      const price = num($("#tkPrice").value);
+      const price = roundPx(num($("#tkPrice").value));
       if (!(price > 0)) { toast("Order price likhein."); S.nextTrade--; return; }
       const a = ask(), b = bid();
       const ok = side === "buy" ? (TK.type === "limit" ? price < a : price > a) : (TK.type === "limit" ? price > b : price < b);
@@ -3031,17 +3110,17 @@ td { font-variant-numeric: tabular-nums; }
     scheduleUI();
   }
   function fill(t, px, time) {
-    t.status = "open"; t.entry = px; t.openTime = time; t.openIdx = curIdx();
+    t.status = "open"; t.entry = roundPx(px); t.openTime = time; t.openIdx = curIdx();
     const d = dirOf(t);
-    t.sl = t.slD != null ? px - d * t.slD : null;
-    t.tp = t.tpD != null ? px + d * t.tpD : null;
+    t.sl = t.slD != null ? roundPx(t.entry - d * t.slD) : null;
+    t.tp = t.tpD != null ? roundPx(t.entry + d * t.tpD) : null;
   }
   function closeTrade(t, px, reason, time) {
-    t.status = "closed"; t.exit = px; t.exitTime = time; t.reason = reason;
-    t.pnl = (px - t.entry) * dirOf(t) * t.lots * pv() - CFG.commission * t.lots;
+    t.status = "closed"; t.exit = roundPx(px); t.exitTime = time; t.reason = reason;
+    t.pnl = (t.exit - t.entry) * dirOf(t) * t.lots * pv() - CFG.commission * t.lots;
   }
   function processBar(b, idx) {
-    const sp = CFG.spread;
+    const sp = effSpread();
     for (const t of S.trades) {
       if (t.status === "pending") {
         let px = null;
@@ -3077,13 +3156,15 @@ td { font-variant-numeric: tabular-nums; }
   function dragTrade(g, p) {
     const t = g.t, v = yp(p.y); if (!isFinite(v)) return;
     g.moved = true;
-    if (g.field === "price") { t.price = v; return; }
+    if (g.field === "price") { t.price = roundPx(v); return; }
     const m = markPx(t), tick = Math.pow(10, -S.decimals);
     const wantBelow = (t.side === "buy") === (g.field === "sl");
-    t[g.field] = wantBelow ? Math.min(v, m - tick) : Math.max(v, m + tick);
+    t[g.field] = roundPx(wantBelow ? Math.min(v, m - tick) : Math.max(v, m + tick));
   }
   function refreshMarkers() {
     if (!markers || !S.agg.length) return;
+    // BUG 11d: trade markers hide together with drawings / positions
+    if (D.hidden || D.hideTrades) { markers.setMarkers([]); return; }
     const last = S.agg[S.agg.length - 1].time, m = [];
     for (const t of S.trades) {
       if (t.openTime == null) continue;
@@ -3129,7 +3210,8 @@ td { font-variant-numeric: tabular-nums; }
     $("#cntHist").textContent = s.closed.length ? " " + s.closed.length : "";
     renderBottom(s, pend);
     refreshMarkers();
-    if (S.replay) $("#rbClock").textContent = fmtTime(curTime());
+    // BUG 11a: no timestamp in the replay bar until a start candle is picked
+    if (S.replay) $("#rbClock").textContent = S.selecting ? "–" : fmtTime(curTime());
   }
   function renderBottom(s, pend) {
     const tab = CFG.bottomTab;
@@ -3172,18 +3254,35 @@ td { font-variant-numeric: tabular-nums; }
   });
   const eq = { chart: null, series: null };
   function renderEquity(s) {
-    const el = $("#equityChart");
-    if (!eq.chart) {
-      eq.chart = LWC.createChart(el, { autoSize: true, layout: { attributionLogo: false, background: { type: "solid", color: TH.panel }, textColor: TH.muted, fontFamily: cssVar("--font") }, grid: { vertLines: { color: TH.grid }, horzLines: { color: TH.grid } }, timeScale: { timeVisible: true, tickMarkFormatter: (t, type) => fmtTick(t, type) }, localization: { timeFormatter: (t) => fmtCross(t) }, rightPriceScale: { borderColor: TH.line } });
-      eq.series = eq.chart.addSeries(LWC.AreaSeries, { lineColor: "#2962ff", topColor: "rgba(41,98,255,0.3)", bottomColor: "rgba(41,98,255,0)", lineWidth: 2, priceFormat: { type: "price", precision: 2, minMove: 0.01 } });
-    }
+    const el = $("#equityChart"); if (!el) return;
+    const sum = $("#eqSum"), empty = $("#eqEmpty");
     const list = s.closed.slice().sort((a, b) => a.exitTime - b.exitTime || a.id - b.id);
+    if (sum) sum.innerHTML = '<span>Start <b>' + fmtMoney(CFG.balance) + '</b></span><span>Equity <b>' + fmtMoney(s.equity) + '</b></span><span>Net P/L <b>' + fmtMoney(s.realized, true) + '</b></span><span>Trades <b>' + list.length + '</b></span><span>Max drawdown <b>' + fmtMoney(s.mdd) + '</b></span>';
+    if (!list.length) {
+      // BUG 3: no trades yet — say so clearly instead of a blank panel
+      if (empty) empty.hidden = false;
+      el.hidden = true;
+      if (eq.chart) eq.series.setData([]);
+      return;
+    }
+    if (empty) empty.hidden = true;
+    el.hidden = false;
+    const w = el.clientWidth, h = el.clientHeight;
+    if (!w || !h) return; // BUG 3: pane not visible yet — create the chart once it has a size
+    if (!eq.chart) {
+      eq.chart = LWC.createChart(el, { width: w, height: h, layout: { attributionLogo: false, background: { type: "solid", color: TH.panel }, textColor: TH.muted, fontFamily: cssVar("--font") }, grid: { vertLines: { color: TH.grid }, horzLines: { color: TH.grid } }, timeScale: { timeVisible: true, tickMarkFormatter: (t, type) => fmtTick(t, type) }, localization: { timeFormatter: (t) => fmtCross(t) }, rightPriceScale: { borderColor: TH.line } });
+      eq.series = eq.chart.addSeries(LWC.AreaSeries, { lineColor: "#2962ff", topColor: "rgba(41,98,255,0.3)", bottomColor: "rgba(41,98,255,0)", lineWidth: 2, priceFormat: { type: "price", precision: 2, minMove: 0.01 } });
+      eq.ro = new ResizeObserver(() => { const w2 = el.clientWidth, h2 = el.clientHeight; if (w2 && h2 && eq.chart) eq.chart.resize(w2, h2); });
+      eq.ro.observe(el);
+    } else {
+      eq.chart.resize(w, h);
+    }
     const pts = [];
     let bal = CFG.balance, lastT = -Infinity;
-    if (list.length) { const t0 = Math.min(...list.map((t) => t.openTime)) - 1; pts.push({ time: t0, value: bal }); lastT = t0; }
+    const t0 = Math.min(...list.map((t) => t.openTime)) - 1; pts.push({ time: t0, value: bal }); lastT = t0;
     list.forEach((t) => { bal += t.pnl; let tm = t.exitTime; if (tm <= lastT) tm = lastT + 1; lastT = tm; pts.push({ time: tm, value: +bal.toFixed(2) }); });
     eq.series.setData(pts);
-    if (pts.length) eq.chart.timeScale().fitContent();
+    eq.chart.timeScale().fitContent();
   }
 
   /* bottom tabs */
@@ -3229,7 +3328,7 @@ td { font-variant-numeric: tabular-nums; }
   $("#tkSell").addEventListener("click", () => placeOrder("sell"));
   ["#tkLots", "#tkSl", "#tkTp", "#tkSlOn", "#tkTpOn"].forEach((id) => $(id).addEventListener("input", () => {
     const v = tkVals();
-    if (v.lots > 0) CFG.lots = v.lots;
+    if (v.lots > 0) { CFG.lots = roundLots(v.lots); $("#tkLots").value = CFG.lots; }
     if (v.slD > 0) CFG.slD = v.slD;
     if (v.tpD > 0) CFG.tpD = v.tpD;
     CFG.slOn = v.slOn; CFG.tpOn = v.tpOn; saveCfg(); refreshUI();
@@ -3332,7 +3431,8 @@ td { font-variant-numeric: tabular-nums; }
       pause();
       S.selecting = false; area.classList.remove("selecting"); $("#banner").hidden = true;
       S.cursor = S.base.length - 1;
-      rebuild(); scheduleUI();
+      S.hoverIdx = null; // BUG 6: legend must follow the live last candle, not the replay-end candle
+      rebuild(); scheduleUI(); updateLegend();
     }
   }
   function startSelect() {
@@ -3363,6 +3463,14 @@ td { font-variant-numeric: tabular-nums; }
     ts().scrollToRealTime();
     scheduleUI();
     toast("Replay " + fmtTime(curTime()) + " se shuru. Play ya → dabayein." + (had ? " Pichli trades clear ho gayi." : ""));
+  }
+  /* BUG 2: one chart candle = the current timeframe, not one base (m5) bar */
+  function nextCandle() {
+    if (!S.replay || S.selecting) return false;
+    const n = Math.max(1, Math.round(tfSec() / S.baseSec));
+    let ok = false;
+    for (let k = 0; k < n; k++) { if (step()) ok = true; else break; }
+    return ok;
   }
   function step() {
     if (!S.replay || S.selecting) return false;
@@ -3399,12 +3507,13 @@ td { font-variant-numeric: tabular-nums; }
     pause();
     for (let i = S.cursor + 1; i < S.base.length; i++) processBar(S.base[i], i);
     setReplayMode(false);
-    toast("Replay finished. Trade results were also applied to the remaining candles.");
+    // BUG 11b: only claim results were applied when trades were actually placed
+    toast(S.trades.length ? "Replay finished. Trade results were also applied to the remaining candles." : "Replay finished. No trades were placed, so nothing was applied.");
   }
   $("#replayBtn").addEventListener("click", () => setReplayMode(!S.replay));
   $("#rbSelect").addEventListener("click", () => (S.selecting ? cancelSelect() : startSelect()));
   $("#rbPlay").addEventListener("click", () => (S.playing ? pause() : play()));
-  $("#rbFwd").addEventListener("click", () => { pause(); step(); });
+  $("#rbFwd").addEventListener("click", () => { pause(); nextCandle(); });
   $("#rbSpeed").value = String(CFG.speed);
   $("#rbSpeed").addEventListener("change", () => { CFG.speed = +$("#rbSpeed").value; saveCfg(); if (S.playing) { pause(); play(); } });
   $("#rbEnd").addEventListener("click", jumpToEnd);
@@ -3522,7 +3631,7 @@ td { font-variant-numeric: tabular-nums; }
     const b = num($("#setBal").value), c = num($("#setContract").value), sp = num($("#setSpread").value), cm = num($("#setComm").value);
     if (b != null && b >= 0) CFG.balance = b;
     if (c != null && c > 0) CFG.contract = c;
-    if (sp != null && sp >= 0) CFG.spread = sp;
+    if (sp != null && sp >= 0) { CFG.spread = sp; spreadAuto = (sp === 0); }
     if (cm != null && cm >= 0) CFG.commission = cm;
     saveCfg(); applyTheme(); syncScaleBtns();
     if (tzChanged) chart.applyOptions({ timeScale: { tickMarkFormatter: (t, type) => fmtTick(t, type) } });
@@ -3531,6 +3640,7 @@ td { font-variant-numeric: tabular-nums; }
   $$("#mSet input, #mSet select").forEach((el) => el.addEventListener("input", onSetting));
   $("#setReset").addEventListener("click", () => {
     ["up", "down", "border", "wick", "theme", "gridV", "gridH", "tz", "log", "balance", "contract", "spread", "commission"].forEach((k) => { CFG[k] = DEFAULTS[k]; });
+    spreadAuto = true;
     fillSettings(); onSetting(); toast("Settings default par aa gayi.");
   });
 
@@ -3792,15 +3902,19 @@ td { font-variant-numeric: tabular-nums; }
   });
 
   /* ================= loading data ================= */
+  /* BUG 1: trades are kept per symbol so switching symbol never silently deletes a position */
+  const SYM_TRADES = {};
   function loadData(bars, baseSec, decimals, symbol, isSample, setName, opts) {
     opts = opts || {};
     const keep = opts.keep && S.replay && S.base.length ? { time: curTime(), trades: S.trades, nextTrade: S.nextTrade } : null;
+    if (S.setName) SYM_TRADES[S.setName] = S.trades; // stash the symbol we are leaving
     pause();
     if (!opts.src) stopLive();
     S.src = opts.src || { kind: isSample ? "sample" : "upload", code: symbol };
     S.srcLabel = opts.label || (isSample ? "Sample" : "MT5");
     S.base = bars; S.baseSec = baseSec; S.decimals = decimals; S.symbol = symbol; S.isSample = isSample; S.setName = setName;
     S.trades = []; S.nextTrade = 1; S.replay = false; S.selecting = false; S.cursor = bars.length - 1; S.hoverIdx = null;
+    if (spreadAuto) CFG.spread = autoSpread(); // BUG 10: show the real auto spread for this symbol (0 = auto)
     area.classList.remove("selecting"); $("#banner").hidden = true; $("#replayBar").hidden = true; $("#replayBtn").setAttribute("aria-pressed", "false");
     $("#symName").textContent = symbol;
     mainSeries.applyOptions({ priceFormat: priceFmt() });
@@ -3815,6 +3929,10 @@ td { font-variant-numeric: tabular-nums; }
       S.cursor = Math.max(0, lastBaseBefore(keep.time + 1));
       S.trades = keep.trades.map((t) => { if (t.openTime != null) t.openIdx = Math.max(0, lastBaseBefore(t.openTime + 1)); return t; });
       S.nextTrade = keep.nextTrade;
+    } else if (SYM_TRADES[setName] && SYM_TRADES[setName].length) {
+      // BUG 1: restore this symbol's own trades (open positions, SL/TP lines, balance, history)
+      S.trades = SYM_TRADES[setName].map((t) => { if (t.openTime != null) t.openIdx = Math.max(0, lastBaseBefore(t.openTime + 1)); return t; });
+      S.nextTrade = Math.max(...S.trades.map((t) => t.id || 0)) + 1;
     }
     rebuild();
     const n = S.agg.length;
@@ -3966,12 +4084,12 @@ td { font-variant-numeric: tabular-nums; }
     }
     if (drawKey(e)) return;
     if (/^[a-z0-9]$/i.test(k) && !e.ctrlKey && !e.metaKey && !e.altKey && $$(".modal").every((m) => m.hidden)) { e.preventDefault(); openSymSearch(k.toUpperCase()); return; }
-    if (S.replay && k === "ArrowRight" && !e.ctrlKey) { e.preventDefault(); pause(); step(); return; }
+    if (S.replay && k === "ArrowRight" && !e.ctrlKey) { e.preventDefault(); pause(); nextCandle(); return; }
     if (S.replay && k === " " && !e.target.closest("button")) { e.preventDefault(); S.playing ? pause() : play(); }
   });
 
   /* ================= start ================= */
-  $("#tkLots").value = CFG.lots; $("#tkSl").value = CFG.slD; $("#tkTp").value = CFG.tpD;
+  $("#tkLots").value = roundLots(CFG.lots); $("#tkSl").value = CFG.slD; $("#tkTp").value = CFG.tpD;
   $("#tkSlOn").checked = CFG.slOn; $("#tkTpOn").checked = CFG.tpOn;
   renderBrand();
   applyTheme();

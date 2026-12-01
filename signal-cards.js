@@ -253,11 +253,22 @@
   var pricePromise = null;
   function loadPrice() {
     if (!pricePromise) {
+      // cache se foran dikhao (wapas aane pe "$—" na dikhe), phir background mein taaza data
+      try {
+        var c = JSON.parse(localStorage.getItem('dt-monitor-cache') || 'null');
+        if (c && c.gold) {
+          gold = c.gold; price = num(c.gold.price);
+          spark = (c.gold.spark || []).map(Number).filter(isFinite);
+          mood = c.sentiment && c.sentiment.label; updated = c.updated || '';
+          refresh();
+        }
+      } catch (e) {}
       pricePromise = fetch('monitor.json?t=' + Date.now()).then(function (r) { return r.json(); }).then(function (m) {
         if (m && m.gold) {
           gold = m.gold; price = num(m.gold.price);
           spark = (m.gold.spark || []).map(Number).filter(isFinite);
           mood = m.sentiment && m.sentiment.label; updated = m.updated || '';
+          try { localStorage.setItem('dt-monitor-cache', JSON.stringify(m)); } catch (e) {}
         }
         refresh();
         return m;
