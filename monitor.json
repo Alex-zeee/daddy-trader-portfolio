@@ -1,14 +1,13 @@
 {
- "updated": "02-12-2026 19:46 PKT",
+ "updated": "02-12-2026 20:01 PKT",
  "gold": {
-  "price": 3652.07,
-  "open": 3651.71,
+  "price": 3657.01,
+  "open": 3622.69,
   "high": 3678.36,
   "low": 3571.3,
-  "chg": 0.01,
+  "chg": 0.95,
   "src": "XAUUSD Spot",
   "spark": [
-   3574.09,
    3576.19,
    3580.49,
    3587.08,
@@ -55,14 +54,15 @@
    3650.64,
    3645.62,
    3648.0,
-   3652.07
+   3658.66,
+   3657.01
   ]
  },
  "markets": [
   {
    "name": "Silver (fut)",
-   "price": 44.62,
-   "chg": 4.26,
+   "price": 45.01,
+   "chg": 5.17,
    "spark": [
     50.72,
     49.587,
@@ -85,13 +85,13 @@
     43.167,
     42.918,
     42.798,
-    44.62
+    45.01
    ]
   },
   {
    "name": "Dollar Index",
-   "price": 104.748,
-   "chg": 0.03,
+   "price": 104.727,
+   "chg": 0.01,
    "spark": [
     101.75,
     101.87,
@@ -114,13 +114,42 @@
     104.01,
     104.39,
     104.72,
-    104.748
+    104.727
+   ]
+  },
+  {
+   "name": "Oil WTI",
+   "price": 87.7,
+   "chg": 1.49,
+   "spark": [
+    96.46,
+    96.09,
+    88.12,
+    90.52,
+    90.83,
+    86.85,
+    86.04,
+    86.53,
+    88.74,
+    88.56,
+    85.72,
+    86.01,
+    83.26,
+    83.21,
+    83.98,
+    80.17,
+    82.05,
+    83.68,
+    83.08,
+    82.4,
+    86.41,
+    87.7
    ]
   },
   {
    "name": "US 10Y Yield",
-   "price": 5.082,
-   "chg": 0.55,
+   "price": 5.076,
+   "chg": 0.44,
    "spark": [
     4.894,
     4.952,
@@ -143,13 +172,13 @@
     4.936,
     4.923,
     5.054,
-    5.082
+    5.076
    ]
   },
   {
    "name": "EUR/USD",
-   "price": 1.0862,
-   "chg": -0.19,
+   "price": 1.0859,
+   "chg": -0.22,
    "spark": [
     1.1192,
     1.1207,
@@ -172,13 +201,13 @@
     1.0972,
     1.0933,
     1.0883,
-    1.0862
+    1.0859
    ]
   },
   {
    "name": "GBP/USD",
-   "price": 1.3025,
-   "chg": -0.12,
+   "price": 1.3027,
+   "chg": -0.11,
    "spark": [
     1.341,
     1.3434,
@@ -201,13 +230,13 @@
     1.3107,
     1.3096,
     1.3041,
-    1.3025
+    1.3027
    ]
   },
   {
    "name": "USD/JPY",
-   "price": 160.9,
-   "chg": 0.81,
+   "price": 160.958,
+   "chg": 0.84,
    "spark": [
     157.915,
     158.469,
@@ -230,15 +259,14 @@
     159.281,
     159.561,
     159.611,
-    160.9
+    160.958
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1662.59,
-   "chg": 0.06,
+   "price": 1666.53,
+   "chg": 0.29,
    "spark": [
-    1632.81,
     1633.79,
     1643.74,
     1627.13,
@@ -285,15 +313,15 @@
     1679.72,
     1681.62,
     1677.47,
-    1662.59
+    1668.18,
+    1666.53
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 59395.1,
-   "chg": -0.4,
+   "price": 59447.8,
+   "chg": -0.32,
    "spark": [
-    58832.0,
     58889.7,
     58862.3,
     58225.3,
@@ -340,7 +368,8 @@
     59960.1,
     59962.1,
     59775.6,
-    59395.1
+    59535.7,
+    59442.5
    ]
   }
  ],
@@ -397,32 +426,39 @@
  "cal_mode": "upcoming",
  "news": [
   {
-   "ts": 1796222809.095918,
+   "ts": 1796223706.018078,
    "title": "Oil extends rally as attacks on Gulf shipping mount",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/oil-prices-extend-gains-on-shipping-attacks-in-strait-of-hormuz-5060200",
-   "t": "02 Dec \u00b7 07:46 PM"
+   "t": "02 Dec \u00b7 08:01 PM"
   },
   {
-   "ts": 1796222809.095918,
+   "ts": 1796223706.018078,
+   "title": "SOFR options bets on Fed cuts signal a hedge, not a rate forecast",
+   "src": "Investing.com",
+   "link": "https://www.investing.com/news/commodities-news/sofr-options-bets-on-fed-cuts-signal-a-hedge-not-a-rate-forecast-93CH-5061847",
+   "t": "02 Dec \u00b7 08:01 PM"
+  },
+  {
+   "ts": 1796223706.018078,
    "title": "Gold and Bitcoin ETF flows: what the outflows signal for prices",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-and-bitcoin-etf-flows-what-the-outflows-signal-for-prices-93CH-5061631",
-   "t": "02 Dec \u00b7 07:46 PM"
+   "t": "02 Dec \u00b7 08:01 PM"
   },
   {
-   "ts": 1796222809.095918,
+   "ts": 1796223706.018078,
    "title": "Why Treasury yields and the copper/gold ratio are diverging",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/why-treasury-yields-and-the-coppergold-ratio-are-diverging-93CH-5061512",
-   "t": "02 Dec \u00b7 07:46 PM"
+   "t": "02 Dec \u00b7 08:01 PM"
   },
   {
-   "ts": 1796222809.095918,
+   "ts": 1796223706.018078,
    "title": "Gold advances as traders look ahead to U.S. jobs report",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-extends-losses-as-strong-us-jobs-data-bolsters-fed-ratehike-expectations-5060228",
-   "t": "02 Dec \u00b7 07:46 PM"
+   "t": "02 Dec \u00b7 08:01 PM"
   },
   {
    "ts": 1796214899.0,
@@ -512,19 +548,6 @@
     "With gold trading around $3,650 at the time of this analysis, yesterday's VWAP (volume-weighted average price) at approximately $3,654.20 is immediately overhead.",
     "I believe gold can, and probably will, visit $3,669-$3,670, yesterday's value area high. Further up, the November 30 value area high around $3,691 is another interesting level, although the earlier session's volume profile may be incomplete."
    ]
-  },
-  {
-   "ts": 1796196606.0,
-   "title": "Switzerland November CPI +1.4% vs +1.4% y/y expected",
-   "src": "investingLive",
-   "link": "https://investinglive.com/news/switzerland-november-cpi-1-4-vs-1-4-y-y-expected/",
-   "t": "02 Dec \u00b7 12:30 PM",
-   "body": [
-    "The monthly CPI fell by 0.3% in November, while the annual inflation rate eased to 1.4%. The monthly decline was driven by lower prices for hotels, petrol and international package holidays. Prices also decreased for fruiting vegetables, heating oil and diesel, contributing to the overall reduction in consumer prices.",
-    "These declines were partially offset by higher housing rents, as well as increases in prices for pet-related products and men's footwear. The SNB has recently become more attentive to upside inflation risks following the stronger than expected October CPI, however the central bank can breathe a sigh of relief with this latest report, at least for now.",
-    "With annual inflation at 1.4%, price growth remains within the SNB's 0\u20132% target band. The central bank will continue to monitor potential second-round effects and the underlying inflation trend. For now, the data doesn't change anything for the SNB and thus the reaction in the market has been relatively muted.",
-    "As a reminder, the market is pricing an 89% probability of no change to the policy rate in December, but almost three rate hikes in 2027."
-   ]
   }
  ],
  "tweets": [
@@ -533,6 +556,12 @@
    "title": "Interactive Trading",
    "src": "ForexFactory",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5FMmt1YVp6czlRb2txTGRUcXFTUnN4WmJmcjlEdnMxaVpSc1Juc2RDcGVKRV9PTllWcmZ2T0NlcUhBWWN3VnRhaUxoTF8yOUtjN1RMRklBajNHaVc3WDlRRGpJZW1CMl8tT1E?oc=5"
+  },
+  {
+   "ts": 1796187160.0,
+   "title": "Japan top economic panel member Nagahama: risk of Japan returning to deflation is quite low",
+   "src": "ForexFactory",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYWpVNFBqNzZSeGVKV0ZGcG1JOV9DMUJ1TXViVXY5Y3RBVThYWmt2UW8wcFZlRmFSdEFFWkt6SUxiZDFQQ3pXcU1sbkV3bFBQdHREX2hqM3RTWkR4c0UxeVpBcTd4Unc0a1I2VVRoLUR1cFhPTFBYcEcxTWpUUEVpbDV5Ujc5cUlNZEs4d1FDSXQzTHJD0gGaAUFVX3lxTE5mUUZrYUkxUVBkM2hPVmVibHV4bkxSWTljVGVTOEtGQWU1Ynh2SjVUbE9mOWFGQ0tmSThPaG1EQ1pNaExOa2dRa05VXzluSUFsLWZNYkxkbzZaOG5rWnNuTDNyMzkzdHpadHFWSS1tX204UF9ScVZic0FBOXZGTUZWUEF2TnpVMWZ5SGJNOEdwdm9UQmhkTWllWGc?oc=5"
   },
   {
    "ts": 1796123101.0,
@@ -557,12 +586,6 @@
    "title": "U.S. Dollar Tests Yearly Highs: Analysis For EUR/USD, GBP/USD, USD/CAD, USD/JPY",
    "src": "ForexFactory",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbnd2QmRNQ0xqckZId1BSUEVrQ3pUbWV0N25qelF4Z004Mm13QXRhVzFGRE1BN2oxNmNyaUVCVnBZUFBKTkxmT05UcEJnQUZNeXNmUzVDR0psRFBWSnBSM0hVaDNEQVk4aVEzdS1SaUpZaEdJTDBwQkd5dFA0WDZyc25SRkRZNGlWMnptMFlYTHpMNTdO0gGaAUFVX3lxTE5IaGRfWkZCd21zXzRMMjhvVEp5TEJQR0lqNVFIZU5sWnh6VlVTd0FZSlNOVUNFdFJoWTVnNmc1Vl9HZ212Umlub1dQaFJuQVo3Z1ZSeGdLZUZWWTdjM0IwNmVhMmw5R3VzWW03TDdva0F3b0VJQUJVanN5eEVlOGFkVjJ3VVZKbFlhdG80QnByYU1BSlI5Rk9DRnc?oc=5"
-  },
-  {
-   "ts": 1796078039.0,
-   "title": "Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
-   "src": "ForexFactory",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNc3lOTWlpRF94bmZRd1NLVllvMjJfN19NaDY3NUNQWlNib2JoU3VHbHIyMENXbWZEWGxzdlZOWl9IWld1dDFFSThTbDRsbU9qNFl3NWFaTDZqNjY2RHpYaC1OWFFIY0RlQ0VwcVFRb0p3NGE1UmxlSEdfbWF2bnlweHEwWXlFVzhIU1A5Z0hFTlJJd3gt0gGaAUFVX3lxTE9EZkxYZXo4TGI1dXZaeGItc2JucFVhWmlESUpPMlYyd1hzM3I1RGlPdTJKZ1hwZ3ZMeDcyRkpHS2w0cGl1NHpMdHJ4eFVMN2lHV04xYlpmeC00S0JuY2cxWFJBMDRwTmxsb3RVYjY1c3FTRGJoRFpHVWJ3MEx2MTRRVndwWHRFOTl2WEljMW1JWEE5Z0ZrbG96Tmc?oc=5"
   }
  ],
  "sentiment": {
@@ -571,7 +594,7 @@
  },
  "err": [
   "FXStreet: HTTP Error 403: Forbidden",
-  "article: 4/10 no body",
+  "article: 5/10 no body",
   "ff-tweets https://www.forexfactory.com/rss: HTTP Error 403: Forbidden",
   "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden"
  ]
