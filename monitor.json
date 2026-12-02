@@ -1,14 +1,13 @@
 {
- "updated": "02-12-2026 17:46 PKT",
+ "updated": "02-12-2026 18:01 PKT",
  "gold": {
-  "price": 3639.28,
-  "open": 3663.88,
-  "high": 3668.65,
+  "price": 3637.7,
+  "open": 3665.32,
+  "high": 3665.43,
   "low": 3571.3,
-  "chg": -0.67,
+  "chg": -0.75,
   "src": "XAUUSD Spot",
   "spark": [
-   3582.24,
    3588.6,
    3588.72,
    3583.22,
@@ -55,14 +54,15 @@
    3636.99,
    3637.02,
    3639.35,
-   3639.28
+   3640.68,
+   3637.7
   ]
  },
  "markets": [
   {
    "name": "Silver (fut)",
-   "price": 44.06,
-   "chg": 2.95,
+   "price": 44.1,
+   "chg": 3.04,
    "spark": [
     50.72,
     49.587,
@@ -85,13 +85,13 @@
     43.167,
     42.918,
     42.798,
-    44.06
+    44.1
    ]
   },
   {
    "name": "Dollar Index",
-   "price": 104.74,
-   "chg": 0.02,
+   "price": 104.774,
+   "chg": 0.05,
    "spark": [
     101.75,
     101.87,
@@ -114,13 +114,13 @@
     104.01,
     104.39,
     104.72,
-    104.74
+    104.774
    ]
   },
   {
    "name": "Oil WTI",
-   "price": 87.89,
-   "chg": 1.71,
+   "price": 87.87,
+   "chg": 1.69,
    "spark": [
     96.46,
     96.09,
@@ -143,7 +143,7 @@
     83.08,
     82.4,
     86.41,
-    87.89
+    87.87
    ]
   },
   {
@@ -176,8 +176,8 @@
   },
   {
    "name": "EUR/USD",
-   "price": 1.0865,
-   "chg": -0.17,
+   "price": 1.0861,
+   "chg": -0.2,
    "spark": [
     1.1192,
     1.1207,
@@ -200,13 +200,13 @@
     1.0972,
     1.0933,
     1.0883,
-    1.0865
+    1.0861
    ]
   },
   {
    "name": "GBP/USD",
-   "price": 1.3024,
-   "chg": -0.13,
+   "price": 1.3022,
+   "chg": -0.15,
    "spark": [
     1.341,
     1.3434,
@@ -229,13 +229,13 @@
     1.3107,
     1.3096,
     1.3041,
-    1.3024
+    1.3022
    ]
   },
   {
    "name": "USD/JPY",
-   "price": 161.34,
-   "chg": 1.08,
+   "price": 161.384,
+   "chg": 1.11,
    "spark": [
     157.915,
     158.469,
@@ -258,15 +258,14 @@
     159.281,
     159.561,
     159.611,
-    161.34
+    161.384
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1682.23,
-   "chg": 1.24,
+   "price": 1678.23,
+   "chg": 1.0,
    "spark": [
-    1636.9,
     1638.06,
     1632.81,
     1633.79,
@@ -313,15 +312,15 @@
     1666.26,
     1663.64,
     1679.72,
-    1682.23
+    1681.62,
+    1678.23
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 59936.4,
-   "chg": 0.5,
+   "price": 59830.6,
+   "chg": 0.33,
    "spark": [
-    59097.8,
     59035.7,
     58832.0,
     58889.7,
@@ -368,7 +367,8 @@
     59636.5,
     59573.0,
     59960.1,
-    59936.4
+    59962.1,
+    59830.6
    ]
   }
  ],
@@ -425,25 +425,25 @@
  "cal_mode": "upcoming",
  "news": [
   {
-   "ts": 1796215607.744958,
+   "ts": 1796216505.60785,
    "title": "Gold advances as traders look ahead to U.S. jobs report",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-extends-losses-as-strong-us-jobs-data-bolsters-fed-ratehike-expectations-5060228",
-   "t": "02 Dec \u00b7 05:46 PM"
+   "t": "02 Dec \u00b7 06:01 PM"
   },
   {
-   "ts": 1796215607.744958,
+   "ts": 1796216505.60785,
    "title": "Oil extends rally as attacks on Gulf shipping mount",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/oil-prices-extend-gains-on-shipping-attacks-in-strait-of-hormuz-5060200",
-   "t": "02 Dec \u00b7 05:46 PM"
+   "t": "02 Dec \u00b7 06:01 PM"
   },
   {
-   "ts": 1796215607.744958,
+   "ts": 1796216505.60785,
    "title": "Oil jumps nearly 5% to kick off December as Trump says Iran deal not needed",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/oil-stabilizes-after-20-november-slide-as-supply-surplus-concerns-mount-5057131",
-   "t": "02 Dec \u00b7 05:46 PM"
+   "t": "02 Dec \u00b7 06:01 PM"
   },
   {
    "ts": 1796207599.0,
@@ -620,6 +620,7 @@
   "FXStreet: HTTP Error 403: Forbidden",
   "article: 3/10 no body",
   "ff-tweets https://www.forexfactory.com/rss: not well-formed (invalid token): line 1, column 2197",
-  "ff-tweets https://www.forexfactory.com/news/rss: not well-formed (invalid token): line 1, column 2282"
+  "ff-tweets https://www.forexfactory.com/news/rss: not well-formed (invalid token): line 1, column 2282",
+  "ff-tweets google-news: HTTP Error 429: Too Many Requests"
  ]
 }
