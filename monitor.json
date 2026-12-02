@@ -1,14 +1,13 @@
 {
- "updated": "02-12-2026 13:01 PKT",
+ "updated": "02-12-2026 13:16 PKT",
  "gold": {
-  "price": 3613.54,
-  "open": 3643.59,
+  "price": 3616.53,
+  "open": 3645.02,
   "high": 3677.28,
   "low": 3571.3,
-  "chg": -0.82,
+  "chg": -0.78,
   "src": "XAUUSD Spot",
   "spark": [
-   3615.88,
    3618.93,
    3609.37,
    3607.66,
@@ -55,14 +54,15 @@
    3609.77,
    3610.68,
    3612.12,
-   3613.54
+   3615.25,
+   3616.53
   ]
  },
  "markets": [
   {
    "name": "Silver (fut)",
-   "price": 43.675,
-   "chg": 2.05,
+   "price": 43.785,
+   "chg": 2.31,
    "spark": [
     50.72,
     49.587,
@@ -85,13 +85,42 @@
     43.167,
     42.918,
     42.798,
-    43.675
+    43.785
+   ]
+  },
+  {
+   "name": "Dollar Index",
+   "price": 104.704,
+   "chg": -0.02,
+   "spark": [
+    101.75,
+    101.87,
+    101.51,
+    101.55,
+    102.3,
+    101.65,
+    102.23,
+    102.91,
+    103.17,
+    103.41,
+    103.55,
+    103.49,
+    103.86,
+    103.9,
+    103.81,
+    104.32,
+    103.81,
+    103.67,
+    104.01,
+    104.39,
+    104.72,
+    104.704
    ]
   },
   {
    "name": "Oil WTI",
-   "price": 87.3,
-   "chg": 1.03,
+   "price": 87.58,
+   "chg": 1.35,
    "spark": [
     96.46,
     96.09,
@@ -114,7 +143,7 @@
     83.08,
     82.4,
     86.41,
-    87.3
+    87.58
    ]
   },
   {
@@ -147,8 +176,8 @@
   },
   {
    "name": "EUR/USD",
-   "price": 1.0865,
-   "chg": -0.17,
+   "price": 1.0858,
+   "chg": -0.23,
    "spark": [
     1.1192,
     1.1207,
@@ -171,13 +200,13 @@
     1.0972,
     1.0933,
     1.0883,
-    1.0865
+    1.0858
    ]
   },
   {
    "name": "GBP/USD",
-   "price": 1.3017,
-   "chg": -0.18,
+   "price": 1.3019,
+   "chg": -0.17,
    "spark": [
     1.341,
     1.3434,
@@ -200,13 +229,13 @@
     1.3107,
     1.3096,
     1.3041,
-    1.3017
+    1.3019
    ]
   },
   {
    "name": "USD/JPY",
-   "price": 160.877,
-   "chg": 0.79,
+   "price": 160.943,
+   "chg": 0.83,
    "spark": [
     157.915,
     158.469,
@@ -229,13 +258,13 @@
     159.281,
     159.561,
     159.611,
-    160.877
+    160.943
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1693.51,
-   "chg": 1.92,
+   "price": 1686.14,
+   "chg": 1.47,
    "spark": [
     1647.31,
     1663.44,
@@ -284,13 +313,13 @@
     1668.47,
     1666.6,
     1675.19,
-    1693.51
+    1686.14
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 60641.6,
-   "chg": 1.69,
+   "price": 60382.9,
+   "chg": 1.25,
    "spark": [
     59205.4,
     59622.5,
@@ -339,7 +368,7 @@
     59850.5,
     59815.7,
     60120.4,
-    60622.1
+    60382.9
    ]
   }
  ],
@@ -396,32 +425,45 @@
  "cal_mode": "upcoming",
  "news": [
   {
-   "ts": 1796198504.993413,
+   "ts": 1796199406.545723,
    "title": "Gold steadies after slide as strong U.S. jobs data sustain Fed hike bets",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-extends-losses-as-strong-us-jobs-data-bolsters-fed-ratehike-expectations-5060228",
-   "t": "02 Dec \u00b7 01:01 PM"
+   "t": "02 Dec \u00b7 01:16 PM"
   },
   {
-   "ts": 1796198504.993413,
+   "ts": 1796199406.545723,
    "title": "Oil prices extend gains on shipping attacks in Strait of Hormuz",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/oil-prices-extend-gains-on-shipping-attacks-in-strait-of-hormuz-5060200",
-   "t": "02 Dec \u00b7 01:01 PM"
+   "t": "02 Dec \u00b7 01:16 PM"
   },
   {
-   "ts": 1796198504.993413,
+   "ts": 1796199406.545723,
    "title": "Oil jumps nearly 5% to kick off December as Trump says Iran deal not needed",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/oil-stabilizes-after-20-november-slide-as-supply-surplus-concerns-mount-5057131",
-   "t": "02 Dec \u00b7 01:01 PM"
+   "t": "02 Dec \u00b7 01:16 PM"
   },
   {
-   "ts": 1796198504.993413,
+   "ts": 1796199406.545723,
    "title": "Gold dips to kick off December a day after slumping to a three-month losing streak",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-extends-recovery-as-investors-await-us-jobs-data-and-fed-rate-clues-5054852",
-   "t": "02 Dec \u00b7 01:01 PM"
+   "t": "02 Dec \u00b7 01:16 PM"
+  },
+  {
+   "ts": 1796196606.0,
+   "title": "Switzerland November CPI +1.4% vs +1.4% y/y expected",
+   "src": "investingLive",
+   "link": "https://investinglive.com/news/switzerland-november-cpi-1-4-vs-1-4-y-y-expected/",
+   "t": "02 Dec \u00b7 12:30 PM",
+   "body": [
+    "The monthly CPI fell by 0.3% in November, while the annual inflation rate eased to 1.4%. The monthly decline was driven by lower prices for hotels, petrol and international package holidays. Prices also decreased for fruiting vegetables, heating oil and diesel, contributing to the overall reduction in consumer prices.",
+    "These declines were partially offset by higher housing rents, as well as increases in prices for pet-related products and men's footwear. The SNB has recently become more attentive to upside inflation risks following the stronger than expected October CPI, however the central bank can breathe a sigh of relief with this latest report, at least for now.",
+    "With annual inflation at 1.4%, price growth remains within the SNB's 0\u20132% target band. The central bank will continue to monitor potential second-round effects and the underlying inflation trend. For now, the data doesn't change anything for the SNB and thus the reaction in the market has been relatively muted.",
+    "As a reminder, the market is pricing an 89% probability of no change to the policy rate in December, but almost three rate hikes in 2027."
+   ]
   },
   {
    "ts": 1796189013.0,
@@ -521,19 +563,6 @@
     "And that's where things could get uncomfortable for the overall risk backdrop. Stocks may have gotten a lift from the AI trade yesterday but have things really changed that much since a few weeks ago? And more so yet now with Treasury yields starting to push higher again, which does tend to bite at valuations especially for tech stocks.",
     "So, therein lies the danger for Wall Street and the rebound since Thanksgiving. A stronger jobs report would ordinarily be good news for the economy but not when the focus remains on inflation and with borrowing costs already this elevated. Watch this space."
    ]
-  },
-  {
-   "ts": 1796162200.0,
-   "title": "investingLive Americas market news wrap: USD/JPY jumps as the AI rebound continues",
-   "src": "investingLive",
-   "link": "https://investinglive.com/news/investinglive-americas-market-news-wrap-usd-jpy-jumps-as-the-ai-rebound-continues/",
-   "t": "02 Dec \u00b7 02:56 AM",
-   "body": [
-    "The calendar turned to December but it felt more like last winter as the AI trade took off alongside the dollar, yields and oil.",
-    "With Jensen Huang testifying in congress behind closed doors, the market appears to be moving past the Nvidia saga. Even reports of lower-than-expected revenue from OpenAI didn't derail the AI trade today.",
-    "In addition, a strong JOLTS report helped to firm up confidence in a Fed hiking cycle and that gave a lift to the dollar. The euro sagged slightly but the real damage was in the yen and Swiss franc as the safety trade unwound. USD/JPY broke above the double top near 160 and continued all the way to 160.85 on the day, no doubt leading to a stressful morning at Japan's Ministry of Finance.",
-    "It's tough to say what turned it around in AI but the momentum continued with strong gains from worry spots like CoreWeave. There is no sign of a big slowdown in hyperscaler spending and math capabilities from the labs has the market thinking that that Dario or Sam will actually cure diseases with AI."
-   ]
   }
  ],
  "tweets": [
@@ -556,6 +585,12 @@
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5PT29lamhYUmRRaVpSY2tDam1zREtkMDJZbmxCcDdGMzByV3ctaGVadXU4bUVaVC14OXF1ZXJrNVBwSS1Zdi1YS2dfVmdCQ1pyazRtUjd0RUt4Q1hSNGdIbEdUS1o4ZHByYklWYXdmRm9tS0pIZHlVQmpn?oc=5"
   },
   {
+   "ts": 1796139848.0,
+   "title": "US JOLTS Job Openings",
+   "src": "ForexFactory",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBHd29YRmZ0TkpyTkdlaDZIYWxYZTBSQW9VbDZvdWZWUFZhQjYtMjdYQklTaGpaQ0QtSEJYMzZMc1YtLURmX3NVbFlwMURFSW43ZUpjeGcteWFwaTVWcUxhTGg0Q2gxNjE1OEJlNWdkQ3o?oc=5"
+  },
+  {
    "ts": 1796127819.0,
    "title": "Netanyahu Backed Off Iran Strike After US Rebuff: AP",
    "src": "ForexFactory",
@@ -566,12 +601,6 @@
    "title": "Euro area annual inflation down to 3.7%",
    "src": "ForexFactory",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNN0xsd0pkYm9TZURjN0JPSG9IV01BaDRFRl9VY1AzX2ZVMEowLTJ4RXBKX3IxX2RQZEI0eFJrbE1Tb1FqdlJvdzBhbkU3c0I5VHQxckhHY0hBRDBocmhZS216RnhiRVNmdnlwNF93THdlLUdySmRPcE5INktXRXlMV1c3NjlKZ9IBiwFBVV95cUxPNVVKVTJQUFQ5UjA0bFZoNU1HWFJLNDZsdGZpOUp0dGFFVFZVWDFUNU5BNDk3bEphQ1BVSTR4M2lqZmFtSFFsXzhxUG5pdnIza0JhMl8waTJnanZvZ2pIeWVLMU5GS3hsaEtxOG5DaHFodFZfNXBuMklqTk5PbE5vLWM1NDZRRk5DMEJr?oc=5"
-  },
-  {
-   "ts": 1796115729.0,
-   "title": "Eurozone Manufacturing PMI highest since May 2022",
-   "src": "ForexFactory",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNOF95T2ZHRU9zYTN2X2pCM0M5bThDM2RDa1d1cGJJX0w2UU9JbDUteGdWcm9oX25kMkstZUVUd2M5VnJSREJrajFnUGNGbFl4cEk1Nl9wcGpuSDVGeVJzNHdZRElZQnpseEkxXzJFZkc2WGZuNjNCUktzZUR5dURvdkFwaFZGTWhObGhUS09tdGlkYTRUc0HSAZsBQVVfeXFMTjZuTDczTmtxUWlLODBzeUNMdWZlQl9aLUFWQThyWGxZZm9HSFpPd21FQU5ndFVoVGE0dk9jTGx4b1FsNWlXTXYyekNHUWt4Tkp6YmFLb2hPTi1aazY5RXpjM1N5Y2ljT25mZUI4N0d6UTFHVEJZa09CVEFucVF3STZCeVlzU3F5bkNRMmx6amtReEFVc1E1WWtrbVE?oc=5"
   }
  ],
  "sentiment": {
