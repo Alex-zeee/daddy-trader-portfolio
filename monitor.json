@@ -1,14 +1,13 @@
 {
- "updated": "02-12-2026 05:31 PKT",
+ "updated": "02-12-2026 05:46 PKT",
  "gold": {
-  "price": 3598.72,
-  "open": 3612.22,
+  "price": 3586.06,
+  "open": 3611.0,
   "high": 3677.28,
-  "low": 3588.6,
-  "chg": -0.37,
+  "low": 3585.3,
+  "chg": -0.69,
   "src": "XAUUSD Spot",
   "spark": [
-   3663.67,
    3664.97,
    3652.63,
    3645.87,
@@ -55,14 +54,15 @@
    3597.23,
    3595.25,
    3596.73,
-   3598.72
+   3587.78,
+   3586.06
   ]
  },
  "markets": [
   {
    "name": "Silver (fut)",
-   "price": 43.21,
-   "chg": 0.68,
+   "price": 43.095,
+   "chg": 0.41,
    "spark": [
     50.72,
     49.587,
@@ -84,7 +84,7 @@
     40.052,
     43.167,
     42.918,
-    43.21
+    43.095
    ]
   },
   {
@@ -203,7 +203,7 @@
   {
    "name": "GBP/USD",
    "price": 1.3013,
-   "chg": -0.22,
+   "chg": -0.21,
    "spark": [
     1.341,
     1.3434,
@@ -231,8 +231,8 @@
   },
   {
    "name": "USD/JPY",
-   "price": 160.755,
-   "chg": 0.72,
+   "price": 160.811,
+   "chg": 0.75,
    "spark": [
     157.915,
     158.469,
@@ -255,13 +255,13 @@
     159.281,
     159.561,
     159.611,
-    160.755
+    160.811
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1661.91,
-   "chg": 0.02,
+   "price": 1659.66,
+   "chg": -0.12,
    "spark": [
     1651.84,
     1670.03,
@@ -310,13 +310,13 @@
     1679.01,
     1661.64,
     1661.51,
-    1661.91
+    1659.66
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 59710.5,
-   "chg": 0.12,
+   "price": 59680.6,
+   "chg": 0.07,
    "spark": [
     59855.5,
     60351.1,
@@ -365,7 +365,7 @@
     60335.7,
     59804.6,
     59636.3,
-    59710.5
+    59680.6
    ]
   }
  ],
@@ -422,18 +422,18 @@
  "cal_mode": "upcoming",
  "news": [
   {
-   "ts": 1796171507.604291,
+   "ts": 1796172417.117088,
    "title": "Oil jumps nearly 5% to kick off December as Trump says Iran deal not needed",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/oil-stabilizes-after-20-november-slide-as-supply-surplus-concerns-mount-5057131",
-   "t": "02 Dec \u00b7 05:31 AM"
+   "t": "02 Dec \u00b7 05:46 AM"
   },
   {
-   "ts": 1796171507.604291,
+   "ts": 1796172417.117088,
    "title": "Gold dips to kick off December a day after slumping to a three-month losing streak",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-extends-recovery-as-investors-await-us-jobs-data-and-fed-rate-clues-5054852",
-   "t": "02 Dec \u00b7 05:31 AM"
+   "t": "02 Dec \u00b7 05:46 AM"
   },
   {
    "ts": 1796168053.0,
@@ -623,6 +623,7 @@
   "FXStreet: HTTP Error 403: Forbidden",
   "article: 2/10 no body",
   "ff-tweets https://www.forexfactory.com/rss: not well-formed (invalid token): line 1, column 2197",
-  "ff-tweets https://www.forexfactory.com/news/rss: not well-formed (invalid token): line 1, column 2282"
+  "ff-tweets https://www.forexfactory.com/news/rss: not well-formed (invalid token): line 1, column 2282",
+  "ff-tweets google-news: HTTP Error 503: Service Unavailable"
  ]
 }
