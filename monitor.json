@@ -1,14 +1,13 @@
 {
- "updated": "02-12-2026 14:01 PKT",
+ "updated": "02-12-2026 14:16 PKT",
  "gold": {
-  "price": 3624.01,
-  "open": 3654.33,
+  "price": 3624.29,
+  "open": 3656.25,
   "high": 3677.28,
   "low": 3571.3,
-  "chg": -0.83,
+  "chg": -0.87,
   "src": "XAUUSD Spot",
   "spark": [
-   3605.66,
    3606.49,
    3606.78,
    3606.62,
@@ -55,14 +54,15 @@
    3623.78,
    3620.73,
    3624.43,
-   3624.01
+   3624.94,
+   3624.29
   ]
  },
  "markets": [
   {
    "name": "Silver (fut)",
-   "price": 43.82,
-   "chg": 2.39,
+   "price": 43.975,
+   "chg": 2.75,
    "spark": [
     50.72,
     49.587,
@@ -85,13 +85,13 @@
     43.167,
     42.918,
     42.798,
-    43.82
+    43.975
    ]
   },
   {
    "name": "Dollar Index",
-   "price": 104.709,
-   "chg": -0.01,
+   "price": 104.747,
+   "chg": 0.03,
    "spark": [
     101.75,
     101.87,
@@ -114,36 +114,7 @@
     104.01,
     104.39,
     104.72,
-    104.709
-   ]
-  },
-  {
-   "name": "Oil WTI",
-   "price": 87.61,
-   "chg": 1.39,
-   "spark": [
-    96.46,
-    96.09,
-    88.12,
-    90.52,
-    90.83,
-    86.85,
-    86.04,
-    86.53,
-    88.74,
-    88.56,
-    85.72,
-    86.01,
-    83.26,
-    83.21,
-    83.98,
-    80.17,
-    82.05,
-    83.68,
-    83.08,
-    82.4,
-    86.41,
-    87.61
+    104.747
    ]
   },
   {
@@ -205,8 +176,8 @@
   },
   {
    "name": "GBP/USD",
-   "price": 1.3018,
-   "chg": -0.18,
+   "price": 1.3019,
+   "chg": -0.17,
    "spark": [
     1.341,
     1.3434,
@@ -229,13 +200,13 @@
     1.3107,
     1.3096,
     1.3041,
-    1.3018
+    1.3019
    ]
   },
   {
    "name": "USD/JPY",
-   "price": 161.14,
-   "chg": 0.96,
+   "price": 161.134,
+   "chg": 0.95,
    "spark": [
     157.915,
     158.469,
@@ -258,13 +229,13 @@
     159.281,
     159.561,
     159.611,
-    161.14
+    161.134
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1676.84,
-   "chg": 0.91,
+   "price": 1677.39,
+   "chg": 0.95,
    "spark": [
     1663.44,
     1653.45,
@@ -313,13 +284,13 @@
     1666.6,
     1675.19,
     1677.68,
-    1676.84
+    1677.39
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 59963.3,
-   "chg": 0.55,
+   "price": 59950.6,
+   "chg": 0.53,
    "spark": [
     59622.5,
     59311.9,
@@ -368,7 +339,7 @@
     59815.7,
     60120.4,
     60010.7,
-    59963.2
+    59950.6
    ]
   }
  ],
@@ -425,32 +396,55 @@
  "cal_mode": "upcoming",
  "news": [
   {
-   "ts": 1796202117.260241,
+   "ts": 1796203008.111915,
    "title": "Oil prices rise about 1% on shipping attacks in Strait of Hormuz",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/oil-prices-extend-gains-on-shipping-attacks-in-strait-of-hormuz-5060200",
-   "t": "02 Dec \u00b7 02:01 PM"
+   "t": "02 Dec \u00b7 02:16 PM"
   },
   {
-   "ts": 1796202117.260241,
+   "ts": 1796203008.111915,
    "title": "Gold steadies after slide as strong U.S. jobs data sustain Fed hike bets",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-extends-losses-as-strong-us-jobs-data-bolsters-fed-ratehike-expectations-5060228",
-   "t": "02 Dec \u00b7 02:01 PM"
+   "t": "02 Dec \u00b7 02:16 PM"
   },
   {
-   "ts": 1796202117.260241,
+   "ts": 1796203008.111915,
    "title": "Oil jumps nearly 5% to kick off December as Trump says Iran deal not needed",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/oil-stabilizes-after-20-november-slide-as-supply-surplus-concerns-mount-5057131",
-   "t": "02 Dec \u00b7 02:01 PM"
+   "t": "02 Dec \u00b7 02:16 PM"
   },
   {
-   "ts": 1796202117.260241,
+   "ts": 1796203008.111915,
    "title": "Gold dips to kick off December a day after slumping to a three-month losing streak",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-extends-recovery-as-investors-await-us-jobs-data-and-fed-rate-clues-5054852",
-   "t": "02 Dec \u00b7 02:01 PM"
+   "t": "02 Dec \u00b7 02:16 PM"
+  },
+  {
+   "ts": 1796201886.0,
+   "title": "Gold price outlook: A potential major reversal puts $4,000 back on my radar",
+   "src": "investingLive",
+   "link": "https://investinglive.com/commodities/gold-price-outlook-a-potential-major-reversal-puts-4-000-back-on-my-radar/",
+   "t": "02 Dec \u00b7 01:58 PM",
+   "body": [
+    "Gold may be in the early stages of something considerably bigger than an intraday recovery. While it is too early to call a major bottom, there are some encouraging developments beneath the surface that make me increasingly interested in gold's upside potential, particularly for swing traders and longer-term investors.",
+    "Gold futures recovered almost 1.6%, or $57, from an overnight low near $3,595 to above $3,650 on December 2. But it is the relationship between trading volume and price movement that I find particularly interesting.",
+    "What about my gold chart? Gold bulls may have been waiting months for a chart like this, as I've posted a week ago.",
+    "Looking at the overnight trading activity, three developments caught my attention:",
+    "At $3,600: 104 contracts traded at the bid versus just nine at the ask at the busiest price of a 30-minute period. Despite the aggressive selling and a marginal new low that followed, gold subsequently recovered.",
+    "At $3,623: Another wave of aggressive selling during a pullback failed to derail the recovery. Gold bounced from $3,617.60 and closed that 30-minute period at $3,628.",
+    "At $3,637: 116 contracts traded at the bid versus 26 at the ask. Despite the selling pressure, the price actually rose during that period, before advancing above $3,650.",
+    "This is consistent with what traders refer to as absorption. Buyers willing to wait at certain prices may be absorbing the orders of more aggressive sellers.",
+    "We cannot know exactly who those buyers are, but we can see the outcome of that trading activity.",
+    "For those interested in learning more about this fascinating aspect of market behavior, see my recent article explaining how aggressive buyers can dominate trading volume while prices fall. The opposite phenomenon is particularly relevant to gold today.",
+    "Another encouraging development is that the prices attracting the most trading volume within successive 30-minute periods have been migrating higher, from approximately $3,597 to $3,612, $3,619, $3,629 and $3,633.",
+    "The busiest price for the overall session, however, remains considerably lower at $3,603.30. There is still work to be done before calling this a major reversal.",
+    "With gold trading around $3,650 at the time of this analysis, yesterday's VWAP (volume-weighted average price) at approximately $3,654.20 is immediately overhead.",
+    "I believe gold can, and probably will, visit $3,669-$3,670, yesterday's value area high. Further up, the November 30 value area high around $3,691 is another interesting level, although the earlier session's volume profile may be incomplete."
+   ]
   },
   {
    "ts": 1796196606.0,
@@ -542,27 +536,6 @@
     "Either way, that doesn't mean they can sit on their hands over the coming sessions. The dollar is already looking poised and 10-year Treasury yields are now back up to 5.06%. Dollar bulls are already looking to push the agenda even before Friday, as evident with the break higher in USD/JPY overnight as well.",
     "But the higher the currency pair climbs this week, the more uncomfortable it might become being on the right side of the dollar trade. So, there's that to consider."
    ]
-  },
-  {
-   "ts": 1796166134.0,
-   "title": "Strong US labour data gets dollar bulls dreaming of a payrolls beat",
-   "src": "investingLive",
-   "link": "https://investinglive.com/news/strong-us-labour-data-gets-dollar-bulls-dreaming-of-a-payrolls-beat/",
-   "t": "02 Dec \u00b7 04:02 AM",
-   "body": [
-    "We got the first two pieces of the US labour market puzzle this week and dollar bulls are certainly liking what they're seeing so far. That begs the question of whether are we being primed for a stronger-than-expected non-farm payrolls report on Friday?",
-    "The JOLTS job openings data yesterday showed vacancies rising to 7.739 million in October, comfortably beating estimates of 7.450 million and marking the highest reading since May 2024. Meanwhile, the ISM manufacturing PMI also offered some encouragement. Beneath the headline reading, the employment index climbed to 54.2 from 52.4 previously. So, that points to a broader expansion in factory employment.",
-    "Now, I wouldn't necessarily put the two together and call for a bumper payrolls print just yet though. They are indicative signs but no guarantees at the end of the day.",
-    "As a reminder, job openings tell us that businesses are looking for workers, not that they are actually hiring them. In fact, hiring softened in the October JOLTS report. Besides that, manufacturing only accounts for a relatively small slice of overall US employment.",
-    "But looking to later today, we'll at least get the next clue from the ADP employment report. While still relevant, I wouldn't be one to attach too much significance to this one though.",
-    "The track record of the ADP employment report has been relatively poor in predicting the non-farm payrolls in recent times. As mentioned before, it feels as good as going to the roulette table in trying to make sense of the numbers between the two.",
-    "In any case, it's not so much about what the number might be at this point though. It is the very fact that another positive surprise would certainly add to the narrative building this week.",
-    "And then tomorrow, there is also the employment component of the ISM services report. That will be an important one to watch given the much larger footprint of the services sector.",
-    "For markets, the reaction yesterday was already quite telling. USD/JPY has breached the 160.00 mark, with intervention risks aplenty, while 10-year Treasury yields are back above 5% to 5.06%. The dollar was already in a good position this week but is now starting to really flex its muscles. EUR/USD is making fresh lows since March and GBP/USD is on the verge of falling below 1.3000 for the first time since April.",
-    "And with a Fed rate hike already fully priced in for December, the conversation is shifting towards whether policymakers might have to go again sooner rather than later after that.",
-    "And that's where things could get uncomfortable for the overall risk backdrop. Stocks may have gotten a lift from the AI trade yesterday but have things really changed that much since a few weeks ago? And more so yet now with Treasury yields starting to push higher again, which does tend to bite at valuations especially for tech stocks.",
-    "So, therein lies the danger for Wall Street and the rebound since Thanksgiving. A stronger jobs report would ordinarily be good news for the economy but not when the focus remains on inflation and with borrowing costs already this elevated. Watch this space."
-   ]
   }
  ],
  "tweets": [
@@ -573,16 +546,16 @@
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMzBPU1k4b1MyZ1JCUnR5d2V0MmxWTFJWci1uN1J3NVdDZ1E5enpSVHZPUkJmbVdEc1c0cVJkX21MOGt0NE1ScWFvXzBnZFJld3Q2bTZJWVA4LTk4SVdoUDRjbFFsN1RtTVZ4TEZYZUR1c3lIZ2pjXzJSR2JDT01ob18zX1Y1TE9QTTExZFJZcUJzcUYzdWVGSdIBngFBVV95cUxOeE9TRGRIcENOS0xVVVVxbDJ0a2JjVmVpOGd0ZjNMRUFLb0c0SldVcDU4aXZjaEVXNUFUSFZMeGtuMXRRem5zSTdDbVpxUFBUdEY3LTlpZFhlNWlsUEgxWFJIdzAtaWdDQW1xRFY5TE1laGFCQl9QakQyOHh6eG8ycmJVbUZnRkpoTzc3amlkc2g4TTVVSks3bzlxSmlrdw?oc=5"
   },
   {
-   "ts": 1796149788.0,
-   "title": "US Non-Farm Employment Change",
-   "src": "ForexFactory",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5PT29lamhYUmRRaVpSY2tDam1zREtkMDJZbmxCcDdGMzByV3ctaGVadXU4bUVaVC14OXF1ZXJrNVBwSS1Zdi1YS2dfVmdCQ1pyazRtUjd0RUt4Q1hSNGdIbEdUS1o4ZHByYklWYXdmRm9tS0pIZHlVQmpn?oc=5"
-  },
-  {
    "ts": 1796127819.0,
    "title": "Netanyahu Backed Off Iran Strike After US Rebuff: AP",
    "src": "ForexFactory",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYlFBekkzWkJ4QUlvRW1HVGNXRGNXMTFEaTg5bERyRjdpM09zMkx1aWsxSUU3UlFqbk0yWlQxME4tUGNGVVVrMWdDeWM4bmFqVjEzd0VmUkhrRzVhRnhrVURQczNxZDZqVXdVMFVnTnA4MU15MTRwLVdJN1J3S0wwWEUxdnlwZzdEYjA0S3NleFdVdmdt0gGaAUFVX3lxTFBqVWt0YTN4MGI1em95akF3cy1RQi1zX2tmZ2NObjRrNGNMRVJnUkltbk5oc3RfOUh3RktCUDNtQXF0Ri1tcDdscEhSQ2dQM3ZVNm56VlZuLUlDemlLRWNRMXQybHdWTUJ6SEdxV2t5b2RXNjJhbFNXcjVYTVdLM29RRk14ajIwSjUxWVFkSExuZFd5VEY3SGVWOGc?oc=5"
+  },
+  {
+   "ts": 1796123053.0,
+   "title": "US Non-Farm Employment Change",
+   "src": "ForexFactory",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5PT29lamhYUmRRaVpSY2tDam1zREtkMDJZbmxCcDdGMzByV3ctaGVadXU4bUVaVC14OXF1ZXJrNVBwSS1Zdi1YS2dfVmdCQ1pyazRtUjd0RUt4Q1hSNGdIbEdUS1o4ZHByYklWYXdmRm9tS0pIZHlVQmpn?oc=5"
   },
   {
    "ts": 1796120829.0,
