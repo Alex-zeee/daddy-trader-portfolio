@@ -1,14 +1,13 @@
 {
- "updated": "02-12-2026 14:16 PKT",
+ "updated": "02-12-2026 14:31 PKT",
  "gold": {
-  "price": 3624.29,
-  "open": 3656.25,
+  "price": 3625.07,
+  "open": 3655.4,
   "high": 3677.28,
   "low": 3571.3,
-  "chg": -0.87,
+  "chg": -0.83,
   "src": "XAUUSD Spot",
   "spark": [
-   3606.49,
    3606.78,
    3606.62,
    3606.49,
@@ -55,14 +54,15 @@
    3620.73,
    3624.43,
    3624.94,
-   3624.29
+   3624.39,
+   3625.07
   ]
  },
  "markets": [
   {
    "name": "Silver (fut)",
-   "price": 43.975,
-   "chg": 2.75,
+   "price": 43.94,
+   "chg": 2.67,
    "spark": [
     50.72,
     49.587,
@@ -85,13 +85,13 @@
     43.167,
     42.918,
     42.798,
-    43.975
+    43.94
    ]
   },
   {
    "name": "Dollar Index",
-   "price": 104.747,
-   "chg": 0.03,
+   "price": 104.722,
+   "chg": 0.0,
    "spark": [
     101.75,
     101.87,
@@ -114,7 +114,36 @@
     104.01,
     104.39,
     104.72,
-    104.747
+    104.722
+   ]
+  },
+  {
+   "name": "Oil WTI",
+   "price": 87.26,
+   "chg": 0.98,
+   "spark": [
+    96.46,
+    96.09,
+    88.12,
+    90.52,
+    90.83,
+    86.85,
+    86.04,
+    86.53,
+    88.74,
+    88.56,
+    85.72,
+    86.01,
+    83.26,
+    83.21,
+    83.98,
+    80.17,
+    82.05,
+    83.68,
+    83.08,
+    82.4,
+    86.41,
+    87.26
    ]
   },
   {
@@ -176,8 +205,8 @@
   },
   {
    "name": "GBP/USD",
-   "price": 1.3019,
-   "chg": -0.17,
+   "price": 1.3018,
+   "chg": -0.18,
    "spark": [
     1.341,
     1.3434,
@@ -200,13 +229,13 @@
     1.3107,
     1.3096,
     1.3041,
-    1.3019
+    1.3018
    ]
   },
   {
    "name": "USD/JPY",
-   "price": 161.134,
-   "chg": 0.95,
+   "price": 161.175,
+   "chg": 0.98,
    "spark": [
     157.915,
     158.469,
@@ -229,13 +258,13 @@
     159.281,
     159.561,
     159.611,
-    161.134
+    161.175
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1677.39,
-   "chg": 0.95,
+   "price": 1671.85,
+   "chg": 0.61,
    "spark": [
     1663.44,
     1653.45,
@@ -284,13 +313,13 @@
     1666.6,
     1675.19,
     1677.68,
-    1677.39
+    1671.85
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 59950.6,
-   "chg": 0.53,
+   "price": 59799.8,
+   "chg": 0.27,
    "spark": [
     59622.5,
     59311.9,
@@ -339,7 +368,7 @@
     59815.7,
     60120.4,
     60010.7,
-    59950.6
+    59798.8
    ]
   }
  ],
@@ -396,32 +425,32 @@
  "cal_mode": "upcoming",
  "news": [
   {
-   "ts": 1796203008.111915,
+   "ts": 1796203905.739156,
    "title": "Oil prices rise about 1% on shipping attacks in Strait of Hormuz",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/oil-prices-extend-gains-on-shipping-attacks-in-strait-of-hormuz-5060200",
-   "t": "02 Dec \u00b7 02:16 PM"
+   "t": "02 Dec \u00b7 02:31 PM"
   },
   {
-   "ts": 1796203008.111915,
+   "ts": 1796203905.739156,
    "title": "Gold steadies after slide as strong U.S. jobs data sustain Fed hike bets",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-extends-losses-as-strong-us-jobs-data-bolsters-fed-ratehike-expectations-5060228",
-   "t": "02 Dec \u00b7 02:16 PM"
+   "t": "02 Dec \u00b7 02:31 PM"
   },
   {
-   "ts": 1796203008.111915,
+   "ts": 1796203905.739156,
    "title": "Oil jumps nearly 5% to kick off December as Trump says Iran deal not needed",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/oil-stabilizes-after-20-november-slide-as-supply-surplus-concerns-mount-5057131",
-   "t": "02 Dec \u00b7 02:16 PM"
+   "t": "02 Dec \u00b7 02:31 PM"
   },
   {
-   "ts": 1796203008.111915,
+   "ts": 1796203905.739156,
    "title": "Gold dips to kick off December a day after slumping to a three-month losing streak",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-extends-recovery-as-investors-await-us-jobs-data-and-fed-rate-clues-5054852",
-   "t": "02 Dec \u00b7 02:16 PM"
+   "t": "02 Dec \u00b7 02:31 PM"
   },
   {
    "ts": 1796201886.0,
@@ -540,22 +569,28 @@
  ],
  "tweets": [
   {
+   "ts": 1796197719.0,
+   "title": "Interactive Trading",
+   "src": "ForexFactory",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5FMmt1YVp6czlRb2txTGRUcXFTUnN4WmJmcjlEdnMxaVpSc1Juc2RDcGVKRV9PTllWcmZ2T0NlcUhBWWN3VnRhaUxoTF8yOUtjN1RMRklBajNHaVc3WDlRRGpJZW1CMl8tT1E?oc=5"
+  },
+  {
    "ts": 1796161401.0,
    "title": "Trump: We support Iraqi Prime Minister Ali al-Zaidi\u2019s efforts to assert state authority throughout Iraq, stop smuggling of Iraqi oil, end corruption",
    "src": "ForexFactory",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMzBPU1k4b1MyZ1JCUnR5d2V0MmxWTFJWci1uN1J3NVdDZ1E5enpSVHZPUkJmbVdEc1c0cVJkX21MOGt0NE1ScWFvXzBnZFJld3Q2bTZJWVA4LTk4SVdoUDRjbFFsN1RtTVZ4TEZYZUR1c3lIZ2pjXzJSR2JDT01ob18zX1Y1TE9QTTExZFJZcUJzcUYzdWVGSdIBngFBVV95cUxOeE9TRGRIcENOS0xVVVVxbDJ0a2JjVmVpOGd0ZjNMRUFLb0c0SldVcDU4aXZjaEVXNUFUSFZMeGtuMXRRem5zSTdDbVpxUFBUdEY3LTlpZFhlNWlsUEgxWFJIdzAtaWdDQW1xRFY5TE1laGFCQl9QakQyOHh6eG8ycmJVbUZnRkpoTzc3amlkc2g4TTVVSks3bzlxSmlrdw?oc=5"
   },
   {
+   "ts": 1796155453.0,
+   "title": "US Non-Farm Employment Change",
+   "src": "ForexFactory",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5PT29lamhYUmRRaVpSY2tDam1zREtkMDJZbmxCcDdGMzByV3ctaGVadXU4bUVaVC14OXF1ZXJrNVBwSS1Zdi1YS2dfVmdCQ1pyazRtUjd0RUt4Q1hSNGdIbEdUS1o4ZHByYklWYXdmRm9tS0pIZHlVQmpn?oc=5"
+  },
+  {
    "ts": 1796127819.0,
    "title": "Netanyahu Backed Off Iran Strike After US Rebuff: AP",
    "src": "ForexFactory",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYlFBekkzWkJ4QUlvRW1HVGNXRGNXMTFEaTg5bERyRjdpM09zMkx1aWsxSUU3UlFqbk0yWlQxME4tUGNGVVVrMWdDeWM4bmFqVjEzd0VmUkhrRzVhRnhrVURQczNxZDZqVXdVMFVnTnA4MU15MTRwLVdJN1J3S0wwWEUxdnlwZzdEYjA0S3NleFdVdmdt0gGaAUFVX3lxTFBqVWt0YTN4MGI1em95akF3cy1RQi1zX2tmZ2NObjRrNGNMRVJnUkltbk5oc3RfOUh3RktCUDNtQXF0Ri1tcDdscEhSQ2dQM3ZVNm56VlZuLUlDemlLRWNRMXQybHdWTUJ6SEdxV2t5b2RXNjJhbFNXcjVYTVdLM29RRk14ajIwSjUxWVFkSExuZFd5VEY3SGVWOGc?oc=5"
-  },
-  {
-   "ts": 1796123053.0,
-   "title": "US Non-Farm Employment Change",
-   "src": "ForexFactory",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5PT29lamhYUmRRaVpSY2tDam1zREtkMDJZbmxCcDdGMzByV3ctaGVadXU4bUVaVC14OXF1ZXJrNVBwSS1Zdi1YS2dfVmdCQ1pyazRtUjd0RUt4Q1hSNGdIbEdUS1o4ZHByYklWYXdmRm9tS0pIZHlVQmpn?oc=5"
   },
   {
    "ts": 1796120829.0,
@@ -568,12 +603,6 @@
    "title": "Eurozone Manufacturing PMI highest since May 2022",
    "src": "ForexFactory",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNOF95T2ZHRU9zYTN2X2pCM0M5bThDM2RDa1d1cGJJX0w2UU9JbDUteGdWcm9oX25kMkstZUVUd2M5VnJSREJrajFnUGNGbFl4cEk1Nl9wcGpuSDVGeVJzNHdZRElZQnpseEkxXzJFZkc2WGZuNjNCUktzZUR5dURvdkFwaFZGTWhObGhUS09tdGlkYTRUc0HSAZsBQVVfeXFMTjZuTDczTmtxUWlLODBzeUNMdWZlQl9aLUFWQThyWGxZZm9HSFpPd21FQU5ndFVoVGE0dk9jTGx4b1FsNWlXTXYyekNHUWt4Tkp6YmFLb2hPTi1aazY5RXpjM1N5Y2ljT25mZUI4N0d6UTFHVEJZa09CVEFucVF3STZCeVlzU3F5bkNRMmx6amtReEFVc1E1WWtrbVE?oc=5"
-  },
-  {
-   "ts": 1796108680.0,
-   "title": "UK annual house price growth stalls in November",
-   "src": "ForexFactory",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTGUzQjFJTzFvUEN0OWVPczNGZHViTGZfTHhWUTVaMksyVkQ4U2NLNFRkVTRrd2x5SENROVVTT3VHSUJaUVBvYldlLS1KZzVjX09JTE9PUXJzb2hLcXZ2RE04RkVFWkRwR0tKVUpEdGlrZXJOZ1k3V3JxRnptM1Vlb3RxaUFDLXJqY2lZUVU5ZUplQkXSAZgBQVVfeXFMTlAycEpPWUN5NW1kSldzSDMxQmpidXdpR19QclZZNEc1amRLZjVMenM4Zk43Q2ZXM041REpMdjcybktlZ2lBMW5OZndxM3JiQVVhM3RxVHpVNGVqVndaYm50Qk9oQW9xYVJEamJ3R3ZrVW9VeFRZMjNnbVljTzR4d0NIUjZ5U1NEbFpMWWNKVGZpWi00SFd6VTg?oc=5"
   }
  ],
  "sentiment": {
