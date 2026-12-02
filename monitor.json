@@ -1,14 +1,13 @@
 {
- "updated": "02-12-2026 11:16 PKT",
+ "updated": "02-12-2026 11:31 PKT",
  "gold": {
-  "price": 3597.35,
-  "open": 3634.89,
+  "price": 3605.25,
+  "open": 3638.04,
   "high": 3677.28,
   "low": 3571.3,
-  "chg": -1.03,
+  "chg": -0.9,
   "src": "XAUUSD Spot",
   "spark": [
-   3606.79,
    3608.04,
    3609.24,
    3612.35,
@@ -55,13 +54,43 @@
    3602.18,
    3600.72,
    3598.35,
-   3597.35
+   3605.95,
+   3605.25
   ]
  },
  "markets": [
   {
+   "name": "Silver (fut)",
+   "price": 43.44,
+   "chg": 1.5,
+   "spark": [
+    50.72,
+    49.587,
+    52.12,
+    52.233,
+    51.803,
+    52.564,
+    51.101,
+    51.881,
+    49.972,
+    49.031,
+    46.785,
+    47.288,
+    44.999,
+    44.318,
+    41.035,
+    43.147,
+    40.76,
+    40.052,
+    43.167,
+    42.918,
+    42.798,
+    43.44
+   ]
+  },
+  {
    "name": "Dollar Index",
-   "price": 104.713,
+   "price": 104.706,
    "chg": -0.01,
    "spark": [
     101.75,
@@ -85,13 +114,13 @@
     104.01,
     104.39,
     104.72,
-    104.713
+    104.706
    ]
   },
   {
    "name": "Oil WTI",
-   "price": 87.19,
-   "chg": 0.9,
+   "price": 87.16,
+   "chg": 0.87,
    "spark": [
     96.46,
     96.09,
@@ -114,7 +143,7 @@
     83.08,
     82.4,
     86.41,
-    87.19
+    87.16
    ]
   },
   {
@@ -205,7 +234,7 @@
   },
   {
    "name": "USD/JPY",
-   "price": 160.82,
+   "price": 160.825,
    "chg": 0.76,
    "spark": [
     157.915,
@@ -229,13 +258,13 @@
     159.281,
     159.561,
     159.611,
-    160.82
+    160.825
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1668.22,
-   "chg": 0.4,
+   "price": 1665.56,
+   "chg": 0.24,
    "spark": [
     1662.5,
     1656.54,
@@ -284,13 +313,13 @@
     1663.2,
     1671.66,
     1668.47,
-    1668.22
+    1665.56
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 59874.0,
-   "chg": 0.4,
+   "price": 59803.7,
+   "chg": 0.28,
    "spark": [
     59635.8,
     59492.2,
@@ -339,7 +368,7 @@
     59787.3,
     60073.8,
     59850.5,
-    59874.0
+    59803.7
    ]
   }
  ],
@@ -396,32 +425,49 @@
  "cal_mode": "upcoming",
  "news": [
   {
-   "ts": 1796192204.032084,
+   "ts": 1796193114.433791,
    "title": "Oil prices extend gains on shipping attacks in Strait of Hormuz",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/oil-prices-extend-gains-on-shipping-attacks-in-strait-of-hormuz-5060200",
-   "t": "02 Dec \u00b7 11:16 AM"
+   "t": "02 Dec \u00b7 11:31 AM"
   },
   {
-   "ts": 1796192204.032084,
+   "ts": 1796193114.433791,
    "title": "Gold extends losses as strong U.S. jobs data bolsters Fed rate-hike expectations",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-extends-losses-as-strong-us-jobs-data-bolsters-fed-ratehike-expectations-5060228",
-   "t": "02 Dec \u00b7 11:16 AM"
+   "t": "02 Dec \u00b7 11:31 AM"
   },
   {
-   "ts": 1796192204.032084,
+   "ts": 1796193114.433791,
    "title": "Oil jumps nearly 5% to kick off December as Trump says Iran deal not needed",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/oil-stabilizes-after-20-november-slide-as-supply-surplus-concerns-mount-5057131",
-   "t": "02 Dec \u00b7 11:16 AM"
+   "t": "02 Dec \u00b7 11:31 AM"
   },
   {
-   "ts": 1796192204.032084,
+   "ts": 1796193114.433791,
    "title": "Gold dips to kick off December a day after slumping to a three-month losing streak",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-extends-recovery-as-investors-await-us-jobs-data-and-fed-rate-clues-5054852",
-   "t": "02 Dec \u00b7 11:16 AM"
+   "t": "02 Dec \u00b7 11:31 AM"
+  },
+  {
+   "ts": 1796189013.0,
+   "title": "investingLive Asia-Pacific session wrap: Rising yields put Wall Street's recovery to the test",
+   "src": "investingLive",
+   "link": "https://investinglive.com/news/investinglive-asia-pacific-session-wrap-rising-yields-put-wall-street-s-recovery-to-the-test/",
+   "t": "02 Dec \u00b7 10:23 AM",
+   "body": [
+    "After the AI-led rally on Wall Street overnight, the market mood is looking more tentative in Asia trading today.",
+    "While Japan's Nikkei and South Korea's KOSPI are still pushing higher, the gains are largely reflecting the good work by US tech stocks overnight. The issue today is that there's already a bit of a disconnect with what we're seeing in US futures.",
+    "The S&P 500 closed up by 0.8% with the Nasdaq finishing higher by 1.3% yesterday, but then we're seeing US futures stumble so far this morning. S&P 500 futures are down 0.3% with Nasdaq futures down 0.8% currently.",
+    "Is it perhaps the bond market coming back to bite at dip buyers? That may very well be the case.",
+    "Stronger US labour market data yesterday has helped to push 10-year Treasury yields back above 5%, with yields extending the move to 5.07% today. This is when good news is not always good news for stocks. When a healthier economy also raises the prospect of the Fed having to tighten policy further, it becomes a rather uncomfortable proposition for tech stocks, whose lofty valuations rely heavily on future earnings.",
+    "In the FX market, there's not much in it as the dollar is settling just a touch lower after its overnight advance. USD/JPY is down 0.1% to 160.60 but there is the added complication of intervention risks, with Tokyo officials already stepping up the verbal warnings today.",
+    "Besides that, we did see gold venture lower to $3,570 for a bit before rebounding back towards $3,600 now. The pressure is on as higher bond yields are making for a more challenging backdrop for the non-yielding precious metal this week.",
+    "Looking ahead, the ADP employment report is set to offer the next clue ahead of the US jobs report on Friday. It hasn't been the most reliable predictor of non-farm payrolls, but the market reaction could still tell us plenty."
+   ]
   },
   {
    "ts": 1796180989.0,
@@ -517,21 +563,6 @@
     "In addition, a strong JOLTS report helped to firm up confidence in a Fed hiking cycle and that gave a lift to the dollar. The euro sagged slightly but the real damage was in the yen and Swiss franc as the safety trade unwound. USD/JPY broke above the double top near 160 and continued all the way to 160.85 on the day, no doubt leading to a stressful morning at Japan's Ministry of Finance.",
     "It's tough to say what turned it around in AI but the momentum continued with strong gains from worry spots like CoreWeave. There is no sign of a big slowdown in hyperscaler spending and math capabilities from the labs has the market thinking that that Dario or Sam will actually cure diseases with AI."
    ]
-  },
-  {
-   "ts": 1796147090.0,
-   "title": "NZDUSD breaks below a floor dating back to 2020 and trades at its lowest levels since 2009",
-   "src": "investingLive",
-   "link": "https://investinglive.com/technical-analysis/nzdusd-breaks-below-a-floor-dating-back-to-2020-and-trades-at-its-lowest-levels-since-2009/",
-   "t": "01 Dec \u00b7 10:44 PM",
-   "body": [
-    "The NZDUSD is trading near 0.5424, and the bigger driver today is on the U.S. side. October job openings came in at 7.74 million versus 7.45 million expected, while the November ISM manufacturing index came in at 55.4 versus 55.0 expected. The U.S. 2-year yield moved from about 4.80% before the 10 AM ET releases to 4.83% shortly afterward, and the 10-year moved further above 5%. The stronger data gave the dollar another lift with a December Fed hike already priced in and Friday\u2019s U.S. jobs report still ahead.",
-    "On the New Zealand side, ANZ expects the RBNZ to raise its cash rate by 25 basis points to 3.00% on December 9. Much of that move is already priced in, so the bigger question for the kiwi is what the RBNZ signals about rates early next year. Meanwhile, the pullback in global risk appetite added to the pressure in November, when the NZDUSD fell 3.6%. The kiwi started December with a small bounce off Monday\u2019s low, but the buyers still have work to do on the charts.",
-    "Technically, on the weekly chart, rallies earlier this year stalled near the 200-week moving average (see green line on the chart above). The move lower off those highs has now taken the price through the other side of the range, below the swing area between 0.5468 and 0.5538 that has held declines going back to 2020. That is a long time ago.",
-    "Stay below 0.5468 and the sellers remain in control, with room to roam to the downside. The pair is already trading at levels last seen in 2009, and I have the low from that year at 0.4885. That\u2019s a longer-term reference. The first hurdle for sellers is much closer.",
-    "On the hourly chart, the buyers got above the 200-hour moving average on Friday, but they couldn\u2019t stay above it. The price is now below the falling 100-hour moving average at 0.5459 and the 200-hour moving average at 0.5466. The 200-hour is just two pips below the old weekly floor at 0.5468. That gives sellers a tight area to lean against.",
-    "The 200-hour moving average gives sellers a level to lean against, and the old weekly floor gives that level more weight. If a bounce stalls at 0.5466\u20130.5468, the old floor is doing its job as resistance. If buyers get above it and hold, the risk on the break shifts back toward the sellers"
-   ]
   }
  ],
  "tweets": [
@@ -540,6 +571,12 @@
    "title": "Australian National Accounts: National Income, Expenditure and Product, September 2026",
    "src": "ForexFactory",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNXdaNkEyR2UtMGNJdXR2eXlsT3pxVm0tdW9ueVdjXzE1cm1pVlpSU0R1NHl0NTFwYWpWeWJSQmRmQjNBX1VSNDF2N09tdHVBa19scElpOWltT29MeGJ6M1VZODdDaTZTLVpVZnloOXF1T0xJMjNuSnc1Z3g3ZkR5RFNaN0p6dVVtZENLVWVVV29qNmwzem1fcmhNVkJpTU91WUpTel9UcFB6TlhqX3FR0gG0AUFVX3lxTE93SEEwS2kwNms3OGc4UWUtaS1QdzZvYWhWV1A0OVBPUzdQQjhqSkpPbGJaRVplU2lKeWlXUE5HbTRsVkQwZlpQQ09wRjlqZ1dGNXhya0FQZ09HbFdyS29oWURSTGhGbWVlcTBPMjJWcWlhUlZiZDAzWU9PN3VVRlNyaDk2eGxGWVo5RFlJQmRwNDhmTFhLYWIyQm9nNTlNeGxYRkp4RUI0UFNFeDE4T05ORFowdg?oc=5"
+  },
+  {
+   "ts": 1796161349.0,
+   "title": "Trump: We support Iraqi Prime Minister Ali al-Zaidi\u2019s efforts to assert state authority throughout Iraq, stop smuggling of Iraqi oil, end corruption",
+   "src": "ForexFactory",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMzBPU1k4b1MyZ1JCUnR5d2V0MmxWTFJWci1uN1J3NVdDZ1E5enpSVHZPUkJmbVdEc1c0cVJkX21MOGt0NE1ScWFvXzBnZFJld3Q2bTZJWVA4LTk4SVdoUDRjbFFsN1RtTVZ4TEZYZUR1c3lIZ2pjXzJSR2JDT01ob18zX1Y1TE9QTTExZFJZcUJzcUYzdWVGSdIBngFBVV95cUxOeE9TRGRIcENOS0xVVVVxbDJ0a2JjVmVpOGd0ZjNMRUFLb0c0SldVcDU4aXZjaEVXNUFUSFZMeGtuMXRRem5zSTdDbVpxUFBUdEY3LTlpZFhlNWlsUEgxWFJIdzAtaWdDQW1xRFY5TE1laGFCQl9QakQyOHh6eG8ycmJVbUZnRkpoTzc3amlkc2g4TTVVSks3bzlxSmlrdw?oc=5"
   },
   {
    "ts": 1796129293.0,
@@ -554,22 +591,16 @@
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYlFBekkzWkJ4QUlvRW1HVGNXRGNXMTFEaTg5bERyRjdpM09zMkx1aWsxSUU3UlFqbk0yWlQxME4tUGNGVVVrMWdDeWM4bmFqVjEzd0VmUkhrRzVhRnhrVURQczNxZDZqVXdVMFVnTnA4MU15MTRwLVdJN1J3S0wwWEUxdnlwZzdEYjA0S3NleFdVdmdt0gGaAUFVX3lxTFBqVWt0YTN4MGI1em95akF3cy1RQi1zX2tmZ2NObjRrNGNMRVJnUkltbk5oc3RfOUh3RktCUDNtQXF0Ri1tcDdscEhSQ2dQM3ZVNm56VlZuLUlDemlLRWNRMXQybHdWTUJ6SEdxV2t5b2RXNjJhbFNXcjVYTVdLM29RRk14ajIwSjUxWVFkSExuZFd5VEY3SGVWOGc?oc=5"
   },
   {
-   "ts": 1796117353.0,
-   "title": "German employment rises for first time in nearly three-anda-half years as production growth accelerates",
+   "ts": 1796120829.0,
+   "title": "Euro area annual inflation down to 3.7%",
    "src": "ForexFactory",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZ2V2ajlTc2hSd09UOGNScUMwQ1JneGZhaG1vaUVfazhhNGpNT3NlTzMwMFJwMzRhTDJIY1MtVHJMb2lHWVFlaFZzbnFIeWRBQXotSEpONTJORE9zOWZ5SEdGT2tDWVh2M1ByWUpEeXlrVjY4ajBSS09xLUNET3JTcUEwNHJSRkx5M3hSaWRZUkpfVUE10gGaAUFVX3lxTE1xWWh6c0NIWnM5ZzZydjhTcEVXU0pQYXFWMUowaTRnWlRyR2ZWMHJrT3J4aHk1bnBqSGY3UThVMEN5cVVCVUhGRDR2Xzh5UlpRV2pqWklBVmFncHduLWUzbklyOUZ1dW9aams0eUJORzRFLW9oTlUxT2R1YmJ4cm9LR3J0aWsxRVpEMlhHZ3ZnR2txRHRUNmRkX1E?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNN0xsd0pkYm9TZURjN0JPSG9IV01BaDRFRl9VY1AzX2ZVMEowLTJ4RXBKX3IxX2RQZEI0eFJrbE1Tb1FqdlJvdzBhbkU3c0I5VHQxckhHY0hBRDBocmhZS216RnhiRVNmdnlwNF93THdlLUdySmRPcE5INktXRXlMV1c3NjlKZ9IBiwFBVV95cUxPNVVKVTJQUFQ5UjA0bFZoNU1HWFJLNDZsdGZpOUp0dGFFVFZVWDFUNU5BNDk3bEphQ1BVSTR4M2lqZmFtSFFsXzhxUG5pdnIza0JhMl8waTJnanZvZ2pIeWVLMU5GS3hsaEtxOG5DaHFodFZfNXBuMklqTk5PbE5vLWM1NDZRRk5DMEJr?oc=5"
   },
   {
    "ts": 1796115729.0,
    "title": "Eurozone Manufacturing PMI highest since May 2022",
    "src": "ForexFactory",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNOF95T2ZHRU9zYTN2X2pCM0M5bThDM2RDa1d1cGJJX0w2UU9JbDUteGdWcm9oX25kMkstZUVUd2M5VnJSREJrajFnUGNGbFl4cEk1Nl9wcGpuSDVGeVJzNHdZRElZQnpseEkxXzJFZkc2WGZuNjNCUktzZUR5dURvdkFwaFZGTWhObGhUS09tdGlkYTRUc0HSAZsBQVVfeXFMTjZuTDczTmtxUWlLODBzeUNMdWZlQl9aLUFWQThyWGxZZm9HSFpPd21FQU5ndFVoVGE0dk9jTGx4b1FsNWlXTXYyekNHUWt4Tkp6YmFLb2hPTi1aazY5RXpjM1N5Y2ljT25mZUI4N0d6UTFHVEJZa09CVEFucVF3STZCeVlzU3F5bkNRMmx6amtReEFVc1E1WWtrbVE?oc=5"
-  },
-  {
-   "ts": 1796108680.0,
-   "title": "UK annual house price growth stalls in November",
-   "src": "ForexFactory",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTGUzQjFJTzFvUEN0OWVPczNGZHViTGZfTHhWUTVaMksyVkQ4U2NLNFRkVTRrd2x5SENROVVTT3VHSUJaUVBvYldlLS1KZzVjX09JTE9PUXJzb2hLcXZ2RE04RkVFWkRwR0tKVUpEdGlrZXJOZ1k3V3JxRnptM1Vlb3RxaUFDLXJqY2lZUVU5ZUplQkXSAZgBQVVfeXFMTlAycEpPWUN5NW1kSldzSDMxQmpidXdpR19QclZZNEc1amRLZjVMenM4Zk43Q2ZXM041REpMdjcybktlZ2lBMW5OZndxM3JiQVVhM3RxVHpVNGVqVndaYm50Qk9oQW9xYVJEamJ3R3ZrVW9VeFRZMjNnbVljTzR4d0NIUjZ5U1NEbFpMWWNKVGZpWi00SFd6VTg?oc=5"
   }
  ],
  "sentiment": {
