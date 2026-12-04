@@ -1,14 +1,13 @@
 {
- "updated": "04-12-2026 12:01 PKT",
+ "updated": "04-12-2026 12:16 PKT",
  "gold": {
-  "price": 3645.6,
-  "open": 3667.83,
+  "price": 3640.11,
+  "open": 3666.32,
   "high": 3776.15,
-  "low": 3642.16,
-  "chg": -0.61,
+  "low": 3634.51,
+  "chg": -0.71,
   "src": "XAUUSD Spot",
   "spark": [
-   3756.66,
    3762.15,
    3761.17,
    3755.14,
@@ -55,14 +54,15 @@
    3645.53,
    3647.34,
    3646.83,
-   3645.6
+   3638.31,
+   3640.11
   ]
  },
  "markets": [
   {
    "name": "Silver (fut)",
-   "price": 43.53,
-   "chg": -5.22,
+   "price": 43.295,
+   "chg": -5.73,
    "spark": [
     52.12,
     52.233,
@@ -85,13 +85,13 @@
     42.798,
     44.237,
     45.926,
-    43.53
+    43.295
    ]
   },
   {
    "name": "Dollar Index",
-   "price": 105.127,
-   "chg": 0.08,
+   "price": 105.167,
+   "chg": 0.12,
    "spark": [
     101.51,
     101.55,
@@ -114,13 +114,13 @@
     104.72,
     104.84,
     105.04,
-    105.127
+    105.167
    ]
   },
   {
    "name": "Oil WTI",
-   "price": 83.98,
-   "chg": -0.45,
+   "price": 84.15,
+   "chg": -0.25,
    "spark": [
     88.12,
     90.52,
@@ -143,7 +143,7 @@
     86.41,
     86.99,
     84.36,
-    83.98
+    84.15
    ]
   },
   {
@@ -177,8 +177,8 @@
   },
   {
    "name": "EUR/USD",
-   "price": 1.0807,
-   "chg": -0.34,
+   "price": 1.0806,
+   "chg": -0.35,
    "spark": [
     1.1235,
     1.1228,
@@ -201,13 +201,13 @@
     1.0883,
     1.0858,
     1.0844,
-    1.0807
+    1.0806
    ]
   },
   {
    "name": "GBP/USD",
    "price": 1.2941,
-   "chg": -0.59,
+   "chg": -0.58,
    "spark": [
     1.3477,
     1.3456,
@@ -234,9 +234,38 @@
    ]
   },
   {
+   "name": "USD/JPY",
+   "price": 160.838,
+   "chg": 0.16,
+   "spark": [
+    158.357,
+    157.498,
+    158.292,
+    157.983,
+    158.705,
+    159.734,
+    159.875,
+    159.78,
+    159.523,
+    159.504,
+    159.381,
+    159.707,
+    158.931,
+    159.009,
+    159.262,
+    159.215,
+    159.281,
+    159.561,
+    159.611,
+    160.71,
+    160.578,
+    160.838
+   ]
+  },
+  {
    "name": "Ethereum",
-   "price": 1546.94,
-   "chg": -4.01,
+   "price": 1555.16,
+   "chg": -3.5,
    "spark": [
     1677.68,
     1666.26,
@@ -285,13 +314,13 @@
     1571.45,
     1544.84,
     1552.83,
-    1546.94
+    1555.16
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 51131.3,
-   "chg": -3.09,
+   "price": 51259.4,
+   "chg": -2.85,
    "spark": [
     60010.7,
     59636.5,
@@ -340,7 +369,7 @@
     51574.7,
     51433.2,
     51379.2,
-    51131.3
+    51259.4
    ]
   }
  ],
@@ -389,18 +418,25 @@
  "cal_mode": "upcoming",
  "news": [
   {
-   "ts": 1796367703.954382,
+   "ts": 1796368603.467,
+   "title": "How an Omani smugglers\u2019 cove became front line in Iran\u2019s war on shipping",
+   "src": "Investing.com",
+   "link": "https://www.investing.com/news/commodities-news/how-an-omani-smugglers-cove-became-front-line-in-irans-war-on-shipping-5066307",
+   "t": "04 Dec \u00b7 12:16 PM"
+  },
+  {
+   "ts": 1796368603.467,
    "title": "Gold retreats nearly 2% but remains on track for second weekly gain",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-holds-weekly-advance-as-crypto-selloff-revives-safehaven-demand-5065990",
-   "t": "04 Dec \u00b7 12:01 PM"
+   "t": "04 Dec \u00b7 12:16 PM"
   },
   {
-   "ts": 1796367703.954382,
+   "ts": 1796368603.467,
    "title": "Gold rises 2%, extending its bid after kicking off December on a negative note",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-holds-modest-gains-as-softer-us-jobs-data-temper-fed-tightening-concerns-5063087",
-   "t": "04 Dec \u00b7 12:01 PM"
+   "t": "04 Dec \u00b7 12:16 PM"
   },
   {
    "ts": 1796364217.0,
@@ -521,29 +557,6 @@
     "The Fed did not immediately respond to CNBC's request for comment about Trump's comments and the purported phone call.",
     "\u2014 CNBC's Matt Peterson and Betsy Spring contributed reporting."
    ]
-  },
-  {
-   "ts": 1796333290.0,
-   "title": "The big November jobs report will be released Friday. Here's what to expect",
-   "src": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html",
-   "t": "04 Dec \u00b7 02:28 AM",
-   "body": [
-    "A steady-as-she-goes labor market is expected to show much of the same for November, though the details beneath the surface of Friday's jobs report could tell a more important story.",
-    "Nonfarm payrolls likely expanded by 86,000 during the month, according to the Dow Jones consensus, following the October surge of 165,000.",
-    "If the number sounds familiar, that shouldn't be a surprise: That is, in fact, the average monthly job growth so far in 2026. The trend has brought the phrase \"low-hire, low-fire\" to the forefront of the economic vernacular and reflects both the resilience and the lack of dynamism in the U.S. labor market.",
-    "\"You've got a number of opposing factors, and they all come into a mosaic of low-churn, unexciting, but stable,\" said Dan North, senior economist at Allianz Trade. \"That's the best word I can come up with.\"",
-    "The Bureau of Labor Statistics will release the latest jobs count Friday at 8:30 a.m. ET. In addition to the on-trend job growth, Wall Street expects the unemployment rate to hold at 4.1%, tied for the lowest of the year and generally consistent with the notion of full employment.",
-    "However, economists will be looking beneath the headlines for underlying indicators of where the labor market is heading.",
-    "For one, there's the issue of where job growth is happening and not happening: Will gains again be concentrated in health care and hospitality sectors? How much impact is artificial intelligence having? Are there any underlying wage pressures that might aggravate inflation?",
-    "On the wage issue, average hourly earnings are projected to rise 0.3% for the month and 3% from a year ago. The annual pace would be below the prevailing inflation rate of 3.8%, an indication that workers are falling further behind even with a slide in unemployment claims not seen since May 1969.",
-    "Federal Reserve officials are expected to raise benchmark rates by a quarter percentage point when they meet next week. Policymakers consider inflation, which has exceeded the Fed's target for five and a half years, the more urgent problem considering the stable labor market.",
-    "In fact, the strength of the labor market combined with the stubbornness of inflation has prompted some speculation that the central bank may have to get even more aggressive with rates.",
-    "Market veteran Ed Yardeni said he wouldn't be surprised to see the unemployment rate fall all the way to 3.5% in 2027. In Yardeni's view, the move would come from factors including the shrinking labor force, last year's interest rate cuts and \"the thawing of AI-related hiring freezes.\"",
-    "\"We won't be surprised if Friday's November payroll employment gain well exceeds the 80,000 consensus and the previous two months are revised higher,\" the head of Yardeni Research wrote Thursday. \"In this scenario, the Fed might have to raise the [federal funds rate] by 50 basis points next week.\"",
-    "In the market's view, the chances of that are slim. Traders are pricing in just an 8.5% probability of a half-point hike, though they are giving strong odds to consecutive quarter-point moves in December and January, according to the CME Group's FedWatch.",
-    "However, the view could change if the unemployment rate falls and wages start creeping up."
-   ]
   }
  ],
  "tweets": [
@@ -590,7 +603,7 @@
  },
  "err": [
   "FXStreet: HTTP Error 403: Forbidden",
-  "article: 2/10 no body",
+  "article: 3/10 no body",
   "ff-tweets https://www.forexfactory.com/rss: HTTP Error 403: Forbidden",
   "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden"
  ]
