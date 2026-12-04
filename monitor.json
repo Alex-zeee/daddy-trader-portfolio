@@ -1,14 +1,13 @@
 {
- "updated": "04-12-2026 04:46 PKT",
+ "updated": "04-12-2026 05:01 PKT",
  "gold": {
-  "price": 3727.69,
-  "open": 3643.14,
+  "price": 3727.07,
+  "open": 3639.46,
   "high": 3776.15,
   "low": 3636.67,
-  "chg": 2.32,
+  "chg": 2.41,
   "src": "XAUUSD Spot",
   "spark": [
-   3724.95,
    3746.17,
    3751.65,
    3751.82,
@@ -55,14 +54,15 @@
    3728.73,
    3731.37,
    3728.72,
-   3727.69
+   3728.53,
+   3727.07
   ]
  },
  "markets": [
   {
    "name": "Silver (fut)",
-   "price": 45.845,
-   "chg": 3.63,
+   "price": 46.015,
+   "chg": 4.02,
    "spark": [
     49.587,
     52.12,
@@ -85,7 +85,7 @@
     42.918,
     42.798,
     44.237,
-    45.845
+    46.015
    ]
   },
   {
@@ -119,8 +119,8 @@
   },
   {
    "name": "Oil WTI",
-   "price": 84.35,
-   "chg": -3.03,
+   "price": 84.37,
+   "chg": -3.01,
    "spark": [
     96.09,
     88.12,
@@ -143,7 +143,7 @@
     82.4,
     86.41,
     86.99,
-    84.35
+    84.37
    ]
   },
   {
@@ -177,10 +177,9 @@
   },
   {
    "name": "EUR/USD",
-   "price": 1.0818,
-   "chg": -0.37,
+   "price": 1.0817,
+   "chg": -0.25,
    "spark": [
-    1.1207,
     1.1235,
     1.1228,
     1.1147,
@@ -201,15 +200,15 @@
     1.0933,
     1.0883,
     1.0858,
-    1.0818
+    1.0844,
+    1.0817
    ]
   },
   {
    "name": "GBP/USD",
-   "price": 1.2969,
-   "chg": -0.35,
+   "price": 1.2966,
+   "chg": -0.39,
    "spark": [
-    1.3434,
     1.3477,
     1.3456,
     1.336,
@@ -230,15 +229,15 @@
     1.3096,
     1.3041,
     1.3015,
-    1.2969
+    1.3017,
+    1.2966
    ]
   },
   {
    "name": "USD/JPY",
-   "price": 160.88,
-   "chg": 0.11,
+   "price": 160.87,
+   "chg": 0.18,
    "spark": [
-    158.469,
     158.357,
     157.498,
     158.292,
@@ -259,15 +258,15 @@
     159.561,
     159.611,
     160.71,
-    160.88
+    160.578,
+    160.87
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1615.8,
-   "chg": -1.8,
+   "price": 1612.54,
+   "chg": 0.06,
    "spark": [
-    1664.09,
     1659.29,
     1661.26,
     1663.2,
@@ -314,15 +313,15 @@
     1613.16,
     1634.27,
     1631.09,
-    1615.8
+    1611.36,
+    1612.94
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 52919.7,
-   "chg": -10.1,
+   "price": 52851.6,
+   "chg": 0.17,
    "spark": [
-    59802.6,
     59643.7,
     59725.6,
     59787.3,
@@ -369,7 +368,8 @@
     52453.6,
     53646.8,
     53640.5,
-    52937.6
+    52760.7,
+    52859.3
    ]
   }
  ],
@@ -418,18 +418,18 @@
  "cal_mode": "upcoming",
  "news": [
   {
-   "ts": 1796341608.532171,
+   "ts": 1796342509.223259,
    "title": "Gold rises 2%, extending its bid after kicking off December on a negative note",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-holds-modest-gains-as-softer-us-jobs-data-temper-fed-tightening-concerns-5063087",
-   "t": "04 Dec \u00b7 04:46 AM"
+   "t": "04 Dec \u00b7 05:01 AM"
   },
   {
-   "ts": 1796341608.532171,
+   "ts": 1796342509.223259,
    "title": "Bitcoin selloff drives haven demand into gold, silver, bonds and yen",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/bitcoin-selloff-drives-haven-demand-into-gold-silver-bonds-and-yen-93CH-5064140",
-   "t": "04 Dec \u00b7 04:46 AM"
+   "t": "04 Dec \u00b7 05:01 AM"
   },
   {
    "ts": 1796338201.0,
@@ -613,13 +613,14 @@
   }
  ],
  "sentiment": {
-  "value": 13,
+  "value": 6,
   "label": "Extreme Fear"
  },
  "err": [
   "FXStreet: HTTP Error 403: Forbidden",
   "article: 2/10 no body",
   "ff-tweets https://www.forexfactory.com/rss: HTTP Error 403: Forbidden",
-  "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden"
+  "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden",
+  "ff-tweets google-news: HTTP Error 429: Too Many Requests"
  ]
 }
