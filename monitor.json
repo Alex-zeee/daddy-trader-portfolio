@@ -1,14 +1,13 @@
 {
- "updated": "04-12-2026 08:01 PKT",
+ "updated": "04-12-2026 08:16 PKT",
  "gold": {
-  "price": 3698.18,
-  "open": 3666.59,
+  "price": 3700.75,
+  "open": 3665.54,
   "high": 3776.15,
   "low": 3646.57,
-  "chg": 0.86,
+  "chg": 0.96,
   "src": "XAUUSD Spot",
   "spark": [
-   3762.85,
    3765.05,
    3750.98,
    3756.93,
@@ -55,14 +54,15 @@
    3721.16,
    3707.84,
    3701.72,
-   3698.18
+   3701.46,
+   3700.75
   ]
  },
  "markets": [
   {
    "name": "Silver (fut)",
-   "price": 44.995,
-   "chg": 1.71,
+   "price": 44.92,
+   "chg": 1.54,
    "spark": [
     49.587,
     52.12,
@@ -85,13 +85,42 @@
     42.918,
     42.798,
     44.237,
-    44.995
+    44.92
+   ]
+  },
+  {
+   "name": "Dollar Index",
+   "price": 105.104,
+   "chg": 0.25,
+   "spark": [
+    101.87,
+    101.51,
+    101.55,
+    102.3,
+    101.65,
+    102.23,
+    102.91,
+    103.17,
+    103.41,
+    103.55,
+    103.49,
+    103.86,
+    103.9,
+    103.81,
+    104.32,
+    103.81,
+    103.67,
+    104.01,
+    104.39,
+    104.72,
+    104.84,
+    105.104
    ]
   },
   {
    "name": "Oil WTI",
-   "price": 83.76,
-   "chg": -3.71,
+   "price": 83.8,
+   "chg": -3.67,
    "spark": [
     96.09,
     88.12,
@@ -114,7 +143,7 @@
     82.4,
     86.41,
     86.99,
-    83.76
+    83.8
    ]
   },
   {
@@ -148,8 +177,8 @@
   },
   {
    "name": "EUR/USD",
-   "price": 1.0813,
-   "chg": -0.29,
+   "price": 1.0818,
+   "chg": -0.24,
    "spark": [
     1.1235,
     1.1228,
@@ -172,13 +201,13 @@
     1.0883,
     1.0858,
     1.0844,
-    1.0813
+    1.0818
    ]
   },
   {
    "name": "GBP/USD",
-   "price": 1.2958,
-   "chg": -0.45,
+   "price": 1.2963,
+   "chg": -0.41,
    "spark": [
     1.3477,
     1.3456,
@@ -201,13 +230,13 @@
     1.3041,
     1.3015,
     1.3017,
-    1.2958
+    1.2963
    ]
   },
   {
    "name": "USD/JPY",
-   "price": 160.815,
-   "chg": 0.15,
+   "price": 160.794,
+   "chg": 0.13,
    "spark": [
     158.357,
     157.498,
@@ -230,13 +259,13 @@
     159.611,
     160.71,
     160.578,
-    160.815
+    160.794
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1588.75,
-   "chg": -1.42,
+   "price": 1589.32,
+   "chg": -1.38,
    "spark": [
     1671.66,
     1668.47,
@@ -285,13 +314,13 @@
     1608.45,
     1598.0,
     1588.14,
-    1587.69
+    1589.32
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 51986.7,
-   "chg": -1.47,
+   "price": 52114.6,
+   "chg": -1.22,
    "spark": [
     60073.8,
     59850.5,
@@ -340,7 +369,7 @@
     52780.3,
     52438.3,
     51921.4,
-    51981.6
+    52112.8
    ]
   }
  ],
@@ -389,25 +418,34 @@
  "cal_mode": "upcoming",
  "news": [
   {
-   "ts": 1796353306.586778,
+   "ts": 1796354203.973195,
    "title": "Gold holds weekly advance as crypto selloff revives safe-haven demand",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-holds-weekly-advance-as-crypto-selloff-revives-safehaven-demand-5065990",
-   "t": "04 Dec \u00b7 08:01 AM"
+   "t": "04 Dec \u00b7 08:16 AM"
   },
   {
-   "ts": 1796353306.586778,
+   "ts": 1796354203.973195,
    "title": "Gold rises 2%, extending its bid after kicking off December on a negative note",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-holds-modest-gains-as-softer-us-jobs-data-temper-fed-tightening-concerns-5063087",
-   "t": "04 Dec \u00b7 08:01 AM"
+   "t": "04 Dec \u00b7 08:16 AM"
   },
   {
-   "ts": 1796353306.586778,
-   "title": "Bitcoin selloff drives haven demand into gold, silver, bonds and yen",
-   "src": "Investing.com",
-   "link": "https://www.investing.com/news/commodities-news/bitcoin-selloff-drives-haven-demand-into-gold-silver-bonds-and-yen-93CH-5064140",
-   "t": "04 Dec \u00b7 08:01 AM"
+   "ts": 1796353092.0,
+   "title": "Stocks and gold stumble as markets grow restless ahead of US jobs report",
+   "src": "investingLive",
+   "link": "https://investinglive.com/news/stocks-and-gold-stumble-as-markets-grow-restless-ahead-of-us-jobs-report/",
+   "t": "04 Dec \u00b7 07:58 AM",
+   "body": [
+    "The early optimism in Asian trading hasn't lasted very long today. The Nikkei is now down 0.9% while the KOSPI is down 0.4%, with both indices having turned around sharply from gains at the open earlier.",
+    "This comes alongside a notable deterioration in the market mood seen in US futures, with tech shares once again bearing the brunt of the selling. S&P 500 futures are now down 0.8% while Nasdaq futures are down 1.6% on the day.",
+    "The selling is not just limited to equities either. Gold is also being dragged lower, down 0.6% to $3,708 and touching fresh session lows after its attempted break higher overnight.",
+    "I'd be inclined to put some of this down to position squaring ahead of the US jobs report later today. After the decent recovery in stocks since last week, there's perhaps a little less appetite to carry those positions into arguably the biggest macro risk event of the week. If anything, the selling suggests that traders may be looking to reduce exposure more broadly before the data.",
+    "For Wall Street, the problem remains that a stronger US jobs report could put renewed upward pressure on Treasury yields. And with 10-year yields already sitting above 5%, that's a particularly troubling prospect for highly valued tech shares.",
+    "At this point, I would argue that dip buyers might be inclined to latch on to any excuse to build on the recovery since last week. As such, even a rather disappointing jobs report might not necessarily spell trouble for stocks. That considering markets are seemingly more preoccupied with interest rates and inflation than the health of the economy at the moment.",
+    "Unless we get something really awful, there might be a high bar for the payrolls numbers to really shift that conversation back towards worries about the US economy. But for now, there seems to be a growing reluctance to take chances ahead of the report itself."
+   ]
   },
   {
    "ts": 1796344550.0,
@@ -538,7 +576,7 @@
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZVJ5cl9rSzNJVnpCVHNOLWxXWW92MUkwY0tnS2xUd0hhMXc1cEowTmJURWx1UUo1dmVsdU9Xbm9RZmJ2WTMzbWVtZU50RndSS3RPak9vcjU0YWY3T1VZczVLNXJmbzNGUlFyQXpjd0VKYVk5dFV0Z1JJSEt5YlMwQm5WSFRZRnJw0gGOAUFVX3lxTFA1VzZ5OE1hbk0xZTFMWTNEYm1IdnNDU3BEX1ZyMVlncUpRbWRmbm1uT1pwTWpoLVVSdm9iMUw0cnR5VlpOcndoWXE4WFhJdEVoMGRmNUJTcFpZQWJmcTNTZDNBalRUODljaWxFV1dVckZNbFF1YVNoejZ5Y3hwc3kya21EVmlUaFlNT3hmNWc?oc=5"
   },
   {
-   "ts": 1796331789.0,
+   "ts": 1796331960.0,
    "title": "Ahead of the G-20 meeting, the US is keeping its tariff leverage, USTR Greer says",
    "src": "ForexFactory",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNbG93WTFnT1JveHZ6SFRGVThmbXA1ekw2SUtkNWRURmdkSkFONFpMUGJjdDFBNDNocjVCTHEwcmdFUDZlT29ya3UtVUxGT3d2LWs1VXFGeHcyX1dHTWxWdFV5RVU0dUY2YXJjT0c5QnZoeDFRZUVPaDlBb0NXYzVRVk94MNIBiAFBVV95cUxOX0VBSWxoUmJ6OHJDYkYzV3g1UVNhTXh0c3QxV08wNWdzMlhhck90M1dxenhmQzRONGdOYXdndjJTZmRfcHRxNzRkVWdvVWlxVms1VlJDN1gxSXBLSGRMeFVMMUluMmNrN21vZGRmQ1JMaVAtQWhhTTdGd243WVhsTmVub0pVQkts?oc=5"
@@ -574,7 +612,7 @@
  },
  "err": [
   "FXStreet: HTTP Error 403: Forbidden",
-  "article: 3/10 no body",
+  "article: 2/10 no body",
   "ff-tweets https://www.forexfactory.com/rss: HTTP Error 403: Forbidden",
   "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden"
  ]
