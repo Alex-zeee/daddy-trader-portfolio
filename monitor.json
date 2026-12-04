@@ -1,14 +1,13 @@
 {
- "updated": "05-12-2026 03:01 PKT",
+ "updated": "05-12-2026 03:16 PKT",
  "gold": {
-  "price": 3793.28,
-  "open": 3733.39,
+  "price": 3790.5,
+  "open": 3733.34,
   "high": 3793.34,
   "low": 3631.08,
-  "chg": 1.6,
+  "chg": 1.53,
   "src": "XAUUSD Spot",
   "spark": [
-   3644.47,
    3642.73,
    3646.07,
    3648.9,
@@ -55,14 +54,15 @@
    3783.92,
    3790.95,
    3792.39,
-   3793.28
+   3790.48,
+   3790.5
   ]
  },
  "markets": [
   {
    "name": "Silver (fut)",
-   "price": 46.43,
-   "chg": 1.1,
+   "price": 46.5,
+   "chg": 1.25,
    "spark": [
     52.12,
     52.233,
@@ -85,7 +85,7 @@
     42.798,
     44.237,
     45.926,
-    46.43
+    46.5
    ]
   },
   {
@@ -119,8 +119,8 @@
   },
   {
    "name": "Oil WTI",
-   "price": 83.04,
-   "chg": -1.56,
+   "price": 83.07,
+   "chg": -1.53,
    "spark": [
     88.12,
     90.52,
@@ -143,7 +143,7 @@
     86.41,
     86.99,
     84.36,
-    83.04
+    83.07
    ]
   },
   {
@@ -264,8 +264,8 @@
   },
   {
    "name": "Ethereum",
-   "price": 1497.64,
-   "chg": -7.07,
+   "price": 1503.5,
+   "chg": -6.71,
    "spark": [
     1645.02,
     1656.28,
@@ -314,13 +314,13 @@
     1546.16,
     1536.05,
     1501.26,
-    1497.08
+    1503.5
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 47941.1,
-   "chg": -9.13,
+   "price": 48131.6,
+   "chg": -8.77,
    "spark": [
     58865.8,
     59188.5,
@@ -369,7 +369,7 @@
     48704.4,
     48715.4,
     47993.7,
-    47936.4
+    48131.6
    ]
   }
  ],
@@ -426,25 +426,39 @@
  "cal_mode": "past",
  "news": [
   {
-   "ts": 1796421708.80916,
+   "ts": 1796422605.162096,
    "title": "Iranian president says Iran is ready for dialogue with US",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/iranian-president-says-iran-is-ready-for-dialogue-with-us-5067672",
-   "t": "05 Dec \u00b7 03:01 AM"
+   "t": "05 Dec \u00b7 03:16 AM"
   },
   {
-   "ts": 1796421708.80916,
+   "ts": 1796422605.162096,
    "title": "Gold rebounds after U.S. jobs data shows unexpected employment decline",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-holds-weekly-advance-as-crypto-selloff-revives-safehaven-demand-5065990",
-   "t": "05 Dec \u00b7 03:01 AM"
+   "t": "05 Dec \u00b7 03:16 AM"
   },
   {
-   "ts": 1796421708.80916,
+   "ts": 1796422605.162096,
    "title": "How an Omani smugglers\u2019 cove became front line in Iran\u2019s war on shipping",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/how-an-omani-smugglers-cove-became-front-line-in-irans-war-on-shipping-5066307",
-   "t": "05 Dec \u00b7 03:01 AM"
+   "t": "05 Dec \u00b7 03:16 AM"
+  },
+  {
+   "ts": 1796417795.0,
+   "title": "investingLive Americas market news wrap: Non-farm payrolls miss estimates",
+   "src": "investingLive",
+   "link": "https://investinglive.com/news/investinglive-americas-market-news-wrap-non-farm-payrolls-miss-estimates/",
+   "t": "05 Dec \u00b7 01:56 AM",
+   "body": [
+    "The maket was in a bad mood before US trading on a report that OpenAI revenue had flatlined in the past two months. That rekindled worries about AI chip investment and then the pain expanded on a report from Semafor that Nvidia could delay the 10-Q that's due today. So far, that report still hasn't been confirmed but the damage is intense in chip names with NVDA down 8.2%, Ocacle down 9.5%, Broadcom down 7.9%, Intel down 6.8% and AMD down 7.8%.",
+    "Notably, the pain is heavily concentrated and S&P 500 advancers outnumbered decliners. Rate-sensitive names were helped out by a weaker non-farm payrolls reading that will take the pressure off the Fed to hike next year (a hike next week is priced as a certainty). The jobs report wasn't completely straight-forward as unemployment fell to 4.0% from 4.1% but that came on falling participation.",
+    "It did weigh on the US dollar and perhaps the biggest beneficiary was gold, which reversed a $100 decline to a $50 gain since the report. It's also being helped along by a rapid flight out of bitcoin on crytographic failure fears.",
+    "The Canadian dollar was the top performer today as a strong jobs report gave fresh ammunition for the Bank of Canada to hike rates after a series of softer prints. USD/CAD fell on the headlines and remains lower by a half-cent. The US dollar is broadly lower as the chip-dollar theme weakens.",
+    "Late in the day there was talk of both Iran and the US trying to restart talks but the oil market hardly moved on the headlines. We will see where they go next week."
+   ]
   },
   {
    "ts": 1796406604.0,
@@ -542,19 +556,6 @@
     "Trump, who described the call as \"very nice,\" said he believes the U.S. should \"pay the lowest interest rate in the world.\" Trump has called for lower interest rates from the Fed under both Warsh and his predecessor, Jerome Powell.",
     "The Fed declined to comment on Trump's comments or the phone call.",
     "\u2014 CNBC's Matt Peterson and Betsy Spring contributed reporting."
-   ]
-  },
-  {
-   "ts": 1796389931.0,
-   "title": "Locked and loaded for the November edition of non-farm payrolls",
-   "src": "investingLive",
-   "link": "https://investinglive.com/news/locked-and-loaded-for-the-november-edition-of-non-farm-payrolls/",
-   "t": "04 Dec \u00b7 06:12 PM",
-   "body": [
-    "It's the final countdown to another edition of non-farm payrolls, with the report due at the top of the hour.",
-    "The latest drama is Trump reporting that he spoke with Kevin Warsh yesterday and that he's seeing great economic numbers and there has 'never been anything like it'. That has some thinking that Trump was tipping a strong jobs report.",
-    "ISM manufacturing employment 54.2 vs 52.2 exp and 52.4 prior",
-    "I don't think that this is a particularly market-moving report as a December hike is already fully priced in with a 10% chance of 50 basis points. It would take a number in the range of +200K to rekindle the 50 bps talk."
    ]
   }
  ],
