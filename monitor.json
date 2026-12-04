@@ -1,14 +1,13 @@
 {
- "updated": "05-12-2026 01:46 PKT",
+ "updated": "05-12-2026 02:01 PKT",
  "gold": {
-  "price": 3783.88,
-  "open": 3744.24,
-  "high": 3789.13,
+  "price": 3786.16,
+  "open": 3740.16,
+  "high": 3789.34,
   "low": 3631.08,
-  "chg": 1.06,
+  "chg": 1.23,
   "src": "XAUUSD Spot",
   "spark": [
-   3636.59,
    3635.31,
    3640.6,
    3638.15,
@@ -55,14 +54,15 @@
    3785.83,
    3781.58,
    3787.23,
-   3783.88
+   3788.83,
+   3786.16
   ]
  },
  "markets": [
   {
    "name": "Silver (fut)",
-   "price": 46.4,
-   "chg": 1.03,
+   "price": 46.32,
+   "chg": 0.86,
    "spark": [
     52.12,
     52.233,
@@ -85,13 +85,13 @@
     42.798,
     44.237,
     45.926,
-    46.4
+    46.32
    ]
   },
   {
    "name": "Dollar Index",
-   "price": 104.899,
-   "chg": -0.13,
+   "price": 104.896,
+   "chg": -0.14,
    "spark": [
     101.51,
     101.55,
@@ -114,13 +114,13 @@
     104.72,
     104.84,
     105.04,
-    104.899
+    104.896
    ]
   },
   {
    "name": "Oil WTI",
-   "price": 83.2,
-   "chg": -1.38,
+   "price": 83.16,
+   "chg": -1.42,
    "spark": [
     88.12,
     90.52,
@@ -143,7 +143,7 @@
     86.41,
     86.99,
     84.36,
-    83.2
+    83.16
    ]
   },
   {
@@ -206,7 +206,7 @@
   },
   {
    "name": "GBP/USD",
-   "price": 1.299,
+   "price": 1.2991,
    "chg": -0.21,
    "spark": [
     1.3477,
@@ -230,13 +230,13 @@
     1.3041,
     1.3015,
     1.3017,
-    1.299
+    1.2991
    ]
   },
   {
    "name": "USD/JPY",
-   "price": 160.617,
-   "chg": 0.02,
+   "price": 160.664,
+   "chg": 0.05,
    "spark": [
     158.357,
     157.498,
@@ -259,15 +259,14 @@
     159.611,
     160.71,
     160.578,
-    160.617
+    160.664
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1522.69,
-   "chg": -5.52,
+   "price": 1532.23,
+   "chg": -4.92,
    "spark": [
-    1656.73,
     1656.12,
     1645.02,
     1656.28,
@@ -314,15 +313,15 @@
     1550.43,
     1539.34,
     1546.16,
-    1522.9
+    1536.05,
+    1532.23
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 47923.0,
-   "chg": -9.17,
+   "price": 48637.2,
+   "chg": -7.82,
    "spark": [
-    59115.9,
     59137.8,
     58865.8,
     59188.5,
@@ -369,7 +368,8 @@
     50099.8,
     48941.5,
     48704.4,
-    47969.8
+    48715.4,
+    48640.1
    ]
   }
  ],
@@ -426,25 +426,25 @@
  "cal_mode": "past",
  "news": [
   {
-   "ts": 1796417207.227137,
+   "ts": 1796418107.399321,
    "title": "Iranian president says Iran is ready for dialogue with US",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/iranian-president-says-iran-is-ready-for-dialogue-with-us-5067672",
-   "t": "05 Dec \u00b7 01:46 AM"
+   "t": "05 Dec \u00b7 02:01 AM"
   },
   {
-   "ts": 1796417207.227137,
+   "ts": 1796418107.399321,
    "title": "Gold rebounds after U.S. jobs data shows unexpected employment decline",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-holds-weekly-advance-as-crypto-selloff-revives-safehaven-demand-5065990",
-   "t": "05 Dec \u00b7 01:46 AM"
+   "t": "05 Dec \u00b7 02:01 AM"
   },
   {
-   "ts": 1796417207.227137,
+   "ts": 1796418107.399321,
    "title": "How an Omani smugglers\u2019 cove became front line in Iran\u2019s war on shipping",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/how-an-omani-smugglers-cove-became-front-line-in-irans-war-on-shipping-5066307",
-   "t": "05 Dec \u00b7 01:46 AM"
+   "t": "05 Dec \u00b7 02:01 AM"
   },
   {
    "ts": 1796406604.0,
@@ -604,6 +604,7 @@
   "FXStreet: HTTP Error 403: Forbidden",
   "article: 3/10 no body",
   "ff-tweets https://www.forexfactory.com/rss: HTTP Error 403: Forbidden",
-  "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden"
+  "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden",
+  "ff-tweets google-news: HTTP Error 429: Too Many Requests"
  ]
 }
