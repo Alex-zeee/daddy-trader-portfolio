@@ -1,14 +1,13 @@
 {
- "updated": "04-12-2026 07:01 PKT",
+ "updated": "04-12-2026 07:16 PKT",
  "gold": {
-  "price": 3732.93,
-  "open": 3669.28,
+  "price": 3726.82,
+  "open": 3662.57,
   "high": 3776.15,
   "low": 3646.57,
-  "chg": 1.73,
+  "chg": 1.75,
   "src": "XAUUSD Spot",
   "spark": [
-   3747.54,
    3757.44,
    3761.82,
    3768.34,
@@ -55,14 +54,15 @@
    3745.96,
    3734.26,
    3733.84,
-   3732.93
+   3722.68,
+   3726.82
   ]
  },
  "markets": [
   {
    "name": "Silver (fut)",
-   "price": 45.795,
-   "chg": 3.52,
+   "price": 45.68,
+   "chg": 3.26,
    "spark": [
     49.587,
     52.12,
@@ -85,42 +85,13 @@
     42.918,
     42.798,
     44.237,
-    45.795
-   ]
-  },
-  {
-   "name": "Dollar Index",
-   "price": 105.109,
-   "chg": 0.26,
-   "spark": [
-    101.87,
-    101.51,
-    101.55,
-    102.3,
-    101.65,
-    102.23,
-    102.91,
-    103.17,
-    103.41,
-    103.55,
-    103.49,
-    103.86,
-    103.9,
-    103.81,
-    104.32,
-    103.81,
-    103.67,
-    104.01,
-    104.39,
-    104.72,
-    104.84,
-    105.109
+    45.68
    ]
   },
   {
    "name": "Oil WTI",
-   "price": 84.31,
-   "chg": -3.08,
+   "price": 84.21,
+   "chg": -3.2,
    "spark": [
     96.09,
     88.12,
@@ -143,7 +114,7 @@
     82.4,
     86.41,
     86.99,
-    84.31
+    84.21
    ]
   },
   {
@@ -177,8 +148,8 @@
   },
   {
    "name": "EUR/USD",
-   "price": 1.0814,
-   "chg": -0.27,
+   "price": 1.0818,
+   "chg": -0.24,
    "spark": [
     1.1235,
     1.1228,
@@ -201,13 +172,13 @@
     1.0883,
     1.0858,
     1.0844,
-    1.0814
+    1.0818
    ]
   },
   {
    "name": "GBP/USD",
-   "price": 1.2964,
-   "chg": -0.41,
+   "price": 1.2967,
+   "chg": -0.39,
    "spark": [
     1.3477,
     1.3456,
@@ -230,13 +201,13 @@
     1.3041,
     1.3015,
     1.3017,
-    1.2964
+    1.2967
    ]
   },
   {
    "name": "USD/JPY",
-   "price": 161.074,
-   "chg": 0.31,
+   "price": 161.039,
+   "chg": 0.29,
    "spark": [
     158.357,
     157.498,
@@ -259,13 +230,13 @@
     159.611,
     160.71,
     160.578,
-    161.074
+    161.039
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1598.97,
-   "chg": -0.78,
+   "price": 1599.4,
+   "chg": -0.76,
    "spark": [
     1663.2,
     1671.66,
@@ -314,13 +285,13 @@
     1611.36,
     1608.45,
     1598.0,
-    1598.15
+    1599.4
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 52454.0,
-   "chg": -0.58,
+   "price": 52352.4,
+   "chg": -0.77,
    "spark": [
     59787.3,
     60073.8,
@@ -369,7 +340,7 @@
     52760.7,
     52780.3,
     52438.3,
-    52444.4
+    52352.4
    ]
   }
  ],
@@ -418,18 +389,18 @@
  "cal_mode": "upcoming",
  "news": [
   {
-   "ts": 1796349709.90406,
+   "ts": 1796350606.407227,
    "title": "Gold rises 2%, extending its bid after kicking off December on a negative note",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-holds-modest-gains-as-softer-us-jobs-data-temper-fed-tightening-concerns-5063087",
-   "t": "04 Dec \u00b7 07:01 AM"
+   "t": "04 Dec \u00b7 07:16 AM"
   },
   {
-   "ts": 1796349709.90406,
+   "ts": 1796350606.407227,
    "title": "Bitcoin selloff drives haven demand into gold, silver, bonds and yen",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/bitcoin-selloff-drives-haven-demand-into-gold-silver-bonds-and-yen-93CH-5064140",
-   "t": "04 Dec \u00b7 07:01 AM"
+   "t": "04 Dec \u00b7 07:16 AM"
   },
   {
    "ts": 1796344550.0,
@@ -585,12 +556,6 @@
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNbG93WTFnT1JveHZ6SFRGVThmbXA1ekw2SUtkNWRURmdkSkFONFpMUGJjdDFBNDNocjVCTHEwcmdFUDZlT29ya3UtVUxGT3d2LWs1VXFGeHcyX1dHTWxWdFV5RVU0dUY2YXJjT0c5QnZoeDFRZUVPaDlBb0NXYzVRVk94MNIBiAFBVV95cUxOX0VBSWxoUmJ6OHJDYkYzV3g1UVNhTXh0c3QxV08wNWdzMlhhck90M1dxenhmQzRONGdOYXdndjJTZmRfcHRxNzRkVWdvVWlxVms1VlJDN1gxSXBLSGRMeFVMMUluMmNrN21vZGRmQ1JMaVAtQWhhTTdGd243WVhsTmVub0pVQkts?oc=5"
   },
   {
-   "ts": 1796329739.0,
-   "title": "Warsh told Trump high job numbers were projected",
-   "src": "ForexFactory",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNamEtemtVTmRKRUIzZjlFcmZQRXB0ZGR1bW9SUEY4UW10UGlHRlREbGlRWU5rS2RZaVZrODNsLW1kTERWUndTOWtIQ2s4Y21ubXhWcnFjWm1Xejh4NXJoNjlTOGYzazRCRFAxUnE1Zll6WkFpUmJRT3VnVUVrY3FPT3BBbHNTbFZtblM3UlZyTDlHOENV0gGaAUFVX3lxTE80VWNzWFI3YjA5NmlfMWFreGoybXptMDdudE5wWXFBUGhfMkRoaXhnNzMxQ1QxTkp2N0gzNk8xWUlHcEpTenY5N1FTakhRWEdXRlk3UHJXcXU3QjJlZXVuOGhDYUtMaVl4Y3c3MlBJb1pJM081eU10YXM2RFRmaXZFanN0aXRZcU0wZjNmdW82NU1OYmYza0I3Ymc?oc=5"
-  },
-  {
    "ts": 1796325300.0,
    "title": "Ranked: The World\u2019s Largest Strategic Oil Reserves",
    "src": "ForexFactory",
@@ -607,6 +572,12 @@
    "title": "Gold",
    "src": "ForexFactory",
    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBqaERVNFlMT1BCREVaRzhVYTdnY0ZyNUxRMnV5NmJyaXdPNmhOazZNRmtxU21oMmhMTUp5ZU9GSHI0OElqS0pkb3lHclFqc2szdXZnOWFxRzBzOHNWU3c?oc=5"
+  },
+  {
+   "ts": 1796296180.0,
+   "title": "US Unemployment Rate",
+   "src": "ForexFactory",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4wa29sMkhSVEFfaWt3dzhZNWxjSjJwWnVKQ3JycFRJUVVVU3ZKNzZBeEpaRk8wcUxOdjhERU5vQU1WVHk1dHZWUlNPLTNwZk1nM0JZY2ViUFZDOERrVExQZllid2Y3WC16eHIxMWdB?oc=5"
   }
  ],
  "sentiment": {
