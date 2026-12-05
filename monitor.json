@@ -1,14 +1,13 @@
 {
- "updated": "06-12-2026 01:46 PKT",
+ "updated": "06-12-2026 02:01 PKT",
  "gold": {
   "price": 3790.43,
-  "open": 3788.36,
+  "open": 3784.17,
   "high": 3793.34,
-  "low": 3781.43,
-  "chg": 0.05,
+  "low": 3783.01,
+  "chg": 0.17,
   "src": "XAUUSD Spot",
   "spark": [
-   3790.5,
    3790.53,
    3790.49,
    3790.42,
@@ -55,6 +54,7 @@
    3790.44,
    3790.43,
    3790.5,
+   3790.53,
    3790.43
   ]
  },
@@ -261,10 +261,9 @@
   },
   {
    "name": "Ethereum",
-   "price": 1315.18,
-   "chg": -6.91,
+   "price": 1319.76,
+   "chg": -6.58,
    "spark": [
-    1634.27,
     1631.09,
     1611.36,
     1608.45,
@@ -311,15 +310,15 @@
     1355.49,
     1328.7,
     1310.9,
-    1315.36
+    1318.41,
+    1319.76
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 43147.8,
-   "chg": -5.03,
+   "price": 43235.5,
+   "chg": -4.84,
    "spark": [
-    53646.8,
     53640.5,
     52760.7,
     52780.3,
@@ -366,7 +365,8 @@
     44349.5,
     43518.7,
     43154.4,
-    43141.9
+    43166.7,
+    43235.5
    ]
   }
  ],
@@ -423,25 +423,25 @@
  "cal_mode": "past",
  "news": [
   {
-   "ts": 1796503607.091567,
+   "ts": 1796504510.707545,
    "title": "Iranian president says Iran is ready for dialogue with US",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/iranian-president-says-iran-is-ready-for-dialogue-with-us-5067672",
-   "t": "06 Dec \u00b7 01:46 AM"
+   "t": "06 Dec \u00b7 02:01 AM"
   },
   {
-   "ts": 1796503607.091567,
+   "ts": 1796504510.707545,
    "title": "Gold rebounds after U.S. jobs data shows unexpected employment decline",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-holds-weekly-advance-as-crypto-selloff-revives-safehaven-demand-5065990",
-   "t": "06 Dec \u00b7 01:46 AM"
+   "t": "06 Dec \u00b7 02:01 AM"
   },
   {
-   "ts": 1796503607.091567,
+   "ts": 1796504510.707545,
    "title": "How an Omani smugglers\u2019 cove became front line in Iran\u2019s war on shipping",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/how-an-omani-smugglers-cove-became-front-line-in-irans-war-on-shipping-5066307",
-   "t": "06 Dec \u00b7 01:46 AM"
+   "t": "06 Dec \u00b7 02:01 AM"
   },
   {
    "ts": 1796417795.0,
@@ -602,6 +602,7 @@
   "FXStreet: HTTP Error 403: Forbidden",
   "article: 3/10 no body",
   "ff-tweets https://www.forexfactory.com/rss: HTTP Error 403: Forbidden",
-  "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden"
+  "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden",
+  "ff-tweets google-news: HTTP Error 429: Too Many Requests"
  ]
 }
