@@ -1,14 +1,13 @@
 {
- "updated": "06-12-2026 10:31 PKT",
+ "updated": "06-12-2026 10:46 PKT",
  "gold": {
-  "price": 3790.52,
+  "price": 3790.53,
   "open": 3790.44,
   "high": 3790.62,
   "low": 3790.38,
   "chg": 0.0,
   "src": "XAUUSD Spot",
   "spark": [
-   3790.49,
    3790.42,
    3790.54,
    3790.52,
@@ -55,7 +54,8 @@
    3790.52,
    3790.53,
    3790.49,
-   3790.52
+   3790.42,
+   3790.53
   ]
  },
  "markets": [
@@ -258,7 +258,7 @@
   },
   {
    "name": "Ethereum",
-   "price": 1386.26,
+   "price": 1386.34,
    "chg": 4.4,
    "spark": [
     1552.83,
@@ -308,13 +308,13 @@
     1368.37,
     1390.4,
     1390.04,
-    1386.26
+    1386.34
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 43965.5,
-   "chg": 2.18,
+   "price": 43888.4,
+   "chg": 2.0,
    "spark": [
     51379.2,
     50559.3,
@@ -363,82 +363,106 @@
     43695.3,
     44094.4,
     43989.1,
-    43970.7
+    43878.5
    ]
   }
  ],
  "calendar": [
   {
-   "ts": 1796310000.0,
-   "t": "Thu 03 Dec \u00b7 08:00 PM",
-   "title": "ISM Services PMI",
-   "impact": "Medium",
-   "forecast": "54.6",
-   "previous": "54.5"
+   "ts": 1796842800.0,
+   "t": "Thu 10 Dec \u00b7 12:00 AM",
+   "title": "Federal Funds Rate",
+   "impact": "High",
+   "forecast": "4.25%",
+   "previous": "4.00%"
   },
   {
-   "ts": 1796391000.0,
-   "t": "Fri 04 Dec \u00b7 06:30 PM",
-   "title": "Average Hourly Earnings m/m",
+   "ts": 1796842800.0,
+   "t": "Thu 10 Dec \u00b7 12:00 AM",
+   "title": "FOMC Economic Projections",
    "impact": "High",
-   "forecast": "0.3%",
+   "forecast": "",
+   "previous": ""
+  },
+  {
+   "ts": 1796842800.0,
+   "t": "Thu 10 Dec \u00b7 12:00 AM",
+   "title": "FOMC Statement",
+   "impact": "High",
+   "forecast": "",
+   "previous": ""
+  },
+  {
+   "ts": 1796844600.0,
+   "t": "Thu 10 Dec \u00b7 12:30 AM",
+   "title": "FOMC Press Conference",
+   "impact": "High",
+   "forecast": "",
+   "previous": ""
+  },
+  {
+   "ts": 1796909400.0,
+   "t": "Thu 10 Dec \u00b7 06:30 PM",
+   "title": "Core CPI m/m",
+   "impact": "High",
+   "forecast": "0.2%",
+   "previous": "0.3%"
+  },
+  {
+   "ts": 1796909400.0,
+   "t": "Thu 10 Dec \u00b7 06:30 PM",
+   "title": "Core CPI y/y",
+   "impact": "High",
+   "forecast": "2.9%",
+   "previous": "2.6%"
+  },
+  {
+   "ts": 1796909400.0,
+   "t": "Thu 10 Dec \u00b7 06:30 PM",
+   "title": "CPI m/m",
+   "impact": "High",
+   "forecast": "-0.1%",
    "previous": "0.4%"
   },
   {
-   "ts": 1796391000.0,
-   "t": "Fri 04 Dec \u00b7 06:30 PM",
-   "title": "Non-Farm Employment Change",
+   "ts": 1796909400.0,
+   "t": "Thu 10 Dec \u00b7 06:30 PM",
+   "title": "CPI y/y",
    "impact": "High",
-   "forecast": "92K",
-   "previous": "165K"
+   "forecast": "3.7%",
+   "previous": "3.7%"
   },
   {
-   "ts": 1796391000.0,
-   "t": "Fri 04 Dec \u00b7 06:30 PM",
-   "title": "Unemployment Rate",
-   "impact": "High",
-   "forecast": "4.1%",
-   "previous": "4.1%"
-  },
-  {
-   "ts": 1796396400.0,
-   "t": "Fri 04 Dec \u00b7 08:00 PM",
-   "title": "Prelim UoM Consumer Sentiment",
-   "impact": "Medium",
-   "forecast": "53.4",
-   "previous": "51.0"
-  },
-  {
-   "ts": 1796396400.0,
-   "t": "Fri 04 Dec \u00b7 08:00 PM",
-   "title": "Prelim UoM Inflation Expectations",
+   "ts": 1797015600.0,
+   "t": "Sat 12 Dec \u00b7 12:00 AM",
+   "title": "FOMC Member Waller Speaks",
    "impact": "Medium",
    "forecast": "",
-   "previous": "4.3%"
+   "previous": ""
   }
  ],
- "cal_mode": "past",
+ "cal_mode": "upcoming",
  "news": [
   {
-   "ts": 1796535104.226208,
+   "ts": 1796536003.125467,
    "title": "Iranian president says Iran is ready for dialogue with US",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/iranian-president-says-iran-is-ready-for-dialogue-with-us-5067672",
-   "t": "06 Dec \u00b7 10:31 AM"
+   "t": "06 Dec \u00b7 10:46 AM"
   },
   {
-   "ts": 1796535104.226208,
+   "ts": 1796536003.125467,
    "title": "Gold rebounds after U.S. jobs data shows unexpected employment decline",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-holds-weekly-advance-as-crypto-selloff-revives-safehaven-demand-5065990",
-   "t": "06 Dec \u00b7 10:31 AM"
+   "t": "06 Dec \u00b7 10:46 AM"
   },
   {
-   "ts": 1796535104.226208,
+   "ts": 1796536003.125467,
    "title": "How an Omani smugglers\u2019 cove became front line in Iran\u2019s war on shipping",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/how-an-omani-smugglers-cove-became-front-line-in-irans-war-on-shipping-5066307",
-   "t": "06 Dec \u00b7 10:31 AM"
+   "t": "06 Dec \u00b7 10:46 AM"
   },
   {
    "ts": 1796417795.0,
@@ -573,12 +597,6 @@
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9IUWNEU3JwQzNtNF91eVNUZzI0c1U2WEEwYk9Wb3p2LUM4SGhCdHd0WW9IRzVmS2xIUUtRQk5DQWlWWlhnQ0w0anVFNERzaUpVVGZURjVnV2hyanpFcDRLTEhfVVpMcWl1enfSAW9BVV95cUxPeGxFWUhrb1NidmFWZ3Z5LWozaHVUUHExaS1SM2VvMkxSQVJkVDhoRkY5aWl3YVJRNHBOelZwYkVlNFpibFBjY25TaktEY0RNd1YzRlhJbUVLemlNYVpDWHdWUXVvRmlvOEJnekU2REE?oc=5"
   },
   {
-   "ts": 1796415853.0,
-   "title": "China likely responsible for recent US government hacks - NYT",
-   "src": "ForexFactory",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNU3dYcGxVR2dJbTc2dEp0dnVaVlpJRFlYdkdsbm9UNU5jNHlGcGJfRXBpb3BnMVZfRWo1elg0WGtFRWIxZkZzUHNmYXBRU1U1bGo0RDZ5dTJlbFYyQVFaTlBQQmtIaUdHbnhQLXZ3cDdvY1Q2S3ZENmM2R0toUkt1SW5nR2VLdkU5TkdwUHBKTEFtOHdrOFVmM0l0QkdkUdIBowFBVV95cUxQUWlsOVdzakhKOXVtOGw1d1dEYW43ZUxiSVppdWdmaC1QalhaMnNOWUdHbUtNdWJqd3dpaEpJU3ctN3NSQ0xuelMyRUJPcF8yeFlwTl94Nkl5NmNpMjJWTWVtM2s0dEZLV09jbHctVnpJd0ZJNWduVDRvQ3p6RFNMS1BNZHl6OXZ1QjhKblduRVpSNXE5enp6YW9wdXBlSEhqS1U4?oc=5"
-  },
-  {
    "ts": 1796405520.0,
    "title": "Unfinished Business: FOMC Preview December 2026",
    "src": "ForexFactory",
@@ -589,6 +607,12 @@
    "title": "Is This the Start of Euro Debasement?",
    "src": "ForexFactory",
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQzNGSkFSN240SUxmbXJtYzBzZVBsNmJCZ0V5RkZMWFpET2lPWE9aQjZsUXZfQWtVWEUxMmFPYUUzQm9JNWdVWHJxM3ZiaXplcS1PMW56bmlRZlR0VUtELTlVVUtSeHBUZVdNTFpSWFNQTXBGdTlmTVdSZDdPYnYtMzViTDDSAYoBQVVfeXFMTm1HUlllb1JIdzZid1BBMGFSeWFvNnlZeE81ZFUxSkZZVnU0M0xJRFFDTFFqbUVpRUEzTW9TZkswcE1EMW0wN1J0Q215Z3RDUENLLTlzYWd4NmwyRTh6cEFiNWVZZUhyRXdoVHM1SGNEVld6UlUzbjBvWjR0d3lmSVNzZVBNLVRpTk5R?oc=5"
+  },
+  {
+   "ts": 1796374735.0,
+   "title": "Iran's IRGC claims 3 tankers hit mines since last night - Tasnim",
+   "src": "ForexFactory",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTkVmNHItbC1IU3hlaVFxd216TTlTV3BXV2plNHVQVWF3Z0gySFZsbzQ4aUhoblB0QjRNOUVoZ0RKa0t1d1dLbnZTVWFRNUtRTnR4eTZjSFh3WWd2V05MS0NxSktURXRUQ0cwdGFHeWJyUk02RGhRcVVxZFBCRXQzOGtxMnpRR251ZFBKX0JB0gGTAUFVX3lxTFBHWVdfQVJFYmNuUTE5NW0xNEFtNFpmMUtEZTBrem1taC1fRGtoS1d6d2lRVUJDeVJkdzFXOW5oYXRQVDhqVFJFV012U1pTWkN5Mzh5cDN1ZDZISnQ1TnB3TGM3VjI5Z1lfeUF4VXUtd1B2TGd3NHBQVTRwaWRIWl8xZ0M5UmUyYjFKWVQtdDBjN015NA?oc=5"
   }
  ],
  "sentiment": {
