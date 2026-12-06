@@ -1,14 +1,13 @@
 {
- "updated": "07-12-2026 02:16 PKT",
+ "updated": "07-12-2026 02:31 PKT",
  "gold": {
-  "price": 3793.88,
+  "price": 3790.74,
   "open": 3790.45,
-  "high": 3794.04,
-  "low": 3790.39,
-  "chg": 0.09,
+  "high": 3794.77,
+  "low": 3790.26,
+  "chg": 0.01,
   "src": "XAUUSD Spot",
   "spark": [
-   3790.48,
    3790.42,
    3790.52,
    3790.53,
@@ -55,7 +54,8 @@
    3793.58,
    3793.51,
    3793.96,
-   3793.88
+   3790.32,
+   3790.74
   ]
  },
  "markets": [
@@ -170,35 +170,6 @@
    ]
   },
   {
-   "name": "EUR/USD",
-   "price": 1.0824,
-   "chg": 0.1,
-   "spark": [
-    1.1228,
-    1.1147,
-    1.1222,
-    1.1169,
-    1.1095,
-    1.105,
-    1.1025,
-    1.0998,
-    1.0993,
-    1.0972,
-    1.097,
-    1.0972,
-    1.0908,
-    1.0962,
-    1.097,
-    1.0972,
-    1.0933,
-    1.0883,
-    1.0858,
-    1.0844,
-    1.0813,
-    1.0824
-   ]
-  },
-  {
    "name": "GBP/USD",
    "price": 1.2984,
    "chg": 0.14,
@@ -258,8 +229,8 @@
   },
   {
    "name": "Ethereum",
-   "price": 1444.43,
-   "chg": 8.78,
+   "price": 1443.97,
+   "chg": 8.74,
    "spark": [
     1406.53,
     1411.45,
@@ -308,13 +279,13 @@
     1442.71,
     1449.6,
     1450.93,
-    1444.43
+    1443.97
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 46554.4,
-   "chg": 8.2,
+   "price": 46655.1,
+   "chg": 8.43,
    "spark": [
     45983.6,
     45432.7,
@@ -363,7 +334,7 @@
     46026.1,
     46652.3,
     46744.8,
-    46554.4
+    46655.1
    ]
   }
  ],
@@ -444,25 +415,25 @@
  "cal_mode": "upcoming",
  "news": [
   {
-   "ts": 1796591804.714163,
+   "ts": 1796592708.744698,
    "title": "Iranian president says Iran is ready for dialogue with US",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/iranian-president-says-iran-is-ready-for-dialogue-with-us-5067672",
-   "t": "07 Dec \u00b7 02:16 AM"
+   "t": "07 Dec \u00b7 02:31 AM"
   },
   {
-   "ts": 1796591804.714163,
+   "ts": 1796592708.744698,
    "title": "Gold rebounds after U.S. jobs data shows unexpected employment decline",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-holds-weekly-advance-as-crypto-selloff-revives-safehaven-demand-5065990",
-   "t": "07 Dec \u00b7 02:16 AM"
+   "t": "07 Dec \u00b7 02:31 AM"
   },
   {
-   "ts": 1796591804.714163,
+   "ts": 1796592708.744698,
    "title": "How an Omani smugglers\u2019 cove became front line in Iran\u2019s war on shipping",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/how-an-omani-smugglers-cove-became-front-line-in-irans-war-on-shipping-5066307",
-   "t": "07 Dec \u00b7 02:16 AM"
+   "t": "07 Dec \u00b7 02:31 AM"
   },
   {
    "ts": 1796417795.0,
@@ -623,6 +594,7 @@
   "FXStreet: HTTP Error 403: Forbidden",
   "article: 3/10 no body",
   "ff-tweets https://www.forexfactory.com/rss: HTTP Error 403: Forbidden",
-  "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden"
+  "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden",
+  "ff-tweets google-news: HTTP Error 429: Too Many Requests"
  ]
 }
