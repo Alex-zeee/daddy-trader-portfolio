@@ -1,14 +1,13 @@
 {
- "updated": "07-12-2026 05:46 PKT",
+ "updated": "07-12-2026 06:01 PKT",
  "gold": {
-  "price": 3809.25,
+  "price": 3794.15,
   "open": 3790.45,
   "high": 3823.65,
   "low": 3783.39,
-  "chg": 0.5,
+  "chg": 0.1,
   "src": "XAUUSD Spot",
   "spark": [
-   3790.44,
    3790.51,
    3790.52,
    3790.44,
@@ -55,14 +54,15 @@
    3815.98,
    3820.93,
    3810.42,
-   3809.25
+   3794.71,
+   3794.15
   ]
  },
  "markets": [
   {
    "name": "Silver (fut)",
-   "price": 47.245,
-   "chg": 3.42,
+   "price": 47.06,
+   "chg": 3.01,
    "spark": [
     51.803,
     52.564,
@@ -84,12 +84,12 @@
     44.237,
     45.926,
     45.683,
-    47.245
+    47.06
    ]
   },
   {
    "name": "Dollar Index",
-   "price": 104.951,
+   "price": 104.953,
    "chg": 0.05,
    "spark": [
     102.3,
@@ -112,13 +112,13 @@
     104.84,
     105.04,
     104.9,
-    104.951
+    104.953
    ]
   },
   {
    "name": "Oil WTI",
-   "price": 83.1,
-   "chg": -0.06,
+   "price": 83.24,
+   "chg": 0.11,
    "spark": [
     90.83,
     86.85,
@@ -140,7 +140,7 @@
     86.99,
     84.36,
     83.15,
-    83.1
+    83.24
    ]
   },
   {
@@ -174,8 +174,8 @@
   },
   {
    "name": "EUR/USD",
-   "price": 1.083,
-   "chg": 0.15,
+   "price": 1.0831,
+   "chg": 0.16,
    "spark": [
     1.1147,
     1.1222,
@@ -197,13 +197,13 @@
     1.0858,
     1.0844,
     1.0813,
-    1.083
+    1.0831
    ]
   },
   {
    "name": "GBP/USD",
-   "price": 1.2987,
-   "chg": 0.16,
+   "price": 1.2988,
+   "chg": 0.17,
    "spark": [
     1.336,
     1.3442,
@@ -225,13 +225,13 @@
     1.3015,
     1.3017,
     1.2966,
-    1.2987
+    1.2988
    ]
   },
   {
    "name": "USD/JPY",
-   "price": 160.655,
-   "chg": -0.17,
+   "price": 160.771,
+   "chg": -0.1,
    "spark": [
     158.292,
     157.983,
@@ -253,15 +253,14 @@
     160.71,
     160.578,
     160.935,
-    160.655
+    160.771
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1435.55,
-   "chg": 0.34,
+   "price": 1424.93,
+   "chg": -0.4,
    "spark": [
-    1362.52,
     1385.93,
     1387.54,
     1399.66,
@@ -308,15 +307,15 @@
     1439.49,
     1425.55,
     1430.68,
-    1435.55
+    1429.65,
+    1424.98
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 46500.1,
-   "chg": 0.25,
+   "price": 46027.1,
+   "chg": -0.77,
    "spark": [
-    43317.8,
     43940.1,
     44072.4,
     44495.4,
@@ -363,7 +362,8 @@
     46489.8,
     45771.0,
     46385.8,
-    46507.3
+    46156.6,
+    46022.1
    ]
   }
  ],
@@ -444,25 +444,40 @@
  "cal_mode": "upcoming",
  "news": [
   {
-   "ts": 1796604404.597462,
+   "ts": 1796605307.125865,
    "title": "Gold rises for fourth day as traders reassess Fed rate outlook ahead of meeting",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-rises-for-fourth-day-as-traders-reassess-fed-rate-outlook-ahead-of-meeting-5069815",
-   "t": "07 Dec \u00b7 05:46 AM"
+   "t": "07 Dec \u00b7 06:01 AM"
   },
   {
-   "ts": 1796604404.597462,
+   "ts": 1796605307.125865,
    "title": "Iranian president says Iran is ready for dialogue with US",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/iranian-president-says-iran-is-ready-for-dialogue-with-us-5067672",
-   "t": "07 Dec \u00b7 05:46 AM"
+   "t": "07 Dec \u00b7 06:01 AM"
   },
   {
-   "ts": 1796604404.597462,
+   "ts": 1796605307.125865,
    "title": "Gold rebounds after U.S. jobs data shows unexpected employment decline",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-holds-weekly-advance-as-crypto-selloff-revives-safehaven-demand-5065990",
-   "t": "07 Dec \u00b7 05:46 AM"
+   "t": "07 Dec \u00b7 06:01 AM"
+  },
+  {
+   "ts": 1796603472.0,
+   "title": "PBOC is expected to set the USD/CNY reference rate at 6.6663 \u2013 Reuters estimate",
+   "src": "investingLive",
+   "link": "https://investinglive.com/central-banks/pboc-is-expected-to-set-the-usd-cny-reference-rate-at-6-6663-reuters-estimate/",
+   "t": "07 Dec \u00b7 05:31 AM",
+   "body": [
+    "The People\u2019s Bank of China is due to set the daily USD/CNY reference rate at around 0115 GMT (2115 US Eastern time), a fixing that remains one of the most closely watched signals in Asian foreign exchange markets.",
+    "China operates a managed floating exchange rate system, under which the renminbi (yuan) is allowed to trade within a prescribed band around a central reference rate, or midpoint, set each trading day by the PBOC. The current trading band permits the currency to move plus or minus 2% from the official midpoint during onshore trading hours.",
+    "Each morning, the PBOC determines the midpoint based on a range of inputs. These include the previous day\u2019s closing price, movements in major currencies, particularly the US dollar, broader international FX conditions, and domestic economic considerations such as capital flows, growth momentum and financial stability objectives. The midpoint is not a purely mechanical calculation, allowing policymakers discretion to guide market expectations.",
+    "Once the midpoint is announced, onshore USD/CNY is free to trade within the allowable band. If market pressures push the yuan toward either edge of that range, the central bank may step in to smooth volatility. Intervention can take the form of direct buying or selling of yuan, adjustments to liquidity conditions, or guidance through state-owned banks.",
+    "As a result, the daily fixing is often interpreted as a policy signal rather than just a technical reference point. A stronger-than-expected CNY midpoint is typically read as a sign the PBOC is leaning against depreciation pressure, while a weaker fixing for the CNY can indicate tolerance for a softer currency, often in response to dollar strength or domestic economic headwinds.",
+    "In periods of heightened global volatility, such as shifts in US rate expectations, trade tensions or capital flow pressures, the fixing takes on added significance. For investors, it provides insight into Beijing\u2019s currency priorities, balancing competitiveness, capital stability and financial market confidence."
+   ]
   },
   {
    "ts": 1796601202.0,
@@ -571,20 +586,6 @@
     "The debt argument is also thin. Trump says a big cut would free up money to pay down the national debt of roughly $40 trillion. But the Fed sets short-term rates, and longer-term Treasury yields are set in the bond market. Those yields have been pushed higher partly by competition for capital from big tech firms. They are borrowing hundreds of billions of dollars to build AI data centres, in some cases at yields investors find more attractive than Treasuries. Experts doubt a rate cut would do much to bring those borrowing costs down.",
     "One reading is that the post is less a policy request than political positioning ahead of a hike. Trump has recently voiced worry about the economy and the stock market, writing that he would not preside over a financial collapse or become another Herbert Hoover. A tightening move this week would give him someone to blame.",
     "The Fed's decision is due on Wednesday at 2pm ET (1900 GMT), followed by Warsh's press conference, with November CPI out on Thursday. A soft inflation print or a further sharp drop in fuel prices could temper how far the Fed goes from here. Neither looks likely to turn a hike into the giant cut the president wants."
-   ]
-  },
-  {
-   "ts": 1796417795.0,
-   "title": "investingLive Americas market news wrap: Non-farm payrolls miss estimates",
-   "src": "investingLive",
-   "link": "https://investinglive.com/news/investinglive-americas-market-news-wrap-non-farm-payrolls-miss-estimates/",
-   "t": "05 Dec \u00b7 01:56 AM",
-   "body": [
-    "The maket was in a bad mood before US trading on a report that OpenAI revenue had flatlined in the past two months. That rekindled worries about AI chip investment and then the pain expanded on a report from Semafor that Nvidia could delay the 10-Q that's due today. So far, that report still hasn't been confirmed but the damage is intense in chip names with NVDA down 8.2%, Ocacle down 9.5%, Broadcom down 7.9%, Intel down 6.8% and AMD down 7.8%.",
-    "Notably, the pain is heavily concentrated and S&P 500 advancers outnumbered decliners. Rate-sensitive names were helped out by a weaker non-farm payrolls reading that will take the pressure off the Fed to hike next year (a hike next week is priced as a certainty). The jobs report wasn't completely straight-forward as unemployment fell to 4.0% from 4.1% but that came on falling participation.",
-    "It did weigh on the US dollar and perhaps the biggest beneficiary was gold, which reversed a $100 decline to a $50 gain since the report. It's also being helped along by a rapid flight out of bitcoin on crytographic failure fears.",
-    "The Canadian dollar was the top performer today as a strong jobs report gave fresh ammunition for the Bank of Canada to hike rates after a series of softer prints. USD/CAD fell on the headlines and remains lower by a half-cent. The US dollar is broadly lower as the chip-dollar theme weakens.",
-    "Late in the day there was talk of both Iran and the US trying to restart talks but the oil market hardly moved on the headlines. We will see where they go next week."
    ]
   }
  ],
