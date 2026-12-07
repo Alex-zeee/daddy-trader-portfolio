@@ -1,14 +1,13 @@
 {
- "updated": "07-12-2026 21:46 PKT",
+ "updated": "07-12-2026 22:01 PKT",
  "gold": {
-  "price": 3763.34,
-  "open": 3793.0,
+  "price": 3757.07,
+  "open": 3793.53,
   "high": 3823.65,
   "low": 3751.36,
-  "chg": -0.78,
+  "chg": -0.96,
   "src": "XAUUSD Spot",
   "spark": [
-   3765.42,
    3763.58,
    3755.08,
    3755.65,
@@ -55,14 +54,15 @@
    3757.29,
    3758.64,
    3762.25,
-   3763.34
+   3757.69,
+   3757.07
   ]
  },
  "markets": [
   {
    "name": "Silver (fut)",
-   "price": 44.985,
-   "chg": -1.53,
+   "price": 44.955,
+   "chg": -1.59,
    "spark": [
     52.564,
     51.101,
@@ -83,13 +83,13 @@
     44.237,
     45.926,
     45.683,
-    44.985
+    44.955
    ]
   },
   {
    "name": "Dollar Index",
-   "price": 104.663,
-   "chg": -0.23,
+   "price": 104.682,
+   "chg": -0.21,
    "spark": [
     101.65,
     102.23,
@@ -110,13 +110,13 @@
     104.84,
     105.04,
     104.9,
-    104.663
+    104.682
    ]
   },
   {
    "name": "Oil WTI",
-   "price": 82.28,
-   "chg": -1.05,
+   "price": 82.3,
+   "chg": -1.02,
    "spark": [
     86.85,
     86.04,
@@ -137,13 +137,13 @@
     86.99,
     84.36,
     83.15,
-    82.28
+    82.3
    ]
   },
   {
    "name": "US 10Y Yield",
-   "price": 5.002,
-   "chg": -0.4,
+   "price": 5.004,
+   "chg": -0.36,
    "spark": [
     4.864,
     4.983,
@@ -164,13 +164,13 @@
     5.076,
     5.076,
     5.022,
-    5.002
+    5.004
    ]
   },
   {
    "name": "EUR/USD",
-   "price": 1.0868,
-   "chg": 0.51,
+   "price": 1.0874,
+   "chg": 0.57,
    "spark": [
     1.1147,
     1.1222,
@@ -192,13 +192,13 @@
     1.0858,
     1.0844,
     1.0813,
-    1.0868
+    1.0874
    ]
   },
   {
    "name": "GBP/USD",
-   "price": 1.2992,
-   "chg": 0.2,
+   "price": 1.3001,
+   "chg": 0.27,
    "spark": [
     1.336,
     1.3442,
@@ -220,12 +220,12 @@
     1.3015,
     1.3017,
     1.2966,
-    1.2992
+    1.3001
    ]
   },
   {
    "name": "USD/JPY",
-   "price": 160.324,
+   "price": 160.319,
    "chg": -0.38,
    "spark": [
     158.292,
@@ -248,15 +248,14 @@
     160.71,
     160.578,
     160.935,
-    160.324
+    160.319
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1451.74,
-   "chg": 1.47,
+   "price": 1442.96,
+   "chg": 0.86,
    "spark": [
-    1355.49,
     1328.7,
     1310.9,
     1318.41,
@@ -303,15 +302,15 @@
     1454.93,
     1451.45,
     1472.89,
-    1451.74
+    1447.07,
+    1443.42
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 47460.3,
-   "chg": 2.32,
+   "price": 47265.2,
+   "chg": 1.9,
    "spark": [
-    44349.5,
     43518.7,
     43154.4,
     43166.7,
@@ -358,7 +357,8 @@
     46590.0,
     46513.5,
     47605.5,
-    47481.2
+    47462.2,
+    47265.2
    ]
   }
  ],
@@ -439,18 +439,32 @@
  "cal_mode": "upcoming",
  "news": [
   {
-   "ts": 1796662010.543539,
+   "ts": 1796662906.112407,
    "title": "Gold prices retreat as investors weigh Fed tightening outlook",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-rises-for-fourth-day-as-traders-reassess-fed-rate-outlook-ahead-of-meeting-5069815",
-   "t": "07 Dec \u00b7 09:46 PM"
+   "t": "07 Dec \u00b7 10:01 PM"
   },
   {
-   "ts": 1796662010.543539,
+   "ts": 1796662906.112407,
    "title": "Iranian president says Iran is ready for dialogue with US",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/iranian-president-says-iran-is-ready-for-dialogue-with-us-5067672",
-   "t": "07 Dec \u00b7 09:46 PM"
+   "t": "07 Dec \u00b7 10:01 PM"
+  },
+  {
+   "ts": 1796659402.0,
+   "title": "NY Fed survey: One-year inflation expectations slide to 3.5% from 3.9%",
+   "src": "investingLive",
+   "link": "https://investinglive.com/news/ny-fed-survey-one-year-inflation-expectations-slide-to-3-5-from-3-9/",
+   "t": "07 Dec \u00b7 09:03 PM",
+   "body": [
+    "For background, the New York Fed's Survey of Consumer Expectations is a monthly survey of how US households expect inflation, the job market and their own finances to change. It's usually released at 11 am ET on the second Monday of the month, for the month that just ended. The survey started in 2013 and has become one of the Federal Reserve's preferred gauges of household inflation expectations.",
+    "The survey uses a rotating panel of about 1,300 household heads. Each respondent stays in for up to 12 months, which lets the New York Fed track how the same people change their views over time. It's conducted online and was designed to avoid some of the quirks of older surveys.",
+    "The headline figures are median inflation expectations at three horizons: one year, three years and five years ahead. The five-year measure was added in 2022. The Fed watches the longer horizons for signs that expectations are drifting away from its 2% target. The survey also reports how uncertain respondents are about inflation and how much they disagree, which can signal unease even when the median is steady. Respondents also give price expectations for gasoline, food, medical care, college tuition and rent.",
+    "The labor market questions are just as useful. They cover the expected chance of losing a job, the chance of finding a new one after a job loss and the chance of quitting voluntarily. Rising fear of job loss and falling confidence about finding work often point to a cooling job market. The survey also tracks expected growth in earnings, household income and spending, along with home price expectations, perceptions of credit access and the chance of missing a minimum debt payment.",
+    "The SCE rarely moves markets, partly because it lands outside the busiest data windows. Its value is as a cleaner, less partisan cross-check on the University of Michigan survey. Fed officials cite it often when judging whether inflation expectations remain anchored."
+   ]
   },
   {
    "ts": 1796649850.0,
@@ -575,28 +589,6 @@
     "Trump, who described the call as \"very nice,\" said he believes the U.S. should \"pay the lowest interest rate in the world.\" Trump has called for lower interest rates from the Fed under both Warsh and his predecessor, Jerome Powell.",
     "The Fed declined to comment on Trump's comments or the phone call.",
     "\u2014 CNBC's Matt Peterson and Betsy Spring contributed reporting."
-   ]
-  },
-  {
-   "ts": 1796364217.0,
-   "title": "India\u2019s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
-   "src": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
-   "t": "04 Dec \u00b7 11:03 AM",
-   "body": [
-    "The Reserve Bank of India on Friday raised benchmark interest rates by a higher-than-expected 50 basis points, as it seeks to curb inflation that breached the central bank's 6% threshold last month.",
-    "The hike to 6% was 25 basis points higher than expectations of economists polled by Reuters, with strong economic growth allowing the RBI room to tighten policy. The last time the policy rate was at 6% was in April 2025.\"Inflationary pressures are becoming more entrenched and broad-based,\" Sanjay Malhotra, RBI governor, said in his address on Friday, adding that the rise was primarily owed to higher food and fuel prices.",
-    "The central bank on Friday revised its headline inflation estimates, forecasting it to \"remain above or close to 6% over the next three quarters.\"",
-    "RBI expects retail inflation for this year at 5.3%, rising to 6.3% in the third quarter but moderating to 6.1% in the fourth quarter. Core inflation is projected at 4.3% for the financial year ending March 2027.",
-    "India's retail inflation in October reached 6.09%, rising for 12 straight months, and several economists expect it to remain elevated at this level till mid-2027.",
-    "The central bank's inflation forecasts are on \"the aggressive side,\" and it indicates at least two more hikes, Anubhuti Sahay, head of India economic research at Standard Chartered Bank, told CNBC. The bank, however, is sticking to its forecast of a terminal rate of 6.25%, with one more 25 basis point hike expected in February.",
-    "Real rates are currently negative, but as inflation moderates and after another rate hike, they will turn positive around March, Sahay said.",
-    "The country's benchmark stock indexes, the Nifty 50 and the Sensex, were 0.5% higher, while the yield on 10-year bonds jumped about 6 basis points to 7.355%.",
-    "Inflation, which was expected to be around 6% this quarter, is now tracking 6.3%, Sonal Varma, Nomura's chief economist for India and Asia ex-Japan, told CNBC. Nomura expects inflation to be higher than 6% for three consecutive quarters.",
-    "HSBC in its report on Tuesday said it expects consumer inflation to average 6% for nine months starting October, with food prices contributing 50% to inflation.",
-    "The November inflation data is expected to be released on Dec. 14.",
-    "Even as growth in several major economies has cooled due to high global energy prices, rising geopolitical risks and trade uncertainties, India's economy has exceeded expectations, growing at 7.8% in the June quarter, and 7.9% in the three months to September, supported by strong consumption.The central bank expects growth to \"moderate\" in the October to March period, \"reflecting weak rural demand and cyclical moderation in some sectors,\" Malhotra said. The RBI has forecast the economy to expand at 7.5% in the quarter ending December and 7.1 in the quarter ending March.",
-    "The International Monetary Fund had raised India's GDP forecast for 2026 to 7% in October from 6.4% in July, noting that the \"upward revisions\" reflect \"growing evidence of stronger growth potential supported by favorable demographic dynamics, a large and expanding domestic market, and continued structural reforms.\""
    ]
   }
  ],
