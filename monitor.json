@@ -1,14 +1,13 @@
 {
- "updated": "07-12-2026 11:01 PKT",
+ "updated": "07-12-2026 11:16 PKT",
  "gold": {
-  "price": 3755.82,
+  "price": 3770.86,
   "open": 3790.45,
   "high": 3823.65,
   "low": 3753.19,
-  "chg": -0.91,
+  "chg": -0.52,
   "src": "XAUUSD Spot",
   "spark": [
-   3793.6,
    3793.52,
    3793.52,
    3793.6,
@@ -55,14 +54,15 @@
    3763.58,
    3755.08,
    3755.65,
-   3755.82
+   3768.11,
+   3770.86
   ]
  },
  "markets": [
   {
    "name": "Silver (fut)",
-   "price": 45.845,
-   "chg": 0.35,
+   "price": 45.985,
+   "chg": 0.66,
    "spark": [
     52.564,
     51.101,
@@ -83,13 +83,13 @@
     44.237,
     45.926,
     45.683,
-    45.845
+    45.985
    ]
   },
   {
    "name": "Dollar Index",
-   "price": 105.004,
-   "chg": 0.1,
+   "price": 104.983,
+   "chg": 0.08,
    "spark": [
     101.65,
     102.23,
@@ -110,7 +110,7 @@
     104.84,
     105.04,
     104.9,
-    105.004
+    104.983
    ]
   },
   {
@@ -141,9 +141,38 @@
    ]
   },
   {
+   "name": "US 10Y Yield",
+   "price": 5.022,
+   "chg": -1.06,
+   "spark": [
+    4.894,
+    4.837,
+    4.859,
+    4.864,
+    4.983,
+    4.998,
+    5.103,
+    5.154,
+    5.121,
+    5.103,
+    5.066,
+    5.052,
+    4.912,
+    4.918,
+    4.904,
+    4.848,
+    4.936,
+    4.923,
+    5.054,
+    5.076,
+    5.076,
+    5.022
+   ]
+  },
+  {
    "name": "EUR/USD",
-   "price": 1.0826,
-   "chg": 0.12,
+   "price": 1.0828,
+   "chg": 0.14,
    "spark": [
     1.1147,
     1.1222,
@@ -165,13 +194,13 @@
     1.0858,
     1.0844,
     1.0813,
-    1.0826
+    1.0828
    ]
   },
   {
    "name": "GBP/USD",
-   "price": 1.2988,
-   "chg": 0.17,
+   "price": 1.2989,
+   "chg": 0.18,
    "spark": [
     1.336,
     1.3442,
@@ -193,13 +222,13 @@
     1.3015,
     1.3017,
     1.2966,
-    1.2988
+    1.2989
    ]
   },
   {
    "name": "USD/JPY",
-   "price": 160.812,
-   "chg": -0.08,
+   "price": 160.816,
+   "chg": -0.07,
    "spark": [
     158.292,
     157.983,
@@ -221,13 +250,13 @@
     160.71,
     160.578,
     160.935,
-    160.812
+    160.816
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1486.7,
-   "chg": 3.91,
+   "price": 1490.6,
+   "chg": 4.19,
    "spark": [
     1408.04,
     1407.25,
@@ -276,13 +305,13 @@
     1467.16,
     1479.63,
     1484.44,
-    1487.27
+    1490.3
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 47850.3,
-   "chg": 3.16,
+   "price": 48095.1,
+   "chg": 3.68,
    "spark": [
     44777.1,
     45120.7,
@@ -331,7 +360,7 @@
     47167.0,
     47478.3,
     47805.2,
-    47890.2
+    48095.1
    ]
   }
  ],
@@ -412,25 +441,25 @@
  "cal_mode": "upcoming",
  "news": [
   {
-   "ts": 1796623308.193532,
+   "ts": 1796624208.353918,
    "title": "Gold prices retreat as investors weigh Fed tightening outlook",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-rises-for-fourth-day-as-traders-reassess-fed-rate-outlook-ahead-of-meeting-5069815",
-   "t": "07 Dec \u00b7 11:01 AM"
+   "t": "07 Dec \u00b7 11:16 AM"
   },
   {
-   "ts": 1796623308.193532,
+   "ts": 1796624208.353918,
    "title": "Iranian president says Iran is ready for dialogue with US",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/iranian-president-says-iran-is-ready-for-dialogue-with-us-5067672",
-   "t": "07 Dec \u00b7 11:01 AM"
+   "t": "07 Dec \u00b7 11:16 AM"
   },
   {
-   "ts": 1796623308.193532,
+   "ts": 1796624208.353918,
    "title": "Gold rebounds after U.S. jobs data shows unexpected employment decline",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-holds-weekly-advance-as-crypto-selloff-revives-safehaven-demand-5065990",
-   "t": "07 Dec \u00b7 11:01 AM"
+   "t": "07 Dec \u00b7 11:16 AM"
   },
   {
    "ts": 1796614651.0,
@@ -554,6 +583,12 @@
  ],
  "tweets": [
   {
+   "ts": 1796612311.0,
+   "title": "US Federal Funds Rate",
+   "src": "ForexFactory",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9UUk93aC1TX3FRWHNNNUp2bFdvcHNxejFBVkNzRl9ReXo4UXh2aGhCdFJDNjc4bHd2UHY1UjhaSHludi1rR1B0SWlsSDFEQk1jSHZTamJfenhydWRBSDRmVUpsMXRlMzV3YmR3VGFB?oc=5"
+  },
+  {
    "ts": 1796602543.0,
    "title": "Gold with No Drama",
    "src": "ForexFactory",
@@ -564,12 +599,6 @@
    "title": "TRADING ON FOMC DAY",
    "src": "ForexFactory",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBLbklQNUN5TkVBQTRHZ0JEUm5PSmJFUjZuaVZfaGEweDVGcHBPdGllaXVzcDVuLU9VbDFSalAxeTVYcGZPVzkwczJhUUJ6N3hwd0NqZEljQlEwWUlNUjFucUpNMU10dlptOEFQTGxTVXM?oc=5"
-  },
-  {
-   "ts": 1796572615.0,
-   "title": "US Federal Funds Rate",
-   "src": "ForexFactory",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9UUk93aC1TX3FRWHNNNUp2bFdvcHNxejFBVkNzRl9ReXo4UXh2aGhCdFJDNjc4bHd2UHY1UjhaSHludi1rR1B0SWlsSDFEQk1jSHZTamJfenhydWRBSDRmVUpsMXRlMzV3YmR3VGFB?oc=5"
   },
   {
    "ts": 1796539500.0,
@@ -598,7 +627,6 @@
   "FXStreet: HTTP Error 403: Forbidden",
   "article: 3/10 no body",
   "ff-tweets https://www.forexfactory.com/rss: HTTP Error 403: Forbidden",
-  "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden",
-  "ff-tweets google-news: HTTP Error 429: Too Many Requests"
+  "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden"
  ]
 }
