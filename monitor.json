@@ -1,14 +1,13 @@
 {
- "updated": "08-12-2026 05:46 PKT",
+ "updated": "08-12-2026 06:01 PKT",
  "gold": {
-  "price": 3769.27,
-  "open": 3795.67,
+  "price": 3762.46,
+  "open": 3768.61,
   "high": 3798.95,
   "low": 3747.7,
-  "chg": -0.7,
+  "chg": -0.16,
   "src": "XAUUSD Spot",
   "spark": [
-   3762.6,
    3758.74,
    3764.22,
    3758.82,
@@ -55,14 +54,15 @@
    3782.17,
    3779.99,
    3769.09,
-   3769.27
+   3764.82,
+   3762.46
   ]
  },
  "markets": [
   {
    "name": "Silver (fut)",
-   "price": 45.5,
-   "chg": -0.4,
+   "price": 45.36,
+   "chg": -0.71,
    "spark": [
     52.564,
     51.101,
@@ -83,12 +83,12 @@
     44.237,
     45.926,
     45.683,
-    45.5
+    45.36
    ]
   },
   {
    "name": "Dollar Index",
-   "price": 104.675,
+   "price": 104.679,
    "chg": -0.21,
    "spark": [
     101.65,
@@ -110,7 +110,7 @@
     104.84,
     105.04,
     104.9,
-    104.675
+    104.679
    ]
   },
   {
@@ -169,8 +169,8 @@
   },
   {
    "name": "EUR/USD",
-   "price": 1.0873,
-   "chg": 0.48,
+   "price": 1.0875,
+   "chg": 0.5,
    "spark": [
     1.1147,
     1.1222,
@@ -193,12 +193,12 @@
     1.0844,
     1.0813,
     1.0822,
-    1.0873
+    1.0875
    ]
   },
   {
    "name": "GBP/USD",
-   "price": 1.2993,
+   "price": 1.2992,
    "chg": 0.06,
    "spark": [
     1.336,
@@ -222,13 +222,13 @@
     1.3017,
     1.2966,
     1.2985,
-    1.2993
+    1.2992
    ]
   },
   {
    "name": "USD/JPY",
-   "price": 160.292,
-   "chg": -0.28,
+   "price": 160.313,
+   "chg": -0.27,
    "spark": [
     158.292,
     157.983,
@@ -251,15 +251,14 @@
     160.578,
     160.935,
     160.74,
-    160.292
+    160.313
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1433.05,
-   "chg": -0.62,
+   "price": 1432.0,
+   "chg": -0.69,
    "spark": [
-    1351.19,
     1368.37,
     1390.4,
     1390.04,
@@ -306,15 +305,15 @@
     1450.63,
     1452.61,
     1442.16,
-    1433.05
+    1434.15,
+    1432.0
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 46888.7,
-   "chg": -1.08,
+   "price": 46845.4,
+   "chg": -1.17,
    "spark": [
-    43479.6,
     43695.3,
     44094.4,
     43989.1,
@@ -361,7 +360,8 @@
     47671.0,
     47670.7,
     47400.0,
-    46888.7
+    46933.9,
+    46845.4
    ]
   }
  ],
@@ -442,32 +442,65 @@
  "cal_mode": "upcoming",
  "news": [
   {
-   "ts": 1796690805.307704,
+   "ts": 1796691703.969745,
    "title": "USDA resumes operations in Mexico\u2019s Michoacan after brief disruption, industry group says",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/us-security-request-pauses-avocado-shipment-work-in-mexicos-michoacan-industry-group-says-5071664",
-   "t": "08 Dec \u00b7 05:46 AM"
+   "t": "08 Dec \u00b7 06:01 AM"
   },
   {
-   "ts": 1796690805.307704,
+   "ts": 1796691703.969745,
    "title": "Oil grades rise as Middle East shipping attacks spread",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/oil-grades-rise-as-middle-east-shipping-attacks-spread-93CH-5071995",
-   "t": "08 Dec \u00b7 05:46 AM"
+   "t": "08 Dec \u00b7 06:01 AM"
   },
   {
-   "ts": 1796690805.307704,
+   "ts": 1796691703.969745,
    "title": "Gold prices retreat as investors weigh Fed tightening outlook",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-rises-for-fourth-day-as-traders-reassess-fed-rate-outlook-ahead-of-meeting-5069815",
-   "t": "08 Dec \u00b7 05:46 AM"
+   "t": "08 Dec \u00b7 06:01 AM"
   },
   {
-   "ts": 1796690805.307704,
+   "ts": 1796691703.969745,
    "title": "Vance: US not in major combat operations with Iran after downed jet near Hormuz Strait",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/vance-us-not-in-major-combat-operations-with-iran-after-downed-jet-near-hormuz-strait-5071649",
-   "t": "08 Dec \u00b7 05:46 AM"
+   "t": "08 Dec \u00b7 06:01 AM"
+  },
+  {
+   "ts": 1796689627.0,
+   "title": "PBOC is expected to set the USD/CNY reference rate at 6.6635 \u2013 Reuters estimate",
+   "src": "investingLive",
+   "link": "https://investinglive.com/central-banks/pboc-is-expected-to-set-the-usd-cny-reference-rate-at-6-6-reuters-estimate/",
+   "t": "08 Dec \u00b7 05:27 AM",
+   "body": [
+    "The People\u2019s Bank of China is due to set the daily USD/CNY reference rate at around 0115 GMT (2115 US Eastern time), a fixing that remains one of the most closely watched signals in Asian foreign exchange markets.",
+    "China operates a managed floating exchange rate system, under which the renminbi (yuan) is allowed to trade within a prescribed band around a central reference rate, or midpoint, set each trading day by the PBOC. The current trading band permits the currency to move plus or minus 2% from the official midpoint during onshore trading hours.",
+    "Each morning, the PBOC determines the midpoint based on a range of inputs. These include the previous day\u2019s closing price, movements in major currencies, particularly the US dollar, broader international FX conditions, and domestic economic considerations such as capital flows, growth momentum and financial stability objectives. The midpoint is not a purely mechanical calculation, allowing policymakers discretion to guide market expectations.",
+    "Once the midpoint is announced, onshore USD/CNY is free to trade within the allowable band. If market pressures push the yuan toward either edge of that range, the central bank may step in to smooth volatility. Intervention can take the form of direct buying or selling of yuan, adjustments to liquidity conditions, or guidance through state-owned banks.",
+    "As a result, the daily fixing is often interpreted as a policy signal rather than just a technical reference point. A stronger-than-expected CNY midpoint is typically read as a sign the PBOC is leaning against depreciation pressure, while a weaker fixing for the CNY can indicate tolerance for a softer currency, often in response to dollar strength or domestic economic headwinds.",
+    "In periods of heightened global volatility, such as shifts in US rate expectations, trade tensions or capital flow pressures, the fixing takes on added significance. For investors, it provides insight into Beijing\u2019s currency priorities, balancing competitiveness, capital stability and financial market confidence."
+   ]
+  },
+  {
+   "ts": 1796688465.0,
+   "title": "UK card spending rises 2.6% in November but trails 3.6% inflation as shoppers retreat",
+   "src": "investingLive",
+   "link": "https://investinglive.com/news/uk-card-spending-rises-2-6-in-november-but-trails-3-6-inflation-as-shoppers-retreat/",
+   "t": "08 Dec \u00b7 05:07 AM",
+   "body": [
+    "The figures point to a squeeze on real household spending. That adds to the Bank of England's balancing act between inflation that is still elevated and softening demand, and it may temper expectations for any further tightening. For sterling, the data is a mild negative at the margin, though it is unlikely to drive the currency without confirmation from official retail sales and inflation figures. The divergence within the consumer sector is clear. Non-food retailers and discretionary names look most exposed going into Christmas, while digital content, subscriptions and grocers are holding up better.",
+    "British shoppers are spending more in cash terms but less in real terms. Essentials and a blockbuster video game are taking a bigger share of tight budgets, while Black Friday failed to rescue the high street.",
+    "British consumers spent more in November than in any month since early 2025, but not enough to keep up with prices, as cautious households put essentials ahead of discretionary purchases and Black Friday failed to deliver its usual lift. Card spending tracked by Barclays rose 2.6% from a year earlier, up from 2.3% in October and the fastest pace since April 2025, but still well short of Britain's 3.6% inflation rate in October, according to data reported by Reuters.",
+    "That gap is the key detail. Spending growth below inflation means that, in real terms, households bought less than a year earlier, even as the cash value of their spending rose. The mix also points to caution. Spending on essentials rose 3.7%, while non-essential spending grew just 2.2%, suggesting that more of the household budget is going on necessities and less on discretionary items.",
+    "The biggest bright spot was entertainment at home. Spending on digital content and subscriptions jumped about 14%, a five-year high, driven by the release of the video game Grand Theft Auto 6. Barclays also found that nearly half of consumers had stocked up on goods after government calls for households to prepare for possible emergencies, which may have flattered spending on essentials.",
+    "The household mood remains fragile. Barclays' measure of consumers' confidence in their own finances fell to its lowest level since October 2025, a sign that the cost of living is still weighing on spending decisions.",
+    "Figures from the British Retail Consortium painted a weaker picture for shops. Total retail sales rose 0.6% from November 2025, a below-average result and a sharp slowdown from 1.5% in October, while like-for-like sales, which strip out changes in store space, edged up just 0.2% after 1.1% the month before. Food sales rose 2.6%, but non-food sales fell 1.1%. The BRC's chief executive said Black Friday promotions had not been enough to give November its usual boost, as the high cost of living kept shoppers focused on food rather than discretionary purchases.",
+    "The two surveys measure different things, which helps explain the gap between them. Barclays tracks card spending across all categories, including services and digital purchases, while the BRC covers sales at retailers only. Together they suggest consumers are still spending, but are shifting their money towards essentials, subscriptions and home entertainment and away from the high street.",
+    "For retailers, the data raise the stakes for the final weeks of the Christmas trading period, when a large share of annual profit is typically made. For policymakers, spending growth that trails inflation, alongside falling confidence, adds to signs that higher prices are squeezing households, a point that will feature in the debate over how much further inflation pressure the economy can absorb."
+   ]
   },
   {
    "ts": 1796687711.0,
@@ -533,42 +566,6 @@
     "On the downside, the low from NOvember 25 was at 0.6558. The low on December 4 was just below that level at 0.6553 . If sellers push through that that area, look for downside momentum to continue.",
     "A technical level gives you a place to define risk. The price action after the break helps you judge whether the move has legs. For example, if the AUDUSD breaks above 0.6622 and buyers step in on a pullback to that level, the old resistance is starting to act as support. Buyers can lean against it to define close risk. If the price falls back below and stays there, the bullish bias from the break fades."
    ]
-  },
-  {
-   "ts": 1796667835.0,
-   "title": "The bond king is buying gold and UBS sees a return to $5,000",
-   "src": "investingLive",
-   "link": "https://investinglive.com/commodities/the-bond-king-is-buying-gold-and-ubs-sees-a-return-to-5-000/",
-   "t": "07 Dec \u00b7 11:23 PM",
-   "body": [
-    "The bond king is increasingly interested in owning something other than bonds.",
-    "DoubleLine founder Jeffrey Gundlach is using the rout in gold to aggressively rebuild his position in the precious metal. At the same time, UBS is out with a report arguing that the recent price declines represent a reset in the gold market rather than the end of the bull market.",
-    "Gundlach spoke with Julia La Roche and outlined his strategy for buying gold. At midyear, he had cut his gold allocation to 5% while maintaining a 15% allocation to a broad commodity index.",
-    "Once gold fell below $4,000, he adopted a simple formula: For every $100 decline in gold, he shifts one percentage point of his portfolio from the commodity index into gold.",
-    "At $3,600, that translates into a 9% weighting in gold and 11% in commodities. However, he's now contemplating going beyond that formula and taking his gold allocation all the way up to 15%. He sees considerable support at $3,500 and says he's the most bullish on gold since June 2025.",
-    "What's particularly interesting is that he's doing it on the eve of an expected Fed rate hike.",
-    "Much of his thinking revolves around the increasingly precarious fiscal position of the United States and the sheer amount of debt that's being issued.",
-    "He calculates that 98.4% of US federal tax receipts are now consumed by interest payments and entitlements. That means virtually everything else the US government does, including defence spending, is financed with borrowed money.",
-    "Add in the increasingly debt-funded AI investment boom and Gundlach's assessment is a simple one: There are too many bonds.",
-    "Meanwhile, UBS is taking down its near-term gold forecasts but is increasingly constructive on the outlook further out.",
-    "\"We think current levels look attractive for longer-term buyers, even if the market needs time to regain its footing,\" UBS writes.",
-    "The distinction here is an important one. UBS is acknowledging that it's been wrong about gold this year but isn't backing away from the fundamental thesis. In fact, it's raising its forecasts for 2028 and 2029.",
-    "The bank highlights three main drivers of the recent gold rout: higher real interest rates, a stronger US dollar and liquidity-driven selling amid the broader turmoil in financial markets.",
-    "That last one is particularly interesting because gold can be a victim of its own liquidity. When investors are facing margin calls or looking to cover losses elsewhere, they sell what they can rather than what they want to."
-   ]
-  },
-  {
-   "ts": 1796666902.0,
-   "title": "US finds strong demand in three-year Treasury note sale",
-   "src": "investingLive",
-   "link": "https://investinglive.com/forex/us-finds-strong-demand-in-three-year-treasury-note-sale/",
-   "t": "07 Dec \u00b7 11:08 PM",
-   "body": [
-    "That's a strong auction right across the board. The stop through is notable but perhaps even more impressive is that primary dealers were left with just 7.9% of the sale. That's an indication of exceptionally healthy end-user demand.",
-    "US 3-year yields edged lower following the results and are now down 1.6 bps on the day to 4.81%.",
-    "For all the angst about US deficits and the sheer volume of Treasury issuance, there certainly isn't a shortage of buyers at these levels. The question is whether that appetite extends further out the curve.",
-    "US 10-year yields are down 1 bps to 5.01% today as we await Wednesday's FOMC decision, which is fully priced for a hike. Further out, there are 75 bps in hikes priced in through 2027, including this week's hike."
-   ]
   }
  ],
  "tweets": [
@@ -579,7 +576,7 @@
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9UUk93aC1TX3FRWHNNNUp2bFdvcHNxejFBVkNzRl9ReXo4UXh2aGhCdFJDNjc4bHd2UHY1UjhaSHludi1rR1B0SWlsSDFEQk1jSHZTamJfenhydWRBSDRmVUpsMXRlMzV3YmR3VGFB?oc=5"
   },
   {
-   "ts": 1796669759.0,
+   "ts": 1796669899.0,
    "title": "Is the Fed About to Make a Huge Mistake? with Andreas Steno & Mikkel Rosenvold",
    "src": "ForexFactory",
    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9PR0cyOUxYS2JDRDhoZkFmdEwzcUI3OC0zck9uYTRsLWQyRmpYWmlFLWNrRGk0aHhxaGZLQ2gyUTdNU01Tc3FMM29BUGhQLVBvdXRGMHlXU2FZWlh0akFYeVczZUYtLTRwdWxmeC0tSno5elZPeEJFcXRvOFVmd9IBgwFBVV95cUxPN3NUcGEyalE1eU9DQTZvbl9nalVBZGRyRUw2TTVNSGhGbm9MMTgxTkpQWnRHdkRFeUNwNzVicGpSbEVzZ3k4cjl2eGdPaDE0RU4xZExuRWV5cUhySFAtdHE1aGpXajBvVzBybVg4NzQzalJuS3FpZEpfeFJaRjA2RjF6WQ?oc=5"
