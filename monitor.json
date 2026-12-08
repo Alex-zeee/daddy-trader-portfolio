@@ -1,14 +1,13 @@
 {
- "updated": "09-12-2026 01:46 PKT",
+ "updated": "09-12-2026 02:01 PKT",
  "gold": {
-  "price": 3765.97,
-  "open": 3781.2,
+  "price": 3761.54,
+  "open": 3778.51,
   "high": 3798.81,
   "low": 3757.02,
-  "chg": -0.4,
+  "chg": -0.45,
   "src": "XAUUSD Spot",
   "spark": [
-   3774.85,
    3779.8,
    3779.13,
    3779.56,
@@ -55,14 +54,15 @@
    3763.35,
    3763.59,
    3765.4,
-   3765.97
+   3762.84,
+   3761.54
   ]
  },
  "markets": [
   {
    "name": "Silver (fut)",
-   "price": 45.375,
-   "chg": 1.66,
+   "price": 45.315,
+   "chg": 1.53,
    "spark": [
     52.564,
     51.101,
@@ -84,13 +84,41 @@
     45.926,
     45.683,
     44.634,
-    45.375
+    45.315
+   ]
+  },
+  {
+   "name": "Dollar Index",
+   "price": 104.713,
+   "chg": 0.07,
+   "spark": [
+    101.65,
+    102.23,
+    102.91,
+    103.17,
+    103.41,
+    103.55,
+    103.49,
+    103.86,
+    103.9,
+    103.81,
+    104.32,
+    103.81,
+    103.67,
+    104.01,
+    104.39,
+    104.72,
+    104.84,
+    105.04,
+    104.9,
+    104.64,
+    104.713
    ]
   },
   {
    "name": "Oil WTI",
-   "price": 82.15,
-   "chg": 0.69,
+   "price": 82.25,
+   "chg": 0.81,
    "spark": [
     86.85,
     86.04,
@@ -112,7 +140,7 @@
     84.36,
     83.15,
     81.59,
-    82.15
+    82.25
    ]
   },
   {
@@ -145,8 +173,8 @@
   },
   {
    "name": "EUR/USD",
-   "price": 1.087,
-   "chg": 0.44,
+   "price": 1.0868,
+   "chg": 0.43,
    "spark": [
     1.1147,
     1.1222,
@@ -169,13 +197,13 @@
     1.0844,
     1.0813,
     1.0822,
-    1.087
+    1.0868
    ]
   },
   {
    "name": "GBP/USD",
-   "price": 1.3017,
-   "chg": 0.25,
+   "price": 1.3015,
+   "chg": 0.23,
    "spark": [
     1.336,
     1.3442,
@@ -198,12 +226,12 @@
     1.3017,
     1.2966,
     1.2985,
-    1.3017
+    1.3015
    ]
   },
   {
    "name": "USD/JPY",
-   "price": 160.767,
+   "price": 160.774,
    "chg": 0.02,
    "spark": [
     158.292,
@@ -227,15 +255,14 @@
     160.578,
     160.935,
     160.74,
-    160.767
+    160.774
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1434.36,
-   "chg": -0.53,
+   "price": 1430.2,
+   "chg": -0.82,
    "spark": [
-    1439.49,
     1425.55,
     1430.68,
     1429.65,
@@ -282,15 +309,15 @@
     1425.5,
     1438.47,
     1433.95,
-    1434.15
+    1433.43,
+    1430.62
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 47510.0,
-   "chg": 0.23,
+   "price": 47398.7,
+   "chg": -0.0,
    "spark": [
-    46489.8,
     45771.0,
     46385.8,
     46156.6,
@@ -337,7 +364,8 @@
     46887.5,
     47590.3,
     47658.3,
-    47524.0
+    47442.3,
+    47398.7
    ]
   }
  ],
@@ -418,25 +446,65 @@
  "cal_mode": "upcoming",
  "news": [
   {
-   "ts": 1796762804.25981,
+   "ts": 1796763702.35864,
    "title": "Copper climbs above $12,000 ahead of Fed rate decision",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/copper-climbs-above-12000-ahead-of-fed-rate-decision-93CH-5074518",
-   "t": "09 Dec \u00b7 01:46 AM"
+   "t": "09 Dec \u00b7 02:01 AM"
   },
   {
-   "ts": 1796762804.25981,
+   "ts": 1796763702.35864,
    "title": "Gold prices mixed as investors weigh Fed outlook ahead of policy meeting",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-prices-mixed-as-investors-weigh-fed-outlook-ahead-of-policy-meeting-5072260",
-   "t": "09 Dec \u00b7 01:46 AM"
+   "t": "09 Dec \u00b7 02:01 AM"
   },
   {
-   "ts": 1796762804.25981,
+   "ts": 1796763702.35864,
    "title": "USDA resumes operations in Mexico\u2019s Michoacan after brief disruption, industry group says",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/us-security-request-pauses-avocado-shipment-work-in-mexicos-michoacan-industry-group-says-5071664",
-   "t": "09 Dec \u00b7 01:46 AM"
+   "t": "09 Dec \u00b7 02:01 AM"
+  },
+  {
+   "ts": 1796762231.0,
+   "title": "EURUSD Technicals: The 100 and 200 hour MAs are doing its job of providing support and resistance",
+   "src": "investingLive",
+   "link": "https://investinglive.com/technical-analysis/eurusd-technicals-the-100-and-200-hour-mas-are-doing-its-job-of-providing-support-and-resistance/",
+   "t": "09 Dec \u00b7 01:37 AM",
+   "body": [
+    "The EURUSD is stuck in a \"ping-pong\" range with the 100 hour MA providing support and the 200 hour MA providing resistance.",
+    "Recall from yesterday that the EURUSD broke above its 100-hour moving average with momentum See chart below. The pair also moved above that moving average on Friday after the US jobs report, but on that break it was quickly reversed. With yesterday's move, the price got above the moving average and stayed above it. That gave the buyers the short-term edge and put the 200-hour moving average in play as the next target.",
+    "In trading today, the EURUSD moved sideways, allowing the falling 200-hour moving average to catch up with the price. In the late Asian and early European session, willing sellers leaned against that moving average and pushed the pair lower.",
+    "The decline ended up extending to the 100-hour moving average at 1.08365, where buyers leaned against the level late in the European session. The bounce carried into North American trading and took the price back to the 200-hour moving average, now at 1.08729. Sellers leaned against it for a second time and have pushed the price modestly lower.",
+    "The battle lines are set. The 100-hour moving average at 1.08365 is support, and the 200-hour moving average at 1.08729 is resistance. Traders can lean against either edge or wait for a break with momentum.",
+    "When the price is ping-ponging between two moving averages, each gives traders a nearby level to lean against. Buyers leaning against the 100-hour moving average can define their risk just below it. Sellers leaning against the 200-hour moving average can define their risk just above it.",
+    "If you\u2019re trading the break, watch what happens after the price crosses the moving average. Does it extend with momentum? If it comes back to test the level, does former resistance hold as support or former support hold as resistance? Friday\u2019s quick reversal showed what happens when buyers can\u2019t stay above a level. Monday\u2019s follow-through gave them a shot at the next target.",
+    "Recall from yesterday, the price of the EURUSD pair broke above its 100 hour moving average with momentum. On Friday, after the US jobs report the price also extended above that moving average, but it was quickly reversed. Getting above and staying above was more bullish with the 200 hour moving averages the next target above.",
+    "In trading today, the price moved sideways and in doing so allowed for the 200 hour moving average to catch up with the price. During the late Asian/early European session, the price found willing sellers against that moving average and started to tick more to the downside. That selling continued until the price reached its 100 hour moving average at 1.08365. Buyers leaned against that level in the late European session started to move higher into the North American session. That momentum continued until once again reaching its 200 hour moving average currently at 1.08729. Sellers once again leaned against the level and have pushed the price modestly lower.",
+    "With the 100 hour moving average to finding support, and the 200 hour moving average defining resistance, they order lines have been set for both buyers and sellers. Traders will play the range and/or look for the break with momentum. Moving above the 200 hour moving average would have traders looking toward 1.09254 which was a swing level from November 30 and December 1. Moving above that level would next target another swing level at 1.0952 followed by the 38.2% retracement of the trend move down from the November 4 high. That level comes in at 1.09737.",
+    "Conversely, sellers against the 200 hour moving average would not want 8 100 hour moving average broken at 1.08365. Getting below that level would have traders looking toward 1.08049 followed by the low price from Friday's trade at 1.07891. Getting below that level would have the pair trading at the lowest level going back to April 2025 and would next target the March 27, 2025 low near 1.07337."
+   ]
+  },
+  {
+   "ts": 1796762073.0,
+   "title": "FOMC preview: The Fed is about to hike again but eyes are on the forecasts",
+   "src": "investingLive",
+   "link": "https://investinglive.com/central-banks/fomc-preview-the-fed-is-about-to-hike-again-and-markets-may-not-care/",
+   "t": "09 Dec \u00b7 01:34 AM",
+   "body": [
+    "All 93 economists in the latest Reuters poll expect a 25 bps hike on Wednesday, and futures put it as a certainty. The question is what comes next, and that's where the hawks will try to make some noise despite another meeting where Warsh is unlikely to offer much guidance. They will do that via new dots, possible dissents, and commentary after the blackout ends.",
+    "I don't see an edge in any of it. The market has run ahead of the Fed, so a hawkish surprise now has to beat a very hawkish market.",
+    "Including the 25 on Wednesday the Fed funds market prices in 85 bps of hiking by the end of 2027. That means two more next year and a good chance of a third. The Fed's previous dots had none after December, and the Street expects the new ones to show only one.",
+    "Look to the dots and forecasts to lead to a market kneejerk reaction",
+    "I don't tend to think the market takes the dots as seriously as the people talking on financial TV. They're changable and Warsh won't submit a dot, as in the past two SEP rounds. I'd give the dots less weight than usual but that's an out-of-consensus view.",
+    "The inflation forecasts also look too optimistic. The Fed has projected that soft landing every year since 2021 so credibility is basically shot, which is what Warsh is fighting with his hawkish talk. What's less certain is whether he will follow through and potentiall over-tighten.",
+    "October core CPI rose 0.3% m/m, which was Waller's threshold for 50 bps. Most of what came after was softer. PPI missed expectations, and November nonfarm payrolls fell 6k against an expected +90k, with 78k in downward revisions over the prior two months. Unemployment fell to 4.0%, but only because participation slipped. None of this stops a hike, but it weakens the case for a bigger move and for anything dramatically hawkish in the statement or commentary.",
+    "Waller has told the committee to either hike by 50 bps or toughen its message. He's offering to trade the bigger move for forward guidance from a chair who doesn't give it. Expect him to dissent, possibly with Cook and Logan. Hammack has said she prefers smaller, steadier moves, so I'd count her with the majority. These views are public and already priced.",
+    "Warsh won't give ground. He'll stay data-dependent, make no commitments, point to the recent volatility in financial conditions, and say there's a range of views on how much tightening is enough. That's how a chair explains why one hike was enough this time. It doesn't sound like someone ready to push back against market pricing.",
+    "Where I think the market moves is after Thursday's CPI as the dust settles. It's likely to drift lower owing to falling energy prices and that combined with the usual Santa Claus rally should give equity markets a positive finish to the year. The risk -- and it's a legitimate one -- is that the buying doesn't show up and it's a rush to the exits at year end. Something similar happened in 2018 in a episode that's been largely (and unfortunately) forgotten because of the snap rebound that followed.",
+    "The FOMC hiked on December 19, 2018, signalled more hikes for 2019, and Powell said balance-sheet runoff was on \"autopilot.\" Stocks sold off hard through the holidays. By January, Powell had switched to \"patience,\" and the Fed stopped hiking."
+   ]
   },
   {
    "ts": 1796753736.0,
@@ -530,43 +598,15 @@
     "All times Eastern. New Zealand\u2019s Wednesday decision falls on Tuesday evening in North America.",
     "In the morning video above, I take a look at the three major currency pairs\u2014EURUSD, USDJPY and GBPUSD\u2014from a technical perspective. For each pair, I outline the bias, the risk-defining levels and the targets that would give either the buyers or sellers more control."
    ]
-  },
-  {
-   "ts": 1796733079.0,
-   "title": "investingLive European news wrap: Markets consolidate as traders await the FOMC decision",
-   "src": "investingLive",
-   "link": "https://investinglive.com/news/investinglive-european-news-wrap-markets-consolidate-as-traders-await-the-fomc-decision/",
-   "t": "08 Dec \u00b7 05:31 PM",
-   "body": [
-    "It's been a very boring session given the lack of major economic releases and limited newsflow as traders continue to wait for the FOMC decision due tomorrow. The main event of the day was the RBA rate decision. The central bank kept its Cash Rate unchanged at 4.85% as widely expected with a unanimous decision. The statement maintained a hawkish tone, highlighting broad-based inflation pressures, elevated labour cost growth and upside risks to inflation expectations. The Board expects inflation to remain elevated through much of 2027 and considers it appropriate for financial conditions to remain restrictive for some time to ensure inflation returns sustainably to target.",
-    "Governor Bullock said the RBA's job is not yet done and that she is uncertain whether monetary policy is restrictive enough. While acknowledging that previous rate hikes are slowing the economy, she warned that 2027 will remain challenging and stressed there is no painless way to bring inflation down. Bullock also avoided providing forward guidance, noting that the Board had only considered holding rates steady at this meeting.",
-    "In terms of economic data, we only had the German industrial production report and the US NFIB small business optimism index, with markets mostly ignoring these low-tier releases. Germany's industrial production plunged 2.8% m/m in October, significantly worse than the -0.1% expected, while the previous month's increase was revised higher to 1.2% from 0.7%. The automotive sector was the main drag, with output falling 12.3% following September's unusually strong 16.6% rebound as some of the weakness reflects a reversal of previous gains. Declines were also recorded across energy, metal products, capital goods, consumer goods and intermediate goods, pointing to broader industrial weakness.",
-    "The NFIB Small Business Optimism Index fell 2.6 points to 95.2 in November, its lowest level since October 2024 and below the 53-year average of 98.0, while the Uncertainty Index rose 5 points to 89. Business owners became more pessimistic about future conditions and expansion plans, with hiring intentions also weakening. Labour shortages remained the biggest concern, while elevated costs and borrowing expenses continued to weigh on businesses. Overall, the data points to deteriorating small business confidence and growing uncertainty heading into 2027.",
-    "In the markets, the most notable movers were the US dollar and crude oil, as they recovered most of yesterday's losses. There was no catalyst backing the move though, so it could be just day-to-day noise ahead of the FOMC decision. Unfortunately, the choppy price action might persist in the American session given the lack of notable releases. There's the US Treasury Secretary Bessent holding a press conference on Iran at 14:30 GMT/09:30 ET, but unless he says something new that escalates or de-escalates the Middle East situation, it's unlikely to be market-moving."
-   ]
-  },
-  {
-   "ts": 1796728042.0,
-   "title": "Zcash gives back Bonsai-led gains as macro headwinds continue to weigh; focus shifts to the FOMC decision",
-   "src": "investingLive",
-   "link": "https://investinglive.com/cryptocurrency/zcash-gives-back-bonsai-led-gains-as-macro-headwinds-continue-to-weigh-focus-shifts-to-the-fomc-decision/",
-   "t": "08 Dec \u00b7 04:07 PM",
-   "body": [
-    "Zcash gave back most of its gains from the Bonsai announcement, a new quantum-resistant digital signature system developed by Zakura. As mentioned already on Friday, the problem now is that the macro backdrop remains unfavourable for the crypto market, as the more hawkish Fed, higher real yields and stronger US dollar continue to be strong headwinds.",
-    "Nevertheless, Zcash positioned itself as the leading cryptocurrency in the post-quantum security narrative. The Winklevoss brothers, co-founders of the crypto exchange Gemini, are heavily backing Zcash, predicting that the cryptocurrency could reach $5,000 within five years.",
-    "As a reminder, Bonsai is a new hash-based, quantum-resistant digital signature system designed to protect Zcash's transparent addresses. The team aims to bring the solution to the network within weeks.",
-    "Testing showed that a Ledger hardware wallet could generate a Bonsai signature in approximately 24 seconds, compared with nearly 11 minutes using an existing government-standardised alternative. Its signatures are also less than half the size, making the solution more practical for everyday transactions. Meanwhile, Zcash developers are working on broader cryptographic changes, with Project Tachyon planning to replace vulnerable components in its architecture with quantum-resistant alternatives.",
-    "Zcash is also making progress towards protecting its shielded ecosystem. Its Ironwood upgrade introduced quantum-recoverable notes, allowing funds to be migrated into a future post-quantum protocol if existing cryptography becomes vulnerable. Separately, Shielded Labs has launched Project Epoch, which aims to develop a new quantum-resistant shielded pool. Several Zcash development organisations, including ZODL, the Zcash Foundation, Valar Group and Project Tachyon, are now coordinating efforts to accelerate the transition.",
-    "Although these developments are encouraging, Zcash has not yet achieved full post-quantum security. Bonsai is still awaiting deployment, while the new shielded protocol remains under research and development. Nevertheless, Zcash is making tangible progress on both transaction signatures and long-term fund protection, strengthening its position as one of the leading projects in the post-quantum cryptocurrency narrative.",
-    "Looking ahead, aggressive liquidations such as those we\u2019ve seen in the crypto market generally precede trend reversals, but the upside in Zcash will likely remain limited as long as the macro environment remains unfavourable. A less hawkish Fed or an end to the Iran war could help improve risk sentiment and support a lasting reversal.",
-    "On the daily chart, we can see that Zcash rejected the resistance zone around the 980.00 level and it\u2019s now approaching the 680.00 support again. We can expect the buyers to step in around the support, with a defined risk below it, to position for a rally back into the resistance. The sellers, on the other hand, will want to see the price breaking lower to pile in for a drop into the 500.00 level next.",
-    "On the 4 hour chart, we have a minor downward trendline defining the bearish momentum. The sellers will likely lean on the trendline, with a defined risk above it, to keep targeting new lows. The buyers, on the other hand, will look for a break higher to pile in for a rally into the resistance next.",
-    "On the 1 hour chart, there\u2019s not much we can add here as the sellers will have a better risk to reward setup around the trendline, while the buyers will likely wait for either a break above it or a dip into the key support zone. The red lines define the average daily range for today.",
-    "Tomorrow we have the FOMC rate decision. On Thursday, we get the US CPI report and the latest US Jobless Claims figures. On Friday, we conclude the week with a few Fed speakers likely commenting on the US CPI data and the FOMC decision."
-   ]
   }
  ],
  "tweets": [
+  {
+   "ts": 1796752295.0,
+   "title": "US FOMC Economic Projections",
+   "src": "ForexFactory",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9LVnlJTGtIeDlQT1VfVVpfZnlEdi1rcWl3d0RVS2ZMWl9lOTJSZGltZmJkY0ctalNLVzFSVUJoOW0zX2xlZEcyYTRwY1BKM1JmY1JCODJmSEl1LWpVcUhxeHpjMHhPcFBzVEw4SjhXMXVpbFlvYjZsVHRR?oc=5"
+  },
   {
    "ts": 1796750384.0,
    "title": "Operation Economic Outcast Targets Major Oil Network",
@@ -596,12 +636,6 @@
    "title": "The Iranian IRGC Navy reports that a tanker experienced a mine explosion and subsequently caught fire in the Strait of Hormuz",
    "src": "ForexFactory",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMzU2WDlCT09pT0wwQnhNblFLT0xpMzBhaElncHRoTl9ZVjlnUVF2QTNUWmdkWUZqYnFkRjROTGc3RlJqU01JQlh6TU13V0xjZWx5XzdDRzFleFNCSGl3ckozT0ZuSHBhT0ZpeER4X3RTeXgwb3hOZFF3cWExRUN1SzRoVHE3SmQ2aUJBdTN30gGTAUFVX3lxTE9GT2RTZGtXWjUzMEdUWm81QkpOQmx4ZUNBUU9HcVhuYzBrLVdNMzBnNkJvU3A0RFJtUWtvT2tiVUFwQlgyUjFYRF9SdmhkbnBPazVnX0VyMklPdzNKa2N1cXFKaGM0Y00zS3c3Sm5rb0pyUXVxeElwOHlWWFdXU2Y5VC1haW9YVFlVRXVTZTJfWXFldw?oc=5"
-  },
-  {
-   "ts": 1796700660.0,
-   "title": "RBA: Media Conference \u2013 Monetary Policy Decision",
-   "src": "ForexFactory",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUV91Ri1QZFBZTFdQdE5oTmdXazNheG5JZTFLUVBvNHZTa2N6VkpMYTVxVk9TVG9uS3J0VFRkT05mNVZuVG1jWVkyRlFSSktmM0lUOU5fb2FsWHdtandRUHJQWWxXODlqZ3ZJa045WFlpdkRLZzJadDk0NDg0N0NjcEFBcjAxZi1qYWxXM3FSMTnSAZYBQVVfeXFMUHVlajhlWFA2NjhaV0VwVmQ3OVUwM2lENTdVRVJkeHhaYmhlbVltWWVsaURCbGppU2taU21DdVMxRWxGZW9zVUZYRk5rOFNhZ0pUNGpITkptbk5XbFl3MG04NnhwSmtNdUZ0NzZmVXNlbXhKNkxHV2dkWjBGRjR3dzNzZ2VJTVJ2ZFdqaG9fY21zWEpEbWxR?oc=5"
   }
  ],
  "sentiment": {
