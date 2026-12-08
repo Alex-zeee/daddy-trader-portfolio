@@ -1,14 +1,13 @@
 {
- "updated": "08-12-2026 05:16 PKT",
+ "updated": "08-12-2026 05:31 PKT",
  "gold": {
-  "price": 3781.61,
-  "open": 3820.03,
-  "high": 3823.65,
+  "price": 3780.92,
+  "open": 3810.18,
+  "high": 3812.65,
   "low": 3747.7,
-  "chg": -1.01,
+  "chg": -0.77,
   "src": "XAUUSD Spot",
   "spark": [
-   3758.69,
    3756.91,
    3762.6,
    3758.74,
@@ -55,10 +54,38 @@
    3775.77,
    3778.67,
    3782.17,
-   3781.61
+   3779.99,
+   3780.92
   ]
  },
  "markets": [
+  {
+   "name": "Silver (fut)",
+   "price": 45.565,
+   "chg": -0.26,
+   "spark": [
+    52.564,
+    51.101,
+    51.881,
+    49.972,
+    49.031,
+    46.785,
+    47.288,
+    44.999,
+    44.318,
+    41.035,
+    43.147,
+    40.76,
+    40.052,
+    43.167,
+    42.918,
+    42.798,
+    44.237,
+    45.926,
+    45.683,
+    45.565
+   ]
+  },
   {
    "name": "Dollar Index",
    "price": 104.675,
@@ -88,8 +115,8 @@
   },
   {
    "name": "Oil WTI",
-   "price": 81.08,
-   "chg": -2.49,
+   "price": 81.14,
+   "chg": -2.42,
    "spark": [
     86.85,
     86.04,
@@ -110,7 +137,7 @@
     86.99,
     84.36,
     83.15,
-    81.08
+    81.14
    ]
   },
   {
@@ -142,8 +169,8 @@
   },
   {
    "name": "EUR/USD",
-   "price": 1.0878,
-   "chg": 0.52,
+   "price": 1.0875,
+   "chg": 0.5,
    "spark": [
     1.1147,
     1.1222,
@@ -166,13 +193,13 @@
     1.0844,
     1.0813,
     1.0822,
-    1.0878
+    1.0875
    ]
   },
   {
    "name": "GBP/USD",
-   "price": 1.2999,
-   "chg": 0.1,
+   "price": 1.2996,
+   "chg": 0.08,
    "spark": [
     1.336,
     1.3442,
@@ -195,13 +222,13 @@
     1.3017,
     1.2966,
     1.2985,
-    1.2999
+    1.2996
    ]
   },
   {
    "name": "USD/JPY",
-   "price": 160.211,
-   "chg": -0.33,
+   "price": 160.223,
+   "chg": -0.32,
    "spark": [
     158.292,
     157.983,
@@ -224,13 +251,13 @@
     160.578,
     160.935,
     160.74,
-    160.211
+    160.223
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1444.16,
-   "chg": 0.15,
+   "price": 1439.1,
+   "chg": -0.2,
    "spark": [
     1351.19,
     1368.37,
@@ -279,13 +306,13 @@
     1450.63,
     1452.61,
     1442.16,
-    1444.16
+    1439.1
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 47464.9,
-   "chg": 0.14,
+   "price": 47133.9,
+   "chg": -0.56,
    "spark": [
     43479.6,
     43695.3,
@@ -334,7 +361,7 @@
     47671.0,
     47670.7,
     47400.0,
-    47464.9
+    47133.9
    ]
   }
  ],
@@ -415,25 +442,25 @@
  "cal_mode": "upcoming",
  "news": [
   {
-   "ts": 1796689002.047377,
+   "ts": 1796689905.085598,
    "title": "Oil grades rise as Middle East shipping attacks spread",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/oil-grades-rise-as-middle-east-shipping-attacks-spread-93CH-5071995",
-   "t": "08 Dec \u00b7 05:16 AM"
+   "t": "08 Dec \u00b7 05:31 AM"
   },
   {
-   "ts": 1796689002.047377,
+   "ts": 1796689905.085598,
    "title": "Gold prices retreat as investors weigh Fed tightening outlook",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-rises-for-fourth-day-as-traders-reassess-fed-rate-outlook-ahead-of-meeting-5069815",
-   "t": "08 Dec \u00b7 05:16 AM"
+   "t": "08 Dec \u00b7 05:31 AM"
   },
   {
-   "ts": 1796689002.047377,
+   "ts": 1796689905.085598,
    "title": "Vance: US not in major combat operations with Iran after downed jet near Hormuz Strait",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/vance-us-not-in-major-combat-operations-with-iran-after-downed-jet-near-hormuz-strait-5071649",
-   "t": "08 Dec \u00b7 05:16 AM"
+   "t": "08 Dec \u00b7 05:31 AM"
   },
   {
    "ts": 1796687711.0,
@@ -598,6 +625,7 @@
   "FXStreet: HTTP Error 403: Forbidden",
   "article: 3/10 no body",
   "ff-tweets https://www.forexfactory.com/rss: HTTP Error 403: Forbidden",
-  "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden"
+  "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden",
+  "ff-tweets google-news: HTTP Error 429: Too Many Requests"
  ]
 }
