@@ -1,14 +1,13 @@
 {
- "updated": "08-12-2026 04:46 PKT",
+ "updated": "08-12-2026 05:01 PKT",
  "gold": {
-  "price": 3777.38,
-  "open": 3810.37,
+  "price": 3777.12,
+  "open": 3816.69,
   "high": 3823.65,
   "low": 3747.7,
-  "chg": -0.87,
+  "chg": -1.04,
   "src": "XAUUSD Spot",
   "spark": [
-   3760.2,
    3757.09,
    3758.69,
    3756.91,
@@ -55,14 +54,15 @@
    3792.41,
    3794.03,
    3775.77,
-   3777.38
+   3778.67,
+   3777.12
   ]
  },
  "markets": [
   {
    "name": "Silver (fut)",
-   "price": 45.56,
-   "chg": -0.27,
+   "price": 45.52,
+   "chg": -0.36,
    "spark": [
     52.564,
     51.101,
@@ -83,7 +83,7 @@
     44.237,
     45.926,
     45.683,
-    45.56
+    45.52
    ]
   },
   {
@@ -115,8 +115,8 @@
   },
   {
    "name": "Oil WTI",
-   "price": 81.18,
-   "chg": -2.37,
+   "price": 81.13,
+   "chg": -2.43,
    "spark": [
     86.85,
     86.04,
@@ -137,7 +137,7 @@
     86.99,
     84.36,
     83.15,
-    81.18
+    81.13
    ]
   },
   {
@@ -169,8 +169,8 @@
   },
   {
    "name": "EUR/USD",
-   "price": 1.0873,
-   "chg": 0.55,
+   "price": 1.0877,
+   "chg": 0.59,
    "spark": [
     1.1147,
     1.1222,
@@ -192,13 +192,13 @@
     1.0858,
     1.0844,
     1.0813,
-    1.0873
+    1.0877
    ]
   },
   {
    "name": "GBP/USD",
-   "price": 1.2997,
-   "chg": 0.24,
+   "price": 1.2998,
+   "chg": 0.25,
    "spark": [
     1.336,
     1.3442,
@@ -220,13 +220,13 @@
     1.3015,
     1.3017,
     1.2966,
-    1.2997
+    1.2998
    ]
   },
   {
    "name": "USD/JPY",
-   "price": 160.328,
-   "chg": -0.38,
+   "price": 160.241,
+   "chg": -0.43,
    "spark": [
     158.292,
     157.983,
@@ -248,15 +248,14 @@
     160.71,
     160.578,
     160.935,
-    160.328
+    160.241
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1450.33,
-   "chg": 1.37,
+   "price": 1442.8,
+   "chg": 0.05,
    "spark": [
-    1331.85,
     1351.19,
     1368.37,
     1390.4,
@@ -303,15 +302,15 @@
     1456.31,
     1450.63,
     1452.61,
-    1450.33
+    1442.16,
+    1442.8
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 47584.5,
-   "chg": 2.58,
+   "price": 47463.5,
+   "chg": 0.13,
    "spark": [
-    43064.2,
     43479.6,
     43695.3,
     44094.4,
@@ -358,7 +357,8 @@
     47655.5,
     47671.0,
     47670.7,
-    47603.2
+    47400.0,
+    47463.5
    ]
   }
  ],
@@ -439,25 +439,60 @@
  "cal_mode": "upcoming",
  "news": [
   {
-   "ts": 1796687206.338335,
+   "ts": 1796688105.072928,
    "title": "Oil grades rise as Middle East shipping attacks spread",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/oil-grades-rise-as-middle-east-shipping-attacks-spread-93CH-5071995",
-   "t": "08 Dec \u00b7 04:46 AM"
+   "t": "08 Dec \u00b7 05:01 AM"
   },
   {
-   "ts": 1796687206.338335,
+   "ts": 1796688105.072928,
    "title": "Gold prices retreat as investors weigh Fed tightening outlook",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-rises-for-fourth-day-as-traders-reassess-fed-rate-outlook-ahead-of-meeting-5069815",
-   "t": "08 Dec \u00b7 04:46 AM"
+   "t": "08 Dec \u00b7 05:01 AM"
   },
   {
-   "ts": 1796687206.338335,
+   "ts": 1796688105.072928,
    "title": "Vance: US not in major combat operations with Iran after downed jet near Hormuz Strait",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/vance-us-not-in-major-combat-operations-with-iran-after-downed-jet-near-hormuz-strait-5071649",
-   "t": "08 Dec \u00b7 04:46 AM"
+   "t": "08 Dec \u00b7 05:01 AM"
+  },
+  {
+   "ts": 1796687711.0,
+   "title": "Japan real wage growth slows to 9-month low of 0.9% as inflation picks up before BOJ",
+   "src": "investingLive",
+   "link": "https://investinglive.com/news/japan-real-wage-growth-slows-to-9-month-low-of-0-9-as-inflation-picks-up-before-boj/",
+   "t": "08 Dec \u00b7 04:55 AM",
+   "body": [
+    "The data does little to dent expectations of a BOJ hike to 1.5% next week, so the market focus moves to guidance on how far tightening goes in 2026 and beyond. Firm base pay and a spending beat support the hawkish reading. A clear signal of further hikes would favour the yen, with USD/JPY around 159.5 and close to levels that have drawn official concern before. Shorter-dated JGB yields would be the most sensitive to any upgrade in the expected terminal rate. A slide back towards negative real wages would be the main risk to that path and to domestic consumer stocks.",
+    "Rising inflation is starting to squeeze Japanese pay packets. But steady base salaries and a stronger than expected spending rebound give the BOJ little reason to step back from next week's expected hike.",
+    "Japan's real wages rose at their slowest pace in nine months in October as a pick-up in inflation ate into nominal pay gains, although a stronger than expected rebound in household spending eased some concern about consumer demand ahead of next week's Bank of Japan meeting. Inflation-adjusted wages increased 0.9% from a year earlier, below expectations of 1.1% and down from a revised 2% rise in September, the smallest gain since January, labour ministry data reported by Reuters showed.",
+    "The slowdown came from both sides of the calculation. Average nominal earnings rose 3.6% to about 310,700 yen, short of the 3.8% forecast and down from 4.4% in September, while the inflation rate the ministry uses to calculate real wages climbed to 2.8% from 2.4%, the fastest pace since November 2025. A labour ministry official noted that consumer inflation had moved in a range from 1% to the low 2% area over the past year but has now begun to pick up.",
+    "The detail is steadier than the headline suggests. Base salaries, or regular pay, rose 3.7%, broadly in line with September's revised 3.6%, which points to underlying pay growth holding firm. Most of the slowdown came from more volatile components: overtime pay growth eased to 4% from a revised 5%, and special payments, mainly one-off bonuses, rose just 1.8% after a revised 23% jump in September.",
+    "Spending data released at the same time were more encouraging. Household spending fell 1.4% from a year earlier in October, a smaller decline than the 2.1% drop economists expected, and rose 1.9% from September on a seasonally adjusted basis, well ahead of the 0.5% forecast. That follows a 2.8% monthly fall in September, so October's rise partly reflects a rebound from a weak base.",
+    "For the BOJ, the figures are unlikely to change the near-term call. The central bank is widely expected to raise its policy rate by 25 basis points to 1.5% next week, with many market participants seeing it reach 1.75% or 2% by June before pausing. Reuters reported last week, citing three people familiar with the bank's thinking, that the BOJ expects price pressures to intensify next year, which could lead to more rate increases than markets currently price, while it sees little chance of a wage-price spiral.",
+    "The two data sets point in slightly different directions. Firm base pay and a spending rebound support the case that the economy can absorb higher rates, while thinner real wage gains show that faster inflation is starting to squeeze household purchasing power. If inflation keeps rising faster than pay, real wages could turn negative again, which would complicate the BOJ's path beyond next week's expected move. The next test for the wage outlook will be early signals from the spring pay negotiations."
+   ]
+  },
+  {
+   "ts": 1796685625.0,
+   "title": "Explainer: what scrapping stamp duty on 90% of UK listed shares would really mean",
+   "src": "investingLive",
+   "link": "https://investinglive.com/education/explainer-what-scrapping-stamp-duty-on-90-of-uk-listed-shares-would-really-mean/",
+   "t": "08 Dec \u00b7 04:20 AM",
+   "body": [
+    "This is an opposition pledge with no election due until 2029, so any direct market effect is likely to be minimal. Over time, though, it adds to cross-party momentum for cutting the cost of owning UK shares. That is most relevant to mid and small caps, which would benefit first under the plan and where liquidity has been weakest. Removing a 0.5% upfront charge would modestly raise net returns for active investors and could narrow the UK's valuation discount at the margin. Sterling impact should be negligible unless share-tax reform becomes a firm government commitment backed by credible funding.",
+    "The Conservatives would scrap the UK's 0.5% share-purchase tax for all but the FTSE 100. That covers 90% of companies but a small slice of the revenue, a cheap first step aimed at the mid and small caps the tax hurts most.",
+    "The UK Conservative Party has pledged to scrap the 0.5% tax on buying shares in most London-listed companies if it returns to power, in a bid to draw investment back into a market that has long struggled to hold on to domestic capital. The plan would remove stamp duty reserve tax, or SDRT, on shares outside the FTSE 100, covering around 90% of listed companies, with a full phase-out across the market once the public finances allow. It is an opposition pledge rather than policy, and with no general election due until 2029, it is better read as a signal of where the debate over UK capital markets is heading than as a near-term change.",
+    "SDRT is a tax of 0.5% on the purchase of shares in UK companies, collected automatically when shares are bought electronically. It is charged on purchases only, and it is paid whether the investment goes on to make money or not. Some shares are already exempt: most shares on AIM, London's junior market, have been free of the tax since 2014, and since late 2025 newly listed companies on a UK regulated market have been exempt for their first three years.",
+    "The tax raised about \u00a35 billion for the Treasury over the past 12 months. Critics in the investment industry argue that a flat charge on every purchase discourages trading, reduces liquidity and makes UK shares less attractive than overseas equivalents. They point to UK pension funds, which now hold just 4.9% of their assets in domestic equities, as evidence of how far capital has moved abroad.",
+    "The headline figure needs unpacking. The pledge covers about 90% of listed companies by number, but the FTSE 100's largest companies account for most trading by value, and therefore most of the tax. That is why the Conservatives estimate that their exemption would cost only about \u00a3600 million a year, rising to around \u00a33.05 billion if it were extended to all listed shares. In effect, the first step is aimed at mid-sized and smaller companies, where supporters argue the tax does the most damage to liquidity and valuations.",
+    "The proposal sits alongside several other measures aimed at investors and the City. The party would restore income tax relief on venture capital trusts to 30% from 20%, make it easier to move money from cash ISAs into stocks and shares, require more than 80% of financial regulators' board members to have industry experience, and make economic growth a central objective for regulators.",
+    "Supporters say removing the tax would lower trading costs, improve liquidity in mid and small caps, and help close the valuation gap between UK and overseas markets. Sceptics raise three main points. The full phase-out carries a multibillion-pound cost at a time of tight public finances. Pension funds' shift away from UK equities also reflects regulation, de-risking and global diversification, not just tax, so cutting SDRT alone may not reverse it. And the requirement for regulators' boards to be dominated by industry figures is likely to draw questions about regulatory independence.",
+    "For now, the practical takeaway is narrower. The pledge adds to cross-party pressure to make UK equities cheaper to own, following the government's own relief for new listings. That makes further changes to share taxation more likely over time, whoever is in power."
+   ]
   },
   {
    "ts": 1796683132.0,
@@ -539,37 +574,6 @@
     "The ability to stay above the 200-hour moving average matters. As the chart above shows, the pair moved above it on three consecutive trading days starting November 25, but each break failed. When the price then fell below the 100-hour moving average on November 27, selling intensified.",
     "Today, buyers cleared the 100-hour moving average at 1.0835 and have held above it since the break. That level now defines the close risk for buyers looking for a test of the 200-hour moving average. A move back below 1.0835 would give sellers an opening to take back control."
    ]
-  },
-  {
-   "ts": 1796664205.0,
-   "title": "USDCAD is bouncing back from Friday's jobs decline",
-   "src": "investingLive",
-   "link": "https://investinglive.com/technical-analysis/usdcad-is-bouncing-back-from-friday-s-jobs-decline/",
-   "t": "07 Dec \u00b7 10:23 PM",
-   "body": [
-    "Friday\u2019s jobs reports gave the Canadian dollar an early boost. Canadian employment rebounded, while U.S. payrolls unexpectedly fell and wage growth slowed. USDCAD spiked lower on the release, but sellers could not sustain the move.",
-    "In Canada, employment rose by 23,900 in November, beating expectations for a gain of 19,200 and reversing the prior month\u2019s decline of 4,700. The unemployment rate fell to 6.4% from 6.7%, versus expectations for it to hold steady.",
-    "In the U.S., nonfarm payrolls fell by 6,000, compared with expectations for a gain of 92,000 and a rise of 144,000 the prior month. Average hourly earnings rose 0.2%, below the 0.3% forecast and down from 0.4% previously. The unemployment rate edged down to 4.0% from 4.1%, even as payrolls and wages came in softer than expected.",
-    "Looking at the hourly chart above, Friday\u2019s selloff took USDCAD below the 38.2% retracement of the November rally at 1.42098 and through the swing area between 1.4188 and 1.4204 (see red numbered circle). The price reached a low of 1.4174 before bouncing back above both the swing area and the retracement. Sellers had there shot but could not keep the momentum going. The price rebounded into the end of the week close.",
-    "In early European trading today, the pair slipped back below 1.42098 retracement level, and back into the swing area, but buyers stepped in at 1.4200. The inability to get below that area, gave the buyers the go-ahead to push higher. The rebound has now taken the price to a session high of 1.4254, briefly above the converged 100- and 200-hour moving averages near 1.4249. The break higher stalled, and the pair has since slipped back below both averages to 1.42412.",
-    "The two hourly moving averages near 1.4249 are the barometer for the near-term bias. Buyers had their shot above that level today - just like they had a shot at the swing area at the session lows - and could not stay there. As a result, as long as the price holds below 1.4249, sellers have a level to lean against with close risk. A move back above the averages that holds would tilt the near-term bias back in favor of the buyers.",
-    "On the downside, sellers still need to get below the 38.2% retracement at 1.42098 and then break and hold below the bottom of the swing area at 1.4188. That would put Friday\u2019s low at 1.4174 back in play and give sellers a better shot at reversing the broader move higher from the November low.",
-    "A battle is now with the MAs above as resistance and the swing area on the downside as support. Look for traders to lean into the levels, but increase momentum in the direction of any break."
-   ]
-  },
-  {
-   "ts": 1796659402.0,
-   "title": "NY Fed survey: One-year inflation expectations slide to 3.5% from 3.9%",
-   "src": "investingLive",
-   "link": "https://investinglive.com/news/ny-fed-survey-one-year-inflation-expectations-slide-to-3-5-from-3-9/",
-   "t": "07 Dec \u00b7 09:03 PM",
-   "body": [
-    "For background, the New York Fed's Survey of Consumer Expectations is a monthly survey of how US households expect inflation, the job market and their own finances to change. It's usually released at 11 am ET on the second Monday of the month, for the month that just ended. The survey started in 2013 and has become one of the Federal Reserve's preferred gauges of household inflation expectations.",
-    "The survey uses a rotating panel of about 1,300 household heads. Each respondent stays in for up to 12 months, which lets the New York Fed track how the same people change their views over time. It's conducted online and was designed to avoid some of the quirks of older surveys.",
-    "The headline figures are median inflation expectations at three horizons: one year, three years and five years ahead. The five-year measure was added in 2022. The Fed watches the longer horizons for signs that expectations are drifting away from its 2% target. The survey also reports how uncertain respondents are about inflation and how much they disagree, which can signal unease even when the median is steady. Respondents also give price expectations for gasoline, food, medical care, college tuition and rent.",
-    "The labor market questions are just as useful. They cover the expected chance of losing a job, the chance of finding a new one after a job loss and the chance of quitting voluntarily. Rising fear of job loss and falling confidence about finding work often point to a cooling job market. The survey also tracks expected growth in earnings, household income and spending, along with home price expectations, perceptions of credit access and the chance of missing a minimum debt payment.",
-    "The SCE rarely moves markets, partly because it lands outside the busiest data windows. Its value is as a cleaner, less partisan cross-check on the University of Michigan survey. Fed officials cite it often when judging whether inflation expectations remain anchored."
-   ]
   }
  ],
  "tweets": [
@@ -611,7 +615,7 @@
   }
  ],
  "sentiment": {
-  "value": 6,
+  "value": 7,
   "label": "Extreme Fear"
  },
  "err": [
