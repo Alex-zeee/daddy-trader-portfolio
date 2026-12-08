@@ -1,14 +1,13 @@
 {
- "updated": "08-12-2026 18:16 PKT",
+ "updated": "08-12-2026 18:31 PKT",
  "gold": {
-  "price": 3769.15,
-  "open": 3758.8,
+  "price": 3759.55,
+  "open": 3763.69,
   "high": 3795.35,
   "low": 3747.7,
-  "chg": 0.28,
+  "chg": -0.11,
   "src": "XAUUSD Spot",
   "spark": [
-   3778.39,
    3784.75,
    3786.71,
    3780.71,
@@ -55,14 +54,15 @@
    3771.66,
    3772.13,
    3769.87,
-   3769.15
+   3760.97,
+   3759.55
   ]
  },
  "markets": [
   {
    "name": "Silver (fut)",
-   "price": 45.635,
-   "chg": 2.24,
+   "price": 45.41,
+   "chg": 1.74,
    "spark": [
     52.564,
     51.101,
@@ -84,13 +84,13 @@
     45.926,
     45.683,
     44.634,
-    45.635
+    45.41
    ]
   },
   {
    "name": "Dollar Index",
-   "price": 104.843,
-   "chg": 0.19,
+   "price": 104.866,
+   "chg": 0.22,
    "spark": [
     101.65,
     102.23,
@@ -112,13 +112,13 @@
     105.04,
     104.9,
     104.64,
-    104.843
+    104.866
    ]
   },
   {
    "name": "Oil WTI",
-   "price": 82.54,
-   "chg": 1.16,
+   "price": 82.52,
+   "chg": 1.14,
    "spark": [
     86.85,
     86.04,
@@ -140,7 +140,7 @@
     84.36,
     83.15,
     81.59,
-    82.54
+    82.52
    ]
   },
   {
@@ -172,8 +172,8 @@
   },
   {
    "name": "EUR/USD",
-   "price": 1.085,
-   "chg": 0.26,
+   "price": 1.0848,
+   "chg": 0.25,
    "spark": [
     1.1147,
     1.1222,
@@ -196,13 +196,13 @@
     1.0844,
     1.0813,
     1.0822,
-    1.085
+    1.0848
    ]
   },
   {
    "name": "GBP/USD",
-   "price": 1.2992,
-   "chg": 0.05,
+   "price": 1.2989,
+   "chg": 0.03,
    "spark": [
     1.336,
     1.3442,
@@ -225,13 +225,13 @@
     1.3017,
     1.2966,
     1.2985,
-    1.2992
+    1.2989
    ]
   },
   {
    "name": "USD/JPY",
-   "price": 160.608,
-   "chg": -0.08,
+   "price": 160.646,
+   "chg": -0.06,
    "spark": [
     158.292,
     157.983,
@@ -254,13 +254,13 @@
     160.578,
     160.935,
     160.74,
-    160.608
+    160.646
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1444.25,
-   "chg": 0.15,
+   "price": 1443.69,
+   "chg": 0.12,
    "spark": [
     1424.34,
     1435.08,
@@ -309,13 +309,13 @@
     1449.79,
     1458.02,
     1449.65,
-    1444.24
+    1443.69
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 47404.2,
-   "chg": 0.01,
+   "price": 47410.4,
+   "chg": 0.02,
    "spark": [
     45949.8,
     46376.2,
@@ -364,113 +364,40 @@
     47543.7,
     47842.4,
     47614.7,
-    47404.2
+    47410.4
    ]
   }
  ],
- "calendar": [
-  {
-   "ts": 1796842800.0,
-   "t": "Thu 10 Dec \u00b7 12:00 AM",
-   "title": "Federal Funds Rate",
-   "impact": "High",
-   "forecast": "4.25%",
-   "previous": "4.00%"
-  },
-  {
-   "ts": 1796842800.0,
-   "t": "Thu 10 Dec \u00b7 12:00 AM",
-   "title": "FOMC Economic Projections",
-   "impact": "High",
-   "forecast": "",
-   "previous": ""
-  },
-  {
-   "ts": 1796842800.0,
-   "t": "Thu 10 Dec \u00b7 12:00 AM",
-   "title": "FOMC Statement",
-   "impact": "High",
-   "forecast": "",
-   "previous": ""
-  },
-  {
-   "ts": 1796844600.0,
-   "t": "Thu 10 Dec \u00b7 12:30 AM",
-   "title": "FOMC Press Conference",
-   "impact": "High",
-   "forecast": "",
-   "previous": ""
-  },
-  {
-   "ts": 1796909400.0,
-   "t": "Thu 10 Dec \u00b7 06:30 PM",
-   "title": "Core CPI m/m",
-   "impact": "High",
-   "forecast": "0.2%",
-   "previous": "0.3%"
-  },
-  {
-   "ts": 1796909400.0,
-   "t": "Thu 10 Dec \u00b7 06:30 PM",
-   "title": "Core CPI y/y",
-   "impact": "High",
-   "forecast": "2.9%",
-   "previous": "2.6%"
-  },
-  {
-   "ts": 1796909400.0,
-   "t": "Thu 10 Dec \u00b7 06:30 PM",
-   "title": "CPI m/m",
-   "impact": "High",
-   "forecast": "-0.1%",
-   "previous": "0.4%"
-  },
-  {
-   "ts": 1796909400.0,
-   "t": "Thu 10 Dec \u00b7 06:30 PM",
-   "title": "CPI y/y",
-   "impact": "High",
-   "forecast": "3.7%",
-   "previous": "3.7%"
-  },
-  {
-   "ts": 1797015600.0,
-   "t": "Sat 12 Dec \u00b7 12:00 AM",
-   "title": "FOMC Member Waller Speaks",
-   "impact": "Medium",
-   "forecast": "",
-   "previous": ""
-  }
- ],
- "cal_mode": "upcoming",
+ "calendar": [],
+ "cal_mode": "past",
  "news": [
   {
-   "ts": 1796735809.311861,
+   "ts": 1796736704.994391,
    "title": "Oil prices rise as Hormuz shipping risk outweighs surplus concern",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/oil-extends-decline-as-surplus-concern-outweighs-hormuz-shipping-risk-5072314",
-   "t": "08 Dec \u00b7 06:16 PM"
+   "t": "08 Dec \u00b7 06:31 PM"
   },
   {
-   "ts": 1796735809.311861,
+   "ts": 1796736704.994391,
    "title": "Gold prices mixed as investors weigh Fed outlook ahead of policy meeting",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-prices-mixed-as-investors-weigh-fed-outlook-ahead-of-policy-meeting-5072260",
-   "t": "08 Dec \u00b7 06:16 PM"
+   "t": "08 Dec \u00b7 06:31 PM"
   },
   {
-   "ts": 1796735809.311861,
+   "ts": 1796736704.994391,
    "title": "USDA resumes operations in Mexico\u2019s Michoacan after brief disruption, industry group says",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/us-security-request-pauses-avocado-shipment-work-in-mexicos-michoacan-industry-group-says-5071664",
-   "t": "08 Dec \u00b7 06:16 PM"
+   "t": "08 Dec \u00b7 06:31 PM"
   },
   {
-   "ts": 1796735809.311861,
+   "ts": 1796736704.994391,
    "title": "Oil grades rise as Middle East shipping attacks spread",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/oil-grades-rise-as-middle-east-shipping-attacks-spread-93CH-5071995",
-   "t": "08 Dec \u00b7 06:16 PM"
+   "t": "08 Dec \u00b7 06:31 PM"
   },
   {
    "ts": 1796733445.0,
@@ -629,6 +556,7 @@
   "label": "Extreme Fear"
  },
  "err": [
+  "cal-thisweek: HTTP Error 429: Too Many Requests",
   "FXStreet: HTTP Error 403: Forbidden",
   "article: 4/10 no body",
   "ff-tweets https://www.forexfactory.com/rss: HTTP Error 403: Forbidden",
