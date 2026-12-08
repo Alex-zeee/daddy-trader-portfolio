@@ -1,14 +1,13 @@
 {
- "updated": "08-12-2026 05:31 PKT",
+ "updated": "08-12-2026 05:46 PKT",
  "gold": {
-  "price": 3780.92,
-  "open": 3810.18,
-  "high": 3812.65,
+  "price": 3769.27,
+  "open": 3795.67,
+  "high": 3798.95,
   "low": 3747.7,
-  "chg": -0.77,
+  "chg": -0.7,
   "src": "XAUUSD Spot",
   "spark": [
-   3756.91,
    3762.6,
    3758.74,
    3764.22,
@@ -55,14 +54,15 @@
    3778.67,
    3782.17,
    3779.99,
-   3780.92
+   3769.09,
+   3769.27
   ]
  },
  "markets": [
   {
    "name": "Silver (fut)",
-   "price": 45.565,
-   "chg": -0.26,
+   "price": 45.5,
+   "chg": -0.4,
    "spark": [
     52.564,
     51.101,
@@ -83,7 +83,7 @@
     44.237,
     45.926,
     45.683,
-    45.565
+    45.5
    ]
   },
   {
@@ -169,8 +169,8 @@
   },
   {
    "name": "EUR/USD",
-   "price": 1.0875,
-   "chg": 0.5,
+   "price": 1.0873,
+   "chg": 0.48,
    "spark": [
     1.1147,
     1.1222,
@@ -193,13 +193,13 @@
     1.0844,
     1.0813,
     1.0822,
-    1.0875
+    1.0873
    ]
   },
   {
    "name": "GBP/USD",
-   "price": 1.2996,
-   "chg": 0.08,
+   "price": 1.2993,
+   "chg": 0.06,
    "spark": [
     1.336,
     1.3442,
@@ -222,13 +222,13 @@
     1.3017,
     1.2966,
     1.2985,
-    1.2996
+    1.2993
    ]
   },
   {
    "name": "USD/JPY",
-   "price": 160.223,
-   "chg": -0.32,
+   "price": 160.292,
+   "chg": -0.28,
    "spark": [
     158.292,
     157.983,
@@ -251,13 +251,13 @@
     160.578,
     160.935,
     160.74,
-    160.223
+    160.292
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1439.1,
-   "chg": -0.2,
+   "price": 1433.05,
+   "chg": -0.62,
    "spark": [
     1351.19,
     1368.37,
@@ -306,13 +306,13 @@
     1450.63,
     1452.61,
     1442.16,
-    1439.1
+    1433.05
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 47133.9,
-   "chg": -0.56,
+   "price": 46888.7,
+   "chg": -1.08,
    "spark": [
     43479.6,
     43695.3,
@@ -361,7 +361,7 @@
     47671.0,
     47670.7,
     47400.0,
-    47133.9
+    46888.7
    ]
   }
  ],
@@ -442,25 +442,32 @@
  "cal_mode": "upcoming",
  "news": [
   {
-   "ts": 1796689905.085598,
+   "ts": 1796690805.307704,
+   "title": "USDA resumes operations in Mexico\u2019s Michoacan after brief disruption, industry group says",
+   "src": "Investing.com",
+   "link": "https://www.investing.com/news/commodities-news/us-security-request-pauses-avocado-shipment-work-in-mexicos-michoacan-industry-group-says-5071664",
+   "t": "08 Dec \u00b7 05:46 AM"
+  },
+  {
+   "ts": 1796690805.307704,
    "title": "Oil grades rise as Middle East shipping attacks spread",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/oil-grades-rise-as-middle-east-shipping-attacks-spread-93CH-5071995",
-   "t": "08 Dec \u00b7 05:31 AM"
+   "t": "08 Dec \u00b7 05:46 AM"
   },
   {
-   "ts": 1796689905.085598,
+   "ts": 1796690805.307704,
    "title": "Gold prices retreat as investors weigh Fed tightening outlook",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-rises-for-fourth-day-as-traders-reassess-fed-rate-outlook-ahead-of-meeting-5069815",
-   "t": "08 Dec \u00b7 05:31 AM"
+   "t": "08 Dec \u00b7 05:46 AM"
   },
   {
-   "ts": 1796689905.085598,
+   "ts": 1796690805.307704,
    "title": "Vance: US not in major combat operations with Iran after downed jet near Hormuz Strait",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/vance-us-not-in-major-combat-operations-with-iran-after-downed-jet-near-hormuz-strait-5071649",
-   "t": "08 Dec \u00b7 05:31 AM"
+   "t": "08 Dec \u00b7 05:46 AM"
   },
   {
    "ts": 1796687711.0,
@@ -562,21 +569,6 @@
     "For all the angst about US deficits and the sheer volume of Treasury issuance, there certainly isn't a shortage of buyers at these levels. The question is whether that appetite extends further out the curve.",
     "US 10-year yields are down 1 bps to 5.01% today as we await Wednesday's FOMC decision, which is fully priced for a hike. Further out, there are 75 bps in hikes priced in through 2027, including this week's hike."
    ]
-  },
-  {
-   "ts": 1796665833.0,
-   "title": "ECB\u2019s Brunnermeier says inflation must return to 2% in a timely manner",
-   "src": "investingLive",
-   "link": "https://investinglive.com/central-banks/ecb-s-brunnermeier-says-inflation-must-return-to-2-in-a-timely-manner/",
-   "t": "07 Dec \u00b7 10:50 PM",
-   "body": [
-    "ECB Executive Director nominee Markus Brunnermeier is speaking and warns that the ECB must bring inflation back to 2% in a timely manner and deliver what Brunnermeier called \u201cworry-free inflation.\u201d He said European households and businesses need price stability, with affordability set to test the region\u2019s resilience.",
-    "On monetary policy, Brunnermeier said the ECB needs to stay agile and has a broad toolkit at its disposal. He cautioned that relying on a single model would be a mistake. The emphasis was on keeping policy flexible as the inflation outlook evolves. His comments gave no indication of the timing or direction of the next rate move.",
-    "Brunnermeier also pointed to the supply side of the inflation equation. He said defense investment could expand supply, which in turn could ease price pressures. He added that rebuilding fiscal buffers is crucial, giving governments more room to respond to future shocks.",
-    "EURUSD continues to consolidate near the highs for the session, with the price trading on both sides of the November 30 swing low at 1.0863. On the topside, the rally has so far stalled below the November 23 swing low at 1.08802 and the 200-hour moving average at 1.08864. A move above that moving average that can hold would tilt the technical bias further in favor of the buyers.",
-    "The ability to stay above the 200-hour moving average matters. As the chart above shows, the pair moved above it on three consecutive trading days starting November 25, but each break failed. When the price then fell below the 100-hour moving average on November 27, selling intensified.",
-    "Today, buyers cleared the 100-hour moving average at 1.0835 and have held above it since the break. That level now defines the close risk for buyers looking for a test of the 200-hour moving average. A move back below 1.0835 would give sellers an opening to take back control."
-   ]
   }
  ],
  "tweets": [
@@ -623,9 +615,8 @@
  },
  "err": [
   "FXStreet: HTTP Error 403: Forbidden",
-  "article: 3/10 no body",
+  "article: 4/10 no body",
   "ff-tweets https://www.forexfactory.com/rss: HTTP Error 403: Forbidden",
-  "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden",
-  "ff-tweets google-news: HTTP Error 429: Too Many Requests"
+  "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden"
  ]
 }
