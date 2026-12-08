@@ -1,14 +1,13 @@
 {
- "updated": "09-12-2026 01:16 PKT",
+ "updated": "09-12-2026 01:31 PKT",
  "gold": {
-  "price": 3765.35,
-  "open": 3775.29,
+  "price": 3764.89,
+  "open": 3781.14,
   "high": 3798.81,
   "low": 3757.02,
-  "chg": -0.26,
+  "chg": -0.43,
   "src": "XAUUSD Spot",
   "spark": [
-   3781.13,
    3774.84,
    3774.85,
    3779.8,
@@ -55,7 +54,8 @@
    3768.9,
    3762.77,
    3763.35,
-   3765.35
+   3763.59,
+   3764.89
   ]
  },
  "markets": [
@@ -89,8 +89,8 @@
   },
   {
    "name": "Dollar Index",
-   "price": 104.734,
-   "chg": 0.09,
+   "price": 104.722,
+   "chg": 0.08,
    "spark": [
     101.65,
     102.23,
@@ -112,13 +112,13 @@
     105.04,
     104.9,
     104.64,
-    104.734
+    104.722
    ]
   },
   {
    "name": "Oil WTI",
-   "price": 82.04,
-   "chg": 0.55,
+   "price": 82.15,
+   "chg": 0.69,
    "spark": [
     86.85,
     86.04,
@@ -140,7 +140,7 @@
     84.36,
     83.15,
     81.59,
-    82.04
+    82.15
    ]
   },
   {
@@ -173,8 +173,8 @@
   },
   {
    "name": "EUR/USD",
-   "price": 1.087,
-   "chg": 0.44,
+   "price": 1.0871,
+   "chg": 0.45,
    "spark": [
     1.1147,
     1.1222,
@@ -197,13 +197,13 @@
     1.0844,
     1.0813,
     1.0822,
-    1.087
+    1.0871
    ]
   },
   {
    "name": "GBP/USD",
-   "price": 1.3015,
-   "chg": 0.23,
+   "price": 1.3017,
+   "chg": 0.24,
    "spark": [
     1.336,
     1.3442,
@@ -226,12 +226,12 @@
     1.3017,
     1.2966,
     1.2985,
-    1.3015
+    1.3017
    ]
   },
   {
    "name": "USD/JPY",
-   "price": 160.78,
+   "price": 160.769,
    "chg": 0.02,
    "spark": [
     158.292,
@@ -255,13 +255,13 @@
     160.578,
     160.935,
     160.74,
-    160.78
+    160.769
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1439.31,
-   "chg": -0.19,
+   "price": 1436.98,
+   "chg": -0.35,
    "spark": [
     1439.49,
     1425.55,
@@ -310,13 +310,13 @@
     1425.5,
     1438.47,
     1433.95,
-    1439.31
+    1436.98
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 47766.5,
-   "chg": 0.77,
+   "price": 47697.8,
+   "chg": 0.63,
    "spark": [
     46489.8,
     45771.0,
@@ -365,7 +365,7 @@
     46887.5,
     47590.3,
     47658.3,
-    47764.7
+    47697.8
    ]
   }
  ],
@@ -446,25 +446,25 @@
  "cal_mode": "upcoming",
  "news": [
   {
-   "ts": 1796761005.066178,
+   "ts": 1796761903.93603,
    "title": "Copper climbs above $12,000 ahead of Fed rate decision",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/copper-climbs-above-12000-ahead-of-fed-rate-decision-93CH-5074518",
-   "t": "09 Dec \u00b7 01:16 AM"
+   "t": "09 Dec \u00b7 01:31 AM"
   },
   {
-   "ts": 1796761005.066178,
+   "ts": 1796761903.93603,
    "title": "Gold prices mixed as investors weigh Fed outlook ahead of policy meeting",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-prices-mixed-as-investors-weigh-fed-outlook-ahead-of-policy-meeting-5072260",
-   "t": "09 Dec \u00b7 01:16 AM"
+   "t": "09 Dec \u00b7 01:31 AM"
   },
   {
-   "ts": 1796761005.066178,
+   "ts": 1796761903.93603,
    "title": "USDA resumes operations in Mexico\u2019s Michoacan after brief disruption, industry group says",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/us-security-request-pauses-avocado-shipment-work-in-mexicos-michoacan-industry-group-says-5071664",
-   "t": "09 Dec \u00b7 01:16 AM"
+   "t": "09 Dec \u00b7 01:31 AM"
   },
   {
    "ts": 1796753736.0,
@@ -640,6 +640,7 @@
   "FXStreet: HTTP Error 403: Forbidden",
   "article: 3/10 no body",
   "ff-tweets https://www.forexfactory.com/rss: HTTP Error 403: Forbidden",
-  "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden"
+  "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden",
+  "ff-tweets google-news: HTTP Error 429: Too Many Requests"
  ]
 }
