@@ -1,14 +1,13 @@
 {
- "updated": "09-12-2026 08:01 PKT",
+ "updated": "09-12-2026 08:16 PKT",
  "gold": {
-  "price": 3753.47,
-  "open": 3781.26,
+  "price": 3768.07,
+  "open": 3784.73,
   "high": 3798.81,
   "low": 3736.98,
-  "chg": -0.74,
+  "chg": -0.44,
   "src": "XAUUSD Spot",
   "spark": [
-   3774.49,
    3781.68,
    3778.28,
    3774.52,
@@ -55,14 +54,15 @@
    3748.19,
    3743.15,
    3753.25,
-   3753.47
+   3768.3,
+   3768.07
   ]
  },
  "markets": [
   {
    "name": "Silver (fut)",
-   "price": 44.83,
-   "chg": 0.44,
+   "price": 45.13,
+   "chg": 1.11,
    "spark": [
     52.564,
     51.101,
@@ -84,13 +84,13 @@
     45.926,
     45.683,
     44.634,
-    44.83
+    45.13
    ]
   },
   {
    "name": "Dollar Index",
-   "price": 104.724,
-   "chg": 0.08,
+   "price": 104.68,
+   "chg": 0.04,
    "spark": [
     101.65,
     102.23,
@@ -112,7 +112,35 @@
     105.04,
     104.9,
     104.64,
-    104.724
+    104.68
+   ]
+  },
+  {
+   "name": "Oil WTI",
+   "price": 81.9,
+   "chg": 0.38,
+   "spark": [
+    86.85,
+    86.04,
+    86.53,
+    88.74,
+    88.56,
+    85.72,
+    86.01,
+    83.26,
+    83.21,
+    83.98,
+    80.17,
+    82.05,
+    83.68,
+    83.08,
+    82.4,
+    86.41,
+    86.99,
+    84.36,
+    83.15,
+    81.59,
+    81.9
    ]
   },
   {
@@ -145,8 +173,8 @@
   },
   {
    "name": "EUR/USD",
-   "price": 1.0871,
-   "chg": -0.01,
+   "price": 1.087,
+   "chg": -0.02,
    "spark": [
     1.1222,
     1.1169,
@@ -169,13 +197,13 @@
     1.0813,
     1.0822,
     1.0871,
-    1.0871
+    1.087
    ]
   },
   {
    "name": "GBP/USD",
-   "price": 1.3022,
-   "chg": 0.18,
+   "price": 1.3023,
+   "chg": 0.19,
    "spark": [
     1.3442,
     1.3349,
@@ -198,13 +226,13 @@
     1.2966,
     1.2985,
     1.2998,
-    1.3022
+    1.3023
    ]
   },
   {
    "name": "USD/JPY",
-   "price": 160.81,
-   "chg": 0.3,
+   "price": 160.84,
+   "chg": 0.32,
    "spark": [
     157.983,
     158.705,
@@ -227,13 +255,13 @@
     160.935,
     160.74,
     160.332,
-    160.81
+    160.84
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1413.05,
-   "chg": -1.07,
+   "price": 1416.77,
+   "chg": -0.81,
    "spark": [
     1479.63,
     1484.44,
@@ -282,13 +310,13 @@
     1427.49,
     1433.68,
     1413.48,
-    1412.5
+    1416.77
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 47003.8,
-   "chg": -0.61,
+   "price": 47089.9,
+   "chg": -0.43,
    "spark": [
     47478.3,
     47805.2,
@@ -337,7 +365,7 @@
     47332.8,
     47680.1,
     46999.4,
-    47014.4
+    47082.6
    ]
   }
  ],
@@ -418,25 +446,37 @@
  "cal_mode": "upcoming",
  "news": [
   {
-   "ts": 1796785310.313179,
+   "ts": 1796786206.711556,
    "title": "Gold prices steady as traders await Fed decision, assess 2027 rate outlook",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-prices-steady-as-traders-await-fed-decision-assess-2027-rate-outlook-5075189",
-   "t": "09 Dec \u00b7 08:01 AM"
+   "t": "09 Dec \u00b7 08:16 AM"
   },
   {
-   "ts": 1796785310.313179,
+   "ts": 1796786206.711556,
    "title": "Gold prices mixed as investors weigh Fed outlook ahead of policy meeting",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-prices-mixed-as-investors-weigh-fed-outlook-ahead-of-policy-meeting-5072260",
-   "t": "09 Dec \u00b7 08:01 AM"
+   "t": "09 Dec \u00b7 08:16 AM"
   },
   {
-   "ts": 1796785310.313179,
+   "ts": 1796786206.711556,
    "title": "Copper climbs above $12,000 ahead of Fed rate decision",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/copper-climbs-above-12000-ahead-of-fed-rate-decision-93CH-5074518",
-   "t": "09 Dec \u00b7 08:01 AM"
+   "t": "09 Dec \u00b7 08:16 AM"
+  },
+  {
+   "ts": 1796786159.0,
+   "title": "Trump demands lowest rates \u2018of any Country\u2019 ahead of Fed policy verdict",
+   "src": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html",
+   "t": "09 Dec \u00b7 08:15 AM",
+   "body": [
+    "President Donald Trump said late Tuesday that the U.S. should pay the \"Lowest Interest Rate of any Country in the World,\" ahead of the Federal Reserves policy meeting outcome on Wednesday stateside.",
+    "In a Truth Social post addressed to the Fed's board, Trump said, \"These Numbers are not sustainable for the United States of America,\" in an apparent reference to the current Fed policy rate of 3.75% to 4%.",
+    "The Fed is expected to raise rates by 25 basis points after its meeting today to 4%-4.25%, in an attempt to tame above-target inflation. The Fed\u2019s preferred inflation gauge accelerated to 3.8% in October, almost twice the central bank's 2% target."
+   ]
   },
   {
    "ts": 1796783836.0,
@@ -453,18 +493,6 @@
     "There was also a notable technology effect. Prices for data storage devices jumped about 40% from a year earlier, with tablets, computers and phones also sharply higher, reflecting the global memory chip boom tied to artificial intelligence. Together, those items added close to 0.3 percentage point to the annual CPI rate. Gold jewellery prices, by contrast, fell from a year earlier for the first time since March 2022.",
     "Producer prices rose 5.3% from a year earlier, slowing from 5.7% in October but slightly above the 5.2% expected. On the month, the index fell 0.3%, which the statistics bureau attributed mainly to lower international crude oil and non-ferrous metals prices. Petroleum extraction prices dropped more than 8% on the month after a strong October. Even so, energy still dominates the annual picture, with prices in petroleum and coal processing, coal mining and oil and gas extraction all up around 30% from a year earlier.",
     "The figures leave a gap of almost five percentage points between factory and consumer inflation, underlining how little of the energy-driven cost surge is reaching households."
-   ]
-  },
-  {
-   "ts": 1796780935.0,
-   "title": "Trump demands lowest rates \u2018of any Country\u2019 ahead of Fed policy verdict",
-   "src": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html",
-   "t": "09 Dec \u00b7 06:48 AM",
-   "body": [
-    "President Donald Trump said late Tuesday that the U.S. should pay the \"Lowest Interest Rate of any Country in the World,\" ahead of the Federal Reserves policy meeting outcome on Wednesday stateside.",
-    "In a Truth Social post addressed to the Fed's board, Trump said, \"These Numbers are not sustainable for the United States of America,\" in an apparent reference to the current Fed policy rate of 3.75% to 4%.",
-    "The Fed is expected to raise rates by 25 basis points after its meeting today to 4%-4.25%, in an attempt to tame above-target inflation. The Fed\u2019s preferred inflation gauge accelerated to 3.8% in October, almost twice the central bank's 2% target."
    ]
   },
   {
@@ -540,12 +568,6 @@
  ],
  "tweets": [
   {
-   "ts": 1796781653.0,
-   "title": "RBNZ's Silk: Higher OCR path is a forecast, not a guarantee",
-   "src": "ForexFactory",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTTl3Q3V2LU9QRWRlZE9LN19UNFpCQi04eDhxRW9jMU9BOW5TZFlxUjd0NGFSSlM3WFkzUGxseUtDaU9rbGVmdzdGR2YybWZZV0FheEJWU3VDOTBNQlBwZmU3ZjNKM1lkTW5YMWRUMHhtVFVsM2dIaTFYc0ZmWnR3aWdNeGlxU19IeFHSAY8BQVVfeXFMUEFjaC13RTQwY3ozYzBTVXo1dS1MZF9kcDhvYUUwN0ZpUDQweVNCdTdiVU5KclZBZE5TNDVsSkI4azNMQzlCTm1OWk1tN2lhVkdLZ3RNaDNLSElHckFhUFdhWFg2TkNJZmRqZ29LemFaUEMzUkV0OW9CU19wOVptR3dBaTQ2WG5OQlV0R2hDR0E?oc=5"
-  },
-  {
    "ts": 1796774580.0,
    "title": "NZ Monetary Policy Statement - December 2026",
    "src": "ForexFactory",
@@ -574,6 +596,12 @@
    "title": "US Goods and Services Trade Deficit Increases by 15 Percent, Gold Not a Factor",
    "src": "ForexFactory",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeXdNNms1MTk4NmI0ZVlaSnMwcmVhbzlsQ3F5T2RwSlc0MlFFS1dpSVhOMWs0LW9sM0ZsN3NTbk5GWHBHMEEyUEgzUS13MTZCUVNtdzNZVFBTZTFfWGlvZGNoZXVvWVFLWWwtSVJEaTNFZFFsQk5NbkFNV2hoMFhlV3k0TEx4NUppcDZaa2VwdU1hMUtT0gGaAUFVX3lxTE9Tdl9NVU5hekE3TjN5N0hJUlB1UDBGNU4xb2drcm02d2xIQ1FWNC1PdWxhSDFDd0FnWGFTd1JoM1lXdTVjU0liWlRwZzNzRU1NS00zampKNm9RVW1ldlBqLXVFbktRd3lWYUdGMzhhbEFJWmpmMkd5bnJoM1BPbnpzT3BZeEliblpRVXJNVnRBWGxjc1RVbmVfU2c?oc=5"
+  },
+  {
+   "ts": 1796746813.0,
+   "title": "US Federal Funds Rate",
+   "src": "ForexFactory",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9UUk93aC1TX3FRWHNNNUp2bFdvcHNxejFBVkNzRl9ReXo4UXh2aGhCdFJDNjc4bHd2UHY1UjhaSHludi1rR1B0SWlsSDFEQk1jSHZTamJfenhydWRBSDRmVUpsMXRlMzV3YmR3VGFB?oc=5"
   }
  ],
  "sentiment": {
