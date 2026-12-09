@@ -1,6 +1,6 @@
 {
- "updated": "02-12-2026 18:01 PKT",
- "count": 9,
+ "updated": "09-12-2026 19:46 PKT",
+ "count": 10,
  "tp_hits": [
   {
    "ts": "2026-11-10T01:35:00+00:00",
@@ -118,6 +118,19 @@
    "status": "TP Hit",
    "note": "ICT Liquidity Hunt + CISD: NY Low liquidity hunt -> CISD",
    "hit": "02-12-2026 18:00 PKT"
+  },
+  {
+   "id": "2026-12-09T13:25:00+00:00",
+   "ts": "2026-12-09T13:25:00+00:00",
+   "date": "09-12-2026 18:25 PKT",
+   "pair": "XAUUSD",
+   "type": "BUY",
+   "entry": 3774.58,
+   "sl": 3768.81,
+   "tp": 3788.8,
+   "status": "TP Hit",
+   "note": "ICT Model 1 (HTF POI + BOS + FVG): H1 FVG tap -> BOS -> FVG",
+   "hit": "09-12-2026 19:30 PKT"
   }
  ]
 }
