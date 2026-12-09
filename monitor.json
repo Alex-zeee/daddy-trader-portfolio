@@ -1,14 +1,13 @@
 {
- "updated": "10-12-2026 00:01 PKT",
+ "updated": "10-12-2026 00:16 PKT",
  "gold": {
-  "price": 3789.9,
-  "open": 3766.9,
+  "price": 3724.37,
+  "open": 3768.17,
   "high": 3816.79,
-  "low": 3736.98,
-  "chg": 0.61,
+  "low": 3720.33,
+  "chg": -1.16,
   "src": "XAUUSD Spot",
   "spark": [
-   3759.59,
    3766.71,
    3770.74,
    3759.99,
@@ -55,14 +54,15 @@
    3776.03,
    3777.23,
    3785.38,
-   3789.9
+   3726.85,
+   3724.37
   ]
  },
  "markets": [
   {
    "name": "Silver (fut)",
-   "price": 46.015,
-   "chg": 2.43,
+   "price": 45.045,
+   "chg": 0.27,
    "spark": [
     52.564,
     51.101,
@@ -85,13 +85,13 @@
     45.683,
     44.634,
     44.924,
-    46.015
+    45.045
    ]
   },
   {
    "name": "Dollar Index",
-   "price": 104.774,
-   "chg": 0.03,
+   "price": 105.134,
+   "chg": 0.38,
    "spark": [
     101.65,
     102.23,
@@ -114,13 +114,13 @@
     104.9,
     104.64,
     104.74,
-    104.774
+    105.134
    ]
   },
   {
    "name": "Oil WTI",
-   "price": 82.23,
-   "chg": -0.07,
+   "price": 82.39,
+   "chg": 0.12,
    "spark": [
     86.85,
     86.04,
@@ -143,13 +143,13 @@
     83.15,
     81.59,
     82.29,
-    82.23
+    82.39
    ]
   },
   {
    "name": "US 10Y Yield",
-   "price": 4.975,
-   "chg": -0.58,
+   "price": 4.989,
+   "chg": -0.3,
    "spark": [
     4.864,
     4.983,
@@ -172,13 +172,13 @@
     5.022,
     5.004,
     5.004,
-    4.975
+    4.989
    ]
   },
   {
    "name": "EUR/USD",
-   "price": 1.0854,
-   "chg": -0.16,
+   "price": 1.082,
+   "chg": -0.47,
    "spark": [
     1.1222,
     1.1169,
@@ -201,13 +201,13 @@
     1.0813,
     1.0822,
     1.0871,
-    1.0854
+    1.082
    ]
   },
   {
    "name": "GBP/USD",
-   "price": 1.3017,
-   "chg": 0.14,
+   "price": 1.2977,
+   "chg": -0.16,
    "spark": [
     1.3442,
     1.3349,
@@ -230,13 +230,13 @@
     1.2966,
     1.2985,
     1.2998,
-    1.3017
+    1.2977
    ]
   },
   {
    "name": "USD/JPY",
-   "price": 161.467,
-   "chg": 0.71,
+   "price": 161.64,
+   "chg": 0.82,
    "spark": [
     157.983,
     158.705,
@@ -259,13 +259,13 @@
     160.935,
     160.74,
     160.332,
-    161.467
+    161.64
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1505.91,
-   "chg": 5.43,
+   "price": 1484.73,
+   "chg": 3.95,
    "spark": [
     1456.31,
     1450.63,
@@ -314,13 +314,13 @@
     1507.73,
     1505.22,
     1513.22,
-    1505.91
+    1484.73
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 50622.4,
-   "chg": 7.04,
+   "price": 49836.3,
+   "chg": 5.38,
    "spark": [
     47655.5,
     47671.0,
@@ -369,7 +369,7 @@
     50668.2,
     50782.1,
     50894.7,
-    50622.1
+    49836.3
    ]
   }
  ],
@@ -450,11 +450,38 @@
  "cal_mode": "upcoming",
  "news": [
   {
-   "ts": 1796842907.245012,
-   "title": "Gold prices rise as investors await Fed decision",
+   "ts": 1796843802.512967,
+   "title": "Gold prices tick up slightly amid a flat dollar ahead of expected Fed rate hike",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-prices-steady-as-traders-await-fed-decision-assess-2027-rate-outlook-5075189",
-   "t": "10 Dec \u00b7 12:01 AM"
+   "t": "10 Dec \u00b7 12:16 AM"
+  },
+  {
+   "ts": 1796843113.0,
+   "title": "Here is what changed in the new Fed statement",
+   "src": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/09/fed-decision-redline.html",
+   "t": "10 Dec \u00b7 12:05 AM",
+   "body": [
+    "This is a comparison of Wednesday's Federal Open Market Committee statement with the one issued after the Fed's previous policymaking meeting in October.",
+    "Text removed from the October statement is in red with a horizontal line through the middle.",
+    "New text that's been added since the last statement is in red and underlined."
+   ]
+  },
+  {
+   "ts": 1796842815.0,
+   "title": "Federal Reserve rate decision: A 25 basis point rate hike, as expected",
+   "src": "investingLive",
+   "link": "https://investinglive.com/central-banks/federal-reserve-rate-decision/",
+   "t": "10 Dec \u00b7 12:00 AM",
+   "body": [
+    "There was talk of the dots showing just one more hike but the Fed was almost evenly divided between two more hikes and three more hikes, though one individual put down 50 basis points in cuts.",
+    "All 93 economists in the Reuters poll expected 25 bps but the surprise here are the dots, which are hawkish and have led to a US dollar bid and selling in stocks. The S&P 500 is down 0.6% and at a session low.",
+    "The case for a hawkish shift came from October CPI. Core rose 0.3% m/m, the level Governor Waller had set as his threshold for 50 bps. Since then he has said the Fed should either hike by 50 bps or use its communications to signal a tougher stance. Cook and Logan were seen as the most likely members to join him in a hawkish dissent but that didn't happen as the decision was unanimous. Bowman was at the dovish end, arguing that tighter financial conditions are already doing some of the work and she is a decent bet for the 50 bps cut forecast in the dots.",
+    "Most of the data since then has been softer. PPI missed expectations, and November nonfarm payrolls fell 6k, with 78k in downward revisions over the prior two months. Unemployment slipped to 4.0%, but only because participation fell.",
+    "November CPI is due tomorrow morning and this will have traders thinking the Fed saw core numbers that were hot.",
+    "Chair Warsh has avoided forward guidance since he took over and hasn't submitted his own dot in the past two SEP rounds. Some members of the committee have openly questioned that approach. The October minutes showed a few hikers would have accepted a hold if markets clearly understood that more tightening was coming."
+   ]
   },
   {
    "ts": 1796842800.0,
@@ -483,6 +510,35 @@
     "Secure .gov websites use HTTPSA lock () or https:// means you've safely connected to the .gov website. Share sensitive information only on official, secure websites.",
     "The attached tables and charts released on Wednesday summarize the economic projections made by Federal Open Market Committee participants in conjunction with the December 8-9 meeting.",
     "For media inquiries, email [email protected] or call 202-452-2955."
+   ]
+  },
+  {
+   "ts": 1796840706.0,
+   "title": "Final thoughts before the FOMC decision at 2 pm ET",
+   "src": "investingLive",
+   "link": "https://investinglive.com/central-banks/final-thoughts-before-the-fomc-decision-at-2-pm-et/",
+   "t": "09 Dec \u00b7 11:25 PM",
+   "body": [
+    "The Bank of Canada added an interesting wrinkle today as indicated it was back at neutral and not in a rush to hike again. That immediately led to some Canadian dollar selling and sparked the imagination of Fed watchers. The BOC leaned heavily on falling oil prices and that could be a path for the Fed to indicate more patience than the market is pricing in.",
+    "FOMC Preview: Forget the rate hike, this is what the market will focus on",
+    "What are markets pricing in ahead of the Fed decision later today?",
+    "Fed set to hike 25bp, but JPMorgan, BNY warn the dot plot may disappoint dollar bulls",
+    "FOMC preview: The Fed is about to hike again but eyes are on the forecasts"
+   ]
+  },
+  {
+   "ts": 1796839240.0,
+   "title": "For reference: The FOMC statement from October 28, 2026",
+   "src": "investingLive",
+   "link": "https://investinglive.com/central-banks/for-reference-the-fomc-statement-from-october-28-2026/",
+   "t": "09 Dec \u00b7 11:00 PM",
+   "body": [
+    "It's always good practice to review the FOMC statement one last time before the new one is issued. In the Warsh era, the signals in the statement have been minimal but that could change at any time:",
+    "The Federal Open Market Committee approved the following statement for release by a 10 \u2013 2 vote:",
+    "The Committee decided to maintain the target range for the federal funds rate at 3-3/4 to 4 percent, in support of the Federal Reserve's dual mandate. The Committee is continuing its policy of maintaining ample reserves in the banking system.",
+    "Economic activity is expanding at a strong pace. While uncertainty remains elevated owing, in part, to geopolitical developments, domestic spending has been resilient. Productivity growth is strong, and capital investment is robust. Job gains have kept pace with the workforce, and the unemployment rate has changed little.",
+    "Inflation remains elevated. The accumulation of more information will help the Committee determine the policy stance appropriateto ensure a timely return of inflation to the Committee's 2 percent goal. The Committee will deliver price stability.",
+    "Voting against the monetary policy action were Lisa D. Cook and Beth M. Hammack, who preferred to raise the target range for the federal funds rate by 1/4 percentage point at this meeting."
    ]
   },
   {
@@ -530,90 +586,11 @@
     "The lower edge of the swing area is the first place I would consider taking some off. If buyers can get and stay above the swing area, the focus shifts to the two highs. If willing sellers show up there again, I would reassess what is left of the position.",
     "Would I still like the trade if all it gave me was a move to $3,795.43? That is the question I would ask before putting it on. The highs offer close to 3R or better, but buyers have to get through the same area they just failed to hold. A higher entry widens the risk to $3,769.50 and shrinks the reward to the first target. Run the numbers from the price you can actually get."
    ]
-  },
-  {
-   "ts": 1796831934.0,
-   "title": "USDCHF hits its highest level since April 2025. Can buyers hold the breakout/stay above 100 hour MA?",
-   "src": "investingLive",
-   "link": "https://investinglive.com/technical-analysis/usdchf-hits-its-highest-level-since-april-2025-can-buyers-hold-the-breakout-stay-above-100-hour-ma/",
-   "t": "09 Dec \u00b7 08:58 PM",
-   "body": [
-    "The USDCHF has been trending higher, with the latest push to 0.85639 taking the pair to its highest level since April 2025. The dollar has had some help from the Fed side of the equation. U.S. inflation has picked up, a 25-basis-point hike is widely expected today, and traders are looking to the dot plot and Fed Chair Warsh for clues on how much more tightening may be ahead. With the Swiss National Bank\u2019s policy rate at 0%, the interest-rate backdrop continues to favor the dollar. reuters.com",
-    "The franc still has a role to play. If the Fed decision sends stocks lower and traders look for safety, some of that demand can find its way into the CHF. That gives USDCHF buyers something to think about as the pair pulls back from its highs. Where do they need to show up to keep the move higher intact?",
-    "Technically, looking at the daily chart, the price broke above the topside trend line of the rising channel, increasing the bullish bias. That line had capped the move higher. Now that the price is above it, it becomes a level buyers can lean against on a pullback.",
-    "The trend line comes in near 0.8527. Stay above it and the buyers remain in control. Get back below it and stay below, and the sellers have more hope that the high is in place. That makes 0.8527 the barometer for the breakout.",
-    "Drilling down to the hourly chart, the move higher has found willing sellers near 0.85639. The level does not have any significant technical reason, but sellers have started to use it in creating a potential ceiling. The price has made three separate runs at that area, and each time sellers have pushed it back down. Today\u2019s move lower has seen increased selling with traders taking the pair toward the rising 100-hour moving average at 0.85316 (blue line on the chart below), where the decline has stalled so far.",
-    "That moving average is only about five pips above the broken daily trend line. The two levels give buyers a close area to lean against and give sellers a clear test. A move below the 100-hour moving average would give sellers a short-term edge. To take more control, they need to get and stay below 0.8527 as well. If they do, the 200-hour moving average near 0.84821 comes into focus.",
-    "If the buyers hold support, 0.85639 remains the level they need to get through. A break above it with momentum would turn the focus to 0.85893, the 61.8% retracement on the daily chart.",
-    "In the video above, I start with the daily breakout and then drill down to the hourly chart. The sellers have had three chances to lean against the highs. Now we get to see if they can follow through by taking out both support levels."
-   ]
-  },
-  {
-   "ts": 1796829437.0,
-   "title": "EUR/USD rallies ahead of the Fed decision. Is it too late for prop traders to buy?",
-   "src": "investingLive",
-   "link": "https://investinglive.com/forex/eur-usd-rallies-ahead-of-the-fed-decision-is-it-too-late-for-prop-traders-to-buy-0/",
-   "t": "09 Dec \u00b7 08:17 PM",
-   "body": [
-    "EUR/USD was trading at 1.08771 at 10:03 EST on Wednesday, having pulled back approximately 13 pips from its session high. The intraday structure remains moderately bullish, but buying after a strong rally presents a different risk proposition, particularly for forex prop traders ahead of today's Federal Reserve decision.",
-    "Approximately 69% of today's completed five-minute candles closed above their respective session VWAP levels.",
-    "EUR/USD recorded 42 consecutive five-minute closes above VWAP.",
-    "The session high of 1.08898 exceeded the highs of the previous two trading sessions.",
-    "VWAP, or volume-weighted average price, is a reference traders can use to assess price relative to the session's average trading activity.",
-    "However, the recent pullback suggests that the strength of the earlier rally is diminishing.",
-    "The hourly chart also provides some perspective. EUR/USD has recovered from its December 4 low of 1.07895, but this recovery has yet to establish a reversal of the broader decline from November's highs around 1.1000.",
-    "A bullish five-minute chart can coexist with a corrective rally on a higher timeframe.",
-    "The following conditional market map reflects the December 9 snapshot at 10:03 EST (16:03 CET).",
-    "EUR/USD | Five-minute market mapSchematic price-level map, not a historical candlestick chart. Levels are not automatic entry or exit orders.",
-    "Sustained trading above this level would suggest buyers are regaining short-term control. The session high near 1.08898 and a further reference at 1.08932 would come into focus. A quick rejection back below 1.08855 would weaken this scenario.",
-    "There is a reasonable case for patience within this region, particularly if EUR/USD continues to fluctuate around 1.08760-1.08785.",
-    "Holding below this level could bring session VWAP at 1.08681 into play, followed by the session's approximate point of control at 1.08632.",
-    "Sustained trading below 1.08675, accompanied by failed recovery attempts, would materially weaken the broader intraday bullish assessment."
-   ]
-  },
-  {
-   "ts": 1796826696.0,
-   "title": "Bank of Canada preview: A hike is priced in. Can USDCAD break out of the red box?",
-   "src": "investingLive",
-   "link": "https://investinglive.com/technical-analysis/bank-of-canada-preview-a-hike-is-priced-in-can-usdcad-break-out-of-the-red-box/",
-   "t": "09 Dec \u00b7 07:31 PM",
-   "body": [
-    "The Bank of Canada announces its rate decision at 9:45 a.m. ET, with Governor Tiff Macklem and Senior Deputy Governor Carolyn Rogers holding a press conference at 10:30 a.m. ET. The expectation is for a 25-basis-point hike from 2.50% to 2.75%, following a quarter-point move in October. Money markets were pricing in nearly a 96% chance of a hike heading into the decision.",
-    "The data give the Bank room to hike. Headline inflation held at 3.1% in October, just above the top of the Bank\u2019s 1%\u20133% range, with higher energy prices doing much of the pushing. Core measures remained closer to 2%. Meanwhile, third-quarter GDP grew at a 2.2% annualized pace, and Friday\u2019s jobs report showed a gain of 24,000 jobs and a decline in the unemployment rate to 6.4%.",
-    "With the hike largely priced in, I\u2019ll be listening for what Macklem says about the next one. How concerned is he that businesses will pass higher energy costs on to consumers? If he leaves the door open to another hike as soon as January, that could give the Canadian dollar a bid and push USDCAD lower. If he signals the Bank can take some time to see how the two hikes work through the economy, USDCAD could move higher even with a hike today. The Fed is up at 2:00 p.m. ET, so the pair gets a second shove later in the day.",
-    "In the video above, I go through the Bank of Canada setup and the levels I\u2019ll be watching in the USDCAD. On the hourly chart, the price was trading near 1.4236, just below the converged 100- and 200-hour moving averages around 1.4250. Those moving averages are my first barometer. Staying below them gives the sellers the short-term edge. Getting back above both would give the buyers a shot at 1.4270 and then the top of the red box near 1.4300.",
-    "The topside swing area comes in at 1.4292\u20131.4299. If the buyers can get and stay above 1.4300, I would look for a move toward 1.4353, followed by the November high at 1.43834. On a break, the old ceiling becomes a level buyers can lean against to define their risk. A move back into the box would take some of the momentum out of the break.",
-    "On the downside, the 38.2% retracement at 1.42098 is the first support, followed by the swing area between 1.4204 and 1.4188. The sellers need to get and stay below 1.4188 to open the door to 1.41735, then the 50% midpoint at 1.41562 and the swing area from 1.41532 to 1.41297. If the downside momentum continues, the next targets come in near 1.41105 and the 61.8% retracement at 1.41026, followed by 1.4080 and 1.4068.",
-    "On a central bank day, the first move can take the price through a level in a hurry. What I want to see is whether traders can keep it there. If the price breaks an edge of the red box and holds it on a retest, I have a bias, a level to lean against and a target. Until then, the battle between the buyers and sellers is still inside the box."
-   ]
-  },
-  {
-   "ts": 1796822161.0,
-   "title": "Morning Kickstart \u2014 Fed and Bank of Canada set to hike as markets look to 2027",
-   "src": "investingLive",
-   "link": "https://investinglive.com/technical-analysis/morning-kickstart-fed-and-bank-of-canada-set-to-hike-as-markets-look-to-2027/",
-   "t": "09 Dec \u00b7 06:16 PM",
-   "body": [
-    "It\u2019s Fed Day and Bank of Canada Day. Both central banks are expected to raise rates by 25 basis points, with the Bank of Canada going first at 9:45 a.m. ET and the Fed following at 2:00 p.m. ET. The U.S. dollar is mixed heading into the decisions, Treasury yields are lower, and U.S. stock futures are pointing to a softer open. InvestingLive\u2019s preview of the day\u2019s main events. investinglive.com",
-    "A 25-basis-point hike would take the fed funds target range to 4.00%\u20134.25% from 3.75%\u20134.00%. InvestingLive\u2019s Justin Low notes that traders have already priced in two more hikes by mid-2027, and Adam Button\u2019s preview puts the pricing at roughly three more by year-end. Giuseppe Dellamotta is looking for the median Fed projection to show one additional hike in 2027 and sees scope for Governor Christopher Waller to dissent in favor of a 50-basis-point move today. That gap between market pricing and the likely dots is where I see the potential for a reaction. Adam Button\u2019s FOMC preview \u00b7 Justin Low on market pricing \u00b7 Giuseppe Dellamotta on the dots and Warsh. images.investinglive.com",
-    "If the median dot points to just one more hike and Fed Chair Kevin Warsh leaves January wide open, the dollar and front-end yields could slip even as the Fed raises rates. A clearer signal that January is in play could give dollar buyers more traction. I\u2019ll watch the 2-year yield through the press conference, especially with November CPI due Thursday at 8:30 a.m. ET. images.investinglive.com",
-    "President Trump is still pressing for lower rates. CNBC reported that White House aide Natalie Harp emailed Fed governors over the weekend urging them to cut, and Trump renewed the call publicly Tuesday evening. The market continues to expect a hike. apnews.com",
-    "A quarter-point move from 2.50% would be the second straight hike. InvestingLive reports that markets are pricing in two more Canadian hikes in 2027. At the 10:30 a.m. ET press conference, I\u2019ll listen for whether Governor Tiff Macklem signals room to pause or stresses the risk of higher energy costs feeding into other prices. A stronger hint of a pause could weigh on the Canadian dollar even with a hike. USDCAD was little changed at 1.4252 in the morning snapshot, with 1.4238 and 1.4264 the session low and high heading into the decision. InvestingLive\u2019s Bank of Canada and Fed preview. investinglive.com. Lookng at the hourly chart the price is also trading above and below the 100 and 200 hour MAs today at 1.42475 and 1.42535 as the \"market\" finds a safe neutral place to hang-out before the rate decisions and \"pressers\".",
-    "The RBNZ raised its cash rate by 25 basis points to 3.00%, as expected, and signaled that further increases are likely. NZDUSD was up 0.20% at 0.5424, making the kiwi the strongest of the majors against the dollar in the morning snapshot, but it is off the highs from soon after the decision (see chart below).",
-    "Technically, the NZDUSD moved above the 200 hour MA after the decision but ran into close resistance a the high from last Tuesday's trading at 0.5448. That also corresponded with the 61.8% of the last move down from the end of November higher. The fall from that high took the pair back to the 200 hour MA and 38.2% retracement at 0.5414 area where buyers entered. The price bounce is now testing the 50% midpoint at 0.54313. So support has been set at 0.5414. Resistance has been set at 0.5448 with the 50% acting as a short term rudder for buyers. Howver, the buyers are making a play in the short term for the pair as traders try to pick a bottom that has this pair near the lowest levels going all the way back to 2009.",
-    "The dollar was also lower against the pound, Swiss franc, euro and Australian dollar, and marginally higher against the Canadian dollar. InvestingLive\u2019s RBNZ coverage. investinglive.com",
-    "The yen was the weakest. USDJPY climbed 0.30% to 161.23 even as Japan\u2019s Chief Cabinet Secretary Minoru Kihara said officials were watching currency moves with a high sense of urgency. The pair is back in territory associated with Japan\u2019s 2024 intervention. I\u2019ll watch how it trades around 161.00 and whether buyers can extend above the morning high at 161.32. InvestingLive\u2019s coverage of Japan\u2019s yen warnings. investinglive.com",
-    "USDCHF and EURUSD have used the smallest share of their normal ranges, and USDCAD has room to extend with both decisions ahead. NZDUSD has already exceeded its 22-day average following the RBNZ. I use the average as a yardstick and the price levels to decide whether buyers or sellers are gaining control.",
-    "Treasury yields are lower, with the biggest drop among these maturities at the front end.",
-    "WTI crude is up 0.22% to $82.47. Spot gold is up 0.45% near $3,776, silver is up 0.33% near $45.24, and Bitcoin is up 3.93% to $49,144.",
-    "In the morning video above, I take a look at the three major currency pairs\u2014EURUSD, USDJPY and GBPUSD\u2014from a technical perspective. For each pair, I outline the bias, the risk-defining levels and the targets that would give either the buyers or sellers more control.",
-    "On a day like this, I want to see what happens after the first break. If price clears the morning high on the headline and holds it on a retest through the press conference, buyers have a level to lean against. If it slips back into the range, the breakout has lost its first test."
-   ]
   }
  ],
  "tweets": [
   {
-   "ts": 1796830884.0,
+   "ts": 1796834786.0,
    "title": "BoC's Macklem: There are reasons to be optimistic a US-Canada trade deal will be achieved",
    "src": "ForexFactory",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVERkd1ZhX2VYeU9qZi1kZWFNOWZCM0ktZXE0ako1UUdtSFd5ajFLSktOTnBxQ2JhNmk3clN0cTdxM1RvV3k3SjVxZkF5aF8zeF9nbDJ5b1ZRNUppVUVLZHpPRmM0R3JhOEhhRzhxLVJ2Q1NSUkZveUFod2ZlS0Q5R0FwZkRQWmtFQnRzX0xVLUxpaW_SAZgBQVVfeXFMTXFEQ3lsMHo4M1pNVlc0bXN3RHBVT0QzMlNjSlNreWtiajk2aldneHd3NDZscWhWcjc5UGZCX244SHpfV1MxODE5UEZLaEV6emIwbThqSGJCaWY1Nkp5dk9FVkNndXo5YjhndklNWDJ0QWxVakwyR1JrcS1NNHl5MjJVd2R0VTlmc29rcFpxUS0tUkJ5N0tMdEw?oc=5"
@@ -643,10 +620,10 @@
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWFJoWm0xeGczMjNuOElTR2ZZUVJWaHAxR1NOX1V1ZExPcmFMUWZsd1FyREJJU0REN2w3Y1pCWWJmM0ZMSEE4WVp6a1c0Q2tTY0R3alhMUFV0NE1FTUlfMFJaSndjR2VvM3U1czhWbVJoSFIydk41R3ZGd1BDM3FNUS0wVWQtYm5GaFoycnpLd9IBlAFBVV95cUxOUTN0ZXR5TzhzX2RJVG0xbEF0elFpSE42XzNfeTVvWW1yb3pUWjJNUEFaVnlzQ3hYMVN2eVhCak5DSV9BRS1nRlBKRVY0ZVl3TzljdWZ4dE5maE5ZWlpRdVp0dW1sbWdoSjlHSlJqWEtscENDM1hRR3VhUzMxd1U2d3QxMXFRcnBqTnROUWYxRDR3anVj?oc=5"
   },
   {
-   "ts": 1796759044.0,
-   "title": "Japan Money Stock (Preliminary Figures for November 2026)",
+   "ts": 1796781882.0,
+   "title": "US FOMC Press Conference",
    "src": "ForexFactory",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPN2FxaW5QNUJhLTFBZGVDM2FEcFZfdVZKZjRSYlFUdWEzQnd3MWZSYlcweExnWm9BTXBZNlhubEJpdGNaMEdXNS1OUW96MlFaN1V4MGljakhvQ0t1SVVodjFRckpSOHdiT0VNcVhXZzNoM3V0aU1WbHZVeGR0c0gtUTZ4RjFSbjE5V0NXbHY3SkdJTW84VEpVREsyb0pFUdIBowFBVV95cUxPWnRVMkt1VVZZR0NSSnJFS2xBdU1sRmJjRnpmNlh6dHA5Q1U2S00xSzlUa282alpXNDg2SUEwVm5KQjR2Uy1tb0I4ZzdmY0dHOVk5SmUtN3JEZlpFcGJPWEpoZ3JWUzBzVmk2cG9jQWYycGRpSjRES0syUlk3VUZiMEZheDF6RkNheFdMSGFWc2FfQU5PcjhGNVdEOXpfVDNUTkJz?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4wV2tsQURyT3pZY3BMVXZfWFhHNllycDdzaHNFS0swMjZiUEt3dTJIR1Vla3RXT19tbVkzUG9HS3FnaWhGMzc5QnVXMG1RLTI5NHc1aUJpeDBlU000TGpfQlNCQVlRS2VrbHlzSVdpSFh0eGhN?oc=5"
   }
  ],
  "sentiment": {
