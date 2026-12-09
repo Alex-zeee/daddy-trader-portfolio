@@ -1,14 +1,13 @@
 {
- "updated": "09-12-2026 15:46 PKT",
+ "updated": "09-12-2026 16:01 PKT",
  "gold": {
-  "price": 3781.5,
-  "open": 3780.69,
+  "price": 3781.94,
+  "open": 3786.12,
   "high": 3798.81,
   "low": 3736.98,
-  "chg": 0.02,
+  "chg": -0.11,
   "src": "XAUUSD Spot",
   "spark": [
-   3753.67,
    3755.82,
    3756.57,
    3751.43,
@@ -55,14 +54,15 @@
    3780.89,
    3777.09,
    3781.04,
-   3781.5
+   3781.15,
+   3781.94
   ]
  },
  "markets": [
   {
    "name": "Silver (fut)",
-   "price": 45.33,
-   "chg": 0.9,
+   "price": 45.42,
+   "chg": 1.1,
    "spark": [
     52.564,
     51.101,
@@ -85,13 +85,42 @@
     45.683,
     44.634,
     44.924,
-    45.33
+    45.42
+   ]
+  },
+  {
+   "name": "Dollar Index",
+   "price": 104.778,
+   "chg": 0.04,
+   "spark": [
+    101.65,
+    102.23,
+    102.91,
+    103.17,
+    103.41,
+    103.55,
+    103.49,
+    103.86,
+    103.9,
+    103.81,
+    104.32,
+    103.81,
+    103.67,
+    104.01,
+    104.39,
+    104.72,
+    104.84,
+    105.04,
+    104.9,
+    104.64,
+    104.74,
+    104.778
    ]
   },
   {
    "name": "Oil WTI",
-   "price": 82.06,
-   "chg": -0.28,
+   "price": 81.92,
+   "chg": -0.45,
    "spark": [
     86.85,
     86.04,
@@ -114,7 +143,7 @@
     83.15,
     81.59,
     82.29,
-    82.06
+    81.92
    ]
   },
   {
@@ -176,8 +205,8 @@
   },
   {
    "name": "GBP/USD",
-   "price": 1.3024,
-   "chg": 0.2,
+   "price": 1.3025,
+   "chg": 0.21,
    "spark": [
     1.3442,
     1.3349,
@@ -200,13 +229,13 @@
     1.2966,
     1.2985,
     1.2998,
-    1.3024
+    1.3025
    ]
   },
   {
    "name": "USD/JPY",
-   "price": 161.294,
-   "chg": 0.6,
+   "price": 161.234,
+   "chg": 0.56,
    "spark": [
     157.983,
     158.705,
@@ -229,15 +258,14 @@
     160.935,
     160.74,
     160.332,
-    161.294
+    161.234
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1445.17,
-   "chg": 1.18,
+   "price": 1448.53,
+   "chg": 1.41,
    "spark": [
-    1478.18,
     1463.03,
     1454.93,
     1451.45,
@@ -284,15 +312,15 @@
     1437.24,
     1443.42,
     1435.42,
-    1445.17
+    1446.85,
+    1448.53
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 48592.6,
-   "chg": 2.75,
+   "price": 48637.7,
+   "chg": 2.84,
    "spark": [
-    47575.8,
     46854.1,
     46590.0,
     46513.5,
@@ -339,7 +367,8 @@
     48231.0,
     48516.5,
     48147.7,
-    48592.6
+    48543.6,
+    48637.7
    ]
   }
  ],
@@ -420,32 +449,51 @@
  "cal_mode": "upcoming",
  "news": [
   {
-   "ts": 1796813206.156815,
+   "ts": 1796814104.081266,
    "title": "Oil prices little changed amid US crude stocks rise, shipping risks",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/oil-edges-lower-as-us-crude-and-fuel-inventories-rise-5075188",
-   "t": "09 Dec \u00b7 03:46 PM"
+   "t": "09 Dec \u00b7 04:01 PM"
   },
   {
-   "ts": 1796813206.156815,
+   "ts": 1796814104.081266,
    "title": "Gold prices rise as investors await Fed decision, assess rate outlook",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-prices-steady-as-traders-await-fed-decision-assess-2027-rate-outlook-5075189",
-   "t": "09 Dec \u00b7 03:46 PM"
+   "t": "09 Dec \u00b7 04:01 PM"
   },
   {
-   "ts": 1796813206.156815,
+   "ts": 1796814104.081266,
    "title": "Gold prices mixed as investors weigh Fed outlook ahead of policy meeting",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-prices-mixed-as-investors-weigh-fed-outlook-ahead-of-policy-meeting-5072260",
-   "t": "09 Dec \u00b7 03:46 PM"
+   "t": "09 Dec \u00b7 04:01 PM"
   },
   {
-   "ts": 1796813206.156815,
+   "ts": 1796814104.081266,
    "title": "Copper climbs above $12,000 ahead of Fed rate decision",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/copper-climbs-above-12000-ahead-of-fed-rate-decision-93CH-5074518",
-   "t": "09 Dec \u00b7 03:46 PM"
+   "t": "09 Dec \u00b7 04:01 PM"
+  },
+  {
+   "ts": 1796812042.0,
+   "title": "Ethereum rejects a key resistance as further recovery hinges on the Fed. What to watch?",
+   "src": "investingLive",
+   "link": "https://investinglive.com/cryptocurrency/ethereum-rejects-a-key-resistance-as-further-recovery-hinges-on-the-fed-what-to-watch/",
+   "t": "09 Dec \u00b7 03:27 PM",
+   "body": [
+    "Ethereum has been recovering ground since late Saturday as quantum computing fears eased amid broad short-covering from extremely oversold levels and the acceleration in quantum-resistance developments.",
+    "The Ethereum Foundation made post-quantum security a top priority and is targeting an upgrade as early as Q1 2027. Developers are exploring hash-based cryptography to replace vulnerable elliptic-curve signatures, while proposed changes would allow wallets to adopt quantum-resistant transaction signatures.",
+    "Keep in mind that there is currently no demonstrated quantum attack capable of compromising Ethereum. The main concern is for long-term security of existing blockchain infrastructure and the technical and governance challenges involved in upgrading it.",
+    "The crypto market was already under pressure amid a negative macro backdrop, with the more hawkish Fed, higher real yields and a stronger US dollar weighing on the crypto market. The quantum fears just compounded the already negative sentiment.",
+    "Today, the focus will be on the FOMC decision as a less hawkish than expected event could open the door for new highs. The attention will be primarily on the dot plot and Warsh\u2019s press conference. If the Fed projects just one hike in 2027, it will likely be taken as dovish and trigger a relief rally in Ethereum. Conversely, two or more hikes could weigh on the sentiment, especially if the Fed projects three hikes.",
+    "Lastly, the market will look for clues on the pace of further tightening in the press conference. If Warsh characterises financial conditions as not yet tight enough, traders will likely interpret that as a hawkish hint and that could weigh on Ethereum. Conversely, if he sounds less hawkish and acknowledges that financial conditions have tightened significantly, it could be taken as peak hawkishness and lead to a relief rally in the crypto market.",
+    "On the daily chart, we can see that Ethereum rejected the key resistance zone around the 1,500 level where we had also a downward trendline for confluence. We can expect the sellers to continue to step in around the trendline, with a defined risk above it, to position for a drop into the 1,000 level. The buyers, on the other hand, will want to see the price breaking above the resistance to pile in for a rally into the next major trendline around the 2,000 level, with the 1,850 level as the first target.",
+    "On the 4 hour chart, there\u2019s not much we can glean from this timeframe as the sellers will have a better risk to reward setup around the trendline and the resistance, while the buyers will need a breakout to open the door for new highs.",
+    "On the 1 hour chart, we have a minor support zone around the 1,360 level. If the price gets there, we can expect the buyers to step in around the support, with a defined risk below it, to keep targeting new highs. The sellers, on the other hand, will look for a break lower to increase the bearish bets into new lows. The red lines define the average daily range for today.",
+    "Today we have the FOMC rate decision. Tomorrow, we get the US CPI report and the latest US Jobless Claims figures. On Friday, we conclude the week with a few Fed speakers likely commenting on the US CPI data and the FOMC decision."
+   ]
   },
   {
    "ts": 1796808717.0,
@@ -532,24 +580,6 @@
     "The bottom line is that markets will always try to get ahead of the Fed. So even without an explicit commitment on rates and/or policy direction, how policymakers talk about the economy and things like inflation and the labour market as well as the current level of interest rates will inevitably shape expectations about the next move.",
     "As such, the bigger question is whether Warsh can convince markets that the Fed doesn't necessarily have to tighten as aggressively as traders are anticipating.",
     "That is quite a tall order without offering some form of guidance himself. And with another US inflation report due tomorrow, I reckon traders might not be too willing to budge on those rate hike bets unless Warsh really gives them a compelling reason to do so."
-   ]
-  },
-  {
-   "ts": 1796789534.0,
-   "title": "3 reasons Goldman Sachs Asset Management still backs gold despite high real yields",
-   "src": "investingLive",
-   "link": "https://investinglive.com/commodities/3-reasons-goldman-sachs-asset-management-still-backs-gold-despite-high-real-yields/",
-   "t": "09 Dec \u00b7 09:12 AM",
-   "body": [
-    "For gold, GSAM's view puts real yields and the Fed at the centre of the near-term outlook, which makes tonight's dot plot directly relevant. A median that falls short of market pricing could ease real yields and take some pressure off the metal. A hawkish surprise would add to it. Central bank buying and steady ETF inflows point to firm support on dips rather than a fresh leg higher while real yields stay near current levels. On industrial metals, the outlook backs copper, with supply disruptions and AI and grid demand tightening the market. Oil remains the wildcard: an energy shock that lifts inflation and yields would, on GSAM's reading, favour commodities and real assets over bonds.",
-    "Gold has a real-yield problem for now, but Goldman Sachs Asset Management argues the buyers behind its long-term case, central banks, reserve managers and investors wary of government debt, haven't gone anywhere.",
-    "Goldman Sachs Asset Management sees gold caught between near-term headwinds and a long-term case that remains firmly intact, according to its 2027 investment outlook, Up and Over.",
-    "The asset manager says elevated US real yields and shifting expectations for Federal Reserve policy have put some near-term pressure on gold. That fits the wider backdrop it describes, in which cash and high-quality government bonds once again pay a real return above inflation. Its own figures show the 10-year US real yield at around 2.75% in late November, against barely above zero on average across 2013 to 2021. When investors can earn a solid inflation-adjusted return on safe bonds, the opportunity cost of holding a metal that pays no income rises.",
-    "Even so, GSAM notes that steady inflows into gold exchange-traded funds from retail investors have cushioned the downside, citing World Gold Council data.",
-    "Over the longer run, the asset manager sees three forces keeping the case for gold in place. The first is strong buying by central banks. The second is the effort by emerging economies to diversify their reserves away from the US dollar. The third is growing concern about the sustainability of government debt, a theme that runs through the outlook, which names France and Italy as the most exposed major sovereigns and describes the US as lower risk but on a worsening trend.",
-    "GSAM also sees a role for commodities and real assets more broadly as portfolio protection. In a scenario where an energy shock pushes inflation and bond yields higher together, it notes that stocks and bonds can fall at the same time, and that commodities have tended to hold up when inflation hurts both.",
-    "The outlook is also constructive on industrial metals, where it sees compounding supply constraints. Production bottlenecks and mine disruptions in Chile, Indonesia and the Democratic Republic of the Congo are limiting supply, while US stockpiling ahead of possible copper tariffs has tightened the market further. On the demand side, multi-year needs from AI data centres, grid modernisation and the energy transition support a positive medium-term view.",
-    "For gold investors, the message is one of patience. As long as real yields stay high, the metal faces a stiff hurdle, but the buyers underpinning its longer-term case are not going away."
    ]
   }
  ],
