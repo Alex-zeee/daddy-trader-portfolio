@@ -1,14 +1,13 @@
 {
- "updated": "09-12-2026 05:31 PKT",
+ "updated": "09-12-2026 05:46 PKT",
  "gold": {
-  "price": 3767.78,
-  "open": 3768.88,
+  "price": 3769.26,
+  "open": 3764.1,
   "high": 3798.81,
   "low": 3751.22,
-  "chg": -0.03,
+  "chg": 0.14,
   "src": "XAUUSD Spot",
   "spark": [
-   3772.13,
    3769.87,
    3760.97,
    3766.71,
@@ -55,10 +54,39 @@
    3751.43,
    3759.74,
    3768.44,
-   3767.78
+   3769.95,
+   3769.26
   ]
  },
  "markets": [
+  {
+   "name": "Silver (fut)",
+   "price": 45.29,
+   "chg": 1.47,
+   "spark": [
+    52.564,
+    51.101,
+    51.881,
+    49.972,
+    49.031,
+    46.785,
+    47.288,
+    44.999,
+    44.318,
+    41.035,
+    43.147,
+    40.76,
+    40.052,
+    43.167,
+    42.918,
+    42.798,
+    44.237,
+    45.926,
+    45.683,
+    44.634,
+    45.29
+   ]
+  },
   {
    "name": "Dollar Index",
    "price": 104.753,
@@ -89,8 +117,8 @@
   },
   {
    "name": "Oil WTI",
-   "price": 82.16,
-   "chg": 0.7,
+   "price": 82.09,
+   "chg": 0.61,
    "spark": [
     86.85,
     86.04,
@@ -112,7 +140,7 @@
     84.36,
     83.15,
     81.59,
-    82.16
+    82.09
    ]
   },
   {
@@ -174,8 +202,8 @@
   },
   {
    "name": "GBP/USD",
-   "price": 1.3011,
-   "chg": 0.09,
+   "price": 1.3012,
+   "chg": 0.1,
    "spark": [
     1.3442,
     1.3349,
@@ -198,12 +226,12 @@
     1.2966,
     1.2985,
     1.2998,
-    1.3011
+    1.3012
    ]
   },
   {
    "name": "USD/JPY",
-   "price": 160.862,
+   "price": 160.863,
    "chg": 0.33,
    "spark": [
     157.983,
@@ -227,13 +255,13 @@
     160.935,
     160.74,
     160.332,
-    160.862
+    160.863
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1431.72,
-   "chg": 0.23,
+   "price": 1435.54,
+   "chg": 0.5,
    "spark": [
     1446.47,
     1468.31,
@@ -282,13 +310,13 @@
     1432.38,
     1433.87,
     1428.13,
-    1431.72
+    1435.54
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 47411.6,
-   "chg": 0.25,
+   "price": 47554.1,
+   "chg": 0.55,
    "spark": [
     46559.7,
     47198.8,
@@ -337,7 +365,7 @@
     47409.8,
     47527.8,
     47285.0,
-    47411.6
+    47554.1
    ]
   }
  ],
@@ -418,25 +446,25 @@
  "cal_mode": "upcoming",
  "news": [
   {
-   "ts": 1796776302.932257,
+   "ts": 1796777208.865644,
    "title": "Gold prices mixed as investors weigh Fed outlook ahead of policy meeting",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-prices-mixed-as-investors-weigh-fed-outlook-ahead-of-policy-meeting-5072260",
-   "t": "09 Dec \u00b7 05:31 AM"
+   "t": "09 Dec \u00b7 05:46 AM"
   },
   {
-   "ts": 1796776302.932257,
+   "ts": 1796777208.865644,
    "title": "Copper climbs above $12,000 ahead of Fed rate decision",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/copper-climbs-above-12000-ahead-of-fed-rate-decision-93CH-5074518",
-   "t": "09 Dec \u00b7 05:31 AM"
+   "t": "09 Dec \u00b7 05:46 AM"
   },
   {
-   "ts": 1796776302.932257,
+   "ts": 1796777208.865644,
    "title": "USDA resumes operations in Mexico\u2019s Michoacan after brief disruption, industry group says",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/us-security-request-pauses-avocado-shipment-work-in-mexicos-michoacan-industry-group-says-5071664",
-   "t": "09 Dec \u00b7 05:31 AM"
+   "t": "09 Dec \u00b7 05:46 AM"
   },
   {
    "ts": 1796765537.0,
@@ -564,6 +592,12 @@
  ],
  "tweets": [
   {
+   "ts": 1796766268.0,
+   "title": "API: Crude: +2.231M, Cushing: -0.42M, Gasoline: +5.146M, Distillate: +5.046M",
+   "src": "ForexFactory",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUTNRd3RXY3NIZ0xmZUtEZXdTRVBobExvUGZuRERxbHl6MWstUEItam45ZUlCN3dBWEx0cmsyT2pSX2tQRVV2b0JNX2ZYTzdzOEpLcWJVbXdMSGVxeDFFLVBtMjlfOElfd016NTRsN0FsOUw2M0JkcXdpcWpObUxOOVZPOFcxQXN4VmtTYTZGWTNra2k4UUlhakhZRlXSAaIBQVVfeXFMTlBoMVowUFI2SGFXRUFZMGJyZHdlZkNiSHVjZDZ2Nl9pYXVyX3h3YlpCZnlUYklwcWl3eU42aVpnUFhhQ0xUT3E4ak9qWkVSdXc0b2dfS19Cb3IwTlNTSk80VUw5OTZvb3A2b3cwNFlJbVM5VE9vZG1RYWZtcS1rQ3lHd1dZUy16SEtTbmpfcW8ySFpUa0FxUFJ3a1pPN0lkX1lB?oc=5"
+  },
+  {
    "ts": 1796760376.0,
    "title": "Operation Economic Outcast Targets Major Oil Network",
    "src": "ForexFactory",
@@ -592,12 +626,6 @@
    "title": "US Federal Funds Rate",
    "src": "ForexFactory",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9UUk93aC1TX3FRWHNNNUp2bFdvcHNxejFBVkNzRl9ReXo4UXh2aGhCdFJDNjc4bHd2UHY1UjhaSHludi1rR1B0SWlsSDFEQk1jSHZTamJfenhydWRBSDRmVUpsMXRlMzV3YmR3VGFB?oc=5"
-  },
-  {
-   "ts": 1796743576.0,
-   "title": "Bessent claims Iran's revenues have 'collapsed'",
-   "src": "ForexFactory",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNV1ctYkZvOVdCQ2drVm1lc1FaTjFWcUIxLWFQRVJIeWgwNmFISVg3R0tlTG1OQU9FS2xESzU0RkxxRmoyY2JickM5LV8yVEhva0NRQ1RzRHJFZHA0Y3BsQW5UempPaVR1bHJNQTdJZ2JKUS1pZGR4RVE1TmlJTk0wZ3k0TjZXanF5RFgyM1ZVRdIBlAFBVV95cUxQUk52allEQlhpZ28wSUJzd1dJWWVZcXRWN19sOS10NkdHdXBCdHNnSmhPbjI5NTNsSFpndUpGY1d3b0Y5a25Cb1dHSHkwYk1sZzN2dTZZaWFZaDlsN3lvdXM1UEQ5bUk3MkdKVHNtR2JBY05wWTFNODM1S0s4WTR5WnlLNTliM1ZDUk5CaDNVN3hDNjBC?oc=5"
   }
  ],
  "sentiment": {
@@ -608,7 +636,6 @@
   "FXStreet: HTTP Error 403: Forbidden",
   "article: 3/10 no body",
   "ff-tweets https://www.forexfactory.com/rss: HTTP Error 403: Forbidden",
-  "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden",
-  "ff-tweets google-news: HTTP Error 429: Too Many Requests"
+  "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden"
  ]
 }
