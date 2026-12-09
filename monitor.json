@@ -1,14 +1,13 @@
 {
- "updated": "09-12-2026 15:01 PKT",
+ "updated": "09-12-2026 15:16 PKT",
  "gold": {
-  "price": 3784.28,
-  "open": 3783.75,
+  "price": 3782.19,
+  "open": 3783.16,
   "high": 3798.81,
   "low": 3736.98,
-  "chg": 0.01,
+  "chg": -0.03,
   "src": "XAUUSD Spot",
   "spark": [
-   3759.29,
    3759.56,
    3759.78,
    3753.67,
@@ -55,14 +54,15 @@
    3777.71,
    3780.61,
    3781.73,
-   3784.28
+   3780.89,
+   3782.19
   ]
  },
  "markets": [
   {
    "name": "Silver (fut)",
-   "price": 45.38,
-   "chg": 1.02,
+   "price": 45.47,
+   "chg": 1.22,
    "spark": [
     52.564,
     51.101,
@@ -85,13 +85,42 @@
     45.683,
     44.634,
     44.924,
-    45.38
+    45.47
+   ]
+  },
+  {
+   "name": "Dollar Index",
+   "price": 104.734,
+   "chg": -0.01,
+   "spark": [
+    101.65,
+    102.23,
+    102.91,
+    103.17,
+    103.41,
+    103.55,
+    103.49,
+    103.86,
+    103.9,
+    103.81,
+    104.32,
+    103.81,
+    103.67,
+    104.01,
+    104.39,
+    104.72,
+    104.84,
+    105.04,
+    104.9,
+    104.64,
+    104.74,
+    104.734
    ]
   },
   {
    "name": "Oil WTI",
-   "price": 81.93,
-   "chg": -0.44,
+   "price": 82.22,
+   "chg": -0.09,
    "spark": [
     86.85,
     86.04,
@@ -114,7 +143,7 @@
     83.15,
     81.59,
     82.29,
-    81.93
+    82.22
    ]
   },
   {
@@ -147,8 +176,8 @@
   },
   {
    "name": "EUR/USD",
-   "price": 1.0871,
-   "chg": -0.01,
+   "price": 1.0874,
+   "chg": 0.03,
    "spark": [
     1.1222,
     1.1169,
@@ -171,7 +200,7 @@
     1.0813,
     1.0822,
     1.0871,
-    1.0871
+    1.0874
    ]
   },
   {
@@ -205,8 +234,8 @@
   },
   {
    "name": "USD/JPY",
-   "price": 161.203,
-   "chg": 0.54,
+   "price": 161.261,
+   "chg": 0.58,
    "spark": [
     157.983,
     158.705,
@@ -229,13 +258,13 @@
     160.935,
     160.74,
     160.332,
-    161.203
+    161.261
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1437.61,
-   "chg": 0.65,
+   "price": 1440.41,
+   "chg": 0.84,
    "spark": [
     1478.18,
     1463.03,
@@ -284,13 +313,13 @@
     1437.24,
     1443.42,
     1435.42,
-    1437.61
+    1440.41
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 48225.0,
-   "chg": 1.97,
+   "price": 48492.9,
+   "chg": 2.54,
    "spark": [
     47575.8,
     46854.1,
@@ -339,7 +368,7 @@
     48231.0,
     48516.5,
     48147.7,
-    48225.0
+    48492.9
    ]
   }
  ],
@@ -420,32 +449,69 @@
  "cal_mode": "upcoming",
  "news": [
   {
-   "ts": 1796810503.061381,
+   "ts": 1796811404.441632,
    "title": "Oil prices little changed amid US crude stocks rise, shipping risks",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/oil-edges-lower-as-us-crude-and-fuel-inventories-rise-5075188",
-   "t": "09 Dec \u00b7 03:01 PM"
+   "t": "09 Dec \u00b7 03:16 PM"
   },
   {
-   "ts": 1796810503.061381,
+   "ts": 1796811404.441632,
    "title": "Gold prices rise as investors await Fed decision, assess rate outlook",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-prices-steady-as-traders-await-fed-decision-assess-2027-rate-outlook-5075189",
-   "t": "09 Dec \u00b7 03:01 PM"
+   "t": "09 Dec \u00b7 03:16 PM"
   },
   {
-   "ts": 1796810503.061381,
+   "ts": 1796811404.441632,
    "title": "Gold prices mixed as investors weigh Fed outlook ahead of policy meeting",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-prices-mixed-as-investors-weigh-fed-outlook-ahead-of-policy-meeting-5072260",
-   "t": "09 Dec \u00b7 03:01 PM"
+   "t": "09 Dec \u00b7 03:16 PM"
   },
   {
-   "ts": 1796810503.061381,
+   "ts": 1796811404.441632,
    "title": "Copper climbs above $12,000 ahead of Fed rate decision",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/copper-climbs-above-12000-ahead-of-fed-rate-decision-93CH-5074518",
-   "t": "09 Dec \u00b7 03:01 PM"
+   "t": "09 Dec \u00b7 03:16 PM"
+  },
+  {
+   "ts": 1796808717.0,
+   "title": "Gold is consolidating ahead of the FOMC decision. What are the possible outcomes?",
+   "src": "investingLive",
+   "link": "https://investinglive.com/commodities/gold-is-consolidating-ahead-of-the-fomc-decision-what-are-the-possible-outcomes/",
+   "t": "09 Dec \u00b7 02:31 PM",
+   "body": [
+    "Gold is still consolidating around recent highs as traders await the FOMC decision later today. The Fed is widely expected to deliver a 25 bps hike and project one more rate hike in 2027.",
+    "Traders will be looking out for hawkish or dovish surprises as those will trigger big moves in gold. Hawkish surprises will likely trigger a selloff in gold, and they include two or more rate hikes projected in 2027. The higher the projection, the stronger the hawkish surprise.",
+    "A 50 bps hike or more than three dissenters voting for 50 bps. Lastly, Fed Chair Warsh outright signalling a hike in January or saying that financial conditions are not yet tight enough.",
+    "Looking at the dovish outcomes, just one rate hike in 2027 will likely support gold on a dovish repricing. Moreover, Warsh sounding less hawkish and acknowledging the tightening in financial conditions could trigger a rally in gold.",
+    "Looking ahead, gold will need further dovish repricing either from weaker data, a less hawkish Fed or an end to the Iran war.",
+    "On the daily chart, we can see that gold (CFD contract) is still consolidating near recent highs as traders await the FOMC decision today. The natural target for the buyers should be the downward trendline. If the price gets there, we can expect the sellers to step in around the trendline, with a defined risk above it, to position for a drop back into the 3,500 level. The buyers, on the other hand, will want to see the price breaking higher to increase the bullish bets into the 4,700 level, with the 4,150 level as the first target.",
+    "On the 4 hour chart, we have an upward trendline defining the bullish momentum. The buyers are stepping in around the trendline, with a defined risk below it, to keep pushing into new highs. The sellers, on the other hand, will want to see the price breaking lower to pile in for a drop into new lows, with the 3,500 level as the first target.",
+    "On the 1 hour chart, we now have a minor downward trendline defining the recent pullback. We can expect the sellers to step in around the trendline, with a defined risk above it, to target a break below the upward trendline and new lows. The buyers, on the other hand, will look for a break higher to increase the bullish bets into the major downward trendline next. The red lines define the average daily range for today.",
+    "Today we have the FOMC rate decision. Tomorrow, we get the US CPI report and the latest US Jobless Claims figures. On Friday, we conclude the week with a few Fed speakers likely commenting on the US CPI data and the FOMC decision."
+   ]
+  },
+  {
+   "ts": 1796807999.0,
+   "title": "Gold chart of the day: Can the Fed unlock a run towards $4,000?",
+   "src": "investingLive",
+   "link": "https://investinglive.com/commodities/gold-chart-of-the-day-can-the-fed-unlock-a-run-towards-4-000/",
+   "t": "09 Dec \u00b7 02:19 PM",
+   "body": [
+    "Since the turn of the month, gold has been quietly putting together a rather decent technical recovery. The precious metal is up a little over 4% in December trading but is arguably set for its biggest test of the month later today. With the Fed decision coming up, we're about to find out if buyers have something more sustainable to work with in wrapping up the year.",
+    "Looking at the hourly chart, there is some encouragement as buyers appear to be establishing a base above the key hourly moving averages in the past week. As such, that puts the near-term bias in a more bullish spot for now as the recent consolidation gives buyers something to build on.",
+    "The key risk to that momentum is if we do see price fall back below both the 100-hour (red line) and 200-hour (blue line) moving averages in a more decisive manner. In that lieu, a stronger drop towards $3,600 will certainly be a big blow to buyers in trying to keep the near-term recovery intact.",
+    "Switching over to the daily chart, the 23.6 Fib retracement level of the swing lower since August remains an important technical reference point - seen at around $3,785 currently. A convincing hold above the technical level would lend more credibility to the recovery, especially if the seasonal tailwind for gold starts to kick in heading towards year-end.",
+    "The question now is, will the Fed be the one to provide the spark for such a move?",
+    "As outlined earlier here, traders have already priced in a 25 bps rate hike today and roughly two more by the middle of next year. That's quite a high bar for the Fed to clear. And it also feeds into the argument about the balance of risks for the dollar going into the decision today.",
+    "If Fed chair Warsh fails to validate that degree of tightening in his press conference later, then there's scope for Treasury yields and the dollar to retreat. In turn, that could give gold the breathing room it needs to extend the bounce and potentially bring in the $4,000 mark back into the conversation.",
+    "On the other hand, a more hawkish Fed that forces traders to price in an even steeper rate hike path would really spoil the party for gold buyers. That will very much threaten the technical groundwork that gold buyers have laid out this week. In identifying that, a break back below the key hourly moving averages would be the first warning sign.",
+    "Looking at how things might play out, the key isn't whether the Fed will hike rates today. That is very much a given already. It comes down to whether the updated projections and Warsh's press conference can validate what markets have already priced in.",
+    "And don't forget, we still have the US CPI report to get through before the week is over and done with."
+   ]
   },
   {
    "ts": 1796806563.0,
@@ -514,44 +580,9 @@
     "The outlook is also constructive on industrial metals, where it sees compounding supply constraints. Production bottlenecks and mine disruptions in Chile, Indonesia and the Democratic Republic of the Congo are limiting supply, while US stockpiling ahead of possible copper tariffs has tightened the market further. On the demand side, multi-year needs from AI data centres, grid modernisation and the energy transition support a positive medium-term view.",
     "For gold investors, the message is one of patience. As long as real yields stay high, the metal faces a stiff hurdle, but the buyers underpinning its longer-term case are not going away."
    ]
-  },
-  {
-   "ts": 1796786159.0,
-   "title": "Trump demands lowest rates \u2018of any Country\u2019 ahead of Fed policy verdict",
-   "src": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html",
-   "t": "09 Dec \u00b7 08:15 AM",
-   "body": [
-    "President Donald Trump said late Tuesday that the U.S. should pay the \"Lowest Interest Rate of any Country in the World,\" ahead of the Federal Reserves policy meeting outcome on Wednesday stateside.",
-    "In a Truth Social post addressed to the Fed's board, Trump said, \"These Numbers are not sustainable for the United States of America,\" in an apparent reference to the current Fed policy rate of 3.75% to 4%.",
-    "The Fed is expected to raise rates by 25 basis points after its meeting today to 4%-4.25%, in an attempt to tame above-target inflation. The Fed\u2019s preferred inflation gauge accelerated to 3.8% in October, almost twice the central bank's 2% target."
-   ]
-  },
-  {
-   "ts": 1796785582.0,
-   "title": "Fed set to hike 25bp, but JPMorgan, BNY warn the dot plot may disappoint dollar bulls",
-   "src": "investingLive",
-   "link": "https://investinglive.com/central-banks/fed-set-to-hike-25bp-but-jpmorgan-bny-warn-the-dot-plot-may-disappoint-dollar-bulls/",
-   "t": "09 Dec \u00b7 08:06 AM",
-   "body": [
-    "The risk skews towards a \"sell the fact\" move in the dollar if the dots trail market pricing. That would help currencies under the most pressure, including the yen near 161, as well as the Australian and New Zealand dollars after today's cautious RBNZ messaging. Lower Treasury yields would follow a dovish-looking median. A weaker dollar would also be mildly supportive for oil and other dollar-priced commodities. Dissents in favour of a half-point hike, or a median that moves up towards market pricing, would flip the trade and extend the dollar's run. Thursday's US CPI data mean any move could reverse quickly.",
-    "The Fed's hike is a foregone conclusion, so the dollar's fate rests on the dots, and with markets priced for roughly 50bp more tightening than the Fed has projected, the bar for a hawkish surprise is high.",
-    "The Federal Reserve is widely expected to raise interest rates by 25 basis points on Wednesday, but a growing number of analysts warn that the dollar may struggle to benefit, because markets are already pricing more tightening than the Fed is likely to signal.",
-    "J.P. Morgan argues the dollar has already moved beyond what the Fed's projections are likely to justify, and that the outcome may disappoint dollar bulls, according to a report by Chinese financial news service Jin10. BNY makes a similar case, expecting a quarter-point hike but warning that even a more hawkish set of projections may fall short of market expectations, leaving US yields and the dollar vulnerable to declines.",
-    "The decision is due at 19:00 GMT (14:00 US Eastern), followed by Fed Chair Kevin Warsh's press conference. A quarter-point move would lift the target range to 4.00% to 4.25%, and futures price that outcome at roughly 95%. Talk of a larger half-point hike faded after weak November payrolls data on Friday, which pushed the dollar back from 21-month highs.",
-    "That leaves the updated dot plot as the main event. In September, the median projection pointed to a fed funds rate of around 4.1% at the end of 2027. Market pricing sits closer to 4.65%, a gap of roughly 50 basis points that the committee would need to close to validate current dollar levels. Consensus expectations are for the new dots to show only one further quarter-point hike in 2027, which would leave the Fed's path well short of what traders have priced.",
-    "There are other risks for dollar bulls. Warsh has avoided giving forward guidance, which limits the scope for a hawkish signal from the press conference, although dissents in favour of a larger move would add a hawkish edge. US consumer price data on Thursday could reinforce or reverse any initial reaction.",
-    "If the dots fall short of market pricing, analysts see scope for a pullback in Treasury yields and the dollar, offering some relief to currencies under pressure, including the yen, where USD/JPY is trading near 161. A median that moves closer to market pricing, or several dissents for a bigger hike, would support the dollar instead."
-   ]
   }
  ],
  "tweets": [
-  {
-   "ts": 1796783276.0,
-   "title": "RBNZ's Conway: Not starting an aggressive rate hike cycle, a measured rise",
-   "src": "ForexFactory",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOV05JUW9QenoyRkRmam04UXFmQ2xPQUtKclIzUFdGU3cwOGhGQy1ieXo5UUNOcUNMUXdqc19FNkoxVDg4LWI0VjhtaTE2SHRjRHloOHlibW9weFNZY2xDQlpCazZuUXh0LWw4eXdwblR5M3NrbUZkaGl1VmMyT1hqYUIzQmJsQVRLbWdWalRMQm5vakVZNEHSAZsBQVVfeXFMTXJWZ1B1bndmSFdtckF5VVJubmhnQmdmYlkwNm8yVUhCZm05NnNMUTJXTVg0RDhOT2VJcmJkTVpkdENQUExnX1h3WXB2RjdlSDVmUnlmOWM5SEJydzR6ZXNFRnUyN092d2t2YmwzaHROUFlrd0JJaHkyLUpvY3pfRnZ1V1NnRC02RHZRQ1RsbGdTdzBYb1ZfQjR5LWc?oc=5"
-  },
   {
    "ts": 1796782013.0,
    "title": "NZ RBNZ Rate Statement",
@@ -581,6 +612,12 @@
    "title": "US Goods and Services Trade Deficit Increases by 15 Percent, Gold Not a Factor",
    "src": "ForexFactory",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeXdNNms1MTk4NmI0ZVlaSnMwcmVhbzlsQ3F5T2RwSlc0MlFFS1dpSVhOMWs0LW9sM0ZsN3NTbk5GWHBHMEEyUEgzUS13MTZCUVNtdzNZVFBTZTFfWGlvZGNoZXVvWVFLWWwtSVJEaTNFZFFsQk5NbkFNV2hoMFhlV3k0TEx4NUppcDZaa2VwdU1hMUtT0gGaAUFVX3lxTE9Tdl9NVU5hekE3TjN5N0hJUlB1UDBGNU4xb2drcm02d2xIQ1FWNC1PdWxhSDFDd0FnWGFTd1JoM1lXdTVjU0liWlRwZzNzRU1NS00zampKNm9RVW1ldlBqLXVFbktRd3lWYUdGMzhhbEFJWmpmMkd5bnJoM1BPbnpzT3BZeEliblpRVXJNVnRBWGxjc1RVbmVfU2c?oc=5"
+  },
+  {
+   "ts": 1796740257.0,
+   "title": "US FOMC Press Conference",
+   "src": "ForexFactory",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4wV2tsQURyT3pZY3BMVXZfWFhHNllycDdzaHNFS0swMjZiUEt3dTJIR1Vla3RXT19tbVkzUG9HS3FnaWhGMzc5QnVXMG1RLTI5NHc1aUJpeDBlU000TGpfQlNCQVlRS2VrbHlzSVdpSFh0eGhN?oc=5"
   }
  ],
  "sentiment": {
