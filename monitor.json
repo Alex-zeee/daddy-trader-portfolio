@@ -1,14 +1,13 @@
 {
- "updated": "09-12-2026 09:46 PKT",
+ "updated": "09-12-2026 10:01 PKT",
  "gold": {
-  "price": 3784.08,
-  "open": 3772.94,
+  "price": 3781.29,
+  "open": 3774.28,
   "high": 3798.81,
   "low": 3736.98,
-  "chg": 0.3,
+  "chg": 0.19,
   "src": "XAUUSD Spot",
   "spark": [
-   3772.78,
    3775.91,
    3770.52,
    3769.59,
@@ -55,14 +54,43 @@
    3783.43,
    3781.62,
    3783.43,
-   3784.08
+   3781.57,
+   3781.29
   ]
  },
  "markets": [
   {
+   "name": "Silver (fut)",
+   "price": 44.924,
+   "chg": 0.65,
+   "spark": [
+    52.564,
+    51.101,
+    51.881,
+    49.972,
+    49.031,
+    46.785,
+    47.288,
+    44.999,
+    44.318,
+    41.035,
+    43.147,
+    40.76,
+    40.052,
+    43.167,
+    42.918,
+    42.798,
+    44.237,
+    45.926,
+    45.683,
+    44.634,
+    44.924
+   ]
+  },
+  {
    "name": "Dollar Index",
-   "price": 104.735,
-   "chg": 0.09,
+   "price": 104.74,
+   "chg": 0.1,
    "spark": [
     101.65,
     102.23,
@@ -84,13 +112,13 @@
     105.04,
     104.9,
     104.64,
-    104.735
+    104.74
    ]
   },
   {
    "name": "Oil WTI",
-   "price": 82.41,
-   "chg": 1.01,
+   "price": 82.29,
+   "chg": 0.86,
    "spark": [
     86.85,
     86.04,
@@ -112,7 +140,7 @@
     84.36,
     83.15,
     81.59,
-    82.41
+    82.29
    ]
   },
   {
@@ -174,8 +202,8 @@
   },
   {
    "name": "GBP/USD",
-   "price": 1.302,
-   "chg": 0.17,
+   "price": 1.3019,
+   "chg": 0.16,
    "spark": [
     1.3442,
     1.3349,
@@ -198,13 +226,13 @@
     1.2966,
     1.2985,
     1.2998,
-    1.302
+    1.3019
    ]
   },
   {
    "name": "USD/JPY",
-   "price": 160.949,
-   "chg": 0.38,
+   "price": 160.982,
+   "chg": 0.41,
    "spark": [
     157.983,
     158.705,
@@ -227,15 +255,14 @@
     160.935,
     160.74,
     160.332,
-    160.949
+    160.982
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1419.18,
-   "chg": -0.64,
+   "price": 1422.83,
+   "chg": -0.39,
    "spark": [
-    1484.44,
     1488.79,
     1488.6,
     1503.78,
@@ -282,15 +309,15 @@
     1433.68,
     1413.48,
     1421.45,
-    1419.18
+    1421.66,
+    1422.83
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 47430.9,
-   "chg": 0.29,
+   "price": 47548.1,
+   "chg": 0.54,
    "spark": [
-    47805.2,
     48091.4,
     47841.7,
     48557.6,
@@ -337,7 +364,8 @@
     47680.1,
     46999.4,
     47411.1,
-    47430.9
+    47520.0,
+    47548.1
    ]
   }
  ],
@@ -418,25 +446,50 @@
  "cal_mode": "upcoming",
  "news": [
   {
-   "ts": 1796791611.688992,
+   "ts": 1796792507.291675,
+   "title": "Oil prices inch up amid shipping risks, even as US crude stocks rise",
+   "src": "Investing.com",
+   "link": "https://www.investing.com/news/commodities-news/oil-edges-lower-as-us-crude-and-fuel-inventories-rise-5075188",
+   "t": "09 Dec \u00b7 10:01 AM"
+  },
+  {
+   "ts": 1796792507.291675,
    "title": "Gold prices rise as investors await Fed decision, assess rate outlook",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-prices-steady-as-traders-await-fed-decision-assess-2027-rate-outlook-5075189",
-   "t": "09 Dec \u00b7 09:46 AM"
+   "t": "09 Dec \u00b7 10:01 AM"
   },
   {
-   "ts": 1796791611.688992,
+   "ts": 1796792507.291675,
    "title": "Gold prices mixed as investors weigh Fed outlook ahead of policy meeting",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-prices-mixed-as-investors-weigh-fed-outlook-ahead-of-policy-meeting-5072260",
-   "t": "09 Dec \u00b7 09:46 AM"
+   "t": "09 Dec \u00b7 10:01 AM"
   },
   {
-   "ts": 1796791611.688992,
+   "ts": 1796792507.291675,
    "title": "Copper climbs above $12,000 ahead of Fed rate decision",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/copper-climbs-above-12000-ahead-of-fed-rate-decision-93CH-5074518",
-   "t": "09 Dec \u00b7 09:46 AM"
+   "t": "09 Dec \u00b7 10:01 AM"
+  },
+  {
+   "ts": 1796789534.0,
+   "title": "3 reasons Goldman Sachs Asset Management still backs gold despite high real yields",
+   "src": "investingLive",
+   "link": "https://investinglive.com/commodities/3-reasons-goldman-sachs-asset-management-still-backs-gold-despite-high-real-yields/",
+   "t": "09 Dec \u00b7 09:12 AM",
+   "body": [
+    "For gold, GSAM's view puts real yields and the Fed at the centre of the near-term outlook, which makes tonight's dot plot directly relevant. A median that falls short of market pricing could ease real yields and take some pressure off the metal. A hawkish surprise would add to it. Central bank buying and steady ETF inflows point to firm support on dips rather than a fresh leg higher while real yields stay near current levels. On industrial metals, the outlook backs copper, with supply disruptions and AI and grid demand tightening the market. Oil remains the wildcard: an energy shock that lifts inflation and yields would, on GSAM's reading, favour commodities and real assets over bonds.",
+    "Gold has a real-yield problem for now, but Goldman Sachs Asset Management argues the buyers behind its long-term case, central banks, reserve managers and investors wary of government debt, haven't gone anywhere.",
+    "Goldman Sachs Asset Management sees gold caught between near-term headwinds and a long-term case that remains firmly intact, according to its 2027 investment outlook, Up and Over.",
+    "The asset manager says elevated US real yields and shifting expectations for Federal Reserve policy have put some near-term pressure on gold. That fits the wider backdrop it describes, in which cash and high-quality government bonds once again pay a real return above inflation. Its own figures show the 10-year US real yield at around 2.75% in late November, against barely above zero on average across 2013 to 2021. When investors can earn a solid inflation-adjusted return on safe bonds, the opportunity cost of holding a metal that pays no income rises.",
+    "Even so, GSAM notes that steady inflows into gold exchange-traded funds from retail investors have cushioned the downside, citing World Gold Council data.",
+    "Over the longer run, the asset manager sees three forces keeping the case for gold in place. The first is strong buying by central banks. The second is the effort by emerging economies to diversify their reserves away from the US dollar. The third is growing concern about the sustainability of government debt, a theme that runs through the outlook, which names France and Italy as the most exposed major sovereigns and describes the US as lower risk but on a worsening trend.",
+    "GSAM also sees a role for commodities and real assets more broadly as portfolio protection. In a scenario where an energy shock pushes inflation and bond yields higher together, it notes that stocks and bonds can fall at the same time, and that commodities have tended to hold up when inflation hurts both.",
+    "The outlook is also constructive on industrial metals, where it sees compounding supply constraints. Production bottlenecks and mine disruptions in Chile, Indonesia and the Democratic Republic of the Congo are limiting supply, while US stockpiling ahead of possible copper tariffs has tightened the market further. On the demand side, multi-year needs from AI data centres, grid modernisation and the energy transition support a positive medium-term view.",
+    "For gold investors, the message is one of patience. As long as real yields stay high, the metal faces a stiff hurdle, but the buyers underpinning its longer-term case are not going away."
+   ]
   },
   {
    "ts": 1796786159.0,
@@ -509,32 +562,6 @@
    "body": [
     "Consumer inflation came in exactly as expected. Factory-gate inflation slowed from October's four-and-a-half-year high but still came in above forecasts."
    ]
-  },
-  {
-   "ts": 1796779047.0,
-   "title": "PBOC sets USD/ CNY mid-point today at 6.7081 (vs. estimate at 6.6698)",
-   "src": "investingLive",
-   "link": "https://investinglive.com/central-banks/pboc-sets-usd-cny-mid-point-today-at-6-7081-vs-estimate-at-6-6698/",
-   "t": "09 Dec \u00b7 06:17 AM",
-   "body": [
-    "The PBOC allows the yuan to fluctuate within a +/- 2% range, around this reference rate. More here on this.",
-    "People's Bank of China injected 242.5 billion yuan of overnight reverse repurchase operations, rate 1.25%, unchanged"
-   ]
-  },
-  {
-   "ts": 1796776182.0,
-   "title": "PBOC is expected to set the USD/CNY reference rate at 6.6698 \u2013 Reuters estimate",
-   "src": "investingLive",
-   "link": "https://investinglive.com/central-banks/pboc-is-expected-to-set-the-usd-cny-reference-rate-at-6-6698-reuters-estimate/",
-   "t": "09 Dec \u00b7 05:29 AM",
-   "body": [
-    "The People\u2019s Bank of China is due to set the daily USD/CNY reference rate at around 0115 GMT (2115 US Eastern time), a fixing that remains one of the most closely watched signals in Asian foreign exchange markets.",
-    "China operates a managed floating exchange rate system, under which the renminbi (yuan) is allowed to trade within a prescribed band around a central reference rate, or midpoint, set each trading day by the PBOC. The current trading band permits the currency to move plus or minus 2% from the official midpoint during onshore trading hours.",
-    "Each morning, the PBOC determines the midpoint based on a range of inputs. These include the previous day\u2019s closing price, movements in major currencies, particularly the US dollar, broader international FX conditions, and domestic economic considerations such as capital flows, growth momentum and financial stability objectives. The midpoint is not a purely mechanical calculation, allowing policymakers discretion to guide market expectations.",
-    "Once the midpoint is announced, onshore USD/CNY is free to trade within the allowable band. If market pressures push the yuan toward either edge of that range, the central bank may step in to smooth volatility. Intervention can take the form of direct buying or selling of yuan, adjustments to liquidity conditions, or guidance through state-owned banks.",
-    "As a result, the daily fixing is often interpreted as a policy signal rather than just a technical reference point. A stronger-than-expected CNY midpoint is typically read as a sign the PBOC is leaning against depreciation pressure, while a weaker fixing for the CNY can indicate tolerance for a softer currency, often in response to dollar strength or domestic economic headwinds.",
-    "In periods of heightened global volatility, such as shifts in US rate expectations, trade tensions or capital flow pressures, the fixing takes on added significance. For investors, it provides insight into Beijing\u2019s currency priorities, balancing competitiveness, capital stability and financial market confidence."
-   ]
   }
  ],
  "tweets": [
@@ -581,7 +608,7 @@
  },
  "err": [
   "FXStreet: HTTP Error 403: Forbidden",
-  "article: 3/10 no body",
+  "article: 4/10 no body",
   "ff-tweets https://www.forexfactory.com/rss: HTTP Error 403: Forbidden",
   "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden"
  ]
