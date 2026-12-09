@@ -1,14 +1,13 @@
 {
- "updated": "09-12-2026 13:46 PKT",
+ "updated": "09-12-2026 14:01 PKT",
  "gold": {
-  "price": 3772.85,
-  "open": 3774.28,
+  "price": 3777.61,
+  "open": 3774.74,
   "high": 3798.81,
   "low": 3736.98,
-  "chg": -0.04,
+  "chg": 0.08,
   "src": "XAUUSD Spot",
   "spark": [
-   3758.88,
    3758.41,
    3757.18,
    3759.22,
@@ -55,14 +54,15 @@
    3759.99,
    3758.13,
    3773.89,
-   3772.85
+   3776.22,
+   3777.61
   ]
  },
  "markets": [
   {
    "name": "Silver (fut)",
-   "price": 45.295,
-   "chg": 0.83,
+   "price": 45.33,
+   "chg": 0.9,
    "spark": [
     52.564,
     51.101,
@@ -85,12 +85,12 @@
     45.683,
     44.634,
     44.924,
-    45.295
+    45.33
    ]
   },
   {
    "name": "Dollar Index",
-   "price": 104.76,
+   "price": 104.762,
    "chg": 0.02,
    "spark": [
     101.65,
@@ -114,13 +114,13 @@
     104.9,
     104.64,
     104.74,
-    104.76
+    104.762
    ]
   },
   {
    "name": "Oil WTI",
-   "price": 82.66,
-   "chg": 0.45,
+   "price": 82.5,
+   "chg": 0.26,
    "spark": [
     86.85,
     86.04,
@@ -143,7 +143,7 @@
     83.15,
     81.59,
     82.29,
-    82.66
+    82.5
    ]
   },
   {
@@ -176,8 +176,8 @@
   },
   {
    "name": "EUR/USD",
-   "price": 1.0866,
-   "chg": -0.05,
+   "price": 1.087,
+   "chg": -0.02,
    "spark": [
     1.1222,
     1.1169,
@@ -200,13 +200,13 @@
     1.0813,
     1.0822,
     1.0871,
-    1.0866
+    1.087
    ]
   },
   {
    "name": "GBP/USD",
    "price": 1.3026,
-   "chg": 0.21,
+   "chg": 0.22,
    "spark": [
     1.3442,
     1.3349,
@@ -234,8 +234,8 @@
   },
   {
    "name": "USD/JPY",
-   "price": 161.18,
-   "chg": 0.53,
+   "price": 161.199,
+   "chg": 0.54,
    "spark": [
     157.983,
     158.705,
@@ -258,15 +258,14 @@
     160.935,
     160.74,
     160.332,
-    161.18
+    161.199
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1442.92,
-   "chg": 1.02,
+   "price": 1440.02,
+   "chg": 0.81,
    "spark": [
-    1502.53,
     1483.13,
     1478.18,
     1463.03,
@@ -313,15 +312,15 @@
     1418.85,
     1416.04,
     1437.24,
-    1442.92
+    1443.42,
+    1440.02
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 48313.6,
-   "chg": 2.16,
+   "price": 48335.7,
+   "chg": 2.2,
    "spark": [
-    48068.1,
     47586.1,
     47575.8,
     46854.1,
@@ -368,7 +367,8 @@
     47528.9,
     47587.4,
     48231.0,
-    48313.6
+    48516.5,
+    48335.7
    ]
   }
  ],
@@ -449,32 +449,48 @@
  "cal_mode": "upcoming",
  "news": [
   {
-   "ts": 1796806003.783417,
+   "ts": 1796806906.121803,
    "title": "Oil prices little changed amid US crude stocks rise, shipping risks",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/oil-edges-lower-as-us-crude-and-fuel-inventories-rise-5075188",
-   "t": "09 Dec \u00b7 01:46 PM"
+   "t": "09 Dec \u00b7 02:01 PM"
   },
   {
-   "ts": 1796806003.783417,
+   "ts": 1796806906.121803,
    "title": "Gold prices rise as investors await Fed decision, assess rate outlook",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-prices-steady-as-traders-await-fed-decision-assess-2027-rate-outlook-5075189",
-   "t": "09 Dec \u00b7 01:46 PM"
+   "t": "09 Dec \u00b7 02:01 PM"
   },
   {
-   "ts": 1796806003.783417,
+   "ts": 1796806906.121803,
    "title": "Gold prices mixed as investors weigh Fed outlook ahead of policy meeting",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-prices-mixed-as-investors-weigh-fed-outlook-ahead-of-policy-meeting-5072260",
-   "t": "09 Dec \u00b7 01:46 PM"
+   "t": "09 Dec \u00b7 02:01 PM"
   },
   {
-   "ts": 1796806003.783417,
+   "ts": 1796806906.121803,
    "title": "Copper climbs above $12,000 ahead of Fed rate decision",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/copper-climbs-above-12000-ahead-of-fed-rate-decision-93CH-5074518",
-   "t": "09 Dec \u00b7 01:46 PM"
+   "t": "09 Dec \u00b7 02:01 PM"
+  },
+  {
+   "ts": 1796806563.0,
+   "title": "FOMC Preview: Forget the rate hike, this is what the market will focus on",
+   "src": "investingLive",
+   "link": "https://investinglive.com/central-banks/fomc-preview-forget-the-rate-hike-this-is-what-the-market-will-focus-on/",
+   "t": "09 Dec \u00b7 01:56 PM",
+   "body": [
+    "The Fed is widely expected to raise interest rates by 25 bps today, taking the Fed funds range to 4.00%-4.25%. The statement is expected to show an 11-1 vote split, with Waller dissenting in favour of a larger 50 bps increase. The main focus will be on the Dot Plot, which is expected to show one additional rate hike in 2027, and Fed Chair Warsh's press conference for clues about the timing of the next move and the characterisation of financial conditions. Markets are already pricing in two more rate hikes in 2027, with a good chance of a third one.",
+    "The statement is expected to acknowledge robust growth and the fall in the unemployment rate, with inflation still characterised as \"elevated\". The vote split is expected to be 11-1, with Waller dissenting in favour of a larger 50 bps hike. There's also the possibility of Cook and/or Hammack voting for a 50 bps increase. Keep in mind that Waller has also said that he would back a smaller 25 bps hike if it came with a signal of another increase in January. If there's an acknowledgment of tighter financial conditions or a hint to AI-related weakness, it could be taken as a less hawkish signal.",
+    "The Dot Plot will be the main focus. The expectations are split between one or two rate hikes in 2027, with one hike being taken as dovish and two as hawkish. Three or more would be a strong hawkish signal and almost certainly trigger a severe risk-off sentiment, with the stock market getting smashed lower, the US dollar extending the gains and the yield curve flattening further.",
+    "The updated Summary of Economic Projections (SEP) is expected to show relatively limited changes to the economic outlook. Growth and unemployment forecasts are likely to remain mostly steady, reflecting the resilience of economic activity and employment. Inflation projections are likely to remain elevated. Upward revisions to inflation forecasts would strengthen the hawkish interpretation of the decision, although the projections shouldn't be the main market-mover.",
+    "Although Warsh is unlikely to explicitly signal the timing of the next move, markets will look for clues about how the Fed intends to assess incoming inflation data. Two additional CPI reports will be available before the January meeting, and sustained monthly core inflation readings around 0.3% would strengthen the case for further hikes. A January move would represent a back-to-back increase and potentially bring forward the pace of tightening relative to the quarterly pace currently expected. An explicit signal of a January hike could be taken as a hawkish surprise given Warsh's reluctance to give forward guidance.",
+    "Another key focus will be the assessment of financial conditions following the recent weakness in AI-related equities and broader stock market weakness. At the previous meeting, Warsh acknowledged that financial conditions had become tighter but said he was unwilling to describe them as tight. Since then, equity market weakness, some deterioration in credit spreads and a stronger US dollar have added to the tightening in financial conditions.",
+    "If he describes financial conditions as being still relatively loose that would be taken as a hawkish surprise and likely trigger another selloff in the stock market. On the other hand, an acknowledgement that financial conditions have tightened significantly could be taken as dovish and might trigger a relief rally. It goes without saying that this will have to be paired with the dot plot and vote split, as the Board remains the most important signal."
+   ]
   },
   {
    "ts": 1796799750.0,
@@ -555,23 +571,6 @@
     "That leaves the updated dot plot as the main event. In September, the median projection pointed to a fed funds rate of around 4.1% at the end of 2027. Market pricing sits closer to 4.65%, a gap of roughly 50 basis points that the committee would need to close to validate current dollar levels. Consensus expectations are for the new dots to show only one further quarter-point hike in 2027, which would leave the Fed's path well short of what traders have priced.",
     "There are other risks for dollar bulls. Warsh has avoided giving forward guidance, which limits the scope for a hawkish signal from the press conference, although dissents in favour of a larger move would add a hawkish edge. US consumer price data on Thursday could reinforce or reverse any initial reaction.",
     "If the dots fall short of market pricing, analysts see scope for a pullback in Treasury yields and the dollar, offering some relief to currencies under pressure, including the yen, where USD/JPY is trading near 161. A median that moves closer to market pricing, or several dissents for a bigger hike, would support the dollar instead."
-   ]
-  },
-  {
-   "ts": 1796783836.0,
-   "title": "Gold jewellery prices fall for the first time since 2022 as China's CPI settles at 0.6%",
-   "src": "investingLive",
-   "link": "https://investinglive.com/news/gold-jewellery-prices-fall-for-the-first-time-since-2022-as-china-s-cpi-settles-at-0-6/",
-   "t": "09 Dec \u00b7 07:37 AM",
-   "body": [
-    "The data reinforce the split between soft consumer demand and energy-driven factory inflation, with little to change policy expectations. The month-on-month drop in PPI, which the statistics bureau linked to lower crude and metals prices, suggests the oil shock has passed its peak in China's industrial pipeline. That's mildly negative for commodity-linked currencies such as the Australian dollar if it signals cooling input demand. Steady core inflation of 0.8% keeps the pressure on Beijing to support household spending. For gold watchers, the first annual fall in jewellery prices since 2022 reflects this year's weaker gold price rather than a shift in demand.",
-    "China's November figures confirm a consumer economy where food is getting cheaper, fuel and gadgets dearer and underlying inflation is stuck, while easing oil prices have started to take some heat out of factory-gate prices.",
-    "China's consumer inflation slowed slightly in November, matching forecasts, while factory-gate price growth eased as lower global oil and metals prices began to filter through, data from the National Bureau of Statistics showed on Wednesday.",
-    "The consumer price index rose 0.6% from a year earlier, down from 0.7% in October, and fell 0.2% on the month. Core inflation, which strips out food and energy, held at 0.8%, a sign that underlying demand remains subdued.",
-    "Food was the main drag. Food prices fell 3.7% from a year earlier, with fresh vegetables down by almost a quarter and pork prices about 9% lower. Services prices slipped on the month as hotel rates and travel agency fees fell back after October's holiday period. Fuel continued to push the other way, with gasoline prices up more than 23% from a year earlier, adding around 0.65 percentage point to headline inflation.",
-    "There was also a notable technology effect. Prices for data storage devices jumped about 40% from a year earlier, with tablets, computers and phones also sharply higher, reflecting the global memory chip boom tied to artificial intelligence. Together, those items added close to 0.3 percentage point to the annual CPI rate. Gold jewellery prices, by contrast, fell from a year earlier for the first time since March 2022.",
-    "Producer prices rose 5.3% from a year earlier, slowing from 5.7% in October but slightly above the 5.2% expected. On the month, the index fell 0.3%, which the statistics bureau attributed mainly to lower international crude oil and non-ferrous metals prices. Petroleum extraction prices dropped more than 8% on the month after a strong October. Even so, energy still dominates the annual picture, with prices in petroleum and coal processing, coal mining and oil and gas extraction all up around 30% from a year earlier.",
-    "The figures leave a gap of almost five percentage points between factory and consumer inflation, underlining how little of the energy-driven cost surge is reaching households."
    ]
   }
  ],
