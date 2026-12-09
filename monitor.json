@@ -1,14 +1,13 @@
 {
- "updated": "10-12-2026 02:46 PKT",
+ "updated": "10-12-2026 03:01 PKT",
  "gold": {
-  "price": 3843.66,
-  "open": 3758.97,
+  "price": 3833.04,
+  "open": 3759.28,
   "high": 3852.46,
   "low": 3720.33,
-  "chg": 2.25,
+  "chg": 1.96,
   "src": "XAUUSD Spot",
   "spark": [
-   3780.89,
    3777.09,
    3781.04,
    3781.15,
@@ -55,14 +54,15 @@
    3837.1,
    3832.47,
    3840.43,
-   3843.66
+   3833.08,
+   3833.04
   ]
  },
  "markets": [
   {
    "name": "Silver (fut)",
-   "price": 47.16,
-   "chg": 4.98,
+   "price": 47.21,
+   "chg": 5.09,
    "spark": [
     52.564,
     51.101,
@@ -85,13 +85,13 @@
     45.683,
     44.634,
     44.924,
-    47.16
+    47.21
    ]
   },
   {
    "name": "Dollar Index",
-   "price": 104.6,
-   "chg": -0.13,
+   "price": 104.576,
+   "chg": -0.16,
    "spark": [
     101.65,
     102.23,
@@ -114,7 +114,7 @@
     104.9,
     104.64,
     104.74,
-    104.6
+    104.576
    ]
   },
   {
@@ -205,9 +205,38 @@
    ]
   },
   {
+   "name": "GBP/USD",
+   "price": 1.3054,
+   "chg": 0.43,
+   "spark": [
+    1.3442,
+    1.3349,
+    1.3277,
+    1.3231,
+    1.3216,
+    1.3185,
+    1.3205,
+    1.3147,
+    1.3086,
+    1.3095,
+    1.3035,
+    1.3112,
+    1.3113,
+    1.3107,
+    1.3096,
+    1.3041,
+    1.3015,
+    1.3017,
+    1.2966,
+    1.2985,
+    1.2998,
+    1.3054
+   ]
+  },
+  {
    "name": "USD/JPY",
-   "price": 161.033,
-   "chg": 0.44,
+   "price": 161.063,
+   "chg": 0.46,
    "spark": [
     157.983,
     158.705,
@@ -230,15 +259,14 @@
     160.935,
     160.74,
     160.332,
-    161.033
+    161.063
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1505.6,
-   "chg": 5.41,
+   "price": 1501.35,
+   "chg": 5.11,
    "spark": [
-    1452.61,
     1442.16,
     1434.15,
     1428.38,
@@ -285,15 +313,15 @@
     1513.22,
     1493.0,
     1503.25,
-    1505.85
+    1502.86,
+    1501.35
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 50020.0,
-   "chg": 5.76,
+   "price": 49972.4,
+   "chg": 5.66,
    "spark": [
-    47670.7,
     47400.0,
     46933.9,
     46852.9,
@@ -340,35 +368,12 @@
     50894.7,
     49911.8,
     50130.2,
-    50020.0
+    49997.6,
+    49976.6
    ]
   }
  ],
  "calendar": [
-  {
-   "ts": 1796842800.0,
-   "t": "Thu 10 Dec \u00b7 12:00 AM",
-   "title": "Federal Funds Rate",
-   "impact": "High",
-   "forecast": "4.25%",
-   "previous": "4.00%"
-  },
-  {
-   "ts": 1796842800.0,
-   "t": "Thu 10 Dec \u00b7 12:00 AM",
-   "title": "FOMC Economic Projections",
-   "impact": "High",
-   "forecast": "",
-   "previous": ""
-  },
-  {
-   "ts": 1796842800.0,
-   "t": "Thu 10 Dec \u00b7 12:00 AM",
-   "title": "FOMC Statement",
-   "impact": "High",
-   "forecast": "",
-   "previous": ""
-  },
   {
    "ts": 1796844600.0,
    "t": "Thu 10 Dec \u00b7 12:30 AM",
@@ -421,11 +426,11 @@
  "cal_mode": "upcoming",
  "news": [
   {
-   "ts": 1796852806.206935,
+   "ts": 1796853706.91418,
    "title": "Gold slides as Fed rate hike and outlook for further tightening hit bullion",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-prices-steady-as-traders-await-fed-decision-assess-2027-rate-outlook-5075189",
-   "t": "10 Dec \u00b7 02:46 AM"
+   "t": "10 Dec \u00b7 03:01 AM"
   },
   {
    "ts": 1796852325.0,
@@ -605,6 +610,7 @@
   "FXStreet: HTTP Error 403: Forbidden",
   "article: 1/10 no body",
   "ff-tweets https://www.forexfactory.com/rss: HTTP Error 403: Forbidden",
-  "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden"
+  "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden",
+  "ff-tweets google-news: HTTP Error 429: Too Many Requests"
  ]
 }
