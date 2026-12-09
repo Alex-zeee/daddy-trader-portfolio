@@ -1,13 +1,13 @@
 {
- "updated": "09-12-2026 18:16 PKT",
+ "updated": "09-12-2026 18:31 PKT",
  "market": "open",
  "src": "XAUUSD-spot",
  "err": null,
  "bias": {
-  "dir": "BUY",
-  "strength": 66,
-  "price": 3779.73,
-  "rsi": 48,
+  "dir": "NEUTRAL",
+  "strength": 33,
+  "price": 3776.51,
+  "rsi": 44,
   "tf": "M15"
  },
  "liq": {
@@ -23,7 +23,20 @@
   ]
  },
  "idea": null,
- "signals": [],
+ "signals": [
+  {
+   "id": "2026-12-09T13:25:00+00:00",
+   "ts": "2026-12-09T13:25:00+00:00",
+   "date": "09-12-2026 18:25 PKT",
+   "pair": "XAUUSD",
+   "type": "BUY",
+   "entry": 3774.58,
+   "sl": 3768.81,
+   "tp": 3788.8,
+   "status": "Active",
+   "note": "ICT Model 1 (HTF POI + BOS + FVG): H1 FVG tap -> BOS -> FVG"
+  }
+ ],
  "tp_hits": [
   {
    "ts": "2026-11-10T01:35:00+00:00",
