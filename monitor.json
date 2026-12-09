@@ -1,14 +1,13 @@
 {
- "updated": "09-12-2026 21:46 PKT",
+ "updated": "09-12-2026 22:01 PKT",
  "gold": {
-  "price": 3787.35,
-  "open": 3769.33,
+  "price": 3787.27,
+  "open": 3771.93,
   "high": 3816.79,
   "low": 3736.98,
-  "chg": 0.48,
+  "chg": 0.41,
   "src": "XAUUSD Spot",
   "spark": [
-   3769.3,
    3763.41,
    3763.79,
    3755.21,
@@ -55,14 +54,15 @@
    3787.32,
    3783.76,
    3785.91,
-   3787.35
+   3788.19,
+   3787.27
   ]
  },
  "markets": [
   {
    "name": "Silver (fut)",
-   "price": 45.93,
-   "chg": 2.24,
+   "price": 46.045,
+   "chg": 2.5,
    "spark": [
     52.564,
     51.101,
@@ -85,42 +85,13 @@
     45.683,
     44.634,
     44.924,
-    45.93
-   ]
-  },
-  {
-   "name": "Dollar Index",
-   "price": 104.701,
-   "chg": -0.04,
-   "spark": [
-    101.65,
-    102.23,
-    102.91,
-    103.17,
-    103.41,
-    103.55,
-    103.49,
-    103.86,
-    103.9,
-    103.81,
-    104.32,
-    103.81,
-    103.67,
-    104.01,
-    104.39,
-    104.72,
-    104.84,
-    105.04,
-    104.9,
-    104.64,
-    104.74,
-    104.701
+    46.045
    ]
   },
   {
    "name": "Oil WTI",
-   "price": 82.39,
-   "chg": 0.12,
+   "price": 82.28,
+   "chg": -0.01,
    "spark": [
     86.85,
     86.04,
@@ -143,13 +114,13 @@
     83.15,
     81.59,
     82.29,
-    82.39
+    82.28
    ]
   },
   {
    "name": "US 10Y Yield",
-   "price": 4.973,
-   "chg": -0.62,
+   "price": 4.969,
+   "chg": -0.7,
    "spark": [
     4.864,
     4.983,
@@ -172,13 +143,13 @@
     5.022,
     5.004,
     5.004,
-    4.973
+    4.969
    ]
   },
   {
    "name": "EUR/USD",
-   "price": 1.0878,
-   "chg": 0.06,
+   "price": 1.0875,
+   "chg": 0.04,
    "spark": [
     1.1222,
     1.1169,
@@ -201,13 +172,13 @@
     1.0813,
     1.0822,
     1.0871,
-    1.0878
+    1.0875
    ]
   },
   {
    "name": "GBP/USD",
-   "price": 1.3043,
-   "chg": 0.35,
+   "price": 1.3042,
+   "chg": 0.33,
    "spark": [
     1.3442,
     1.3349,
@@ -230,13 +201,13 @@
     1.2966,
     1.2985,
     1.2998,
-    1.3043
+    1.3042
    ]
   },
   {
    "name": "USD/JPY",
-   "price": 161.157,
-   "chg": 0.51,
+   "price": 161.133,
+   "chg": 0.5,
    "spark": [
     157.983,
     158.705,
@@ -259,15 +230,14 @@
     160.935,
     160.74,
     160.332,
-    161.157
+    161.133
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1512.37,
-   "chg": 5.88,
+   "price": 1507.34,
+   "chg": 5.53,
    "spark": [
-    1449.68,
     1455.34,
     1454.01,
     1456.31,
@@ -314,15 +284,15 @@
     1474.21,
     1523.01,
     1526.42,
-    1512.43
+    1507.73,
+    1507.34
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 50718.5,
-   "chg": 7.24,
+   "price": 50683.2,
+   "chg": 7.17,
    "spark": [
-    47299.2,
     47449.8,
     47627.9,
     47655.5,
@@ -369,7 +339,8 @@
     49576.7,
     50567.2,
     50571.9,
-    50718.5
+    50668.2,
+    50682.0
    ]
   }
  ],
@@ -450,18 +421,50 @@
  "cal_mode": "upcoming",
  "news": [
   {
-   "ts": 1796834803.939513,
+   "ts": 1796835706.261191,
    "title": "Gold prices rise as investors await Fed decision",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-prices-steady-as-traders-await-fed-decision-assess-2027-rate-outlook-5075189",
-   "t": "09 Dec \u00b7 09:46 PM"
+   "t": "09 Dec \u00b7 10:01 PM"
   },
   {
-   "ts": 1796834803.939513,
+   "ts": 1796835706.261191,
    "title": "Oil climbs on Hormuz shipping risks",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/oil-edges-lower-as-us-crude-and-fuel-inventories-rise-5075188",
-   "t": "09 Dec \u00b7 09:46 PM"
+   "t": "09 Dec \u00b7 10:01 PM"
+  },
+  {
+   "ts": 1796835265.0,
+   "title": "Atlanta Fed GDPNow falls to 1.6% from 3.1% for the fourth quarter",
+   "src": "investingLive",
+   "link": "https://investinglive.com/central-banks/atlanta-fed-gdpnow-falls-to-1-6-from-3-1-for-the-fourth-quarter/",
+   "t": "09 Dec \u00b7 09:54 PM",
+   "body": [
+    "The Atlanta Fed\u2019s GDPNow estimate for fourth-quarter real GDP growth fell to 1.6% on December 8 from 3.1% on December 1. That\u2019s a 1.5 percentage point drop in a week. Both figures are seasonally adjusted annual rates.",
+    "Consumer spending is the number I\u2019d keep an eye on. It\u2019s the largest piece of GDP, and the model still has it growing at a 2.5% annualized pace. The question is whether that estimate holds as more data come in. Private investment is still projected to grow at a double-digit pace, but the model is counting on less of a lift from that side of the economy than it was a week ago.",
+    "GDPNow is a running estimate that moves as new data come in. The next update was scheduled for Wednesday, December 9.",
+    "The Fed is widely expected to raise rates by 25 basis points today, taking the target range to 4.00%\u20134.25%. The decision and new dot plot are due at 2:00 p.m. ET, followed by Chair Kevin Warsh at 2:30 p.m. ET. The question for traders is whether the Fed signals another hike early in 2027 or gives itself room to wait.",
+    "That\u2019s where GDPNow comes in. The Atlanta Fed\u2019s model cut its fourth-quarter growth estimate to 1.6% from 3.1% in a week. Net exports were a bigger drag, but the part I\u2019d focus on is domestic demand. The model marked down both consumer spending and private investment. If that softer trend holds, it gives the Fed a reason to be more patient after today, even with inflation still elevated. GDPNow is a running estimate for the current quarter. The dot plot reflects where officials think rates need to go from here.",
+    "For traders, the two-year yield is the barometer I\u2019d watch. If Warsh keeps a follow-up hike firmly on the table, yields and the dollar could find support. If he puts more weight on slowing demand and signals room to wait, both could come under pressure even after a hike. The 2 year is trading at 4.779% currently. That is down 4.4 basis points. The expectation for a Fed hike is 95%. The expectation for another 25 BP hike in January is 67%.",
+    "Tomorrow the CPI headline is expected to fall by -0.1% and the core is expected to rise 0.2%."
+   ]
+  },
+  {
+   "ts": 1796833802.0,
+   "title": "Prop trading: Gold pulls back to its 100-bar MA. Can buyers hold the line?",
+   "src": "investingLive",
+   "link": "https://investinglive.com/education/prop-trading-gold-pulls-back-to-its-100-bar-ma-can-buyers-hold-the-line/",
+   "t": "09 Dec \u00b7 09:30 PM",
+   "body": [
+    "Today, spot gold pushed through the overhead swing area and reached $3,816.91, but the buyers could not hold the break nor extend to the recnet high from Monday's trading . The price fell back through the swing area and is now trading near $3,781.57, just above the 100-bar moving average on the 5-minute chart below at $3,780.40.",
+    "The 100 hour MA (overlayed on the chart below) stalled the fall earlier today setting up the upside run. Looking at the 5-minute chart, the 100-bar MA at $3780.39 is the first support barometer. If buyers can lean against it and turn the price back higher, the next job is to get back into the swing area. That swing area comes between $3795 to $3801. Conversely, if the 100-bar MA gives way, the rising 200-bar MA at $3,771.15 is the next test - and risk level. If broken, I would expect more selling with the overlaid 100-hour and 200-hour MAs are farther below at $3,752.33 and $3,695.23, respectively.",
+    "Using $3,781.57 as the reference entry, I would put the stop at $3,769.50. That gives the trade $1.65 of room below the rising 200-bar MA on the 5 minute chart, and puts the planned risk at $12.07 per ounce before costs and slippage. If gold reaches the stop, the long setup is done for me.",
+    "For a prop trader, the next decision is size. Divide the dollar amount you can allocate to this trade within your remaining daily loss limit by $12.07 to get the starting size in ounces. Round down to your instrument\u2019s permitted lot or contract size and leave room for costs and slippage. A stop-market order can fill below the stop price in a fast market.",
+    "From a $3,781.57 entry with a stop at $3,769.50, the planned risk is $12.07 per ounce. Here\u2019s what each target offers before costs and slippage.",
+    "The lower edge of the swing area is the first place I would consider taking some off. If buyers can get and stay above the swing area, the focus shifts to the two highs. If willing sellers show up there again, I would reassess what is left of the position.",
+    "Would I still like the trade if all it gave me was a move to $3,795.43? That is the question I would ask before putting it on. The highs offer close to 3R or better, but buyers have to get through the same area they just failed to hold. A higher entry widens the risk to $3,769.50 and shrinks the reward to the first target. Run the numbers from the price you can actually get."
+   ]
   },
   {
    "ts": 1796831934.0,
@@ -581,45 +584,6 @@
     "And when you throw in the BOC rate decision coming up as well, there's no shortage of moving parts today.",
     "For now, the more cautious mood in markets is understandable. Between the Fed and fresh tests for the AI trade, there is still plenty that could shake up the market landscape before the day is over."
    ]
-  },
-  {
-   "ts": 1796819607.0,
-   "title": "What is the Fed dot plot, how to read it and why it can trigger major market moves",
-   "src": "investingLive",
-   "link": "https://investinglive.com/education/what-is-the-fed-dot-plot-how-to-read-it-and-why-it-can-trigger-major-market-moves/",
-   "t": "09 Dec \u00b7 05:33 PM",
-   "body": [
-    "The Federal Reserve's Dot Plot is one of the most closely watched charts in monetary policy. It's released quarterly as part of the Summary of Economic Projections (SEP) and it provides insight into where policymakers expect interest rates to go and whether the Fed is becoming more hawkish or dovish.",
-    "The Dot Plot displays individual FOMC participants' projections for the federal funds rate at the end of each calendar year and over the longer run. Each dot represents one policymaker's assessment of the appropriate interest rate path, based on their economic outlook and expectations for inflation and employment. Keep in mind that these are individual projections, not a collective FOMC decision or a commitment to future monetary policy.",
-    "The most closely watched figure is the median projection, representing the middle value of all individual rate forecasts. A higher median signals a more hawkish outlook, while a lower median suggests a more dovish stance. The distribution of the dots can also be important because it shows how policymakers are divided and how many favour additional hikes or cuts.",
-    "For example, the median could remain unchanged while several policymakers revise their projections higher. This would point to growing hawkishness despite an unchanged headline figure. The market focuses primarily on the median and compares it with expectations prior to the release.",
-    "A hawkish surprise occurs when the Fed signals a higher interest rate path than markets anticipated. This could mean a higher median, more policymakers projecting additional hikes or an upward revision to the longer-run rate, depending on the focus. A dovish surprise occurs when policymakers signal fewer hikes or a lower rate path than expected. The median is usually what moves the market the most.",
-    "The key is the difference between expectations and the actual projections. For example, a Dot Plot showing one additional hike would be taken as dovish if markets were expecting two.",
-    "Despite its importance from a trading perspective, there are a few things that you should keep in mind. The Dot Plot is not a committment because policymakers can change their expectations if economic conditions change. The Dots are just a forecast based on the current economic context. Moreover, the Dot Plot doesn't show the timing of the next rate adjustment, it just indicates where rates are expected to be at year-end. Lastly, the forecasts can become outdated quickly if economic data or some major event changes market's expectation."
-   ]
-  },
-  {
-   "ts": 1796817416.0,
-   "title": "Gold futures have recovered ahead of the Fed. Should prop traders be buying?",
-   "src": "investingLive",
-   "link": "https://investinglive.com/education/gold-futures-have-recovered-ahead-of-the-fed-should-prop-traders-be-buying/",
-   "t": "09 Dec \u00b7 04:56 PM",
-   "body": [
-    "Gold has rebounded more than $40 from its overnight low, but the $3,800 area presents an interesting test. Being right about market direction does not necessarily mean taking a good trade.",
-    "Gold futures have staged a decent recovery ahead of today's Federal Reserve interest rate decision. However, the latest pullback towards $3,800 raises a question particularly relevant to prop traders: is there still a good buying opportunity, or is it better to wait for the market to show its hand?",
-    "As of 6:39 a.m. EST on December 9, Micro Gold futures (MGC continuous series) were trading at $3,800.50, following an overnight low of $3,760.40 and a subsequent high of $3,812.60.",
-    "Gold recorded 37 consecutive completed five-minute candles closing above the session's volume-weighted average price (VWAP).",
-    "The session VWAP was approximately $3,787.42, supporting a moderately bullish intraday assessment.",
-    "The price with the highest concentration of traded volume remained considerably lower, around $3,777.",
-    "Gold has established a recovery above the main area of trading activity, but whether buyers can sustain these higher prices is still an open question.",
-    "This area combines the upper boundary of the session's main traded-value area with recent pullback lows. Holding here would support the recovery. Two consecutive completed five-minute closes below $3,798, or a decisive break followed by a failed recovery attempt, would raise the risk of a deeper pullback.",
-    "Reclaiming $3,805-$3,808 would improve short-term momentum. Sustained trading above $3,813 would make a stronger case for further upside, bringing $3,823-$3,826 into focus.",
-    "Should the $3,798-$3,800 area fail, the session VWAP becomes a natural reference. Sustained weakness below it would expose the $3,775-$3,778 region, where much of the session's trading activity has been concentrated.",
-    "Further downside references are $3,770-$3,772 and $3,760-$3,764.",
-    "The immediate decision zone is just $2 wide. Yet the median true range of the last 20 completed five-minute candles was $3.55.",
-    "Typical recent five-minute price movement was therefore almost 78% larger than the width of the entire decision zone.",
-    "A trader could correctly identify the bullish recovery, attempt several longs around $3,800, get stopped out repeatedly and eventually watch gold rally without them."
-   ]
   }
  ],
  "tweets": [
@@ -668,6 +632,7 @@
   "FXStreet: HTTP Error 403: Forbidden",
   "article: 2/10 no body",
   "ff-tweets https://www.forexfactory.com/rss: HTTP Error 403: Forbidden",
-  "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden"
+  "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden",
+  "ff-tweets google-news: HTTP Error 429: Too Many Requests"
  ]
 }
