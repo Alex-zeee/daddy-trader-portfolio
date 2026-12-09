@@ -1,14 +1,13 @@
 {
- "updated": "09-12-2026 23:46 PKT",
+ "updated": "10-12-2026 00:01 PKT",
  "gold": {
-  "price": 3778.55,
-  "open": 3769.12,
+  "price": 3789.9,
+  "open": 3766.9,
   "high": 3816.79,
   "low": 3736.98,
-  "chg": 0.25,
+  "chg": 0.61,
   "src": "XAUUSD Spot",
   "spark": [
-   3759.96,
    3759.59,
    3766.71,
    3770.74,
@@ -55,7 +54,8 @@
    3776.78,
    3776.03,
    3777.23,
-   3778.55
+   3785.38,
+   3789.9
   ]
  },
  "markets": [
@@ -90,8 +90,8 @@
   },
   {
    "name": "Dollar Index",
-   "price": 104.755,
-   "chg": 0.01,
+   "price": 104.774,
+   "chg": 0.03,
    "spark": [
     101.65,
     102.23,
@@ -114,13 +114,13 @@
     104.9,
     104.64,
     104.74,
-    104.755
+    104.774
    ]
   },
   {
    "name": "Oil WTI",
-   "price": 82.17,
-   "chg": -0.15,
+   "price": 82.23,
+   "chg": -0.07,
    "spark": [
     86.85,
     86.04,
@@ -143,7 +143,7 @@
     83.15,
     81.59,
     82.29,
-    82.17
+    82.23
    ]
   },
   {
@@ -177,8 +177,8 @@
   },
   {
    "name": "EUR/USD",
-   "price": 1.0872,
-   "chg": 0.0,
+   "price": 1.0854,
+   "chg": -0.16,
    "spark": [
     1.1222,
     1.1169,
@@ -201,13 +201,13 @@
     1.0813,
     1.0822,
     1.0871,
-    1.0872
+    1.0854
    ]
   },
   {
    "name": "GBP/USD",
-   "price": 1.3036,
-   "chg": 0.29,
+   "price": 1.3017,
+   "chg": 0.14,
    "spark": [
     1.3442,
     1.3349,
@@ -230,13 +230,13 @@
     1.2966,
     1.2985,
     1.2998,
-    1.3036
+    1.3017
    ]
   },
   {
    "name": "USD/JPY",
-   "price": 161.311,
-   "chg": 0.61,
+   "price": 161.467,
+   "chg": 0.71,
    "spark": [
     157.983,
     158.705,
@@ -259,15 +259,14 @@
     160.935,
     160.74,
     160.332,
-    161.311
+    161.467
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1506.03,
-   "chg": 5.44,
+   "price": 1505.91,
+   "chg": 5.43,
    "spark": [
-    1454.01,
     1456.31,
     1450.63,
     1452.61,
@@ -314,15 +313,15 @@
     1526.42,
     1507.73,
     1505.22,
-    1506.03
+    1513.22,
+    1505.91
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 50723.6,
-   "chg": 7.25,
+   "price": 50622.4,
+   "chg": 7.04,
    "spark": [
-    47627.9,
     47655.5,
     47671.0,
     47670.7,
@@ -369,7 +368,8 @@
     50571.9,
     50668.2,
     50782.1,
-    50723.6
+    50894.7,
+    50622.1
    ]
   }
  ],
@@ -450,11 +450,40 @@
  "cal_mode": "upcoming",
  "news": [
   {
-   "ts": 1796842005.656194,
+   "ts": 1796842907.245012,
    "title": "Gold prices rise as investors await Fed decision",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-prices-steady-as-traders-await-fed-decision-assess-2027-rate-outlook-5075189",
-   "t": "09 Dec \u00b7 11:46 PM"
+   "t": "10 Dec \u00b7 12:01 AM"
+  },
+  {
+   "ts": 1796842800.0,
+   "title": "Federal Reserve issues FOMC statement",
+   "src": "Federal Reserve",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+   "t": "10 Dec \u00b7 12:00 AM",
+   "body": [
+    "Official websites use .govA .gov website belongs to an official government organization in the United States.",
+    "Secure .gov websites use HTTPSA lock () or https:// means you've safely connected to the .gov website. Share sensitive information only on official, secure websites.",
+    "The Federal Open Market Committee approved the following statement for release by a 12-0 vote:",
+    "The Committee decided to raise the target range for the federal funds rate by 1/4 percentage point to 4 to 4-1/4 percent, in support of the Federal Reserve's dual mandate. The Committee is continuing its policy of maintaining ample reserves in the banking system.",
+    "Economic activity is expanding at a strong pace. While uncertainty remains elevated owing, in part, to geopolitical developments, domestic spending has been resilient. Productivity growth is strong, and capital investment is robust. Job gains have kept pace with the workforce, and the unemployment rate has changed little.",
+    "Inflation remains elevated. Today's policy action will help support a timely return of inflation to the Committee's 2 percent goal. The Committee will deliver price stability.",
+    "For media inquiries, please email [email protected] or call 202-452-2955."
+   ]
+  },
+  {
+   "ts": 1796842800.0,
+   "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+   "src": "Federal Reserve",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+   "t": "10 Dec \u00b7 12:00 AM",
+   "body": [
+    "Official websites use .govA .gov website belongs to an official government organization in the United States.",
+    "Secure .gov websites use HTTPSA lock () or https:// means you've safely connected to the .gov website. Share sensitive information only on official, secure websites.",
+    "The attached tables and charts released on Wednesday summarize the economic projections made by Federal Open Market Committee participants in conjunction with the December 8-9 meeting.",
+    "For media inquiries, email [email protected] or call 202-452-2955."
+   ]
   },
   {
    "ts": 1796838175.0,
@@ -580,39 +609,6 @@
     "In the morning video above, I take a look at the three major currency pairs\u2014EURUSD, USDJPY and GBPUSD\u2014from a technical perspective. For each pair, I outline the bias, the risk-defining levels and the targets that would give either the buyers or sellers more control.",
     "On a day like this, I want to see what happens after the first break. If price clears the morning high on the headline and holds it on a retest through the press conference, buyers have a level to lean against. If it slips back into the range, the breakout has lost its first test."
    ]
-  },
-  {
-   "ts": 1796820661.0,
-   "title": "investingLive European session wrap: Dollar holds steady, tech jitters linger as Fed looms",
-   "src": "investingLive",
-   "link": "https://investinglive.com/news/investinglive-european-session-wrap-dollar-holds-steady-tech-jitters-linger-as-fed-looms/",
-   "t": "09 Dec \u00b7 05:51 PM",
-   "body": [
-    "It's been a relatively quiet session as traders are largely keeping their powder dry ahead of the Fed policy decision later today.",
-    "The dollar is keeping steadier for the most part, with USD/JPY being the notable mover as the currency pair climbs above 161.00 again. That keeps intervention risks firmly in the picture, with Tokyo officials potentially facing an even trickier situation should the Fed give another reason for the dollar to ramp higher this week.",
-    "That being said, the bar for dollar gains is arguably quite high today. A 25 bps rate hike is fully priced in and traders are also anticipating at least two more hikes by the middle of next year. As such, simply delivering a hawkish message might not be enough to get the dollar going. So, there's that to be wary about.",
-    "In the equities space, European indices are holding up reasonably well but there's still some nervousness surrounding tech shares. S&P 500 futures are down 0.4% with Nasdaq futures down 0.6%, even as 10-year Treasury yields ease back below 5%. Ordinarily, lower yields would offer some relief for tech stocks. So, the divergence suggests that concerns surrounding the AI trade are still weighing on sentiment.",
-    "And looking to the day ahead, Nvidia's overdue quarterly filing and Broadcom earnings will offer two very different tests of confidence on that front.",
-    "Meanwhile, gold is finding some breathing room amid the pullback in Treasury yields. The precious metal is nudging back up to $3,774 but whether that recovery can gather momentum will depend in part on how the Fed decision and Warsh's press conference reshape and/or validate market expectations.",
-    "And when you throw in the BOC rate decision coming up as well, there's no shortage of moving parts today.",
-    "For now, the more cautious mood in markets is understandable. Between the Fed and fresh tests for the AI trade, there is still plenty that could shake up the market landscape before the day is over."
-   ]
-  },
-  {
-   "ts": 1796819607.0,
-   "title": "What is the Fed dot plot, how to read it and why it can trigger major market moves",
-   "src": "investingLive",
-   "link": "https://investinglive.com/education/what-is-the-fed-dot-plot-how-to-read-it-and-why-it-can-trigger-major-market-moves/",
-   "t": "09 Dec \u00b7 05:33 PM",
-   "body": [
-    "The Federal Reserve's Dot Plot is one of the most closely watched charts in monetary policy. It's released quarterly as part of the Summary of Economic Projections (SEP) and it provides insight into where policymakers expect interest rates to go and whether the Fed is becoming more hawkish or dovish.",
-    "The Dot Plot displays individual FOMC participants' projections for the federal funds rate at the end of each calendar year and over the longer run. Each dot represents one policymaker's assessment of the appropriate interest rate path, based on their economic outlook and expectations for inflation and employment. Keep in mind that these are individual projections, not a collective FOMC decision or a commitment to future monetary policy.",
-    "The most closely watched figure is the median projection, representing the middle value of all individual rate forecasts. A higher median signals a more hawkish outlook, while a lower median suggests a more dovish stance. The distribution of the dots can also be important because it shows how policymakers are divided and how many favour additional hikes or cuts.",
-    "For example, the median could remain unchanged while several policymakers revise their projections higher. This would point to growing hawkishness despite an unchanged headline figure. The market focuses primarily on the median and compares it with expectations prior to the release.",
-    "A hawkish surprise occurs when the Fed signals a higher interest rate path than markets anticipated. This could mean a higher median, more policymakers projecting additional hikes or an upward revision to the longer-run rate, depending on the focus. A dovish surprise occurs when policymakers signal fewer hikes or a lower rate path than expected. The median is usually what moves the market the most.",
-    "The key is the difference between expectations and the actual projections. For example, a Dot Plot showing one additional hike would be taken as dovish if markets were expecting two.",
-    "Despite its importance from a trading perspective, there are a few things that you should keep in mind. The Dot Plot is not a committment because policymakers can change their expectations if economic conditions change. The Dots are just a forecast based on the current economic context. Moreover, the Dot Plot doesn't show the timing of the next rate adjustment, it just indicates where rates are expected to be at year-end. Lastly, the forecasts can become outdated quickly if economic data or some major event changes market's expectation."
-   ]
   }
  ],
  "tweets": [
@@ -641,10 +637,10 @@
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9zeEszLVhaeElkS0M2OTQ4UldNY0FLRU9ZSzdtS0hqMlM2Z21HNTBLVXJhaDFaOFpZQlBvOTVTaXpySGF6b2xQdHN5eWF1NHlLaDZ2TVVZY1FiUF9KeU1QUWtwQWlobjNxQ0xKQ29RSko?oc=5"
   },
   {
-   "ts": 1796781882.0,
-   "title": "US FOMC Press Conference",
+   "ts": 1796799840.0,
+   "title": "New Zealand central bank raises cash rate 25 basis points to 3.0%, flags further hikes",
    "src": "ForexFactory",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4wV2tsQURyT3pZY3BMVXZfWFhHNllycDdzaHNFS0swMjZiUEt3dTJIR1Vla3RXT19tbVkzUG9HS3FnaWhGMzc5QnVXMG1RLTI5NHc1aUJpeDBlU000TGpfQlNCQVlRS2VrbHlzSVdpSFh0eGhN?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWFJoWm0xeGczMjNuOElTR2ZZUVJWaHAxR1NOX1V1ZExPcmFMUWZsd1FyREJJU0REN2w3Y1pCWWJmM0ZMSEE4WVp6a1c0Q2tTY0R3alhMUFV0NE1FTUlfMFJaSndjR2VvM3U1czhWbVJoSFIydk41R3ZGd1BDM3FNUS0wVWQtYm5GaFoycnpLd9IBlAFBVV95cUxOUTN0ZXR5TzhzX2RJVG0xbEF0elFpSE42XzNfeTVvWW1yb3pUWjJNUEFaVnlzQ3hYMVN2eVhCak5DSV9BRS1nRlBKRVY0ZVl3TzljdWZ4dE5maE5ZWlpRdVp0dW1sbWdoSjlHSlJqWEtscENDM1hRR3VhUzMxd1U2d3QxMXFRcnBqTnROUWYxRDR3anVj?oc=5"
   },
   {
    "ts": 1796759044.0,
