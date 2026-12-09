@@ -1,14 +1,13 @@
 {
- "updated": "09-12-2026 16:31 PKT",
+ "updated": "09-12-2026 16:46 PKT",
  "gold": {
-  "price": 3777.46,
-  "open": 3781.48,
+  "price": 3774.69,
+  "open": 3784.15,
   "high": 3798.81,
   "low": 3736.98,
-  "chg": -0.11,
+  "chg": -0.25,
   "src": "XAUUSD Spot",
   "spark": [
-   3751.43,
    3759.74,
    3768.44,
    3769.95,
@@ -55,14 +54,15 @@
    3781.15,
    3775.68,
    3777.94,
-   3777.46
+   3774.36,
+   3774.69
   ]
  },
  "markets": [
   {
    "name": "Silver (fut)",
-   "price": 45.31,
-   "chg": 0.86,
+   "price": 45.34,
+   "chg": 0.93,
    "spark": [
     52.564,
     51.101,
@@ -85,13 +85,13 @@
     45.683,
     44.634,
     44.924,
-    45.31
+    45.34
    ]
   },
   {
    "name": "Dollar Index",
-   "price": 104.803,
-   "chg": 0.06,
+   "price": 104.792,
+   "chg": 0.05,
    "spark": [
     101.65,
     102.23,
@@ -114,13 +114,13 @@
     104.9,
     104.64,
     104.74,
-    104.803
+    104.792
    ]
   },
   {
    "name": "Oil WTI",
-   "price": 82.3,
-   "chg": 0.01,
+   "price": 82.15,
+   "chg": -0.17,
    "spark": [
     86.85,
     86.04,
@@ -143,13 +143,41 @@
     83.15,
     81.59,
     82.29,
-    82.3
+    82.15
+   ]
+  },
+  {
+   "name": "US 10Y Yield",
+   "price": 5.004,
+   "chg": 0.0,
+   "spark": [
+    4.864,
+    4.983,
+    4.998,
+    5.103,
+    5.154,
+    5.121,
+    5.103,
+    5.066,
+    5.052,
+    4.912,
+    4.918,
+    4.904,
+    4.848,
+    4.936,
+    4.923,
+    5.054,
+    5.076,
+    5.076,
+    5.022,
+    5.004,
+    5.004
    ]
   },
   {
    "name": "EUR/USD",
-   "price": 1.0865,
-   "chg": -0.06,
+   "price": 1.087,
+   "chg": -0.02,
    "spark": [
     1.1222,
     1.1169,
@@ -172,13 +200,13 @@
     1.0813,
     1.0822,
     1.0871,
-    1.0865
+    1.087
    ]
   },
   {
    "name": "GBP/USD",
-   "price": 1.302,
-   "chg": 0.16,
+   "price": 1.3026,
+   "chg": 0.21,
    "spark": [
     1.3442,
     1.3349,
@@ -201,13 +229,13 @@
     1.2966,
     1.2985,
     1.2998,
-    1.302
+    1.3026
    ]
   },
   {
    "name": "USD/JPY",
-   "price": 161.292,
-   "chg": 0.6,
+   "price": 161.275,
+   "chg": 0.59,
    "spark": [
     157.983,
     158.705,
@@ -230,13 +258,13 @@
     160.935,
     160.74,
     160.332,
-    161.292
+    161.275
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1448.32,
-   "chg": 1.4,
+   "price": 1443.18,
+   "chg": 1.04,
    "spark": [
     1463.03,
     1454.93,
@@ -285,13 +313,13 @@
     1443.42,
     1435.42,
     1446.85,
-    1448.32
+    1443.18
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 48713.2,
-   "chg": 3.0,
+   "price": 48531.2,
+   "chg": 2.62,
    "spark": [
     46854.1,
     46590.0,
@@ -340,7 +368,7 @@
     48516.5,
     48147.7,
     48543.6,
-    48713.2
+    48531.2
    ]
   }
  ],
@@ -421,32 +449,32 @@
  "cal_mode": "upcoming",
  "news": [
   {
-   "ts": 1796815905.066899,
+   "ts": 1796816804.40865,
+   "title": "Gold prices inch higher as investors await Fed decision",
+   "src": "Investing.com",
+   "link": "https://www.investing.com/news/commodities-news/gold-prices-steady-as-traders-await-fed-decision-assess-2027-rate-outlook-5075189",
+   "t": "09 Dec \u00b7 04:46 PM"
+  },
+  {
+   "ts": 1796816804.40865,
    "title": "Oil prices little changed amid US crude stocks rise, shipping risks",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/oil-edges-lower-as-us-crude-and-fuel-inventories-rise-5075188",
-   "t": "09 Dec \u00b7 04:31 PM"
+   "t": "09 Dec \u00b7 04:46 PM"
   },
   {
-   "ts": 1796815905.066899,
-   "title": "Gold prices rise as investors await Fed decision, assess rate outlook",
-   "src": "Investing.com",
-   "link": "https://www.investing.com/news/commodities-news/gold-prices-steady-as-traders-await-fed-decision-assess-2027-rate-outlook-5075189",
-   "t": "09 Dec \u00b7 04:31 PM"
-  },
-  {
-   "ts": 1796815905.066899,
+   "ts": 1796816804.40865,
    "title": "Gold prices mixed as investors weigh Fed outlook ahead of policy meeting",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-prices-mixed-as-investors-weigh-fed-outlook-ahead-of-policy-meeting-5072260",
-   "t": "09 Dec \u00b7 04:31 PM"
+   "t": "09 Dec \u00b7 04:46 PM"
   },
   {
-   "ts": 1796815905.066899,
+   "ts": 1796816804.40865,
    "title": "Copper climbs above $12,000 ahead of Fed rate decision",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/copper-climbs-above-12000-ahead-of-fed-rate-decision-93CH-5074518",
-   "t": "09 Dec \u00b7 04:31 PM"
+   "t": "09 Dec \u00b7 04:46 PM"
   },
   {
    "ts": 1796812042.0,
@@ -557,10 +585,16 @@
  ],
  "tweets": [
   {
-   "ts": 1796782013.0,
+   "ts": 1796799855.0,
    "title": "NZ RBNZ Rate Statement",
    "src": "ForexFactory",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9zeEszLVhaeElkS0M2OTQ4UldNY0FLRU9ZSzdtS0hqMlM2Z21HNTBLVXJhaDFaOFpZQlBvOTVTaXpySGF6b2xQdHN5eWF1NHlLaDZ2TVVZY1FiUF9KeU1QUWtwQWlobjNxQ0xKQ29RSko?oc=5"
+  },
+  {
+   "ts": 1796781882.0,
+   "title": "US FOMC Press Conference",
+   "src": "ForexFactory",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4wV2tsQURyT3pZY3BMVXZfWFhHNllycDdzaHNFS0swMjZiUEt3dTJIR1Vla3RXT19tbVkzUG9HS3FnaWhGMzc5QnVXMG1RLTI5NHc1aUJpeDBlU000TGpfQlNCQVlRS2VrbHlzSVdpSFh0eGhN?oc=5"
   },
   {
    "ts": 1796760376.0,
@@ -579,12 +613,6 @@
    "title": "US Goods and Services Trade Deficit Increases by 15 Percent, Gold Not a Factor",
    "src": "ForexFactory",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeXdNNms1MTk4NmI0ZVlaSnMwcmVhbzlsQ3F5T2RwSlc0MlFFS1dpSVhOMWs0LW9sM0ZsN3NTbk5GWHBHMEEyUEgzUS13MTZCUVNtdzNZVFBTZTFfWGlvZGNoZXVvWVFLWWwtSVJEaTNFZFFsQk5NbkFNV2hoMFhlV3k0TEx4NUppcDZaa2VwdU1hMUtT0gGaAUFVX3lxTE9Tdl9NVU5hekE3TjN5N0hJUlB1UDBGNU4xb2drcm02d2xIQ1FWNC1PdWxhSDFDd0FnWGFTd1JoM1lXdTVjU0liWlRwZzNzRU1NS00zampKNm9RVW1ldlBqLXVFbktRd3lWYUdGMzhhbEFJWmpmMkd5bnJoM1BPbnpzT3BZeEliblpRVXJNVnRBWGxjc1RVbmVfU2c?oc=5"
-  },
-  {
-   "ts": 1796740257.0,
-   "title": "US FOMC Press Conference",
-   "src": "ForexFactory",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4wV2tsQURyT3pZY3BMVXZfWFhHNllycDdzaHNFS0swMjZiUEt3dTJIR1Vla3RXT19tbVkzUG9HS3FnaWhGMzc5QnVXMG1RLTI5NHc1aUJpeDBlU000TGpfQlNCQVlRS2VrbHlzSVdpSFh0eGhN?oc=5"
   },
   {
    "ts": 1796729460.0,
