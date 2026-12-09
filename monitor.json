@@ -1,14 +1,13 @@
 {
- "updated": "09-12-2026 07:31 PKT",
+ "updated": "09-12-2026 07:46 PKT",
  "gold": {
-  "price": 3747.33,
-  "open": 3778.34,
+  "price": 3738.4,
+  "open": 3780.35,
   "high": 3798.81,
   "low": 3736.98,
-  "chg": -0.82,
+  "chg": -1.11,
   "src": "XAUUSD Spot",
   "spark": [
-   3786.57,
    3779.3,
    3774.49,
    3781.68,
@@ -55,14 +54,15 @@
    3745.66,
    3750.66,
    3748.19,
-   3747.33
+   3743.15,
+   3738.4
   ]
  },
  "markets": [
   {
    "name": "Silver (fut)",
-   "price": 45.0,
-   "chg": 0.82,
+   "price": 44.785,
+   "chg": 0.34,
    "spark": [
     52.564,
     51.101,
@@ -84,13 +84,13 @@
     45.926,
     45.683,
     44.634,
-    45.0
+    44.785
    ]
   },
   {
    "name": "Dollar Index",
-   "price": 104.726,
-   "chg": 0.08,
+   "price": 104.737,
+   "chg": 0.09,
    "spark": [
     101.65,
     102.23,
@@ -112,13 +112,13 @@
     105.04,
     104.9,
     104.64,
-    104.726
+    104.737
    ]
   },
   {
    "name": "Oil WTI",
-   "price": 82.47,
-   "chg": 1.08,
+   "price": 82.37,
+   "chg": 0.96,
    "spark": [
     86.85,
     86.04,
@@ -140,7 +140,7 @@
     84.36,
     83.15,
     81.59,
-    82.47
+    82.37
    ]
   },
   {
@@ -173,8 +173,8 @@
   },
   {
    "name": "EUR/USD",
-   "price": 1.0868,
-   "chg": -0.03,
+   "price": 1.0867,
+   "chg": -0.04,
    "spark": [
     1.1222,
     1.1169,
@@ -197,13 +197,13 @@
     1.0813,
     1.0822,
     1.0871,
-    1.0868
+    1.0867
    ]
   },
   {
    "name": "GBP/USD",
-   "price": 1.302,
-   "chg": 0.17,
+   "price": 1.3019,
+   "chg": 0.16,
    "spark": [
     1.3442,
     1.3349,
@@ -226,13 +226,13 @@
     1.2966,
     1.2985,
     1.2998,
-    1.302
+    1.3019
    ]
   },
   {
    "name": "USD/JPY",
-   "price": 160.925,
-   "chg": 0.37,
+   "price": 160.879,
+   "chg": 0.34,
    "spark": [
     157.983,
     158.705,
@@ -255,13 +255,13 @@
     160.935,
     160.74,
     160.332,
-    160.925
+    160.879
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1421.36,
-   "chg": -0.49,
+   "price": 1415.4,
+   "chg": -0.91,
    "spark": [
     1467.16,
     1479.63,
@@ -310,13 +310,13 @@
     1428.13,
     1427.49,
     1433.68,
-    1421.36
+    1415.4
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 47229.2,
-   "chg": -0.14,
+   "price": 47106.2,
+   "chg": -0.4,
    "spark": [
     47167.0,
     47478.3,
@@ -365,33 +365,106 @@
     47285.0,
     47332.8,
     47680.1,
-    47229.2
+    47106.2
    ]
   }
  ],
- "calendar": [],
- "cal_mode": "past",
+ "calendar": [
+  {
+   "ts": 1796842800.0,
+   "t": "Thu 10 Dec \u00b7 12:00 AM",
+   "title": "Federal Funds Rate",
+   "impact": "High",
+   "forecast": "4.25%",
+   "previous": "4.00%"
+  },
+  {
+   "ts": 1796842800.0,
+   "t": "Thu 10 Dec \u00b7 12:00 AM",
+   "title": "FOMC Economic Projections",
+   "impact": "High",
+   "forecast": "",
+   "previous": ""
+  },
+  {
+   "ts": 1796842800.0,
+   "t": "Thu 10 Dec \u00b7 12:00 AM",
+   "title": "FOMC Statement",
+   "impact": "High",
+   "forecast": "",
+   "previous": ""
+  },
+  {
+   "ts": 1796844600.0,
+   "t": "Thu 10 Dec \u00b7 12:30 AM",
+   "title": "FOMC Press Conference",
+   "impact": "High",
+   "forecast": "",
+   "previous": ""
+  },
+  {
+   "ts": 1796909400.0,
+   "t": "Thu 10 Dec \u00b7 06:30 PM",
+   "title": "Core CPI m/m",
+   "impact": "High",
+   "forecast": "0.2%",
+   "previous": "0.3%"
+  },
+  {
+   "ts": 1796909400.0,
+   "t": "Thu 10 Dec \u00b7 06:30 PM",
+   "title": "Core CPI y/y",
+   "impact": "High",
+   "forecast": "2.9%",
+   "previous": "2.6%"
+  },
+  {
+   "ts": 1796909400.0,
+   "t": "Thu 10 Dec \u00b7 06:30 PM",
+   "title": "CPI m/m",
+   "impact": "High",
+   "forecast": "-0.1%",
+   "previous": "0.4%"
+  },
+  {
+   "ts": 1796909400.0,
+   "t": "Thu 10 Dec \u00b7 06:30 PM",
+   "title": "CPI y/y",
+   "impact": "High",
+   "forecast": "3.7%",
+   "previous": "3.7%"
+  },
+  {
+   "ts": 1797015600.0,
+   "t": "Sat 12 Dec \u00b7 12:00 AM",
+   "title": "FOMC Member Waller Speaks",
+   "impact": "Medium",
+   "forecast": "",
+   "previous": ""
+  }
+ ],
+ "cal_mode": "upcoming",
  "news": [
   {
-   "ts": 1796783511.75674,
+   "ts": 1796784405.666337,
    "title": "Gold prices steady as traders await Fed decision, assess 2027 rate outlook",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-prices-steady-as-traders-await-fed-decision-assess-2027-rate-outlook-5075189",
-   "t": "09 Dec \u00b7 07:31 AM"
+   "t": "09 Dec \u00b7 07:46 AM"
   },
   {
-   "ts": 1796783511.75674,
+   "ts": 1796784405.666337,
    "title": "Gold prices mixed as investors weigh Fed outlook ahead of policy meeting",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-prices-mixed-as-investors-weigh-fed-outlook-ahead-of-policy-meeting-5072260",
-   "t": "09 Dec \u00b7 07:31 AM"
+   "t": "09 Dec \u00b7 07:46 AM"
   },
   {
-   "ts": 1796783511.75674,
+   "ts": 1796784405.666337,
    "title": "Copper climbs above $12,000 ahead of Fed rate decision",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/copper-climbs-above-12000-ahead-of-fed-rate-decision-93CH-5074518",
-   "t": "09 Dec \u00b7 07:31 AM"
+   "t": "09 Dec \u00b7 07:46 AM"
   },
   {
    "ts": 1796780935.0,
@@ -495,6 +568,18 @@
  ],
  "tweets": [
   {
+   "ts": 1796781653.0,
+   "title": "RBNZ's Silk: Higher OCR path is a forecast, not a guarantee",
+   "src": "ForexFactory",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTTl3Q3V2LU9QRWRlZE9LN19UNFpCQi04eDhxRW9jMU9BOW5TZFlxUjd0NGFSSlM3WFkzUGxseUtDaU9rbGVmdzdGR2YybWZZV0FheEJWU3VDOTBNQlBwZmU3ZjNKM1lkTW5YMWRUMHhtVFVsM2dIaTFYc0ZmWnR3aWdNeGlxU19IeFHSAY8BQVVfeXFMUEFjaC13RTQwY3ozYzBTVXo1dS1MZF9kcDhvYUUwN0ZpUDQweVNCdTdiVU5KclZBZE5TNDVsSkI4azNMQzlCTm1OWk1tN2lhVkdLZ3RNaDNLSElHckFhUFdhWFg2TkNJZmRqZ29LemFaUEMzUkV0OW9CU19wOVptR3dBaTQ2WG5OQlV0R2hDR0E?oc=5"
+  },
+  {
+   "ts": 1796774580.0,
+   "title": "NZ Monetary Policy Statement - December 2026",
+   "src": "ForexFactory",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQllEMmlFS1BXZC1NeUg5bEVxeEVnYUxRWUlwaTJ4LVp0NkVhemx6TFI0NjFDYmt5VHBGVTlSNlVRd182VDZWTXpiYTlmWW81R3d4RS1fcU5KMGhwUnBIaG9mMXRLb0xsY2JjdmZRc0dPTk5lczJBZUNNbFNpRFJ0a0lNQVpQUXE0SklSLdIBkgFBVV95cUxPMnQtVkpWOEFMc1NEYzdTeGJfRmRDUk5uY3NwMHpYQ1JzT0Z4R1lVcHcyNUh0eHBVUjZHNk9xTVp5RElORFlTYUNlM01DZjNORU12T0NDSmJmbWdjbmRfQVRqb0lvRlBPR1A4LWhzMER3MG1mOFNIc0JkTjVvY09LWlZ3ZlBoSE9iV1c3cGcxTkhkQQ?oc=5"
+  },
+  {
    "ts": 1796766268.0,
    "title": "API: Crude: +2.231M, Cushing: -0.42M, Gasoline: +5.146M, Distillate: +5.046M",
    "src": "ForexFactory",
@@ -517,18 +602,6 @@
    "title": "US Goods and Services Trade Deficit Increases by 15 Percent, Gold Not a Factor",
    "src": "ForexFactory",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeXdNNms1MTk4NmI0ZVlaSnMwcmVhbzlsQ3F5T2RwSlc0MlFFS1dpSVhOMWs0LW9sM0ZsN3NTbk5GWHBHMEEyUEgzUS13MTZCUVNtdzNZVFBTZTFfWGlvZGNoZXVvWVFLWWwtSVJEaTNFZFFsQk5NbkFNV2hoMFhlV3k0TEx4NUppcDZaa2VwdU1hMUtT0gGaAUFVX3lxTE9Tdl9NVU5hekE3TjN5N0hJUlB1UDBGNU4xb2drcm02d2xIQ1FWNC1PdWxhSDFDd0FnWGFTd1JoM1lXdTVjU0liWlRwZzNzRU1NS00zampKNm9RVW1ldlBqLXVFbktRd3lWYUdGMzhhbEFJWmpmMkd5bnJoM1BPbnpzT3BZeEliblpRVXJNVnRBWGxjc1RVbmVfU2c?oc=5"
-  },
-  {
-   "ts": 1796746813.0,
-   "title": "US Federal Funds Rate",
-   "src": "ForexFactory",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9UUk93aC1TX3FRWHNNNUp2bFdvcHNxejFBVkNzRl9ReXo4UXh2aGhCdFJDNjc4bHd2UHY1UjhaSHludi1rR1B0SWlsSDFEQk1jSHZTamJfenhydWRBSDRmVUpsMXRlMzV3YmR3VGFB?oc=5"
-  },
-  {
-   "ts": 1796743576.0,
-   "title": "Bessent claims Iran's revenues have 'collapsed'",
-   "src": "ForexFactory",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNV1ctYkZvOVdCQ2drVm1lc1FaTjFWcUIxLWFQRVJIeWgwNmFISVg3R0tlTG1OQU9FS2xESzU0RkxxRmoyY2JickM5LV8yVEhva0NRQ1RzRHJFZHA0Y3BsQW5UempPaVR1bHJNQTdJZ2JKUS1pZGR4RVE1TmlJTk0wZ3k0TjZXanF5RFgyM1ZVRdIBlAFBVV95cUxQUk52allEQlhpZ28wSUJzd1dJWWVZcXRWN19sOS10NkdHdXBCdHNnSmhPbjI5NTNsSFpndUpGY1d3b0Y5a25Cb1dHSHkwYk1sZzN2dTZZaWFZaDlsN3lvdXM1UEQ5bUk3MkdKVHNtR2JBY05wWTFNODM1S0s4WTR5WnlLNTliM1ZDUk5CaDNVN3hDNjBC?oc=5"
   }
  ],
  "sentiment": {
@@ -536,11 +609,9 @@
   "label": "Extreme Fear"
  },
  "err": [
-  "cal-thisweek: HTTP Error 429: Too Many Requests",
   "FXStreet: HTTP Error 403: Forbidden",
   "article: 3/10 no body",
   "ff-tweets https://www.forexfactory.com/rss: HTTP Error 403: Forbidden",
-  "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden",
-  "ff-tweets google-news: HTTP Error 429: Too Many Requests"
+  "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden"
  ]
 }
