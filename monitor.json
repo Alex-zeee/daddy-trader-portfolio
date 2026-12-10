@@ -1,14 +1,13 @@
 {
- "updated": "10-12-2026 13:01 PKT",
+ "updated": "10-12-2026 13:16 PKT",
  "gold": {
-  "price": 3765.95,
-  "open": 3759.9,
+  "price": 3759.71,
+  "open": 3759.11,
   "high": 3852.46,
   "low": 3720.33,
-  "chg": 0.16,
+  "chg": 0.02,
   "src": "XAUUSD Spot",
   "spark": [
-   3766.52,
    3814.68,
    3849.06,
    3837.1,
@@ -55,14 +54,44 @@
    3777.07,
    3773.89,
    3767.75,
-   3765.95
+   3761.66,
+   3759.71
   ]
  },
  "markets": [
   {
+   "name": "Silver (fut)",
+   "price": 45.31,
+   "chg": -0.35,
+   "spark": [
+    51.101,
+    51.881,
+    49.972,
+    49.031,
+    46.785,
+    47.288,
+    44.999,
+    44.318,
+    41.035,
+    43.147,
+    40.76,
+    40.052,
+    43.167,
+    42.918,
+    42.798,
+    44.237,
+    45.926,
+    45.683,
+    44.634,
+    44.924,
+    45.467,
+    45.31
+   ]
+  },
+  {
    "name": "Dollar Index",
-   "price": 104.716,
-   "chg": 0.06,
+   "price": 104.793,
+   "chg": 0.14,
    "spark": [
     102.23,
     102.91,
@@ -85,7 +114,7 @@
     104.64,
     104.74,
     104.65,
-    104.716
+    104.793
    ]
   },
   {
@@ -148,8 +177,8 @@
   },
   {
    "name": "EUR/USD",
-   "price": 1.0871,
-   "chg": 0.04,
+   "price": 1.0853,
+   "chg": -0.12,
    "spark": [
     1.1169,
     1.1095,
@@ -172,13 +201,13 @@
     1.0822,
     1.0871,
     1.0866,
-    1.0871
+    1.0853
    ]
   },
   {
    "name": "GBP/USD",
-   "price": 1.3027,
-   "chg": 0.08,
+   "price": 1.3009,
+   "chg": -0.05,
    "spark": [
     1.3349,
     1.3277,
@@ -201,13 +230,13 @@
     1.2985,
     1.2998,
     1.3016,
-    1.3027
+    1.3009
    ]
   },
   {
    "name": "USD/JPY",
-   "price": 161.058,
-   "chg": 0.2,
+   "price": 161.065,
+   "chg": 0.21,
    "spark": [
     158.705,
     159.734,
@@ -230,13 +259,13 @@
     160.74,
     160.332,
     160.734,
-    161.058
+    161.065
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1481.26,
-   "chg": -1.9,
+   "price": 1472.97,
+   "chg": -2.45,
    "spark": [
     1443.0,
     1449.79,
@@ -285,13 +314,13 @@
     1476.96,
     1486.69,
     1480.69,
-    1481.26
+    1472.97
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 48461.0,
-   "chg": -3.9,
+   "price": 48181.1,
+   "chg": -4.46,
    "spark": [
     47511.8,
     47543.7,
@@ -340,7 +369,7 @@
     48637.9,
     48815.4,
     48467.8,
-    48461.0
+    48181.1
    ]
   }
  ],
@@ -389,11 +418,25 @@
  "cal_mode": "upcoming",
  "news": [
   {
-   "ts": 1796889706.417822,
+   "ts": 1796890618.951309,
    "title": "Gold slides as Fed rate hike and outlook for further tightening hit bullion",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-prices-steady-as-traders-await-fed-decision-assess-2027-rate-outlook-5075189",
-   "t": "10 Dec \u00b7 01:01 PM"
+   "t": "10 Dec \u00b7 01:16 PM"
+  },
+  {
+   "ts": 1796886130.0,
+   "title": "Germany inflation eases further in November but core prices prove sticky",
+   "src": "investingLive",
+   "link": "https://investinglive.com/news/germany-inflation-eases-further-in-november-but-core-prices-prove-sticky/",
+   "t": "10 Dec \u00b7 12:02 PM",
+   "body": [
+    "No changes to the final estimates as they reaffirm a second consecutive month of a slowdown in consumer price increases in Germany. This follows from the 2.8% recorded in October and 3.3% in September before this.",
+    "Of note, energy prices continue to be the main driver but has weakened somewhat in the past two months. So, that is the main reason why headline annual inflation is seen easing in November as well. Overall energy product prices in November were 9.6% higher than the same month last year, marking a second straight month of weakening energy price increases (October: +12.7%; September: +15.1%).",
+    "It would seem that the new fuel rebate, which came into effect on 1 October, had a dampening effect on energy prices. However, that also raises the question of how much of the recent improvement owes to government intervention rather than a broader easing of inflation pressures.",
+    "Besides that, food prices continued to rise below average in November - increasing by 0.8% compared to the same month of the previous year. However, services inflation remains stubborn and is seen at 2.6% in November. As such, that continues to underpin core annual inflation - which is seen rising to 2.2% in November, up from 2.1% in the month before.",
+    "So while the headline numbers are moving in the right direction, the underlying picture isn't quite as comforting for the ECB. Policymakers will want to see more progress on services inflation rather than rely on energy prices alone to do the heavy lifting."
+   ]
   },
   {
    "ts": 1796874400.0,
@@ -532,26 +575,6 @@
     "For retail investors, the practical effect comes through borrowing costs. Further hikes would keep rates on credit cards, variable-rate loans and savings accounts higher for longer.",
     "Fed officials Austan Goolsbee, Tom Barkin, Christopher Waller and Lisa Cook are due to speak on Friday, giving the first official reaction to the data."
    ]
-  },
-  {
-   "ts": 1796859628.0,
-   "title": "Is Wall Street doing the Fed's job for it? Four views on tighter financial conditions",
-   "src": "investingLive",
-   "link": "https://investinglive.com/central-banks/is-wall-street-doing-the-fed-s-job-for-it-four-views-on-tighter-financial-conditions/",
-   "t": "10 Dec \u00b7 04:40 AM",
-   "body": [
-    "How this debate is settled will shape most asset prices in early 2027. If the Fed keeps discounting the tightening that markets have already done, short-dated Treasury yields and the dollar have room to stay firm, and growth and tech stocks, which are most sensitive to borrowing costs, remain exposed. If inflation starts to cool as markets tighten, the case for two more hikes fades, front-end yields could fall and the dollar could ease, which would help emerging market currencies and gold. For retail investors, higher rates still mean better returns on cash and short-term savings, but more expensive credit cards and variable-rate loans.",
-    "The Fed is acting as if markets haven't tightened anything, while Goldman reckons they have done the work of several hikes, and Thursday's inflation data is the first chance to see who is right.",
-    "The Federal Reserve raised interest rates on Wednesday and signalled more to come. The bigger question for markets is one the decision didn't settle: how much of the Fed's work have markets already done?",
-    "Financial conditions are a broad measure of how easy or hard it is for households and companies to borrow, spend and invest. They tighten when share prices fall, bond yields and borrowing costs rise, credit spreads widen and the dollar strengthens. Tighter conditions slow the economy in much the same way a rate hike does, which is why the Fed watches them closely.",
-    "The Fed lifted its benchmark rate by a quarter point to a range of 4.00% to 4.25% in a unanimous 12-0 vote, its second hike this year. Its dot plot, the chart showing where each official expects rates to go, now has a median of 4.625% for the end of 2027. That implies two more quarter-point hikes, and eight of the 18 officials pencilled in three.",
-    "Going into the meeting, Goldman Sachs economists estimated that this year's tightening in financial conditions matched the usual effect of three to four rate hikes. They expected the Fed to signal only one more hike. Goldman Sachs Asset Management made a similar argument in its 2027 outlook, written before the decision: it said the recent tightening was already doing some of the work, and pointed to a shallow hiking cycle. Deutsche Bank flagged the dilemma beforehand. The Fed wants tighter conditions, but markets have been volatile and conditions have already tightened since October.",
-    "Chair Kevin Warsh said he would be hard pressed to describe overall financial conditions as tight, and the dots back him up. One investment chief said the committee has signed up to the market's full path of hikes despite November's tightening and lower energy prices, so it isn't counting that tightening as part of its work. On that view, long-term yields and the dollar stay firm.",
-    "J.P. Morgan Wealth Management offered a middle reading. It said the Fed took the chance to \"mark to market\" future hikes while inflation is above target, noting that it is easier to stay on hold later than to add hikes and unsettle markets.",
-    "For now, the Fed sits on the hawkish side. Short-term Treasury yields, savings rates and borrowing costs on credit cards and other variable-rate loans are likely to stay elevated, and a firm dollar weighs on the overseas earnings of US companies. If the market's tightening does turn out to be doing the job, inflation should cool faster than the Fed expects, and some of those 2027 hikes may never arrive.",
-    "Another strategist suggested watching three signals: the 2-year Treasury yield, copper and diesel prices. In that view, a slowdown in AI data centre construction could add a disinflationary push that the Fed hasn't yet allowed for.",
-    "The first test is US consumer price data, due at 13:30 GMT (08:30 US Eastern time) on Thursday. A soft core reading would support the view that markets have done some of the Fed's work. A hot one would strengthen the case for back-to-back hikes starting in January, which futures currently price at around 77%."
-   ]
   }
  ],
  "tweets": [
@@ -560,12 +583,6 @@
    "title": "Forex Factory | Global markets for the smart money.",
    "src": "ForexFactory",
    "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5NcWd2U01TN3MtWlQ3V1JsalhydV9KRFlQVzB4d0hOMTdZUVp1ZVViRDRGMTEwYTFqbDdod3gySUJhSW8?oc=5"
-  },
-  {
-   "ts": 1796864825.0,
-   "title": "Fed Chair Warsh: US Potential Looks \"Pretty Darn Good,\" But Inflation Does Not Look As Good And That Is What The Fed Is Focused On",
-   "src": "ForexFactory",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONm1IaEpnZ1BlSk5wWUFiNm42c0VMMm5RS2JOeUZucDVaYUt4MmJ1YTdKWXpPRkktdlIyX2xZc0xsb1pvZEtXMVVFWjZjdDU2c3piWlJqVDBuWV9jb3I2WjA3d0xOWmlZcEN5bE52YU1FSWQ5VWFtNm83SHc1ZVhVbm4yLTk3aWE4VlFGQzFLaVRLQdIBlwFBVV95cUxOQ2RZOC0wTnJleVVIeXc0Q1dKSnJ0b09OLU5kOXpMUnBid1g0dm04Z3lXaHo1OFRUbW80dDJFZlNtaTNlMUc2dXp5SEVIQTZvdmNoazFIamF0UTB1RV9XS1VZVEZXcUE5RDBJYk9uY3cwcDdUTDgtcURsdlBLM3pGd3Nua21wSmRVYUxUcThFc0cwYWstX204?oc=5"
   },
   {
    "ts": 1796852022.0,
@@ -590,6 +607,12 @@
    "title": "Gold with No Drama",
    "src": "ForexFactory",
    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5QRXdSX3o3aFpSQWZVY0NNam5aQ2ZBTlRrRUxWMU1WbTN5WFp1LXZVZVR0U3lsaVVadkxEWE9IaXpzX1I3WjVGWW9kRFZacEktemlVbmw2YTh6MnN0dWc?oc=5"
+  },
+  {
+   "ts": 1796839620.0,
+   "title": "FOMC Press Conference, December 9, 2026",
+   "src": "ForexFactory",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQRlpvUkNQTlE1WnR6Y0lCVkZkblF3d2U1Mkxxd1FObkNIOVpmQUdSYmJ5MlRBNDBZdTBQaDZPNV9PZUF0SWc3YjNzWk9rU3JwOHJxYTJhTlN3ZExoMTI3ejdoZ0tFSGJ3QVozMkJwZGx5RWFURnFPSWxxZWE4MGlmSnUwY1pwZ9IBiwFBVV95cUxOREY5dDU0YVFtLVY4SjFpN2U1cS1wbGJLREpnT1JBeFpxbXJIR19sUngxZ0ppbW4yVW5DLWExMUM4a285UVA5RGk1UlE2bWRBX2R2MjJ5MzE4d2dJMmU0WHpyY1pWbUtUY29mMmJDMXpkQjA0aWV0cFdVd2xBODJER3BrdVBZSUdfM2R3?oc=5"
   }
  ],
  "sentiment": {
