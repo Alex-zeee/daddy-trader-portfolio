@@ -1,14 +1,13 @@
 {
- "updated": "10-12-2026 22:46 PKT",
+ "updated": "10-12-2026 23:01 PKT",
  "gold": {
-  "price": 3734.06,
-  "open": 3785.01,
+  "price": 3722.07,
+  "open": 3775.97,
   "high": 3852.46,
   "low": 3713.19,
-  "chg": -1.35,
+  "chg": -1.43,
   "src": "XAUUSD Spot",
   "spark": [
-   3770.36,
    3777.19,
    3777.08,
    3785.16,
@@ -55,14 +54,15 @@
    3728.66,
    3719.56,
    3732.58,
-   3734.06
+   3724.08,
+   3722.07
   ]
  },
  "markets": [
   {
    "name": "Silver (fut)",
-   "price": 44.465,
-   "chg": -2.2,
+   "price": 44.325,
+   "chg": -2.51,
    "spark": [
     51.101,
     51.881,
@@ -85,13 +85,13 @@
     44.634,
     44.924,
     45.467,
-    44.465
+    44.325
    ]
   },
   {
    "name": "Dollar Index",
-   "price": 105.46,
-   "chg": 0.77,
+   "price": 105.494,
+   "chg": 0.81,
    "spark": [
     102.23,
     102.91,
@@ -114,13 +114,13 @@
     104.64,
     104.74,
     104.65,
-    105.46
+    105.494
    ]
   },
   {
    "name": "Oil WTI",
-   "price": 82.17,
-   "chg": 0.2,
+   "price": 81.98,
+   "chg": -0.04,
    "spark": [
     86.04,
     86.53,
@@ -143,13 +143,13 @@
     81.59,
     82.29,
     82.01,
-    82.17
+    81.98
    ]
   },
   {
    "name": "US 10Y Yield",
-   "price": 4.919,
-   "chg": -0.36,
+   "price": 4.921,
+   "chg": -0.32,
    "spark": [
     4.983,
     4.998,
@@ -172,7 +172,7 @@
     5.004,
     5.004,
     4.937,
-    4.919
+    4.921
    ]
   },
   {
@@ -206,8 +206,8 @@
   },
   {
    "name": "GBP/USD",
-   "price": 1.2932,
-   "chg": -0.65,
+   "price": 1.2929,
+   "chg": -0.67,
    "spark": [
     1.3349,
     1.3277,
@@ -230,15 +230,43 @@
     1.2985,
     1.2998,
     1.3016,
-    1.2932
+    1.2929
+   ]
+  },
+  {
+   "name": "USD/JPY",
+   "price": 161.524,
+   "chg": 0.49,
+   "spark": [
+    158.705,
+    159.734,
+    159.875,
+    159.78,
+    159.523,
+    159.504,
+    159.381,
+    159.707,
+    158.931,
+    159.009,
+    159.262,
+    159.215,
+    159.281,
+    159.561,
+    159.611,
+    160.71,
+    160.578,
+    160.935,
+    160.74,
+    160.332,
+    160.734,
+    161.524
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1474.01,
-   "chg": -2.38,
+   "price": 1468.42,
+   "chg": -2.75,
    "spark": [
-    1438.47,
     1433.95,
     1433.43,
     1432.38,
@@ -285,15 +313,15 @@
     1463.5,
     1455.6,
     1471.73,
-    1474.01
+    1467.94,
+    1468.42
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 47599.4,
-   "chg": -5.61,
+   "price": 47498.7,
+   "chg": -5.81,
    "spark": [
-    47590.3,
     47658.3,
     47442.3,
     47409.8,
@@ -340,7 +368,8 @@
     47865.8,
     47207.8,
     47539.9,
-    47600.3
+    47469.7,
+    47495.4
    ]
   }
  ],
@@ -357,18 +386,18 @@
  "cal_mode": "upcoming",
  "news": [
   {
-   "ts": 1796924805.715038,
+   "ts": 1796925703.092196,
    "title": "Oil hovers around $90 with supply outlook, geopolitical tensions in focus",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/oil-prices-steady-as-supply-outlook-us-inventory-build-weigh-5077925",
-   "t": "10 Dec \u00b7 10:46 PM"
+   "t": "10 Dec \u00b7 11:01 PM"
   },
   {
-   "ts": 1796924805.715038,
+   "ts": 1796925703.092196,
    "title": "Morning Bid: Fed delivers lump of coal",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/morning-bid-fed-delivers-lump-of-coal-5078948",
-   "t": "10 Dec \u00b7 10:46 PM"
+   "t": "10 Dec \u00b7 11:01 PM"
   },
   {
    "ts": 1796918902.0,
@@ -519,12 +548,6 @@
  ],
  "tweets": [
   {
-   "ts": 1796911754.0,
-   "title": "US Core CPI y/y",
-   "src": "ForexFactory",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE81Skw4UGlSck5pZDJNcmxxTkdLZkxUOWtTUHBhalR6SUxIZUlxU1J0YWtjSEY5NXFNUDl1Rzk5MjF3WF96aFdwUG9KbHkzbHlFdnI3a3VVMkNRbEtJRDZJSG5idEEyMGM?oc=5"
-  },
-  {
    "ts": 1796911543.0,
    "title": "Gold",
    "src": "ForexFactory",
@@ -553,6 +576,12 @@
    "title": "Gold is heading for its worst year since 2013 with market looking for a bottom",
    "src": "ForexFactory",
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNOUtRTkpXdTY4UEtsemE1TWRBWWlpazVydncteFFJZXJ3cHpyRkE3RXVEREFSQmdKSGt6cC1hVHRoZ3lROEpPd05ZZGc4eXhrQkhrZ0FlUGlnektXYTl6Y0pRQk5uNzNXd0ZKaFZmR2xMZ0RpVF84NW5QbjdhdmRjNk5ybzlYeW42REHSAY8BQVVfeXFMUGZmXzRTSkYtOVNnd0JIX2J0VzFTczVDUmhCT1lzamVwMjZWNFZhYVg1c3Npa1ZWWHFjdXZCY1VkN3BkSzR6WXY2Yi1KU2c5Q1FWUE9EZEtLaFVwUUpsLTFQZk05SF9mblVlSEpqM1pVZzZCbUkwUHZVUVd6bkFseDlqWVh5NGM4TnpWWHozSms?oc=5"
+  },
+  {
+   "ts": 1796875020.0,
+   "title": "U.S. cannot bring troops back home as Iran must not have a nuclear weapon, Trump says",
+   "src": "ForexFactory",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTng1S2xrNDhCa3VDalg4cjlpOXphR0t1UTZQeklLMmhRYzJaeXBVbl9BS05SeUdxYWR5OUg3YzhKSDMwbFdfVUZrMUl1TGxSX1V0ZWpaaHFGd1YycmVWWk5HMDJDS1BQdmg5ZUtPUnJUOGp6NUhDM2N6VDJKMjJLdnRIVzJ3UUJnVXfSAY8BQVVfeXFMTnJCV04yalpsaHhDc2xGQWdlLUFKaEJYTUpnWk9QRXZPRS1yRWVMd2pIQndQYnRlc3pxd2UwaHBDQkRqUUU4QnI3SlRqMEZScWtNN3dMc2tjdEZIQ0NIUml2RlpocHJUdTRuZ2NSY2R2YXRXTkI5T1hERkQzeWpuTTBoLXJqQVd0MUsyTkxHaFE?oc=5"
   }
  ],
  "sentiment": {
