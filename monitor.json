@@ -1,14 +1,13 @@
 {
- "updated": "10-12-2026 23:16 PKT",
+ "updated": "10-12-2026 23:31 PKT",
  "gold": {
-  "price": 3723.49,
-  "open": 3776.59,
+  "price": 3724.1,
+  "open": 3777.24,
   "high": 3852.46,
   "low": 3713.19,
   "chg": -1.41,
   "src": "XAUUSD Spot",
   "spark": [
-   3777.08,
    3785.16,
    3780.56,
    3777.07,
@@ -55,14 +54,15 @@
    3732.58,
    3724.08,
    3723.87,
-   3723.49
+   3721.75,
+   3724.1
   ]
  },
  "markets": [
   {
    "name": "Silver (fut)",
-   "price": 44.29,
-   "chg": -2.59,
+   "price": 44.33,
+   "chg": -2.5,
    "spark": [
     51.101,
     51.881,
@@ -85,13 +85,13 @@
     44.634,
     44.924,
     45.467,
-    44.29
+    44.33
    ]
   },
   {
    "name": "Dollar Index",
-   "price": 105.498,
-   "chg": 0.81,
+   "price": 105.458,
+   "chg": 0.77,
    "spark": [
     102.23,
     102.91,
@@ -114,13 +114,13 @@
     104.64,
     104.74,
     104.65,
-    105.498
+    105.458
    ]
   },
   {
    "name": "Oil WTI",
-   "price": 82.04,
-   "chg": 0.04,
+   "price": 81.71,
+   "chg": -0.37,
    "spark": [
     86.04,
     86.53,
@@ -143,13 +143,13 @@
     81.59,
     82.29,
     82.01,
-    82.04
+    81.71
    ]
   },
   {
    "name": "US 10Y Yield",
-   "price": 4.921,
-   "chg": -0.32,
+   "price": 4.915,
+   "chg": -0.45,
    "spark": [
     4.983,
     4.998,
@@ -172,13 +172,13 @@
     5.004,
     5.004,
     4.937,
-    4.921
+    4.915
    ]
   },
   {
    "name": "EUR/USD",
-   "price": 1.0797,
-   "chg": -0.64,
+   "price": 1.0792,
+   "chg": -0.68,
    "spark": [
     1.1169,
     1.1095,
@@ -201,13 +201,13 @@
     1.0822,
     1.0871,
     1.0866,
-    1.0797
+    1.0792
    ]
   },
   {
    "name": "GBP/USD",
-   "price": 1.2937,
-   "chg": -0.61,
+   "price": 1.2931,
+   "chg": -0.66,
    "spark": [
     1.3349,
     1.3277,
@@ -230,42 +230,13 @@
     1.2985,
     1.2998,
     1.3016,
-    1.2937
-   ]
-  },
-  {
-   "name": "USD/JPY",
-   "price": 161.493,
-   "chg": 0.47,
-   "spark": [
-    158.705,
-    159.734,
-    159.875,
-    159.78,
-    159.523,
-    159.504,
-    159.381,
-    159.707,
-    158.931,
-    159.009,
-    159.262,
-    159.215,
-    159.281,
-    159.561,
-    159.611,
-    160.71,
-    160.578,
-    160.935,
-    160.74,
-    160.332,
-    160.734,
-    161.493
+    1.2931
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1469.44,
-   "chg": -2.68,
+   "price": 1462.44,
+   "chg": -3.14,
    "spark": [
     1433.95,
     1433.43,
@@ -314,13 +285,13 @@
     1455.6,
     1471.73,
     1467.94,
-    1469.44
+    1462.44
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 47585.8,
-   "chg": -5.64,
+   "price": 47440.7,
+   "chg": -5.92,
    "spark": [
     47658.3,
     47442.3,
@@ -369,7 +340,7 @@
     47207.8,
     47539.9,
     47469.7,
-    47585.8
+    47440.6
    ]
   }
  ],
@@ -386,18 +357,18 @@
  "cal_mode": "upcoming",
  "news": [
   {
-   "ts": 1796926607.990662,
+   "ts": 1796927502.725309,
    "title": "Oil hovers around $90 with supply outlook, geopolitical tensions in focus",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/oil-prices-steady-as-supply-outlook-us-inventory-build-weigh-5077925",
-   "t": "10 Dec \u00b7 11:16 PM"
+   "t": "10 Dec \u00b7 11:31 PM"
   },
   {
-   "ts": 1796926607.990662,
+   "ts": 1796927502.725309,
    "title": "Morning Bid: Fed delivers lump of coal",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/morning-bid-fed-delivers-lump-of-coal-5078948",
-   "t": "10 Dec \u00b7 11:16 PM"
+   "t": "10 Dec \u00b7 11:31 PM"
   },
   {
    "ts": 1796918902.0,
@@ -592,6 +563,7 @@
   "FXStreet: HTTP Error 403: Forbidden",
   "article: 2/10 no body",
   "ff-tweets https://www.forexfactory.com/rss: HTTP Error 403: Forbidden",
-  "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden"
+  "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden",
+  "ff-tweets google-news: HTTP Error 429: Too Many Requests"
  ]
 }
