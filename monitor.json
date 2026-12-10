@@ -1,14 +1,13 @@
 {
- "updated": "10-12-2026 19:01 PKT",
+ "updated": "10-12-2026 19:16 PKT",
  "gold": {
-  "price": 3785.21,
-  "open": 3781.62,
+  "price": 3773.77,
+  "open": 3784.33,
   "high": 3852.46,
   "low": 3720.33,
-  "chg": 0.1,
+  "chg": -0.28,
   "src": "XAUUSD Spot",
   "spark": [
-   3764.41,
    3773.73,
    3784.13,
    3780.36,
@@ -55,14 +54,15 @@
    3803.39,
    3786.39,
    3790.38,
-   3785.21
+   3776.63,
+   3773.77
   ]
  },
  "markets": [
   {
    "name": "Silver (fut)",
-   "price": 45.44,
-   "chg": -0.06,
+   "price": 45.45,
+   "chg": -0.04,
    "spark": [
     51.101,
     51.881,
@@ -85,13 +85,13 @@
     44.634,
     44.924,
     45.467,
-    45.44
+    45.45
    ]
   },
   {
    "name": "Dollar Index",
-   "price": 104.968,
-   "chg": 0.3,
+   "price": 105.149,
+   "chg": 0.48,
    "spark": [
     102.23,
     102.91,
@@ -114,13 +114,13 @@
     104.64,
     104.74,
     104.65,
-    104.968
+    105.149
    ]
   },
   {
    "name": "Oil WTI",
-   "price": 82.53,
-   "chg": 0.63,
+   "price": 82.85,
+   "chg": 1.02,
    "spark": [
     86.04,
     86.53,
@@ -143,13 +143,13 @@
     81.59,
     82.29,
     82.01,
-    82.53
+    82.85
    ]
   },
   {
    "name": "US 10Y Yield",
-   "price": 4.943,
-   "chg": 0.12,
+   "price": 4.959,
+   "chg": 0.45,
    "spark": [
     4.983,
     4.998,
@@ -172,13 +172,13 @@
     5.004,
     5.004,
     4.937,
-    4.943
+    4.959
    ]
   },
   {
    "name": "EUR/USD",
-   "price": 1.0833,
-   "chg": -0.3,
+   "price": 1.0828,
+   "chg": -0.35,
    "spark": [
     1.1169,
     1.1095,
@@ -201,13 +201,13 @@
     1.0822,
     1.0871,
     1.0866,
-    1.0833
+    1.0828
    ]
   },
   {
    "name": "GBP/USD",
-   "price": 1.2993,
-   "chg": -0.18,
+   "price": 1.2981,
+   "chg": -0.27,
    "spark": [
     1.3349,
     1.3277,
@@ -230,12 +230,12 @@
     1.2985,
     1.2998,
     1.3016,
-    1.2993
+    1.2981
    ]
   },
   {
    "name": "USD/JPY",
-   "price": 161.344,
+   "price": 161.339,
    "chg": 0.38,
    "spark": [
     158.705,
@@ -259,13 +259,13 @@
     160.74,
     160.332,
     160.734,
-    161.344
+    161.339
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1470.64,
-   "chg": -2.6,
+   "price": 1468.66,
+   "chg": -2.73,
    "spark": [
     1411.97,
     1407.51,
@@ -314,13 +314,13 @@
     1472.36,
     1473.86,
     1469.88,
-    1470.46
+    1468.66
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 48186.6,
-   "chg": -4.44,
+   "price": 48220.6,
+   "chg": -4.38,
    "spark": [
     46356.8,
     46244.0,
@@ -369,7 +369,7 @@
     48229.7,
     48221.1,
     48128.1,
-    48186.6
+    48220.6
    ]
   }
  ],
@@ -418,18 +418,73 @@
  "cal_mode": "upcoming",
  "news": [
   {
-   "ts": 1796911304.65615,
+   "ts": 1796912204.732657,
    "title": "Oil hovers around $90 with supply outlook, geopolitical tensions in focus",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/oil-prices-steady-as-supply-outlook-us-inventory-build-weigh-5077925",
-   "t": "10 Dec \u00b7 07:01 PM"
+   "t": "10 Dec \u00b7 07:16 PM"
   },
   {
-   "ts": 1796911304.65615,
+   "ts": 1796912204.732657,
    "title": "Morning Bid: Fed delivers lump of coal",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/morning-bid-fed-delivers-lump-of-coal-5078948",
-   "t": "10 Dec \u00b7 07:01 PM"
+   "t": "10 Dec \u00b7 07:16 PM"
+  },
+  {
+   "ts": 1796909413.0,
+   "title": "US November core CPI +0.2% vs +0.2% expected",
+   "src": "investingLive",
+   "link": "https://investinglive.com/news/us-november-core-cpi-vs-0-2-expected/",
+   "t": "10 Dec \u00b7 06:30 PM",
+   "body": [
+    "Ahead of the report, the market was pricing in a 75% chance of a rate hike in January and 59 bps of hiking through September 2027.",
+    "The 8.6% fall in gasoline prices knocked roughly 0.35 percentage points off monthly inflation. Without that, headline CPI would have been considerably stronger. Shelter inflation was skewed higher by the jump in hotel prices. I think the Fed would have some positive takes on core goods falling, as that's been a focus. It was driven by used cars.",
+    "For Americans, grocery prices are becoming uncomfortable again. Food prices rose 0.5% for the second consecutive month, with groceries up 0.6%.",
+    "For background, the US Consumer Price Index, published monthly by the Bureau of Labor Statistics, is the most market-moving inflation report in the world. It's released at 8:30 am ET, usually in the second week of the following month. It measures changes in what urban consumers pay for a fixed basket of goods and services, including food, energy, shelter, vehicles, apparel, medical care, transportation, recreation and education.",
+    "US markets focus on the seasonally adjusted monthly change, particularly in core CPI, which excludes food and energy. Traders calculate unrounded figures from the index levels, because a few hundredths of a percentage point can decide whether core rounds to 0.2% or 0.3%, and that rounding can drive the market reaction. Year-over-year rates matter for the broader trend and headlines.",
+    "Shelter is the largest component, at roughly a third of the index. It's dominated by owners' equivalent rent, an estimate of what homeowners would pay to rent their own homes, along with rent of primary residence. Because shelter is measured through leases that reset slowly, it lags market rents by many months. Supercore inflation, core services excluding housing, is watched as a gauge of wage-driven price pressure. Volatile categories such as airfares, used cars, motor vehicle insurance and lodging away from home often decide whether a report surprises.",
+    "The Federal Reserve's 2% target is based on the PCE price index, not CPI, but CPI comes first and several components feed directly into PCE. Together with PPI, it lets economists estimate core PCE weeks ahead. A surprise in core can move Treasury yields, the US dollar and stocks sharply and shift rate expectations ahead of the next FOMC meeting.",
+    "There's also a data quirk to keep in mind for the current period. BLS did not collect survey data for October 2025 because of a lapse in appropriations, so it could not publish 12-month changes for most series in the October 2026 repor"
+   ]
+  },
+  {
+   "ts": 1796908998.0,
+   "title": "Morning Kickstart: Fed signals two more hikes as AI funding strains hit futures ahead of CPI",
+   "src": "investingLive",
+   "link": "https://investinglive.com/technical-analysis/morning-kickstart-fed-signals-two-more-hikes-as-ai-funding-strains-hit-futures-ahead-of-cpi/",
+   "t": "10 Dec \u00b7 06:23 PM",
+   "body": [
+    "The Fed raised rates by 25 basis points to 4.00%\u20134.25% yesterday in a unanimous 12\u20130 vote. The hike was expected. The bigger message was in the dot plot. The median projection for the end of 2027 rose to 4.6% from 4.1% in September, implying two more quarter-point hikes from here. Seventeen of the 18 officials who submitted rate projections saw rates ending next year above the new midpoint, and eight penciled in three more hikes. Federal Reserve issues FOMC statement",
+    "Chair Kevin Warsh described fourth-quarter growth as strong and pointed to robust business investment. He also saw little evidence that inflation was getting worse. Treasury yields fell during yesterday\u2019s press conference and are back up this morning, with the two- and five-year yields rising more than the 30-year. The dots tell us where officials think rates may end up. The two-year yield is my barometer for whether today\u2019s CPI changes how quickly traders expect the Fed to get there. images.investinglive.com",
+    "Nvidia warned in its delayed quarterly filing that some AI cloud partners are having trouble raising capital and securing land and power. Hours later, Nvidia-backed Nscale said it was temporarily pausing construction at its Monarch Compute Campus in West Virginia while it secures financing. The campus is central to a $45 billion computing deal with Anthropic, and Nscale expects financing to close in the first quarter of 2027. CoreWeave, Nebius and IREN were all lower in premarket trading. InvestingLive\u2019s overnight coverage",
+    "That\u2019s the connection between the Fed story and the AI story this morning. A large customer contract gives a developer revenue to build around. The developer still has to finance construction, secure power and get the facility running before it can deliver that computing capacity. When financing takes longer or costs more, it can push out equipment orders and revenue. A softer CPI could give tech stocks some relief through lower yields. I\u2019ll be watching whether the AI infrastructure names participate in any rebound.",
+    "The dollar\u2019s biggest gain is against the Swiss franc, with USDCHF up 0.66% at 0.8586. The New Zealand dollar is next weakest, with NZDUSD down 0.52% at 0.5407. The Canadian dollar is holding up best against the greenback, with USDCAD up just 0.06% at 1.4301. USDJPY is up 0.11%, while EURUSD is down 0.32%, GBPUSD is down 0.29% and AUDUSD is down 0.26%.",
+    "USDJPY and GBPUSD have the most room to extend relative to their recent averages. That puts the USDJPY high at 161.23 and the GBPUSD low at 1.3008 on my radar going into CPI. USDCHF and NZDUSD have already exceeded their averages. The range tells me how far a pair has traveled. How price behaves at the session high or low tells me whether traders are willing to extend the move.",
+    "U.S. stock-index futures were lower at 6:48 a.m. ET, with Nasdaq 100 futures showing the largest percentage decline of the three.",
+    "U.S. Treasury yields are higher across the curve in the morning snapshot.",
+    "WTI crude is up 0.71% at $82.59. Gold is down 0.98% near $3,796 and silver is down 2.25% at $45.92. Bitcoin is down 3.84% at $48,494.",
+    "Lower gasoline prices are expected to pull down headline CPI. I\u2019ll pay more attention to whether core inflation slows after three straight monthly readings of +0.3%. I\u2019ll use the monthly figures to judge the change from October, when the BLS couldn\u2019t publish comparable annual readings because of missing October 2025 data. The Fed targets PCE inflation, and today\u2019s CPI still gives markets an early read on price pressures.",
+    "If core comes in at +0.3% or higher, I\u2019ll watch whether the two-year yield extends its morning gain and whether EURUSD and GBPUSD break their session lows. If core comes in softer and the two-year gives back its rise, I\u2019ll look for those lows to hold and see whether USDJPY can stay above 161.00.",
+    "In the morning video above, I take a look at the three major currency pairs\u2014EURUSD, USDJPY and GBPUSD\u2014from a technical perspective. For each pair, I outline the bias, the risk-defining levels and the targets that would give either the buyers or sellers more control."
+   ]
+  },
+  {
+   "ts": 1796907876.0,
+   "title": "investingLive European session wrap: Post-Fed relief fades as markets brace for US inflation test",
+   "src": "investingLive",
+   "link": "https://investinglive.com/news/investinglive-european-session-wrap-post-fed-relief-fades-as-markets-brace-for-us-inflation-test/",
+   "t": "10 Dec \u00b7 06:04 PM",
+   "body": [
+    "Well, well, well. The post-Fed relief in markets yesterday, which was a turnaround on its own right at the time, isn't quite carrying over to today.",
+    "The dollar is keeping steadier in European trading while equities are back under pressure, with the focus now turning to the US CPI report later.",
+    "The SNB rounded off the central bank bonanza by leaving its key policy rate unchanged at 0%. And there was little from SNB chair Schlegel to suggest that the central bank is in any hurry to move away from its current policy setting either.",
+    "In the major currencies space, EUR/USD is down 0.3% to 1.0862 while USD/JPY is holding up 0.1% at 161.18. The latter remains one to watch as the resilience above the 161.00 mark continues to keep intervention risks in the picture.",
+    "Meanwhile, gold is down 1.4% to $3,779 with equities also struggling. The DAX is down 0.8% and CAC 40 down 0.5%, while S&P 500 futures are down 0.5% and Nasdaq futures down 0.8%.",
+    "What is keeping things interesting is that the dollar is still holding firmer despite 10-year Treasury yields being down 1.8 bps to 4.945%. That perhaps is a signal that defensive positioning might be playing a bigger role in supporting the dollar today rather than traders doubling down on Fed rate hike bets.",
+    "And therein lies the importance of the US CPI report coming up later in just a bit. The Fed decision yesterday did little to vindicate the current market pricing of two more rate hikes by the middle of next year, even if the dot plots were leaning more hawkish. That being said, Fed chair Warsh didn't really take away from that either.",
+    "Nonetheless, it all comes down to the inflation numbers today. A hot report could give dollar buyers fresh ammunition while also adding to the pressure on equities and gold. Conversely, softer numbers could see traders start to question those rate hike bets altogether."
+   ]
   },
   {
    "ts": 1796903065.0,
@@ -524,58 +579,20 @@
     "On the 1 hour chart, there\u2019s not much we can add here as the buyers will have a better risk to reward setup around the 46,000 support, while the sellers will want to see the price breaking lower to increase the bearish bets into new lows. The red lines define the average daily range for today.",
     "Today we get the US CPI report and the latest US Jobless Claims figures. Tomorrow, we conclude the week with a few Fed speakers likely commenting on the US CPI data and the FOMC decision."
    ]
-  },
-  {
-   "ts": 1796890692.0,
-   "title": "European stock market open: Tech jitters keep investors on edge after the Fed",
-   "src": "investingLive",
-   "link": "https://investinglive.com/stocks/european-stock-market-open-tech-jitters-keep-investors-on-edge-after-the-fed/",
-   "t": "10 Dec \u00b7 01:18 PM",
-   "body": [
-    "It's a softer start for European stocks as the more tentative risk mood from Asia carries over to the session here. US futures are also under pressure, with S&P 500 futures down 0.7% and Nasdaq futures down 1.0% on the day. The recovery on Wall Street after the Fed decision yesterday isn't finding much follow-through, with tech shares once again leading declines.",
-    "While the Fed's dot plots leaned more hawkish, Fed chair Warsh didn't signal much in his press conference. He did not push back against market expectations but at the same time, he didn't really vindicate the pricing for two more rate hikes by the middle of next year.",
-    "For now though, there is still one big hurdle for investors to get through this week. The SNB policy decision will round off the central bank bonanza today but the bigger risk event for markets is the US CPI report later.",
-    "A hotter set of inflation numbers could do more to reinforce expectations for further Fed rate hikes than anything we heard from Warsh yesterday. For tech stocks, the danger here is that we could see the data reignite the bond market selloff and pile on even more pressure on their already lofty valuations.",
-    "After all the central bank talk this week, it might very well be the inflation numbers that have the final say."
-   ]
-  },
-  {
-   "ts": 1796890664.0,
-   "title": "Gold whipsaws despite a relatively hawkish Fed decision as focus shifts to US CPI data. What's next?",
-   "src": "investingLive",
-   "link": "https://investinglive.com/commodities/gold-whipsaws-despite-a-relatively-hawkish-fed-decision-as-focus-shifts-to-us-cpi-data-what-s-next/",
-   "t": "10 Dec \u00b7 01:17 PM",
-   "body": [
-    "Gold whipsawed yesterday despite a relatively hawkish FOMC decision. In fact, the Fed projected two rate hikes in 2027, which was above the one rate hike that the majority of analysts were expecting, and Fed Chair Warsh said that he would still be hard-pressed to characterise overall financial conditions as tight, despite acknowledging the recent tightening.",
-    "Today, the focus will be on the US CPI report. Keep in mind that headline inflation is widely expected to ease due to the big commodity selloff in November, so lower than expected data wouldn\u2019t be surprising. The market will pay more attention to the Core measures, especially the monthly figure which is expected at 0.2% vs 0.3% prior.",
-    "Another 0.3% increase or higher wouldn't be good news and will likely trigger a selloff in gold. On the other hand, a 0.2% reading or lower could lead to a short-term relief rally. Looking ahead, gold will need further dovish repricing either from weaker data, a less hawkish Fed or an end to the Iran war.",
-    "On the daily chart, we can see that gold (CFD contract) is still consolidating near recent highs despite a relatively hawkish FOMC decision. The natural target for the buyers remains the downward trendline. If the price gets there, we can expect the sellers to step in around the trendline, with a defined risk above it, to position for a drop back into the 3,500 level. The buyers, on the other hand, will want to see the price breaking higher to increase the bullish bets into the 4,700 level, with the 4,150 level as the first target.",
-    "On the 4 hour chart, we have an upward trendline defining the bullish momentum. The buyers will likely continue to step in around the trendline, with a defined risk below it, to keep targeting new highs. The sellers, on the other hand, will want to see the price breaking lower to pile in for a drop into new lows, with the 3,500 level as the first target.",
-    "On the 1 hour chart, there\u2019s not much we can add here as the buyers will have a better risk to reward setup around the trendline, while the sellers will want to see the price breaking lower to open the door for new lows. The red lines define the average daily range for today.",
-    "Today we get the US CPI report and the latest US Jobless Claims figures. Tomorrow, we conclude the week with a few Fed speakers likely commenting on the US CPI data and the FOMC decision."
-   ]
-  },
-  {
-   "ts": 1796886130.0,
-   "title": "Germany inflation eases further in November but core prices prove sticky",
-   "src": "investingLive",
-   "link": "https://investinglive.com/news/germany-inflation-eases-further-in-november-but-core-prices-prove-sticky/",
-   "t": "10 Dec \u00b7 12:02 PM",
-   "body": [
-    "No changes to the final estimates as they reaffirm a second consecutive month of a slowdown in consumer price increases in Germany. This follows from the 2.8% recorded in October and 3.3% in September before this.",
-    "Of note, energy prices continue to be the main driver but has weakened somewhat in the past two months. So, that is the main reason why headline annual inflation is seen easing in November as well. Overall energy product prices in November were 9.6% higher than the same month last year, marking a second straight month of weakening energy price increases (October: +12.7%; September: +15.1%).",
-    "It would seem that the new fuel rebate, which came into effect on 1 October, had a dampening effect on energy prices. However, that also raises the question of how much of the recent improvement owes to government intervention rather than a broader easing of inflation pressures.",
-    "Besides that, food prices continued to rise below average in November - increasing by 0.8% compared to the same month of the previous year. However, services inflation remains stubborn and is seen at 2.6% in November. As such, that continues to underpin core annual inflation - which is seen rising to 2.2% in November, up from 2.1% in the month before.",
-    "So while the headline numbers are moving in the right direction, the underlying picture isn't quite as comforting for the ECB. Policymakers will want to see more progress on services inflation rather than rely on energy prices alone to do the heavy lifting."
-   ]
   }
  ],
  "tweets": [
   {
-   "ts": 1796902506.0,
+   "ts": 1796911543.0,
    "title": "Gold",
    "src": "ForexFactory",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5rMWRfWmRaaWtodDQ1U1IxS0RnZUhOZG1KTktnWFd4SDRDZEZ3UE1FRmR3WElnNjZtZWtFLU9fYUZ5bDZTdGgzR3RFYVNoaGdweHN5UUd3d2twTDdYd1E?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9BWEN5a2lUSjI0NXVFSTBSR0hFZ1BXV2xaXzdLOWJieEdGTHJlb2tXT1ZLaXlpaGduMUVteWRxbVBJb1J6eFI2Vi1ic1pmLWpKZW9DZGJrcG9ScnJNTGc?oc=5"
+  },
+  {
+   "ts": 1796909803.0,
+   "title": "Sticky US core inflation reading for November keeps Fed's focus on further rate hikes",
+   "src": "ForexFactory",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSHRiRXlLTlR5WTl5ZXBsaEI0N004c1ZYdWVSeUF5cV9uQ1VRYlU2V1VGRzB4X0VxNUR0Q25MZ0hYazFXUzg5ejgwS3JZejhPWlh2YmpSclU0YklZWDI2RnhtMzZmZ0pJWnJmN0dvRHhIV0pUUlhKejFzdlZFZzJMbElGMXZDUEdEeWJpa2syUWMwS3UwaGFoOdIBngFBVV95cUxQR3FUQWg5c29CeDZ1YU9MWWc0OF8xczVSNE4ySms0c3Rsd0Y5c2Vja0g5bWNBUDV6TmVIQ3luNG4wX3hnXzdlZGQ0czhxblNRaTRiWVVJOURrVkJxWGFuUEtxS1o0N2NaaDcwUExYSW1JRFNla1BVRDE3b0lfSXpGd252UUhXMFhTRkRmMTRTeF9rQnJuS2twNW5fdjhrQQ?oc=5"
   },
   {
    "ts": 1796893888.0,
@@ -594,12 +611,6 @@
    "title": "Italy's PM Meloni: I see the possibility of an agreement on the EU budget as still far off",
    "src": "ForexFactory",
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOX2oxVHpJeGFrQWxoYzQtdnJSNE9HUjR4VWYzWUlXcHZOSWtzV1FoSi1kSlJLTWhkLUhOck5PQWRZMnBTT3hiSFV1Qk5hMnIyTm04MEc2eXE0ajJpTk1qTVl0MldlRXBialRCeFBLZXNPRHpCRHVYUU05WEgzdjdGMEJxRHNzUXVMOXpv0gGQAUFVX3lxTFBndlVzYzRBSi10VG9YZDg4V3VNdkEwU1JaTHlOMmdUZk5tNjA1UE9RZkNsdnBKdUxTNF9wcDNEUnhyX1FCRGUyU0xoM2FmdUNwdm96cENoOWdjaU9RcHpmZEh5U0JkUW1vcmdfaWxrSTktRlMyM1BuX3VkTnNvUDRqTGhQNjdESjVablhiVS13UA?oc=5"
-  },
-  {
-   "ts": 1796886662.0,
-   "title": "Fed Chair Warsh: US Potential Looks \"Pretty Darn Good,\" But Inflation Does Not Look As Good And That Is What The Fed Is Focused On",
-   "src": "ForexFactory",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONm1IaEpnZ1BlSk5wWUFiNm42c0VMMm5RS2JOeUZucDVaYUt4MmJ1YTdKWXpPRkktdlIyX2xZc0xsb1pvZEtXMVVFWjZjdDU2c3piWlJqVDBuWV9jb3I2WjA3d0xOWmlZcEN5bE52YU1FSWQ5VWFtNm83SHc1ZVhVbm4yLTk3aWE4VlFGQzFLaVRLQdIBlwFBVV95cUxOQ2RZOC0wTnJleVVIeXc0Q1dKSnJ0b09OLU5kOXpMUnBid1g0dm04Z3lXaHo1OFRUbW80dDJFZlNtaTNlMUc2dXp5SEVIQTZvdmNoazFIamF0UTB1RV9XS1VZVEZXcUE5RDBJYk9uY3cwcDdUTDgtcURsdlBLM3pGd3Nua21wSmRVYUxUcThFc0cwYWstX204?oc=5"
   },
   {
    "ts": 1796875020.0,
