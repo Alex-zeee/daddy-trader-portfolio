@@ -1,14 +1,13 @@
 {
- "updated": "10-12-2026 16:46 PKT",
+ "updated": "10-12-2026 17:01 PKT",
  "gold": {
-  "price": 3780.75,
-  "open": 3777.66,
+  "price": 3781.45,
+  "open": 3771.85,
   "high": 3852.46,
   "low": 3720.33,
-  "chg": 0.08,
+  "chg": 0.25,
   "src": "XAUUSD Spot",
   "spark": [
-   3817.57,
    3817.26,
    3816.04,
    3816.29,
@@ -55,14 +54,44 @@
    3782.34,
    3782.44,
    3782.47,
-   3780.75
+   3779.83,
+   3781.45
   ]
  },
  "markets": [
   {
+   "name": "Silver (fut)",
+   "price": 45.63,
+   "chg": 0.36,
+   "spark": [
+    51.101,
+    51.881,
+    49.972,
+    49.031,
+    46.785,
+    47.288,
+    44.999,
+    44.318,
+    41.035,
+    43.147,
+    40.76,
+    40.052,
+    43.167,
+    42.918,
+    42.798,
+    44.237,
+    45.926,
+    45.683,
+    44.634,
+    44.924,
+    45.467,
+    45.63
+   ]
+  },
+  {
    "name": "Dollar Index",
-   "price": 104.808,
-   "chg": 0.15,
+   "price": 104.819,
+   "chg": 0.16,
    "spark": [
     102.23,
     102.91,
@@ -85,7 +114,7 @@
     104.64,
     104.74,
     104.65,
-    104.808
+    104.819
    ]
   },
   {
@@ -148,8 +177,8 @@
   },
   {
    "name": "EUR/USD",
-   "price": 1.0872,
-   "chg": 0.05,
+   "price": 1.0864,
+   "chg": -0.02,
    "spark": [
     1.1169,
     1.1095,
@@ -172,13 +201,13 @@
     1.0822,
     1.0871,
     1.0866,
-    1.0872
+    1.0864
    ]
   },
   {
    "name": "GBP/USD",
-   "price": 1.3026,
-   "chg": 0.07,
+   "price": 1.3017,
+   "chg": 0.0,
    "spark": [
     1.3349,
     1.3277,
@@ -201,13 +230,13 @@
     1.2985,
     1.2998,
     1.3016,
-    1.3026
+    1.3017
    ]
   },
   {
    "name": "USD/JPY",
-   "price": 161.14,
-   "chg": 0.25,
+   "price": 161.183,
+   "chg": 0.28,
    "spark": [
     158.705,
     159.734,
@@ -230,15 +259,14 @@
     160.74,
     160.332,
     160.734,
-    161.14
+    161.183
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1469.06,
-   "chg": -2.7,
+   "price": 1471.62,
+   "chg": -2.54,
    "spark": [
-    1449.65,
     1446.8,
     1416.29,
     1411.97,
@@ -285,15 +313,15 @@
     1453.8,
     1460.34,
     1467.14,
-    1469.06
+    1472.36,
+    1471.62
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 48099.1,
-   "chg": -4.62,
+   "price": 48176.1,
+   "chg": -4.47,
    "spark": [
-    47614.7,
     47620.6,
     46679.9,
     46356.8,
@@ -340,7 +368,8 @@
     47603.0,
     47749.6,
     47889.5,
-    48099.1
+    48229.7,
+    48176.1
    ]
   }
  ],
@@ -388,6 +417,13 @@
  ],
  "cal_mode": "upcoming",
  "news": [
+  {
+   "ts": 1796904105.177214,
+   "title": "Morning Bid: Fed delivers lump of coal",
+   "src": "Investing.com",
+   "link": "https://www.investing.com/news/commodities-news/morning-bid-fed-delivers-lump-of-coal-5078948",
+   "t": "10 Dec \u00b7 05:01 PM"
+  },
   {
    "ts": 1796897071.0,
    "title": "Crude oil remains rangebound as Trump renews threats against Iran, while growth concerns increase",
@@ -546,17 +582,6 @@
     "The argument matters for two reasons. If AI spending slows, the companies building and supplying data centres, along with their lenders, face a tougher 2027, and the hyperscaler credit spreads Slok highlights are an early signal to watch. And if that slowdown cools the economy, the Fed's projected hikes may not all arrive, which would favour short-dated Treasuries.",
     "Signs to watch include hyperscaler capex guidance in upcoming earnings, credit spreads on AI-linked debt, power and grid bottlenecks, and any sign that AI revenue growth is falling short of spending."
    ]
-  },
-  {
-   "ts": 1796865430.0,
-   "title": "PBOC sets USD/ CNY mid-point today at 6.7053 (vs. estimate at 6.6665)",
-   "src": "investingLive",
-   "link": "https://investinglive.com/central-banks/pboc-sets-usd-cny-mid-point-today-at-6-7053-vs-estimate-at-6-6665/",
-   "t": "10 Dec \u00b7 06:17 AM",
-   "body": [
-    "The PBOC allows the yuan to fluctuate within a +/- 2% range, around this reference rate. More here on this.",
-    "People's Bank of China injected 244.5 billion yuan of overnight reverse repurchase operations"
-   ]
   }
  ],
  "tweets": [
@@ -603,6 +628,7 @@
  },
  "err": [
   "FXStreet: HTTP Error 403: Forbidden",
+  "article: 1/10 no body",
   "ff-tweets https://www.forexfactory.com/rss: HTTP Error 403: Forbidden",
   "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden"
  ]
