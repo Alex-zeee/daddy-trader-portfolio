@@ -1,14 +1,13 @@
 {
- "updated": "11-12-2026 01:19 PKT",
+ "updated": "11-12-2026 01:31 PKT",
  "gold": {
-  "price": 3701.55,
-  "open": 3766.58,
+  "price": 3698.83,
+  "open": 3807.72,
   "high": 3852.46,
   "low": 3695.49,
-  "chg": -1.73,
+  "chg": -2.86,
   "src": "XAUUSD Spot",
   "spark": [
-   3775.5,
    3768.36,
    3767.35,
    3765.33,
@@ -55,14 +54,15 @@
    3700.46,
    3698.1,
    3700.7,
-   3701.55
+   3697.49,
+   3698.83
   ]
  },
  "markets": [
   {
    "name": "Silver (fut)",
-   "price": 43.86,
-   "chg": -3.53,
+   "price": 43.865,
+   "chg": -3.52,
    "spark": [
     51.101,
     51.881,
@@ -85,13 +85,13 @@
     44.634,
     44.924,
     45.467,
-    43.86
+    43.865
    ]
   },
   {
    "name": "Dollar Index",
-   "price": 105.711,
-   "chg": 1.01,
+   "price": 105.686,
+   "chg": 0.99,
    "spark": [
     102.23,
     102.91,
@@ -114,13 +114,13 @@
     104.64,
     104.74,
     104.65,
-    105.711
+    105.686
    ]
   },
   {
    "name": "Oil WTI",
-   "price": 81.59,
-   "chg": -0.51,
+   "price": 81.74,
+   "chg": -0.33,
    "spark": [
     86.04,
     86.53,
@@ -143,7 +143,7 @@
     81.59,
     82.29,
     82.01,
-    81.59
+    81.74
    ]
   },
   {
@@ -177,8 +177,8 @@
   },
   {
    "name": "EUR/USD",
-   "price": 1.0762,
-   "chg": -0.96,
+   "price": 1.0765,
+   "chg": -0.93,
    "spark": [
     1.1169,
     1.1095,
@@ -201,13 +201,13 @@
     1.0822,
     1.0871,
     1.0866,
-    1.0762
+    1.0765
    ]
   },
   {
    "name": "GBP/USD",
-   "price": 1.2909,
-   "chg": -0.83,
+   "price": 1.2913,
+   "chg": -0.8,
    "spark": [
     1.3349,
     1.3277,
@@ -230,13 +230,42 @@
     1.2985,
     1.2998,
     1.3016,
-    1.2909
+    1.2913
+   ]
+  },
+  {
+   "name": "USD/JPY",
+   "price": 161.715,
+   "chg": 0.61,
+   "spark": [
+    158.705,
+    159.734,
+    159.875,
+    159.78,
+    159.523,
+    159.504,
+    159.381,
+    159.707,
+    158.931,
+    159.009,
+    159.262,
+    159.215,
+    159.281,
+    159.561,
+    159.611,
+    160.71,
+    160.578,
+    160.935,
+    160.74,
+    160.332,
+    160.734,
+    161.715
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1472.32,
-   "chg": -2.49,
+   "price": 1471.25,
+   "chg": -2.56,
    "spark": [
     1432.38,
     1433.87,
@@ -285,13 +314,13 @@
     1467.94,
     1462.77,
     1470.29,
-    1471.95
+    1471.25
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 47543.3,
-   "chg": -5.72,
+   "price": 47453.5,
+   "chg": -5.9,
    "spark": [
     47409.8,
     47527.8,
@@ -340,7 +369,7 @@
     47469.7,
     47399.8,
     47443.6,
-    47543.3
+    47453.5
    ]
   }
  ],
@@ -357,18 +386,18 @@
  "cal_mode": "upcoming",
  "news": [
   {
-   "ts": 1796933953.720673,
+   "ts": 1796934708.295667,
    "title": "Oil hovers around $90 with supply outlook, geopolitical tensions in focus",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/oil-prices-steady-as-supply-outlook-us-inventory-build-weigh-5077925",
-   "t": "11 Dec \u00b7 01:19 AM"
+   "t": "11 Dec \u00b7 01:31 AM"
   },
   {
-   "ts": 1796933953.720673,
+   "ts": 1796934708.295667,
    "title": "Morning Bid: Fed delivers lump of coal",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/morning-bid-fed-delivers-lump-of-coal-5078948",
-   "t": "11 Dec \u00b7 01:19 AM"
+   "t": "11 Dec \u00b7 01:31 AM"
   },
   {
    "ts": 1796932684.0,
@@ -518,12 +547,6 @@
  ],
  "tweets": [
   {
-   "ts": 1796926680.0,
-   "title": "Japanese Yen Short-term Outlook: USD/JPY Hits Four-Month Highs\u2014Breakout Rally Faces BoJ",
-   "src": "ForexFactory",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZHNuZ2s2ZmVVb3pxS2ZUdndCZHdqTm9KcWRqY2psaG5OQUh5WVNFRFpISGlocDEwU2x2WHhQZExUZEc3bTQwNHFvVWRlLXRNdnd6VUV6bU9pSGJEQ2hZSmlXZzZSYUE0RlBhM2poZ0tWOGhEVXlUVW9FNmIySHczWGVLTHVsdjUyck4wbDJwYk9wcmJDYWtUeHluZFM4NmFGSTJlelZwQzZIcWhTeWFZ0gG0AUFVX3lxTE1JR2ZfV0ZPVElEOWNzWVQ1VDhTMHZZcm43QkJ1TjNpakw5MjVZUFhTVkxXNFNQVHJqRkNUajNOZUhqbmUzWDFkYkY5VjNTcXUyczVlV1BwWmdYQXVEeF92WFh5NkRwUng3azJOVUUteXpWOVdYZHpKMlRycEdWNENvUkNya05CNndpaVdfdmRXVXVOVkpyUVYzYU1FdEdwVGJRcDlsM3Zkdmg2N2FNcnBuRkVVdw?oc=5"
-  },
-  {
    "ts": 1796921265.0,
    "title": "US Core CPI m/m",
    "src": "ForexFactory",
@@ -552,6 +575,12 @@
    "title": "Swiss National Bank leaves SNB policy rate unchanged at 0%",
    "src": "ForexFactory",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNR0pTN2lmOVIxYUJFWWx4Qzg3ZFBmZjFUS1otTXp6b0dUdGdKMmctU3NGRHVEbmVWT1Z1M0JvUXpfT0xJZ09WVzliY09aVWg2QkYwVFVDQkw0aDNzUnZ2NE50cTBISG1PczdObm5ubXVibnk1QW1JMGtLMXhOYkxYWmx6WmMyVkE2QzlMSzNOYW1rQk5HMkZrdWxR0gGfAUFVX3lxTE9PWm9KOXJocThlNFl4WG1FY3pSaTRUc3FEV2xZYjA1SHRqNmRVTGRPdFdVMjB4emxHV0xpcU9qTWtyU1FuUkJydmxJakZEQzE2dXJ3emw5THdhNEFpSW9XazdvckYybzFSVkJBcVR6N2xSSmtGMmwxbEJlV1ByeW93OW03S2VWZkgwUmtLWDl6dXFGd1cyLURxQzVIN1BsZw?oc=5"
+  },
+  {
+   "ts": 1796852773.0,
+   "title": "Trump: The Federal Reserve is doing everything possible to kill the greatest economy in the history of America",
+   "src": "ForexFactory",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTll0cTRpdF9hTy1KUFNsWG82b0xUSTIzZGpMMG1nRFBpU3I5YVNyTzNQTmhyLVBfNHUwczRwZVc4dDYzVjZ0WjB0UGJqN0QxMmZlYlktUUVqbjJiRE0yaWxPbjE1MC1OQUd4ZW9XajNPRkdNenFaQVZPRFh2aDVwekJUYUNBSkFhb3l6QVZ3ZzlfTFJnTlVhckVaaTbSAaIBQVVfeXFMUElFMURLcnJRam5VWU1MZklOOXNuYnlJT1N2RVVfc3I2VFhiVGVJUy1ZWmtQdHM0OVA5ZlJ2TnU2V3Vfazd3OFd5cjZ2RUI2TUpoYkdpeVZYUVVwN2pyUzNUWWdLVW91TklNcjI1dWdSaG1iMXFHSTFkUnlZR3ZrNEtPbm01ZF9xSnIyN2lXV3VsdEh0c1FqdGlkWkp5YTEzRnpR?oc=5"
   }
  ],
  "sentiment": {
