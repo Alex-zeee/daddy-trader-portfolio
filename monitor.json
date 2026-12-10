@@ -1,14 +1,13 @@
 {
- "updated": "10-12-2026 19:16 PKT",
+ "updated": "10-12-2026 19:31 PKT",
  "gold": {
-  "price": 3773.77,
-  "open": 3784.33,
+  "price": 3787.7,
+  "open": 3785.75,
   "high": 3852.46,
   "low": 3720.33,
-  "chg": -0.28,
+  "chg": 0.05,
   "src": "XAUUSD Spot",
   "spark": [
-   3773.73,
    3784.13,
    3780.36,
    3789.17,
@@ -55,14 +54,15 @@
    3786.39,
    3790.38,
    3776.63,
-   3773.77
+   3786.47,
+   3787.7
   ]
  },
  "markets": [
   {
    "name": "Silver (fut)",
-   "price": 45.45,
-   "chg": -0.04,
+   "price": 45.4,
+   "chg": -0.15,
    "spark": [
     51.101,
     51.881,
@@ -85,13 +85,13 @@
     44.634,
     44.924,
     45.467,
-    45.45
+    45.4
    ]
   },
   {
    "name": "Dollar Index",
-   "price": 105.149,
-   "chg": 0.48,
+   "price": 105.092,
+   "chg": 0.42,
    "spark": [
     102.23,
     102.91,
@@ -114,13 +114,13 @@
     104.64,
     104.74,
     104.65,
-    105.149
+    105.092
    ]
   },
   {
    "name": "Oil WTI",
-   "price": 82.85,
-   "chg": 1.02,
+   "price": 82.83,
+   "chg": 1.0,
    "spark": [
     86.04,
     86.53,
@@ -143,13 +143,13 @@
     81.59,
     82.29,
     82.01,
-    82.85
+    82.83
    ]
   },
   {
    "name": "US 10Y Yield",
-   "price": 4.959,
-   "chg": 0.45,
+   "price": 4.947,
+   "chg": 0.2,
    "spark": [
     4.983,
     4.998,
@@ -172,13 +172,13 @@
     5.004,
     5.004,
     4.937,
-    4.959
+    4.947
    ]
   },
   {
    "name": "EUR/USD",
-   "price": 1.0828,
-   "chg": -0.35,
+   "price": 1.0833,
+   "chg": -0.3,
    "spark": [
     1.1169,
     1.1095,
@@ -201,13 +201,13 @@
     1.0822,
     1.0871,
     1.0866,
-    1.0828
+    1.0833
    ]
   },
   {
    "name": "GBP/USD",
-   "price": 1.2981,
-   "chg": -0.27,
+   "price": 1.298,
+   "chg": -0.28,
    "spark": [
     1.3349,
     1.3277,
@@ -230,13 +230,13 @@
     1.2985,
     1.2998,
     1.3016,
-    1.2981
+    1.298
    ]
   },
   {
    "name": "USD/JPY",
-   "price": 161.339,
-   "chg": 0.38,
+   "price": 161.431,
+   "chg": 0.43,
    "spark": [
     158.705,
     159.734,
@@ -259,13 +259,13 @@
     160.74,
     160.332,
     160.734,
-    161.339
+    161.431
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1468.66,
-   "chg": -2.73,
+   "price": 1478.15,
+   "chg": -2.1,
    "spark": [
     1411.97,
     1407.51,
@@ -314,13 +314,13 @@
     1472.36,
     1473.86,
     1469.88,
-    1468.66
+    1478.15
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 48220.6,
-   "chg": -4.38,
+   "price": 48554.7,
+   "chg": -3.71,
    "spark": [
     46356.8,
     46244.0,
@@ -369,7 +369,7 @@
     48229.7,
     48221.1,
     48128.1,
-    48220.6
+    48554.7
    ]
   }
  ],
@@ -418,18 +418,18 @@
  "cal_mode": "upcoming",
  "news": [
   {
-   "ts": 1796912204.732657,
+   "ts": 1796913100.632082,
    "title": "Oil hovers around $90 with supply outlook, geopolitical tensions in focus",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/oil-prices-steady-as-supply-outlook-us-inventory-build-weigh-5077925",
-   "t": "10 Dec \u00b7 07:16 PM"
+   "t": "10 Dec \u00b7 07:31 PM"
   },
   {
-   "ts": 1796912204.732657,
+   "ts": 1796913100.632082,
    "title": "Morning Bid: Fed delivers lump of coal",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/morning-bid-fed-delivers-lump-of-coal-5078948",
-   "t": "10 Dec \u00b7 07:16 PM"
+   "t": "10 Dec \u00b7 07:31 PM"
   },
   {
    "ts": 1796909413.0,
@@ -583,16 +583,28 @@
  ],
  "tweets": [
   {
+   "ts": 1796912047.0,
+   "title": "Sticky US core inflation reading for November keeps Fed's focus on further rate hikes",
+   "src": "ForexFactory",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSHRiRXlLTlR5WTl5ZXBsaEI0N004c1ZYdWVSeUF5cV9uQ1VRYlU2V1VGRzB4X0VxNUR0Q25MZ0hYazFXUzg5ejgwS3JZejhPWlh2YmpSclU0YklZWDI2RnhtMzZmZ0pJWnJmN0dvRHhIV0pUUlhKejFzdlZFZzJMbElGMXZDUEdEeWJpa2syUWMwS3UwaGFoOdIBngFBVV95cUxQR3FUQWg5c29CeDZ1YU9MWWc0OF8xczVSNE4ySms0c3Rsd0Y5c2Vja0g5bWNBUDV6TmVIQ3luNG4wX3hnXzdlZGQ0czhxblNRaTRiWVVJOURrVkJxWGFuUEtxS1o0N2NaaDcwUExYSW1JRFNla1BVRDE3b0lfSXpGd252UUhXMFhTRkRmMTRTeF9rQnJuS2twNW5fdjhrQQ?oc=5"
+  },
+  {
    "ts": 1796911543.0,
    "title": "Gold",
    "src": "ForexFactory",
    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9BWEN5a2lUSjI0NXVFSTBSR0hFZ1BXV2xaXzdLOWJieEdGTHJlb2tXT1ZLaXlpaGduMUVteWRxbVBJb1J6eFI2Vi1ic1pmLWpKZW9DZGJrcG9ScnJNTGc?oc=5"
   },
   {
-   "ts": 1796909803.0,
-   "title": "Sticky US core inflation reading for November keeps Fed's focus on further rate hikes",
+   "ts": 1796905882.0,
+   "title": "November US CPI report is expected to show 'problematic' inflation picture",
    "src": "ForexFactory",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSHRiRXlLTlR5WTl5ZXBsaEI0N004c1ZYdWVSeUF5cV9uQ1VRYlU2V1VGRzB4X0VxNUR0Q25MZ0hYazFXUzg5ejgwS3JZejhPWlh2YmpSclU0YklZWDI2RnhtMzZmZ0pJWnJmN0dvRHhIV0pUUlhKejFzdlZFZzJMbElGMXZDUEdEeWJpa2syUWMwS3UwaGFoOdIBngFBVV95cUxQR3FUQWg5c29CeDZ1YU9MWWc0OF8xczVSNE4ySms0c3Rsd0Y5c2Vja0g5bWNBUDV6TmVIQ3luNG4wX3hnXzdlZGQ0czhxblNRaTRiWVVJOURrVkJxWGFuUEtxS1o0N2NaaDcwUExYSW1JRFNla1BVRDE3b0lfSXpGd252UUhXMFhTRkRmMTRTeF9rQnJuS2twNW5fdjhrQQ?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQX1NTTkRFYllOVlpaU0JnOHhkeHM0cUFTOW90cjRnMnQ2cHpfS0tMeHJ1MVlYUU1GYkVFdU8wS3N2ZmktZXA0YURYdXprbkJTR09uZGxFMXpFdFVfOFFYSzc3Q1I2a2pma0pRYnRYQVd0aEtRY0hKX2RVM2t2SmRWV1hXWXpRNFk4T0pjRQ?oc=5"
+  },
+  {
+   "ts": 1796897504.0,
+   "title": "Fed Chair Warsh: US Potential Looks \"Pretty Darn Good,\" But Inflation Does Not Look As Good And That Is What The Fed Is Focused On",
+   "src": "ForexFactory",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONm1IaEpnZ1BlSk5wWUFiNm42c0VMMm5RS2JOeUZucDVaYUt4MmJ1YTdKWXpPRkktdlIyX2xZc0xsb1pvZEtXMVVFWjZjdDU2c3piWlJqVDBuWV9jb3I2WjA3d0xOWmlZcEN5bE52YU1FSWQ5VWFtNm83SHc1ZVhVbm4yLTk3aWE4VlFGQzFLaVRLQdIBlwFBVV95cUxOQ2RZOC0wTnJleVVIeXc0Q1dKSnJ0b09OLU5kOXpMUnBid1g0dm04Z3lXaHo1OFRUbW80dDJFZlNtaTNlMUc2dXp5SEVIQTZvdmNoazFIamF0UTB1RV9XS1VZVEZXcUE5RDBJYk9uY3cwcDdUTDgtcURsdlBLM3pGd3Nua21wSmRVYUxUcThFc0cwYWstX204?oc=5"
   },
   {
    "ts": 1796893888.0,
@@ -605,18 +617,6 @@
    "title": "Swiss National Bank leaves SNB policy rate unchanged at 0%",
    "src": "ForexFactory",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNR0pTN2lmOVIxYUJFWWx4Qzg3ZFBmZjFUS1otTXp6b0dUdGdKMmctU3NGRHVEbmVWT1Z1M0JvUXpfT0xJZ09WVzliY09aVWg2QkYwVFVDQkw0aDNzUnZ2NE50cTBISG1PczdObm5ubXVibnk1QW1JMGtLMXhOYkxYWmx6WmMyVkE2QzlMSzNOYW1rQk5HMkZrdWxR0gGfAUFVX3lxTE9PWm9KOXJocThlNFl4WG1FY3pSaTRUc3FEV2xZYjA1SHRqNmRVTGRPdFdVMjB4emxHV0xpcU9qTWtyU1FuUkJydmxJakZEQzE2dXJ3emw5THdhNEFpSW9XazdvckYybzFSVkJBcVR6N2xSSmtGMmwxbEJlV1ByeW93OW03S2VWZkgwUmtLWDl6dXFGd1cyLURxQzVIN1BsZw?oc=5"
-  },
-  {
-   "ts": 1796890231.0,
-   "title": "Italy's PM Meloni: I see the possibility of an agreement on the EU budget as still far off",
-   "src": "ForexFactory",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOX2oxVHpJeGFrQWxoYzQtdnJSNE9HUjR4VWYzWUlXcHZOSWtzV1FoSi1kSlJLTWhkLUhOck5PQWRZMnBTT3hiSFV1Qk5hMnIyTm04MEc2eXE0ajJpTk1qTVl0MldlRXBialRCeFBLZXNPRHpCRHVYUU05WEgzdjdGMEJxRHNzUXVMOXpv0gGQAUFVX3lxTFBndlVzYzRBSi10VG9YZDg4V3VNdkEwU1JaTHlOMmdUZk5tNjA1UE9RZkNsdnBKdUxTNF9wcDNEUnhyX1FCRGUyU0xoM2FmdUNwdm96cENoOWdjaU9RcHpmZEh5U0JkUW1vcmdfaWxrSTktRlMyM1BuX3VkTnNvUDRqTGhQNjdESjVablhiVS13UA?oc=5"
-  },
-  {
-   "ts": 1796875020.0,
-   "title": "U.S. cannot bring troops back home as Iran must not have a nuclear weapon, Trump says",
-   "src": "ForexFactory",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTng1S2xrNDhCa3VDalg4cjlpOXphR0t1UTZQeklLMmhRYzJaeXBVbl9BS05SeUdxYWR5OUg3YzhKSDMwbFdfVUZrMUl1TGxSX1V0ZWpaaHFGd1YycmVWWk5HMDJDS1BQdmg5ZUtPUnJUOGp6NUhDM2N6VDJKMjJLdnRIVzJ3UUJnVXfSAY8BQVVfeXFMTnJCV04yalpsaHhDc2xGQWdlLUFKaEJYTUpnWk9QRXZPRS1yRWVMd2pIQndQYnRlc3pxd2UwaHBDQkRqUUU4QnI3SlRqMEZScWtNN3dMc2tjdEZIQ0NIUml2RlpocHJUdTRuZ2NSY2R2YXRXTkI5T1hERkQzeWpuTTBoLXJqQVd0MUsyTkxHaFE?oc=5"
   }
  ],
  "sentiment": {
