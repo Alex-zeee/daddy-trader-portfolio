@@ -1,14 +1,13 @@
 {
- "updated": "10-12-2026 22:01 PKT",
+ "updated": "10-12-2026 22:16 PKT",
  "gold": {
-  "price": 3734.81,
-  "open": 3782.91,
+  "price": 3729.28,
+  "open": 3782.94,
   "high": 3852.46,
   "low": 3720.33,
-  "chg": -1.27,
+  "chg": -1.42,
   "src": "XAUUSD Spot",
   "spark": [
-   3802.01,
    3782.52,
    3781.11,
    3770.36,
@@ -55,14 +54,44 @@
    3739.38,
    3740.66,
    3735.76,
-   3734.81
+   3728.66,
+   3729.28
   ]
  },
  "markets": [
   {
+   "name": "Silver (fut)",
+   "price": 44.59,
+   "chg": -1.93,
+   "spark": [
+    51.101,
+    51.881,
+    49.972,
+    49.031,
+    46.785,
+    47.288,
+    44.999,
+    44.318,
+    41.035,
+    43.147,
+    40.76,
+    40.052,
+    43.167,
+    42.918,
+    42.798,
+    44.237,
+    45.926,
+    45.683,
+    44.634,
+    44.924,
+    45.467,
+    44.59
+   ]
+  },
+  {
    "name": "Dollar Index",
-   "price": 105.382,
-   "chg": 0.7,
+   "price": 105.366,
+   "chg": 0.68,
    "spark": [
     102.23,
     102.91,
@@ -85,13 +114,13 @@
     104.64,
     104.74,
     104.65,
-    105.382
+    105.366
    ]
   },
   {
    "name": "Oil WTI",
-   "price": 81.5,
-   "chg": -0.62,
+   "price": 82.12,
+   "chg": 0.13,
    "spark": [
     86.04,
     86.53,
@@ -114,13 +143,42 @@
     81.59,
     82.29,
     82.01,
-    81.5
+    82.12
+   ]
+  },
+  {
+   "name": "US 10Y Yield",
+   "price": 4.919,
+   "chg": -0.36,
+   "spark": [
+    4.983,
+    4.998,
+    5.103,
+    5.154,
+    5.121,
+    5.103,
+    5.066,
+    5.052,
+    4.912,
+    4.918,
+    4.904,
+    4.848,
+    4.936,
+    4.923,
+    5.054,
+    5.076,
+    5.076,
+    5.022,
+    5.004,
+    5.004,
+    4.937,
+    4.919
    ]
   },
   {
    "name": "EUR/USD",
-   "price": 1.0807,
-   "chg": -0.54,
+   "price": 1.0805,
+   "chg": -0.56,
    "spark": [
     1.1169,
     1.1095,
@@ -143,13 +201,13 @@
     1.0822,
     1.0871,
     1.0866,
-    1.0807
+    1.0805
    ]
   },
   {
    "name": "GBP/USD",
-   "price": 1.2952,
-   "chg": -0.49,
+   "price": 1.2949,
+   "chg": -0.52,
    "spark": [
     1.3349,
     1.3277,
@@ -172,13 +230,13 @@
     1.2985,
     1.2998,
     1.3016,
-    1.2952
+    1.2949
    ]
   },
   {
    "name": "USD/JPY",
-   "price": 161.465,
-   "chg": 0.45,
+   "price": 161.521,
+   "chg": 0.49,
    "spark": [
     158.705,
     159.734,
@@ -201,13 +259,13 @@
     160.74,
     160.332,
     160.734,
-    161.465
+    161.521
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1475.1,
-   "chg": -2.3,
+   "price": 1471.67,
+   "chg": -2.53,
    "spark": [
     1438.47,
     1433.95,
@@ -256,13 +314,13 @@
     1463.5,
     1455.6,
     1471.73,
-    1475.1
+    1471.67
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 47671.6,
-   "chg": -5.47,
+   "price": 47612.9,
+   "chg": -5.58,
    "spark": [
     47590.3,
     47658.3,
@@ -311,7 +369,7 @@
     47865.8,
     47207.8,
     47539.9,
-    47671.6
+    47612.9
    ]
   }
  ],
@@ -328,18 +386,34 @@
  "cal_mode": "upcoming",
  "news": [
   {
-   "ts": 1796922111.265569,
+   "ts": 1796923008.71326,
    "title": "Oil hovers around $90 with supply outlook, geopolitical tensions in focus",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/oil-prices-steady-as-supply-outlook-us-inventory-build-weigh-5077925",
-   "t": "10 Dec \u00b7 10:01 PM"
+   "t": "10 Dec \u00b7 10:16 PM"
   },
   {
-   "ts": 1796922111.265569,
+   "ts": 1796923008.71326,
    "title": "Morning Bid: Fed delivers lump of coal",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/morning-bid-fed-delivers-lump-of-coal-5078948",
-   "t": "10 Dec \u00b7 10:01 PM"
+   "t": "10 Dec \u00b7 10:16 PM"
+  },
+  {
+   "ts": 1796918902.0,
+   "title": "Gold\u2019s rebound stalls as the dollar and Treasury yields move higher",
+   "src": "investingLive",
+   "link": "https://investinglive.com/commodities/gold-s-rebound-stalls-as-the-dollar-and-treasury-yields-move-higher/",
+   "t": "10 Dec \u00b7 09:08 PM",
+   "body": [
+    "Gold is back under pressure today as the US dollar and Treasury yields move higher. The Fed raised rates by 25 basis points yesterday and signaled that more tightening could follow in 2027. This morning\u2019s CPI showed headline prices fell 0.1% in November, helped by a drop in gasoline prices, but annual inflation was still at 3.7% and core inflation was at 2.9%. The softer monthly headline did little to take the pressure off gold. Higher yields raise the opportunity cost of holding an asset that pays no interest, and a firmer dollar makes gold more expensive for buyers using other currencies. federalreserve.gov",
+    "Technically, looking at the hourly chart, gold has rebounded from the November low near $3,426 and reached the $3,850 area yesterday. Some of that gain has been given back, with the price near $3,750 on the chart and below the rising 100-hour moving average at $3,768.29.",
+    "The short-term bias favors the sellers while the price stays below that moving average. If buyers can get above it and hold it on a pullback, the focus shifts back to yesterday\u2019s high near $3,854. A break above that high would put the 38.2% retracement of the broader decline at $3,911.58 in play. Above that, the next swing area comes in at $3,959.80 to $3,996.06.",
+    "On the downside, the rising 200-hour moving average at $3,712.40 is the level buyers can lean against. A hold there keeps the rebound in play and gives buyers another chance to take back the 100-hour moving average. If the price gets below $3,712.40 and stays below it, the sellers would increase their control and the focus would turn to the $3,700 round number.",
+    "For traders looking for the rebound to resume, I\u2019d watch how the price behaves on a retest of $3,768.29 after a break higher. If buyers can turn that moving average into support, a move back below it gives them a close risk level for a run at yesterday\u2019s high. Until then, the price is caught between the two hourly moving averages, with sellers holding the near-term edge.",
+    "Gold is trading near $3,750, between its two rising hourly moving averages. The 100-hour moving average at $3,768.29 is my barometer for the short-term bias. Stay below it and the sellers keep the edge. Get above it and hold on a retest, and buyers have a level to lean against for a run at yesterday\u2019s high near $3,854.",
+    "On the downside, the 200-hour moving average at $3,712.40 is the next test. A hold there keeps the rebound in play. A break that stays below it puts $3,700 in focus. The ladder below lays out the targets and the levels traders can use to define their risk."
+   ]
   },
   {
    "ts": 1796909413.0,
@@ -469,25 +543,6 @@
     "And that brings us to the US inflation report later today. If anything, I'd keep an eye on 2-year Treasury yields as they tend to be more sensitive to changes in Fed rate expectations. That being said, don't count out the long-end of the curve either. That will still matter aplenty for stocks, gold, and the broader market mood.",
     "A hotter core inflation reading could see the bond market give back the gains yesterday and perhaps underpin the dollar further in ending the week. On the flip side, a softer reading could give traders an actual reason to start questioning the need for two more rate hikes next year - more so than what Warsh could have delivered yesterday.",
     "For all the fuss about the Fed this week, it seems that it is the inflation report that will end up telling us more about where interest rates are headed. The bond market has heard from Warsh. Now, it wants to see the receipts."
-   ]
-  },
-  {
-   "ts": 1796894219.0,
-   "title": "Bitcoin comes under renewed pressure as the macro backdrop remains negative following the FOMC",
-   "src": "investingLive",
-   "link": "https://investinglive.com/cryptocurrency/bitcoin-comes-under-renewed-pressure-as-the-macro-backdrop-remains-negative-following-the-fomc/",
-   "t": "10 Dec \u00b7 02:16 PM",
-   "body": [
-    "Bitcoin has been recovering last week\u2019s losses as quantum computing fears eased amid broad short-covering from extremely oversold levels and the acceleration in quantum-resistant security.",
-    "As a reminder, developers recently outlined more concrete proposals to reduce Bitcoin's reliance on its existing elliptic-curve cryptography. Moreover, the Bitcoin Security Consortium, backed by major industry players including BlackRock, Coinbase, Fidelity, Strategy and Blockstream, pledged support through funding, research and testing.",
-    "BitTorrent creator Bram Cohen also published optimisations aimed at reducing the size of quantum-resistant signatures, addressing one of the main technical obstacles to implementation, while nine Bitcoin Core developers are expected to draft post-quantum signature proposals by the end of January 2027.",
-    "The problem remains the negative macro backdrop. The Fed yesterday delivered a relatively hawkish decision and Fed Chair Warsh reiterated that financial conditions are not yet tight enough.",
-    "Today, the focus will be on the US CPI report. Keep in mind that headline inflation is widely expected to ease due to the big commodity selloff in November, so lower than expected data wouldn\u2019t be surprising. The market will pay more attention to the Core measures, especially the monthly figure which is expected at 0.2% vs 0.3% prior.",
-    "Another 0.3% increase or higher wouldn't be good news and will likely trigger a selloff in Bitcoin. On the other hand, a 0.2% reading or lower could lead to a short-term relief rally. Looking ahead, Bitcoin will need a less hawkish Fed or an end to the Iran war for a sustained reversal of the bearish trend.",
-    "On the daily chart, we can see that Bitcoin has been recovering last week\u2019s losses and approaching the downward trendline. If the price gets there, we can expect the sellers to step in around the trendline, with a defined risk above it, to position for a drop into the 38,500 level. The buyers, on the other hand, will look for a break higher to increase the bullish bets into the 60,000 level next.",
-    "On the 4 hour chart, we can see the price is breaking below the upward trendline that was defining the recent recovery. The sellers are likely piling in on the breakout to position for a drop into the 38,500 level, with the 46,000 support as the first target. The buyers, on the other hand, will likely step in around the 46,000 support to extend the recovery into the downward trendline.",
-    "On the 1 hour chart, there\u2019s not much we can add here as the buyers will have a better risk to reward setup around the 46,000 support, while the sellers will want to see the price breaking lower to increase the bearish bets into new lows. The red lines define the average daily range for today.",
-    "Today we get the US CPI report and the latest US Jobless Claims figures. Tomorrow, we conclude the week with a few Fed speakers likely commenting on the US CPI data and the FOMC decision."
    ]
   }
  ],
