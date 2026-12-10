@@ -1,14 +1,13 @@
 {
- "updated": "10-12-2026 04:46 PKT",
+ "updated": "10-12-2026 05:01 PKT",
  "gold": {
-  "price": 3834.67,
-  "open": 3751.57,
+  "price": 3825.78,
+  "open": 3759.14,
   "high": 3852.46,
   "low": 3720.33,
-  "chg": 2.22,
+  "chg": 1.77,
   "src": "XAUUSD Spot",
   "spark": [
-   3771.71,
    3769.53,
    3776.29,
    3778.05,
@@ -55,14 +54,15 @@
    3818.67,
    3828.61,
    3835.33,
-   3834.67
+   3824.86,
+   3825.78
   ]
  },
  "markets": [
   {
    "name": "Silver (fut)",
-   "price": 47.14,
-   "chg": 4.93,
+   "price": 47.06,
+   "chg": 4.75,
    "spark": [
     52.564,
     51.101,
@@ -85,7 +85,7 @@
     45.683,
     44.634,
     44.924,
-    47.14
+    47.06
    ]
   },
   {
@@ -176,9 +176,38 @@
    ]
   },
   {
+   "name": "EUR/USD",
+   "price": 1.0893,
+   "chg": 0.2,
+   "spark": [
+    1.1222,
+    1.1169,
+    1.1095,
+    1.105,
+    1.1025,
+    1.0998,
+    1.0993,
+    1.0972,
+    1.097,
+    1.0972,
+    1.0908,
+    1.0962,
+    1.097,
+    1.0972,
+    1.0933,
+    1.0883,
+    1.0858,
+    1.0844,
+    1.0813,
+    1.0822,
+    1.0871,
+    1.0893
+   ]
+  },
+  {
    "name": "GBP/USD",
-   "price": 1.3052,
-   "chg": 0.42,
+   "price": 1.305,
+   "chg": 0.39,
    "spark": [
     1.3442,
     1.3349,
@@ -201,12 +230,12 @@
     1.2966,
     1.2985,
     1.2998,
-    1.3052
+    1.305
    ]
   },
   {
    "name": "USD/JPY",
-   "price": 161.065,
+   "price": 161.076,
    "chg": 0.46,
    "spark": [
     157.983,
@@ -230,15 +259,14 @@
     160.935,
     160.74,
     160.332,
-    161.065
+    161.076
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1513.47,
-   "chg": 5.96,
+   "price": 1507.61,
+   "chg": -0.15,
    "spark": [
-    1434.15,
     1428.38,
     1428.37,
     1437.68,
@@ -285,15 +313,15 @@
     1503.25,
     1502.86,
     1509.53,
-    1514.09
+    1510.03,
+    1507.61
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 50545.7,
-   "chg": 6.88,
+   "price": 50345.8,
+   "chg": -0.16,
    "spark": [
-    46933.9,
     46852.9,
     46802.7,
     47026.0,
@@ -340,7 +368,8 @@
     50130.2,
     49997.6,
     50357.5,
-    50545.6
+    50430.0,
+    50345.8
    ]
   }
  ],
@@ -389,11 +418,49 @@
  "cal_mode": "upcoming",
  "news": [
   {
-   "ts": 1796859998.801663,
+   "ts": 1796860903.695855,
    "title": "Gold slides as Fed rate hike and outlook for further tightening hit bullion",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-prices-steady-as-traders-await-fed-decision-assess-2027-rate-outlook-5075189",
-   "t": "10 Dec \u00b7 04:46 AM"
+   "t": "10 Dec \u00b7 05:01 AM"
+  },
+  {
+   "ts": 1796859628.0,
+   "title": "Is Wall Street doing the Fed's job for it? Four views on tighter financial conditions",
+   "src": "investingLive",
+   "link": "https://investinglive.com/central-banks/is-wall-street-doing-the-fed-s-job-for-it-four-views-on-tighter-financial-conditions/",
+   "t": "10 Dec \u00b7 04:40 AM",
+   "body": [
+    "How this debate is settled will shape most asset prices in early 2027. If the Fed keeps discounting the tightening that markets have already done, short-dated Treasury yields and the dollar have room to stay firm, and growth and tech stocks, which are most sensitive to borrowing costs, remain exposed. If inflation starts to cool as markets tighten, the case for two more hikes fades, front-end yields could fall and the dollar could ease, which would help emerging market currencies and gold. For retail investors, higher rates still mean better returns on cash and short-term savings, but more expensive credit cards and variable-rate loans.",
+    "The Fed is acting as if markets haven't tightened anything, while Goldman reckons they have done the work of several hikes, and Thursday's inflation data is the first chance to see who is right.",
+    "The Federal Reserve raised interest rates on Wednesday and signalled more to come. The bigger question for markets is one the decision didn't settle: how much of the Fed's work have markets already done?",
+    "Financial conditions are a broad measure of how easy or hard it is for households and companies to borrow, spend and invest. They tighten when share prices fall, bond yields and borrowing costs rise, credit spreads widen and the dollar strengthens. Tighter conditions slow the economy in much the same way a rate hike does, which is why the Fed watches them closely.",
+    "The Fed lifted its benchmark rate by a quarter point to a range of 4.00% to 4.25% in a unanimous 12-0 vote, its second hike this year. Its dot plot, the chart showing where each official expects rates to go, now has a median of 4.625% for the end of 2027. That implies two more quarter-point hikes, and eight of the 18 officials pencilled in three.",
+    "Going into the meeting, Goldman Sachs economists estimated that this year's tightening in financial conditions matched the usual effect of three to four rate hikes. They expected the Fed to signal only one more hike. Goldman Sachs Asset Management made a similar argument in its 2027 outlook, written before the decision: it said the recent tightening was already doing some of the work, and pointed to a shallow hiking cycle. Deutsche Bank flagged the dilemma beforehand. The Fed wants tighter conditions, but markets have been volatile and conditions have already tightened since October.",
+    "Chair Kevin Warsh said he would be hard pressed to describe overall financial conditions as tight, and the dots back him up. One investment chief said the committee has signed up to the market's full path of hikes despite November's tightening and lower energy prices, so it isn't counting that tightening as part of its work. On that view, long-term yields and the dollar stay firm.",
+    "J.P. Morgan Wealth Management offered a middle reading. It said the Fed took the chance to \"mark to market\" future hikes while inflation is above target, noting that it is easier to stay on hold later than to add hikes and unsettle markets.",
+    "For now, the Fed sits on the hawkish side. Short-term Treasury yields, savings rates and borrowing costs on credit cards and other variable-rate loans are likely to stay elevated, and a firm dollar weighs on the overseas earnings of US companies. If the market's tightening does turn out to be doing the job, inflation should cool faster than the Fed expects, and some of those 2027 hikes may never arrive.",
+    "Another strategist suggested watching three signals: the 2-year Treasury yield, copper and diesel prices. In that view, a slowdown in AI data centre construction could add a disinflationary push that the Fed hasn't yet allowed for.",
+    "The first test is US consumer price data, due at 13:30 GMT (08:30 US Eastern time) on Thursday. A soft core reading would support the view that markets have done some of the Fed's work. A hot one would strengthen the case for back-to-back hikes starting in January, which futures currently price at around 77%."
+   ]
+  },
+  {
+   "ts": 1796858483.0,
+   "title": "Goldman Sachs sees a shallow Fed hiking cycle and 10-year Treasuries easing to 4.6% by end-2027",
+   "src": "investingLive",
+   "link": "https://investinglive.com/central-banks/goldman-sachs-sees-a-shallow-fed-hiking-cycle-and-10-year-treasuries-easing-to-4-6-by-end-2027/",
+   "t": "10 Dec \u00b7 04:21 AM",
+   "body": [
+    "Wednesday's hawkish hike makes GSAM's shallow-cycle call a test of who blinks first. If Fed officials follow through on the hawkish tone, front-end yields stay elevated and the bet that the Fed hikes less than priced will take longer to pay off. If incoming data softens, the front end has the most room to rally, which is where GSAM positions. For the dollar, the near-term path favours strength on hawkish expectations, while the yen's support rests on the BOJ continuing to hike. The long end remains hostage to supply, with AI-related corporate borrowing and government issuance competing for the same investors.",
+    "GSAM is betting the Fed stops sooner than markets think, which makes short-dated Treasuries its preferred seat while the long end wrestles with heavy borrowing.",
+    "The Federal Reserve's hawkish rate hike on Wednesday is an early test of one of the central calls in Goldman Sachs Asset Management's 2027 outlook. Writing before the decision, the firm expects the Fed's hiking cycle to be shallow, and argues that markets already price in more tightening than it thinks will come.",
+    "GSAM expects most major central banks to tighten modestly next year: enough to lean against inflation settling above last-cycle levels, but not enough to end the expansion. It sees US core inflation moderating by the end of 2027 as tariff and energy effects fade, though not back to pre-pandemic lows. A key reason it expects the Fed to stop early is that the recent tightening in financial conditions is already doing part of the job. GSAM also expects policy rates at the Fed, the ECB and the Bank of England to stay below their post-pandemic peaks.",
+    "For bond investors, that view points to the front end. GSAM says short-dated Treasuries pay close to the income of the 10-year with less exposure to rising yields. They could also gain if the Fed hikes less than markets expect, and they offer protection in a growth scare. It sees this case most clearly in the US and the UK, and would add longer duration tactically as growth slows or inflation eases.",
+    "Goldman Sachs Research expects the 10-year Treasury yield to stay largely rangebound in the near term, then ease to 4.6% by the end of 2027 once it is clear the Fed has finished hiking. That would still be well above pre-pandemic levels, and GSAM expects real yields to stay elevated. Most of next year's return from Treasuries is likely to come from income rather than price gains. In GSAM's view, the main medium-term risk is that heavy borrowing pushes long-end yields higher again, as tech companies fund AI and governments fund defence and energy.",
+    "GSAM sees the ECB as closer to its peak than most and says it could pivot to cuts by late 2027, because euro area borrowers rely heavily on bank lending and feel higher rates faster. The Bank of Japan remains the exception, raising rates step by step as it normalises policy.",
+    "On currencies, GSAM expects the dollar to benefit near term from hawkish policy expectations and safe-haven demand, before softening somewhat over 2027. The euro could stay under pressure until the French elections. The yen should find more support as the BOJ keeps hiking, with cheap valuations and the threat of intervention limiting its downside.",
+    "The biggest threat to the shallow-cycle call is an energy shock. In GSAM's severe scenario, a renewed US-Iran escalation pushes Brent to $120 or more. Central banks could then be forced to keep hiking, long-end yields would rise, and stocks and bonds could fall together. After Wednesday's hawkish tone, the gap between the Fed's message and GSAM's view is the one to watch."
+   ]
   },
   {
    "ts": 1796855076.0,
@@ -507,35 +574,6 @@
     "Text removed from the October statement is in red with a horizontal line through the middle.",
     "New text that's been added since the last statement is in red and underlined."
    ]
-  },
-  {
-   "ts": 1796843159.0,
-   "title": "FOMC dot plot and economic projections for December 2026",
-   "src": "investingLive",
-   "link": "https://investinglive.com/central-banks/fomc-dot-plot-and-economic-projections-for-december-2026/",
-   "t": "10 Dec \u00b7 12:05 AM",
-   "body": [
-    "The Fed raised the target range by 25 basis points to 4.00%\u20134.25%, as expected. The vote was 12\u20130. The bigger move was in the dots. The median fed funds rate for the end of 2027 rose to 4.6% from 4.1% in September. From the new 4.125% midpoint, that\u2019s another 50 basis points of tightening, or two quarter-point hikes. Federal Reserve issues FOMC statement",
-    "In September, the median pointed to a flat rate path through 2027. Now 17 of 18 Fed officials see rates ending next year above the new midpoint. Nine are at 4.625% (2 hikes), eight are at 4.875% (3 hikes) and one is at 3.625% (50 bp of cuts). So nearly half see the equivalent of three more quarter-point hikes by the end of 2027.",
-    "The median eases to 4.1% in 2028, up from 3.9% in September, and then to 3.6% in 2029, unchanged from September. The longer-run median also moved higher to 3.4% from 3.2%.",
-    "The core inflation numbers are worth a closer look. The 2026 forecast came down a tenth, but the 2027 and 2028 forecasts went up. Add stronger projected growth, and you can see why officials see more work to do next year.",
-    "The 2-year yield moved from 4.8111% before the decision to 4.8342%, up 2.3 basis points, and flipped from lower to higher on the day. The 10-year rose 0.8 basis points to 4.9834% and remained lower on the day. The bigger move at the front end narrowed the 2s10s spread from 16.4 to 14.9 basis points.",
-    "Stocks gave up ground from their pre-Fed levels. The Dow fell 159 points to 50,529.06, the S&P 500 fell 17 points to 7,227.31 and the Nasdaq Composite fell 44 points to 23,958.48. The Russell 2000 went from up 0.36% on the day to down 0.06%. The Nasdaq 100 gave back about 42 points but was still up 0.09% on the day.",
-    "UPDATE: Stocks are now taking on more heat to the downside with Dow now down -0.81%, the S&P -0.78% and the Nasdaq composite down -0.73%. The Nasdaq 100 is down -0.37% at 2:11 PM ET"
-   ]
-  },
-  {
-   "ts": 1796842864.0,
-   "title": "The full statement from the December 2026 Fed Decision.",
-   "src": "investingLive",
-   "link": "https://investinglive.com/central-banks/the-full-statement-from-the-december-2026-fed-decision/",
-   "t": "10 Dec \u00b7 12:01 AM",
-   "body": [
-    "The Federal Open Market Committee approved the following statement for release by a 12-0 vote:",
-    "The Committee decided to raise the target range for the federal funds rate by 1/4 percentage point to 4 to 4-1/4 percent, in support of the Federal Reserve's dual mandate. The Committee is continuing its policy of maintaining ample reserves in the banking system.",
-    "Economic activity is expanding at a strong pace. While uncertainty remains elevated owing, in part, to geopolitical developments, domestic spending has been resilient. Productivity growth is strong, and capital investment is robust. Job gains have kept pace with the workforce, and the unemployment rate has changed little.",
-    "Inflation remains elevated. Today's policy action will help support a timely return of inflation to the Committee's 2 percent goal. The Committee will deliver price stability."
-   ]
   }
  ],
  "tweets": [
@@ -584,6 +622,7 @@
   "FXStreet: HTTP Error 403: Forbidden",
   "article: 1/10 no body",
   "ff-tweets https://www.forexfactory.com/rss: HTTP Error 403: Forbidden",
-  "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden"
+  "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden",
+  "ff-tweets google-news: HTTP Error 429: Too Many Requests"
  ]
 }
