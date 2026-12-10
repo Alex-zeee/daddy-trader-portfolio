@@ -1,14 +1,13 @@
 {
- "updated": "10-12-2026 06:46 PKT",
+ "updated": "10-12-2026 07:01 PKT",
  "gold": {
-  "price": 3759.45,
-  "open": 3744.97,
+  "price": 3756.68,
+  "open": 3750.11,
   "high": 3852.46,
   "low": 3720.33,
-  "chg": 0.39,
+  "chg": 0.18,
   "src": "XAUUSD Spot",
   "spark": [
-   3782.31,
    3784.6,
    3785.79,
    3794.9,
@@ -55,14 +54,15 @@
    3794.87,
    3787.86,
    3764.09,
-   3759.45
+   3760.2,
+   3756.68
   ]
  },
  "markets": [
   {
    "name": "Silver (fut)",
-   "price": 45.435,
-   "chg": 1.14,
+   "price": 45.095,
+   "chg": 0.38,
    "spark": [
     52.564,
     51.101,
@@ -85,7 +85,36 @@
     45.683,
     44.634,
     44.924,
-    45.435
+    45.095
+   ]
+  },
+  {
+   "name": "Dollar Index",
+   "price": 104.595,
+   "chg": -0.14,
+   "spark": [
+    101.65,
+    102.23,
+    102.91,
+    103.17,
+    103.41,
+    103.55,
+    103.49,
+    103.86,
+    103.9,
+    103.81,
+    104.32,
+    103.81,
+    103.67,
+    104.01,
+    104.39,
+    104.72,
+    104.84,
+    105.04,
+    104.9,
+    104.64,
+    104.74,
+    104.595
    ]
   },
   {
@@ -148,8 +177,8 @@
   },
   {
    "name": "EUR/USD",
-   "price": 1.0891,
-   "chg": 0.23,
+   "price": 1.0886,
+   "chg": 0.19,
    "spark": [
     1.1169,
     1.1095,
@@ -172,13 +201,13 @@
     1.0822,
     1.0871,
     1.0866,
-    1.0891
+    1.0886
    ]
   },
   {
    "name": "GBP/USD",
-   "price": 1.3042,
-   "chg": 0.19,
+   "price": 1.3038,
+   "chg": 0.17,
    "spark": [
     1.3349,
     1.3277,
@@ -201,13 +230,13 @@
     1.2985,
     1.2998,
     1.3016,
-    1.3042
+    1.3038
    ]
   },
   {
    "name": "USD/JPY",
-   "price": 160.815,
-   "chg": 0.05,
+   "price": 160.925,
+   "chg": 0.12,
    "spark": [
     158.705,
     159.734,
@@ -230,15 +259,14 @@
     160.74,
     160.332,
     160.734,
-    160.815
+    160.925
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1475.48,
-   "chg": -2.28,
+   "price": 1477.96,
+   "chg": -2.12,
    "spark": [
-    1428.37,
     1437.68,
     1444.04,
     1449.07,
@@ -285,15 +313,15 @@
     1509.53,
     1510.03,
     1495.64,
-    1475.48
+    1473.85,
+    1477.96
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 49009.6,
-   "chg": -2.81,
+   "price": 48976.3,
+   "chg": -2.88,
    "spark": [
-    46802.7,
     47026.0,
     47277.6,
     47516.3,
@@ -340,7 +368,8 @@
     50357.5,
     50430.0,
     49716.4,
-    49009.6
+    48864.1,
+    48962.8
    ]
   }
  ],
@@ -389,11 +418,41 @@
  "cal_mode": "upcoming",
  "news": [
   {
-   "ts": 1796867204.085555,
+   "ts": 1796868116.255667,
    "title": "Gold slides as Fed rate hike and outlook for further tightening hit bullion",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-prices-steady-as-traders-await-fed-decision-assess-2027-rate-outlook-5075189",
-   "t": "10 Dec \u00b7 06:46 AM"
+   "t": "10 Dec \u00b7 07:01 AM"
+  },
+  {
+   "ts": 1796865430.0,
+   "title": "PBOC sets USD/ CNY mid-point today at 6.7053 (vs. estimate at 6.6665)",
+   "src": "investingLive",
+   "link": "https://investinglive.com/central-banks/pboc-sets-usd-cny-mid-point-today-at-6-7053-vs-estimate-at-6-6665/",
+   "t": "10 Dec \u00b7 06:17 AM",
+   "body": [
+    "The PBOC allows the yuan to fluctuate within a +/- 2% range, around this reference rate. More here on this.",
+    "People's Bank of China injected 244.5 billion yuan of overnight reverse repurchase operations"
+   ]
+  },
+  {
+   "ts": 1796864523.0,
+   "title": "Was that the Fed's last dot plot? 3 ways a Warsh rethink could change trading in 2027",
+   "src": "investingLive",
+   "link": "https://investinglive.com/central-banks/was-that-the-fed-s-last-dot-plot-3-ways-a-warsh-rethink-could-change-trading-in-2027/",
+   "t": "10 Dec \u00b7 06:02 AM",
+   "body": [
+    "If the dot plot goes, the Fed loses one of its main tools for steering rate expectations, and markets lose their clearest anchor for 2027 pricing. The likely result is more volatility in short-dated Treasury yields and the dollar around each inflation and jobs report, with more weight on individual Fed speakers. For now, Wednesday's median of two more hikes in 2027 remains the reference point, which may keep front-end pricing firm until new guidance arrives. Traders in FX and rates should expect bigger moves on data days in early 2027, particularly around the task force's January updates.",
+    "The Fed's dot plot may have just made its final appearance, and if it goes without a replacement, every data release and every Fed speech will carry more weight in 2027.",
+    "The Federal Reserve's dot plot was front and centre on Wednesday, showing officials expect two more rate hikes in 2027. It may also have been the last one in its current form, which could change how markets trade the Fed next year.",
+    "Four times a year, Fed officials publish economic projections showing how each of them would set interest rates to meet the central bank's goals of low inflation and maximum employment, based on their own forecasts. The projections began in 2007, and in 2012 the Fed added the dot plot, a chart in which each dot marks one official's view of where rates should be at the end of each year. It has become one of the most closely watched charts in markets, because it offers a rough map of where policy is heading.",
+    "Chair Kevin Warsh has long been sceptical of the projections and hasn't taken part since becoming chair in May, though he did submit forecasts as a Fed governor between 2007 and 2011. He again submitted no dot on Wednesday. A task force he set up to review how the Fed communicates is due to report, and the Fed's 2027 meeting calendar, unlike previous ones, doesn't say which meetings will include projections. At his press conference, Warsh said he expects changes to Fed communications in 2027, with updates from the task force starting in January. He has also said that any changes the task forces recommend will be up to the full committee.",
+    "Ahead of the meeting, The Wall Street Journal reported that BNP Paribas saw a strong possibility Warsh would announce the end of the projections. That didn't happen. Goldman Sachs economists said they would be surprised if the projections were scrapped entirely or immediately.",
+    "First, each data release would matter more. BNP Paribas warned that scrapping the projections without a replacement would leave investors reacting more sharply to every new economic report. Thursday's US inflation data shows how much weight single releases already carry.",
+    "Second, Fed speeches would carry more weight. Without the dots, investors would rely more on what individual officials say, and markets could move more on comments from voting members and the chair.",
+    "Third, rate expectations would have less of an anchor. BNP Paribas also said dropping the projections would make it harder for the Fed to manage the public's inflation expectations. That could mean more volatility in short-term Treasury yields and the dollar, particularly around data days.",
+    "The key dates are the task force's updates from January and the March meeting, which has included projections in past years. Until the Fed says otherwise, traders should treat Wednesday's dots, with their median of two more hikes in 2027, as the last firm guide they may get for some time."
+   ]
   },
   {
    "ts": 1796862421.0,
@@ -524,44 +583,6 @@
     "Bank of America economist Stephen Juneau reports that both core goods and services prices have proven stickier than expected.",
     "\"Core goods inflation has proven more persistent than we anticipated earlier in the year, despite our view that tariffs have largely been passed through to consumer prices,\" Juneau said in a client note. \"We expect this trend to continue in November, as resilient consumer demand and rising input costs from AI-related investment and freight increasingly replace tariffs as drivers of inflation.\""
    ]
-  },
-  {
-   "ts": 1796852287.0,
-   "title": "investingLive Americas FX news wrap 9 Dec: Fed hikes, yields fall and stocks recover late",
-   "src": "investingLive",
-   "link": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-9-dec-fed-hikes-yields-fall-and-stocks-recover-late/",
-   "t": "10 Dec \u00b7 02:38 AM",
-   "body": [
-    "The Federal Reserve raised the federal funds target range by 25 basis points to 4.00%\u20134.25%, as expected, in a unanimous 12\u20130 vote. The Fed described an economy growing at a strong pace, with resilient consumer spending, strong productivity growth and robust business investment. The unemployment rate has changed little, but inflation remains elevated.",
-    "The median projection for the federal funds rate at the end of 2027 rose to 4.6% from 4.1% in September. That\u2019s another 50 basis points from the new midpoint, or two quarter-point hikes. Seventeen of 18 participants saw rates ending next year above today\u2019s midpoint, and eight penciled in the equivalent of three more hikes. The median then falls to 4.1% in 2028 and 3.6% in 2029. The longer-run estimate rose to 3.4% from 3.2%.",
-    "During the Warsh press conference, he elaborated on the decision but did not back down on further hikes.",
-    "For traders, the next test is whether inflation cools across a broader range of goods and services. Warsh sees an economy and labor market that can absorb tighter policy. The breadth of inflation helps explain why the median dot moved up by 50 basis points for 2027.",
-    "The Bank of Canada raised its overnight rate by 25 basis points to 2.75%, as expected, in its second straight hike. The Bank Rate moved to 3.00% and the deposit rate to 2.70%. Governor Tiff Macklem said the two hikes brought the policy rate to the middle of the Bank\u2019s estimated neutral range. The economy has held up better than expected, and the Governing Council judged it could withdraw the stimulus it put in place at the start of the trade conflict.",
-    "The hike was priced in. The shift for traders was the guidance. With the policy rate back at neutral, the bar for another hike looks higher. The test is how much of the rise in business costs shows up in consumer prices.",
-    "The USD was strongest against the Canadian dollar (+0.33%, USDCAD 1.4295) and weakest against the New Zealand dollar (\u22120.35%, NZDUSD 0.5432). It also gained 0.23% against the yen, with USDJPY at 161.12, and slipped against the Swiss franc (\u22120.27%), Australian dollar (\u22120.26%), pound (\u22120.25%) and euro (\u22120.21%). The loonie\u2019s decline stood out on a day when the Bank of Canada raised rates.",
-    "The 10-year led the decline, falling nearly twice as much as the 2-year. That narrowed the 2s10s spread by about 2 basis points to 16 basis points. The front end held up better as the Fed signaled more tightening ahead.",
-    "Stocks took the Fed decision on the chin before buyers stepped back in into the close in an up and down session. The S&P 500 fell as much as 1.4% after the announcement and recovered to finish virtually flat. Small caps and the Nasdaq 100 were firmer late in the day, while Treasury yields moved lower across the curve. The quarter-point hike was widely expected, and markets had already priced in substantial tightening for next year.",
-    "Nvidia gained 2.35% to $132.91 in the late snapshot, with its quarterly filing deadline still in focus. Micron jumped during the session as a restriction on share buybacks tied to its CHIPS Act funding expired. Microsoft fell 3.98%, giving back almost exactly its percentage gain from Tuesday, and Tesla fell 4.30%. The split showed up in breadth. Nasdaq 100 advancers led 60 to 41, while S&P 500 decliners outnumbered advancers 258 to 224. Broadcom\u2019s earnings and AI outlook were due after the bell.",
-    "European indices all closed higher ahead of the Fed rate decision.",
-    "WTI settled at $82.01, down $0.28 or 0.34%, and was quoted at $82.20 late in the session. U.S. crude inventories rose by 2.4 million barrels, above the 1.3 million expected (that is the recent trend), and gasoline and distillate stocks also built. The inventory figures weighed on prices, while attacks on commercial shipping in the Strait of Hormuz kept supply risk in play.",
-    "Spot gold rose 2.11% to $3,838.36, while silver gained 4.35% to $47.05. The dollar was mixed, but lower Treasury yields helped support the metals. Copper also gained 1.92%, alongside the outsized move in silver.",
-    "Bitcoin was up 6.17% at $50,203 in the late snapshot. The rebound went well beyond the gains in equities and put $50,000 back in play. That round number is the first barometer for whether buyers can carry the rebound into the next session."
-   ]
-  },
-  {
-   "ts": 1796850985.0,
-   "title": "After the Fed's hawkish hike, Japan's factory-gate prices lead a gentler Asian slate",
-   "src": "investingLive",
-   "link": "https://investinglive.com/news/after-the-fed-s-hawkish-hike-japan-s-factory-gate-prices-lead-a-gentler-asian-slate/",
-   "t": "10 Dec \u00b7 02:16 AM",
-   "body": [
-    "The yen is the most likely place for Thursday's Asian data to move anything. A firm producer price print would keep Japan's upstream inflation in focus for the Bank of Japan, while a miss would probably be shrugged off given how high the annual rate already is. The Australian dollar may react a little if inflation expectations move, but there is no consensus to anchor a surprise. Overall, the Fed's hawkish turn should still be what sets the direction for Asian FX and rates during the session.",
-    "After Wednesday's Fed drama, Asia gets a quieter morning, and Japanese producer prices are the only release with a real chance of moving markets.",
-    "The Federal Reserve gave markets plenty to chew on Wednesday, delivering a rate hike with a hawkish tone (links to dots and presser). Asia's Thursday data calendar, by contrast, is a far more modest affair. Nothing on the slate carries the weight of an FOMC decision, so the Fed's message is likely to remain the main influence on currencies and bond yields through the session. Still, six releases are due within a ten-minute window, five of them from Japan.",
-    "November producer prices arrive at 23:50 GMT (18:50 US Eastern time). Annual factory-gate inflation is expected at 7.2%, a touch above October's 7.1%, while the monthly gain is seen slowing to 0.4% from 0.7%. A slower monthly rise would not mean upstream pressure has gone away: an annual rate above 7% remains high by Japan's own historical standards. The Ministry of Finance releases its fourth-quarter Business Outlook Survey at the same time, with the large manufacturers' conditions index forecast at +8.2, up from +7.6 in the third quarter. Weekly portfolio flows for the week to December 4 round out the set. The previous week showed foreign investors as net sellers of around \u00a5468 billion in Japanese stocks, while Japanese investors were net sellers of roughly \u00a537 billion in foreign bonds.",
-    "At 00:00 GMT (19:00 US Eastern time), the Melbourne Institute publishes its consumer inflation expectations gauge for December. It stood at 5.3% last month, and no consensus is listed. The Reserve Bank of Australia keeps an eye on household expectations as part of its judgement on how firmly inflation is embedded, so a further rise would get some attention, if not much excitement.",
-    "If anything stirs the market, the producer price figures are the likeliest candidate. A sizeable upside surprise would keep the focus on cost pressures in Japan and could nudge the yen and Japanese government bond yields. Otherwise, expect traders to spend most of the session digesting what the Fed had to say."
-   ]
   }
  ],
  "tweets": [
@@ -572,16 +593,16 @@
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTll0cTRpdF9hTy1KUFNsWG82b0xUSTIzZGpMMG1nRFBpU3I5YVNyTzNQTmhyLVBfNHUwczRwZVc4dDYzVjZ0WjB0UGJqN0QxMmZlYlktUUVqbjJiRE0yaWxPbjE1MC1OQUd4ZW9XajNPRkdNenFaQVZPRFh2aDVwekJUYUNBSkFhb3l6QVZ3ZzlfTFJnTlVhckVaaTbSAaIBQVVfeXFMUElFMURLcnJRam5VWU1MZklOOXNuYnlJT1N2RVVfc3I2VFhiVGVJUy1ZWmtQdHM0OVA5ZlJ2TnU2V3Vfazd3OFd5cjZ2RUI2TUpoYkdpeVZYUVVwN2pyUzNUWWdLVW91TklNcjI1dWdSaG1iMXFHSTFkUnlZR3ZrNEtPbm01ZF9xSnIyN2lXV3VsdEh0c1FqdGlkWkp5YTEzRnpR?oc=5"
   },
   {
+   "ts": 1796850032.0,
+   "title": "Fed Chair Warsh: Since The Last Fed Meeting, Inflation Has Stayed A Bit Too High And Remains Elevated",
+   "src": "ForexFactory",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPLXpKd0xqdUhMREpmRFpZQmNxT1oxQVNra3YzOS1ObXBWRElFVVNMbm9UTFBnaEZtNUVSZEhUZHV6aTROZ2ppeHduMmVEUVdGZ1F4U0lrQ1RjRUVlNXNjaEJhY1RRc0FHRmhDUTU1TGRWdjlXV01jeDdTaFBkNlB4M042OHZMV2t4NFJIZ9IBkgFBVV95cUxNalkxNFhwcnNkVzlCR2hwUUhiU2FWNFhEWVptTXRBYTNUMmstOWl6NnlsTWQ3U1kySFpCRXRmTHlScTNlM1FBQXFueko4SE51eHlGMlgtNlE1ektHX3V1dzhWajN0bzFTWm5zOEhzaEpqMHpwRWczdVR3bFcxTkM1MEtLVkJyc0hIeGxSVi1UU3BjQQ?oc=5"
+  },
+  {
    "ts": 1796847542.0,
    "title": "Fed Chair Warsh: US Potential Looks \"Pretty Darn Good,\" But Inflation Does Not Look As Good And That Is What The Fed Is Focused On",
    "src": "ForexFactory",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONm1IaEpnZ1BlSk5wWUFiNm42c0VMMm5RS2JOeUZucDVaYUt4MmJ1YTdKWXpPRkktdlIyX2xZc0xsb1pvZEtXMVVFWjZjdDU2c3piWlJqVDBuWV9jb3I2WjA3d0xOWmlZcEN5bE52YU1FSWQ5VWFtNm83SHc1ZVhVbm4yLTk3aWE4VlFGQzFLaVRLQdIBlwFBVV95cUxOQ2RZOC0wTnJleVVIeXc0Q1dKSnJ0b09OLU5kOXpMUnBid1g0dm04Z3lXaHo1OFRUbW80dDJFZlNtaTNlMUc2dXp5SEVIQTZvdmNoazFIamF0UTB1RV9XS1VZVEZXcUE5RDBJYk9uY3cwcDdUTDgtcURsdlBLM3pGd3Nua21wSmRVYUxUcThFc0cwYWstX204?oc=5"
-  },
-  {
-   "ts": 1796847540.0,
-   "title": "Fed Chair Warsh: Since The Last Fed Meeting, Inflation Has Stayed A Bit Too High And Remains Elevated",
-   "src": "ForexFactory",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPLXpKd0xqdUhMREpmRFpZQmNxT1oxQVNra3YzOS1ObXBWRElFVVNMbm9UTFBnaEZtNUVSZEhUZHV6aTROZ2ppeHduMmVEUVdGZ1F4U0lrQ1RjRUVlNXNjaEJhY1RRc0FHRmhDUTU1TGRWdjlXV01jeDdTaFBkNlB4M042OHZMV2t4NFJIZ9IBkgFBVV95cUxNalkxNFhwcnNkVzlCR2hwUUhiU2FWNFhEWVptTXRBYTNUMmstOWl6NnlsTWQ3U1kySFpCRXRmTHlScTNlM1FBQXFueko4SE51eHlGMlgtNlE1ektHX3V1dzhWajN0bzFTWm5zOEhzaEpqMHpwRWczdVR3bFcxTkM1MEtLVkJyc0hIeGxSVi1UU3BjQQ?oc=5"
   },
   {
    "ts": 1796847540.0,
@@ -596,10 +617,10 @@
    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5QRXdSX3o3aFpSQWZVY0NNam5aQ2ZBTlRrRUxWMU1WbTN5WFp1LXZVZVR0U3lsaVVadkxEWE9IaXpzX1I3WjVGWW9kRFZacEktemlVbmw2YTh6MnN0dWc?oc=5"
   },
   {
-   "ts": 1796839620.0,
-   "title": "FOMC Press Conference, December 9, 2026",
+   "ts": 1796835619.0,
+   "title": "BoC's Macklem: There are reasons to be optimistic a US-Canada trade deal will be achieved",
    "src": "ForexFactory",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQRlpvUkNQTlE1WnR6Y0lCVkZkblF3d2U1Mkxxd1FObkNIOVpmQUdSYmJ5MlRBNDBZdTBQaDZPNV9PZUF0SWc3YjNzWk9rU3JwOHJxYTJhTlN3ZExoMTI3ejdoZ0tFSGJ3QVozMkJwZGx5RWFURnFPSWxxZWE4MGlmSnUwY1pwZ9IBiwFBVV95cUxOREY5dDU0YVFtLVY4SjFpN2U1cS1wbGJLREpnT1JBeFpxbXJIR19sUngxZ0ppbW4yVW5DLWExMUM4a285UVA5RGk1UlE2bWRBX2R2MjJ5MzE4d2dJMmU0WHpyY1pWbUtUY29mMmJDMXpkQjA0aWV0cFdVd2xBODJER3BrdVBZSUdfM2R3?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVERkd1ZhX2VYeU9qZi1kZWFNOWZCM0ktZXE0ako1UUdtSFd5ajFLSktOTnBxQ2JhNmk3clN0cTdxM1RvV3k3SjVxZkF5aF8zeF9nbDJ5b1ZRNUppVUVLZHpPRmM0R3JhOEhhRzhxLVJ2Q1NSUkZveUFod2ZlS0Q5R0FwZkRQWmtFQnRzX0xVLUxpaW_SAZgBQVVfeXFMTXFEQ3lsMHo4M1pNVlc0bXN3RHBVT0QzMlNjSlNreWtiajk2aldneHd3NDZscWhWcjc5UGZCX244SHpfV1MxODE5UEZLaEV6emIwbThqSGJCaWY1Nkp5dk9FVkNndXo5YjhndklNWDJ0QWxVakwyR1JrcS1NNHl5MjJVd2R0VTlmc29rcFpxUS0tUkJ5N0tMdEw?oc=5"
   }
  ],
  "sentiment": {
