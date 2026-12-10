@@ -1,14 +1,13 @@
 {
- "updated": "10-12-2026 08:46 PKT",
+ "updated": "10-12-2026 09:01 PKT",
  "gold": {
-  "price": 3786.43,
-  "open": 3777.24,
+  "price": 3778.26,
+  "open": 3783.3,
   "high": 3852.46,
   "low": 3720.33,
-  "chg": 0.24,
+  "chg": -0.13,
   "src": "XAUUSD Spot",
   "spark": [
-   3787.32,
    3783.76,
    3785.91,
    3788.19,
@@ -55,14 +54,15 @@
    3780.36,
    3789.17,
    3788.24,
-   3786.43
+   3781.27,
+   3778.26
   ]
  },
  "markets": [
   {
    "name": "Silver (fut)",
-   "price": 45.685,
-   "chg": 1.69,
+   "price": 45.69,
+   "chg": 1.71,
    "spark": [
     52.564,
     51.101,
@@ -85,13 +85,13 @@
     45.683,
     44.634,
     44.924,
-    45.685
+    45.69
    ]
   },
   {
    "name": "Dollar Index",
-   "price": 104.645,
-   "chg": -0.09,
+   "price": 104.664,
+   "chg": -0.07,
    "spark": [
     101.65,
     102.23,
@@ -114,13 +114,13 @@
     104.9,
     104.64,
     104.74,
-    104.645
+    104.664
    ]
   },
   {
    "name": "Oil WTI",
-   "price": 81.78,
-   "chg": -0.62,
+   "price": 81.96,
+   "chg": -0.4,
    "spark": [
     86.85,
     86.04,
@@ -143,7 +143,36 @@
     83.15,
     81.59,
     82.29,
-    81.78
+    81.96
+   ]
+  },
+  {
+   "name": "US 10Y Yield",
+   "price": 4.937,
+   "chg": -1.34,
+   "spark": [
+    4.864,
+    4.983,
+    4.998,
+    5.103,
+    5.154,
+    5.121,
+    5.103,
+    5.066,
+    5.052,
+    4.912,
+    4.918,
+    4.904,
+    4.848,
+    4.936,
+    4.923,
+    5.054,
+    5.076,
+    5.076,
+    5.022,
+    5.004,
+    5.004,
+    4.937
    ]
   },
   {
@@ -177,8 +206,8 @@
   },
   {
    "name": "GBP/USD",
-   "price": 1.3039,
-   "chg": 0.18,
+   "price": 1.3038,
+   "chg": 0.16,
    "spark": [
     1.3349,
     1.3277,
@@ -201,44 +230,14 @@
     1.2985,
     1.2998,
     1.3016,
-    1.3039
-   ]
-  },
-  {
-   "name": "USD/JPY",
-   "price": 161.063,
-   "chg": 0.2,
-   "spark": [
-    158.705,
-    159.734,
-    159.875,
-    159.78,
-    159.523,
-    159.504,
-    159.381,
-    159.707,
-    158.931,
-    159.009,
-    159.262,
-    159.215,
-    159.281,
-    159.561,
-    159.611,
-    160.71,
-    160.578,
-    160.935,
-    160.74,
-    160.332,
-    160.734,
-    161.063
+    1.3038
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1483.06,
-   "chg": -1.78,
+   "price": 1479.05,
+   "chg": -2.04,
    "spark": [
-    1444.04,
     1449.07,
     1451.91,
     1441.28,
@@ -285,15 +284,15 @@
     1495.64,
     1473.85,
     1481.57,
-    1483.06
+    1480.6,
+    1479.05
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 48988.0,
-   "chg": -2.86,
+   "price": 48841.5,
+   "chg": -3.15,
    "spark": [
-    47277.6,
     47516.3,
     47569.2,
     47592.1,
@@ -340,7 +339,8 @@
     49716.4,
     48864.1,
     48909.2,
-    48988.0
+    48875.9,
+    48831.7
    ]
   }
  ],
@@ -389,11 +389,29 @@
  "cal_mode": "upcoming",
  "news": [
   {
-   "ts": 1796874401.855709,
+   "ts": 1796875311.410069,
    "title": "Gold slides as Fed rate hike and outlook for further tightening hit bullion",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-prices-steady-as-traders-await-fed-decision-assess-2027-rate-outlook-5075189",
-   "t": "10 Dec \u00b7 08:46 AM"
+   "t": "10 Dec \u00b7 09:01 AM"
+  },
+  {
+   "ts": 1796874400.0,
+   "title": "Two more, then done: UOB lifts its Fed call to hikes in January and March 2027",
+   "src": "investingLive",
+   "link": "https://investinglive.com/central-banks/two-more-then-done-uob-lifts-its-fed-call-to-hikes-in-january-and-march-2027/",
+   "t": "10 Dec \u00b7 08:46 AM",
+   "body": [
+    "UOB's revised call sits slightly ahead of market pricing, which fully reflects one hike by March and about a 41% chance of a second. If more forecasters follow, front-end Treasury yields have room to rise and the dollar stays supported, keeping pressure on Asian currencies, including the yen above 160. The \"then hold\" part of the call matters for longer-dated bonds, because a defined end to the cycle limits how far long-term yields need to rise. Tonight's US CPI is the immediate test: a firm core reading would push January odds toward fully priced and validate UOB's upgrade.",
+    "--- UOB has doubled its call for 2027 Fed hikes to two, in January and March, betting the dot plot matters more than Warsh's softer words, then sees a long pause.",
+    "UOB has raised its forecast for US interest rates after Wednesday's Federal Reserve decision, and now expects two more hikes in early 2027 rather than one.",
+    "In a note published on Thursday, UOB's head of research Suan Teck Kin and senior economist Alvin Liew said they now see quarter-point hikes in January and March 2027, followed by a hold for the rest of the year. That would take the upper bound of the fed funds target range to 4.75% from 4.25% now, where UOB expects it to stay through the fourth quarter of 2027. Before the meeting, the bank had pencilled in just one more hike, in the first quarter.",
+    "The Fed raised rates by a quarter point on Wednesday to a range of 4.00% to 4.25% in a unanimous 12-0 vote, its second hike this year. UOB said the hawkish projections and dot plot outweighed the softer parts of Chair Kevin Warsh's press conference. The bank doesn't expect a long series of hikes, but now sees more than one as likely.",
+    "The Fed's own forecasts help explain why. Officials see core PCE inflation at 2.7% in 2027 and 2.3% in 2028, with both headline and core inflation not getting back to the 2% target until 2029, a path UOB described as long and persistent. The median dot puts the policy rate at about 4.6% at the end of 2027, implying roughly 50 basis points of hikes next year before cuts begin in 2028.",
+    "UOB noted both hawkish and dovish signals from Warsh. On the hawkish side, he said the committee would deliver price stability, and described inflation as too high and corrosive for households. On the softer side, he said inflation wasn't getting worse and that long-term inflation expectations remain well anchored. He added that a dollar up nearly 5% on a trade-weighted basis since September has lowered import prices.",
+    "According to UOB, Fed funds futures on Thursday implied about a 73% chance of a hike in January. One hike is fully priced by March, with about a 41% chance of a second, and markets see a roughly 25% chance of a third hike by June. UOB's call therefore sits close to, but slightly ahead of, current market pricing.",
+    "UOB flagged the risk of further tightening if inflation proves more persistent because of energy prices, tariffs or AI-related factors. The next Fed meeting is on January 26-27, with the decision due at 19:00 GMT (14:00 US Eastern time) on January 27. UOB noted the meeting may or may not include a press conference, a reminder of the uncertainty around Warsh's planned changes to Fed communications. Before then, Thursday's US consumer price data is the first big test of the case for a January move."
+   ]
   },
   {
    "ts": 1796869079.0,
@@ -533,24 +551,6 @@
     "For now, the Fed sits on the hawkish side. Short-term Treasury yields, savings rates and borrowing costs on credit cards and other variable-rate loans are likely to stay elevated, and a firm dollar weighs on the overseas earnings of US companies. If the market's tightening does turn out to be doing the job, inflation should cool faster than the Fed expects, and some of those 2027 hikes may never arrive.",
     "Another strategist suggested watching three signals: the 2-year Treasury yield, copper and diesel prices. In that view, a slowdown in AI data centre construction could add a disinflationary push that the Fed hasn't yet allowed for.",
     "The first test is US consumer price data, due at 13:30 GMT (08:30 US Eastern time) on Thursday. A soft core reading would support the view that markets have done some of the Fed's work. A hot one would strengthen the case for back-to-back hikes starting in January, which futures currently price at around 77%."
-   ]
-  },
-  {
-   "ts": 1796858483.0,
-   "title": "Goldman Sachs sees a shallow Fed hiking cycle and 10-year Treasuries easing to 4.6% by end-2027",
-   "src": "investingLive",
-   "link": "https://investinglive.com/central-banks/goldman-sachs-sees-a-shallow-fed-hiking-cycle-and-10-year-treasuries-easing-to-4-6-by-end-2027/",
-   "t": "10 Dec \u00b7 04:21 AM",
-   "body": [
-    "Wednesday's hawkish hike makes GSAM's shallow-cycle call a test of who blinks first. If Fed officials follow through on the hawkish tone, front-end yields stay elevated and the bet that the Fed hikes less than priced will take longer to pay off. If incoming data softens, the front end has the most room to rally, which is where GSAM positions. For the dollar, the near-term path favours strength on hawkish expectations, while the yen's support rests on the BOJ continuing to hike. The long end remains hostage to supply, with AI-related corporate borrowing and government issuance competing for the same investors.",
-    "GSAM is betting the Fed stops sooner than markets think, which makes short-dated Treasuries its preferred seat while the long end wrestles with heavy borrowing.",
-    "The Federal Reserve's hawkish rate hike on Wednesday is an early test of one of the central calls in Goldman Sachs Asset Management's 2027 outlook. Writing before the decision, the firm expects the Fed's hiking cycle to be shallow, and argues that markets already price in more tightening than it thinks will come.",
-    "GSAM expects most major central banks to tighten modestly next year: enough to lean against inflation settling above last-cycle levels, but not enough to end the expansion. It sees US core inflation moderating by the end of 2027 as tariff and energy effects fade, though not back to pre-pandemic lows. A key reason it expects the Fed to stop early is that the recent tightening in financial conditions is already doing part of the job. GSAM also expects policy rates at the Fed, the ECB and the Bank of England to stay below their post-pandemic peaks.",
-    "For bond investors, that view points to the front end. GSAM says short-dated Treasuries pay close to the income of the 10-year with less exposure to rising yields. They could also gain if the Fed hikes less than markets expect, and they offer protection in a growth scare. It sees this case most clearly in the US and the UK, and would add longer duration tactically as growth slows or inflation eases.",
-    "Goldman Sachs Research expects the 10-year Treasury yield to stay largely rangebound in the near term, then ease to 4.6% by the end of 2027 once it is clear the Fed has finished hiking. That would still be well above pre-pandemic levels, and GSAM expects real yields to stay elevated. Most of next year's return from Treasuries is likely to come from income rather than price gains. In GSAM's view, the main medium-term risk is that heavy borrowing pushes long-end yields higher again, as tech companies fund AI and governments fund defence and energy.",
-    "GSAM sees the ECB as closer to its peak than most and says it could pivot to cuts by late 2027, because euro area borrowers rely heavily on bank lending and feel higher rates faster. The Bank of Japan remains the exception, raising rates step by step as it normalises policy.",
-    "On currencies, GSAM expects the dollar to benefit near term from hawkish policy expectations and safe-haven demand, before softening somewhat over 2027. The euro could stay under pressure until the French elections. The yen should find more support as the BOJ keeps hiking, with cheap valuations and the threat of intervention limiting its downside.",
-    "The biggest threat to the shallow-cycle call is an energy shock. In GSAM's severe scenario, a renewed US-Iran escalation pushes Brent to $120 or more. Central banks could then be forced to keep hiking, long-end yields would rise, and stocks and bonds could fall together. After Wednesday's hawkish tone, the gap between the Fed's message and GSAM's view is the one to watch."
    ]
   }
  ],
