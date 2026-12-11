@@ -1,14 +1,13 @@
 {
- "updated": "11-12-2026 18:46 PKT",
+ "updated": "11-12-2026 19:01 PKT",
  "gold": {
-  "price": 3722.52,
-  "open": 3788.95,
+  "price": 3720.42,
+  "open": 3775.64,
   "high": 3795.52,
   "low": 3642.59,
-  "chg": -1.75,
+  "chg": -1.46,
   "src": "XAUUSD Spot",
   "spark": [
-   3650.22,
    3654.02,
    3647.17,
    3650.15,
@@ -55,14 +54,15 @@
    3720.29,
    3728.25,
    3722.73,
-   3722.52
+   3720.3,
+   3720.42
   ]
  },
  "markets": [
   {
    "name": "Silver (fut)",
-   "price": 44.055,
-   "chg": 0.35,
+   "price": 43.685,
+   "chg": -0.5,
    "spark": [
     51.881,
     49.972,
@@ -85,13 +85,42 @@
     44.924,
     45.467,
     43.903,
-    44.055
+    43.685
+   ]
+  },
+  {
+   "name": "Dollar Index",
+   "price": 105.25,
+   "chg": -0.4,
+   "spark": [
+    102.91,
+    103.17,
+    103.41,
+    103.55,
+    103.49,
+    103.86,
+    103.9,
+    103.81,
+    104.32,
+    103.81,
+    103.67,
+    104.01,
+    104.39,
+    104.72,
+    104.84,
+    105.04,
+    104.9,
+    104.64,
+    104.74,
+    104.65,
+    105.67,
+    105.25
    ]
   },
   {
    "name": "Oil WTI",
-   "price": 77.52,
-   "chg": -5.36,
+   "price": 77.68,
+   "chg": -5.16,
    "spark": [
     86.53,
     88.74,
@@ -114,13 +143,13 @@
     82.29,
     82.01,
     81.91,
-    77.52
+    77.68
    ]
   },
   {
    "name": "US 10Y Yield",
-   "price": 4.903,
-   "chg": -0.53,
+   "price": 4.893,
+   "chg": -0.73,
    "spark": [
     4.998,
     5.103,
@@ -143,13 +172,13 @@
     5.004,
     4.937,
     4.929,
-    4.903
+    4.893
    ]
   },
   {
    "name": "EUR/USD",
-   "price": 1.0813,
-   "chg": -0.72,
+   "price": 1.0808,
+   "chg": -0.77,
    "spark": [
     1.1095,
     1.105,
@@ -172,13 +201,13 @@
     1.0871,
     1.0866,
     1.0892,
-    1.0813
+    1.0808
    ]
   },
   {
    "name": "GBP/USD",
-   "price": 1.2946,
-   "chg": -0.8,
+   "price": 1.2943,
+   "chg": -0.82,
    "spark": [
     1.3277,
     1.3231,
@@ -201,12 +230,12 @@
     1.2998,
     1.3016,
     1.305,
-    1.2946
+    1.2943
    ]
   },
   {
    "name": "USD/JPY",
-   "price": 161.191,
+   "price": 161.183,
    "chg": 0.06,
    "spark": [
     159.734,
@@ -230,15 +259,14 @@
     160.332,
     160.734,
     161.094,
-    161.191
+    161.183
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1445.79,
-   "chg": -0.17,
+   "price": 1441.2,
+   "chg": -0.49,
    "spark": [
-    1523.01,
     1526.42,
     1507.73,
     1505.22,
@@ -285,15 +313,15 @@
     1460.01,
     1458.52,
     1452.02,
-    1445.79
+    1443.22,
+    1441.2
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 46622.6,
-   "chg": -0.54,
+   "price": 46511.5,
+   "chg": -0.78,
    "spark": [
-    50567.2,
     50571.9,
     50668.2,
     50782.1,
@@ -340,7 +368,8 @@
     46807.7,
     46911.3,
     46721.9,
-    46624.9
+    46547.3,
+    46511.6
    ]
   }
  ],
@@ -357,32 +386,55 @@
  "cal_mode": "upcoming",
  "news": [
   {
-   "ts": 1796996799.286026,
+   "ts": 1796997709.416386,
    "title": "Oil falls over 5% after US House vote to curb Iran war, Netanyahu ouster",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/oil-falls-after-us-house-vote-to-curb-iran-war-netanyahu-ouster-5080882",
-   "t": "11 Dec \u00b7 06:46 PM"
+   "t": "11 Dec \u00b7 07:01 PM"
   },
   {
-   "ts": 1796996799.286026,
+   "ts": 1796997709.416386,
    "title": "Morning Bid: Don\u2019t fight the Fed",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/morning-bid-dont-fight-the-fed-5081731",
-   "t": "11 Dec \u00b7 06:46 PM"
+   "t": "11 Dec \u00b7 07:01 PM"
   },
   {
-   "ts": 1796996799.286026,
+   "ts": 1796997709.416386,
    "title": "Oil tumbles 5% to lowest since August as Iran war risk premium fades",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/oil-heads-for-weekly-loss-as-supply-outlook-outweighs-middle-east-risks-5080834",
-   "t": "11 Dec \u00b7 06:46 PM"
+   "t": "11 Dec \u00b7 07:01 PM"
   },
   {
-   "ts": 1796996799.286026,
+   "ts": 1796997709.416386,
    "title": "Oil prices mixed as Middle East shipping risks offset supply glu",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/oil-prices-steady-as-supply-outlook-us-inventory-build-weigh-5077925",
-   "t": "11 Dec \u00b7 06:46 PM"
+   "t": "11 Dec \u00b7 07:01 PM"
+  },
+  {
+   "ts": 1796995228.0,
+   "title": "Morning Kickstart: USD and yields move lower as stocks stabilize after Thursday\u2019s rout",
+   "src": "investingLive",
+   "link": "https://investinglive.com/technical-analysis/morning-kickstart-usd-and-yields-move-lower-as-stocks-stabilize-after-thursday-s-rout/",
+   "t": "11 Dec \u00b7 06:20 PM",
+   "body": [
+    "The US dollar is lower across the board as traders enter the final trading day of what has been an eventful week. US yields are also moving lower, while US stocks are trying to find their footing after yesterday\u2019s broad-based rout.",
+    "The Dow industrial average, S&P 500, Nasdaq Composite, Nasdaq 100 and Russell 2000 all fell by at least 2.91%. The Dow shed some 1,586 points, while the Nasdaq 100 tumbled 872 points. All 11 sectors of the S&P 500 closed lower. images.investinglive.com",
+    "Markets continue to digest Wednesday\u2019s 25-basis-point rate hike by the Federal Reserve and the prospects for additional tightening in 2027. Higher borrowing costs also raise questions about the financing of the massive capital expenditures associated with the buildout of AI infrastructure and data centers.",
+    "When the cost of money goes higher, the returns required to justify those investments go higher as well.",
+    "This morning, there is some relief from the US debt market and a sharp decline in crude oil prices. However, with the Nasdaq 100 futures implying a gain of just 80 points after yesterday\u2019s 872-point decline, the buyers still have a lot of work to do.",
+    "The CHF is the strongest and the USD is the weakest of the major currencies as the North American session gets underway.",
+    "The greenback is giving back some of yesterday\u2019s gains, with the largest declines coming against the CHF, NZD and EUR.",
+    "Interestingly, the CAD is also moving higher against the USD despite the sharp decline in crude oil prices. That speaks to the broad-based nature of the dollar selling this morning.",
+    "Looking at the low-to-high trading ranges for the major currency pairs versus their respective 22-day average trading ranges shows that most of the pairs have already completed a normal day's worth of trading activity. Does the trends continue is what traders will be pondering with the greater than average moves so far in most of the major currency pairs.",
+    "The USDCHF leads the way with a trading range of 162% of its average over the last 22 trading days. The NZDUSD and EURUSD have also comfortably exceeded their respective averages.",
+    "The USDJPY is the only pair that has yet to complete its average trading range.",
+    "A lot of the activity has already taken place in the Asian and European sessions. That increases the importance of the technical levels as traders enter the North American session.",
+    "Of course, there is nothing that says a currency pair cannot trade 150%, 200% or more of its average trading range. However, if you are looking to chase a move that has already extended well beyond its average, you want to have a good reason to do so and a technical level to define and limit your risk.",
+    "The focus will increasingly shift toward the Bank of Japan as we head into next week."
+   ]
   },
   {
    "ts": 1796988295.0,
@@ -472,29 +524,6 @@
     "That won't necessarily settle the monetary policy debate for the euro area as a whole but it does offer some encouragement that elevated headline inflation is not being accompanied by a renewed build-up in underlying price pressures in France.",
     "The timing is also a little convenient as we are starting to see the euro area economy slow as well, although the risk to inflation is still the potential for second-round effects to materialise. And that is something that policymakers need to be mindful about going into next year."
    ]
-  },
-  {
-   "ts": 1796852325.0,
-   "title": "The closely watched CPI inflation report will be released Thursday. Here's what to expect",
-   "src": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html",
-   "t": "10 Dec \u00b7 02:38 AM",
-   "body": [
-    "A key inflation report Thursday is likely to contain at least a little bit of good news even though the Federal Reserve remains a good distance from its goal on prices.",
-    "The Bureau of Labor Statistics' monthly look at the consumer price index for November is expected to show a headline decline of 0.1%, thanks in large part to an easing in energy prices even as costs for other goods continue to climb.",
-    "If that's the case, it will be the first negative reading on the CPI since June, when the index tumbled 0.6%, also due to a slide in gasoline and related goods.",
-    "The bad news is that core CPI, which strips out often-volatile swings in food and energy, is projected to post a 0.3% gain, according to the Dow Jones consensus.",
-    "Putting those numbers together, they are forecast to show an annual headline reading of 3.7% for headline inflation and 2.9% for core \u2014 both still a considerable distance from the Fed's 2% target.",
-    "With a mixed reading expected, markets will be watching CPI components closely. Falling energy prices could help keep related items in check, while the impact of artificial intelligence and, to a lesser extent, tariffs are still uncertain.",
-    "The report follows Wednesday's unanimous decision by the Federal Open Market Committee to raise its benchmark interest rate by a quarter percentage point, the second such hike this year. The committee also indicated that it sees at least two more increases in 2027.",
-    "Still, Fed Chairman Kevin Warsh indicated that he believed the central bank has contained the inflation problem somewhat.",
-    "\"I think inflation has been elevated,\" Warsh said in his press conference following the release of the interest-rate decision. \"But I don't believe that the inflation situation is deteriorating.\"",
-    "BeiChen Lin, a senior investment strategist at Russell Investments, said investors will look for signs in the Thuesday report about how much more work the Fed needs to do.",
-    "\"Although the market is still pricing in multiple hikes in 2027, a softer-than-expected core inflation report could mean that the Fed's rate hiking cycle is over after this week,\" he said.",
-    "Traders don't see it that way, though. Futures prices still point to additional rate hikes next year, with inflation and employment trends offering sometimes-contrasting signals.",
-    "Bank of America economist Stephen Juneau reports that both core goods and services prices have proven stickier than expected.",
-    "\"Core goods inflation has proven more persistent than we anticipated earlier in the year, despite our view that tariffs have largely been passed through to consumer prices,\" Juneau said in a client note. \"We expect this trend to continue in November, as resilient consumer demand and rising input costs from AI-related investment and freight increasingly replace tariffs as drivers of inflation.\""
-   ]
   }
  ],
  "tweets": [
@@ -503,12 +532,6 @@
    "title": "Italian industrial production - October 2026",
    "src": "ForexFactory",
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdldoTWRXejhrN05Hb2VRU001cTlaSllwMEE3X0t5RjVwOXNyclNKLVBqd3B1cE0xTE9sMlhqcHRzTm9sY0pGSVp1dXhmdU0xLWM3YkRpcml3dzc2bWNLVXotdExCUllVQVZkaDZvaHFBb2tGdkhhRURKUVFmNGx2aU04cjBJSHNnNGhNSNIBkgFBVV95cUxObU9MV1B5ZFB2V3RoMkVMNWwyUjM2cXc0cW9Jdmh4bnAzYjYzS0Y5THJEMVZOSUpEOHpkZEVpMEoxZnV4NmhPLThFbzR0YzVURkMzM2ptOVlqekVVQ09ubXE2TTlNVzQ5M1BMcXlvOVpnNGFQR2VYSC1WSlMtZUlIUXRuVTFCeFVwRks4aXhEM284UQ?oc=5"
-  },
-  {
-   "ts": 1796978700.0,
-   "title": "Fed may be losing control of the yield curve: Strategist",
-   "src": "ForexFactory",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbl91OG9JT0U1blpMTUlxc0xnNEFpNU1YUXNYU0ZjU1FWYURJUERHRzdFMmZMalMtZUJxZnhnOTk2c1doVjNtb2I3aC14Z0xWUWg5TF9Vc3J0VldqeU51OVMxOWFKOUV6ajh0WUNrNXExa3M2UUNDeE5wQjQwZVMwTHZ3c0ZBQ1HSAYwBQVVfeXFMUHA5a0xhLTFGeUxuemNDWXlhallJVU5EVHpmTWkwZ2JGX1ZuVmpUWUtTc0wyT0NkOUg0ZFRod2RwRlhrbVg0dVdGRDdRMTF6cktaWVJ3bUctcXpGMUVGSmxNZHBPenFDQXFtLTZ2SjUyYWo4c0g3TVM1dkFtTjI4MEJMdE1GaGhhMmpQWXQ?oc=5"
   },
   {
    "ts": 1796940000.0,
@@ -523,16 +546,22 @@
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZHNuZ2s2ZmVVb3pxS2ZUdndCZHdqTm9KcWRqY2psaG5OQUh5WVNFRFpISGlocDEwU2x2WHhQZExUZEc3bTQwNHFvVWRlLXRNdnd6VUV6bU9pSGJEQ2hZSmlXZzZSYUE0RlBhM2poZ0tWOGhEVXlUVW9FNmIySHczWGVLTHVsdjUyck4wbDJwYk9wcmJDYWtUeHluZFM4NmFGSTJlelZwQzZIcWhTeWFZ0gG0AUFVX3lxTE1JR2ZfV0ZPVElEOWNzWVQ1VDhTMHZZcm43QkJ1TjNpakw5MjVZUFhTVkxXNFNQVHJqRkNUajNOZUhqbmUzWDFkYkY5VjNTcXUyczVlV1BwWmdYQXVEeF92WFh5NkRwUng3azJOVUUteXpWOVdYZHpKMlRycEdWNENvUkNya05CNndpaVdfdmRXVXVOVkpyUVYzYU1FdEdwVGJRcDlsM3Zkdmg2N2FNcnBuRkVVdw?oc=5"
   },
   {
-   "ts": 1796907005.0,
-   "title": "Forums",
-   "src": "ForexFactory",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9fcl96bGtUSEZIODZ3Y25FRU4tT3Bfc1FoNFJ4aWNubnZuTkFuem9MdmF5cEx4YTloazJaMGxFQ2FJLTZFTjdCazQ1aw?oc=5"
-  },
-  {
    "ts": 1796891475.0,
    "title": "Swiss National Bank leaves SNB policy rate unchanged at 0%",
    "src": "ForexFactory",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNR0pTN2lmOVIxYUJFWWx4Qzg3ZFBmZjFUS1otTXp6b0dUdGdKMmctU3NGRHVEbmVWT1Z1M0JvUXpfT0xJZ09WVzliY09aVWg2QkYwVFVDQkw0aDNzUnZ2NE50cTBISG1PczdObm5ubXVibnk1QW1JMGtLMXhOYkxYWmx6WmMyVkE2QzlMSzNOYW1rQk5HMkZrdWxR0gGfAUFVX3lxTE9PWm9KOXJocThlNFl4WG1FY3pSaTRUc3FEV2xZYjA1SHRqNmRVTGRPdFdVMjB4emxHV0xpcU9qTWtyU1FuUkJydmxJakZEQzE2dXJ3emw5THdhNEFpSW9XazdvckYybzFSVkJBcVR6N2xSSmtGMmwxbEJlV1ByeW93OW03S2VWZkgwUmtLWDl6dXFGd1cyLURxQzVIN1BsZw?oc=5"
+  },
+  {
+   "ts": 1796885820.0,
+   "title": "Fed review: Why we question the pace of rate hikes in 2027",
+   "src": "ForexFactory",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNci0wUEkzX3owYmRGWDdQZjNZR2YtOFZzRnVIUWRNSlJnUG1falJBWGd5UHhxaC1nX1BsX21HZUtKWjZGWmUxMXB6eTNXUW5kUmg4NGZHWjVRaURPWnlpX3UxcHhwLWs4c1BUX0NKNTlybmlqdlBfdzlvTE9PajIwazlEUUlnMkXSAYwBQVVfeXFMTUpHTS1JRkVoamhYd1pScXRIQkRIUGgxZDFjbDV2eFdRa1hIeFE3WnVvT3hQSkFPaTBjUVpocG0zNlAwUl9LeWN1MHJDZWhyVjNnSVYzRVh2bDdJMndtWXY2SVBYQzI2bm9nSlRlRGt2SEd2M0VTVERsVFJUSGhKNkFHb2pQT2JkTTJ6dTY?oc=5"
+  },
+  {
+   "ts": 1796880480.0,
+   "title": "Gold is heading for its worst year since 2013 with market looking for a bottom",
+   "src": "ForexFactory",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNOUtRTkpXdTY4UEtsemE1TWRBWWlpazVydncteFFJZXJ3cHpyRkE3RXVEREFSQmdKSGt6cC1hVHRoZ3lROEpPd05ZZGc4eXhrQkhrZ0FlUGlnektXYTl6Y0pRQk5uNzNXd0ZKaFZmR2xMZ0RpVF84NW5QbjdhdmRjNk5ybzlYeW42REHSAY8BQVVfeXFMUGZmXzRTSkYtOVNnd0JIX2J0VzFTczVDUmhCT1lzamVwMjZWNFZhYVg1c3Npa1ZWWHFjdXZCY1VkN3BkSzR6WXY2Yi1KU2c5Q1FWUE9EZEtLaFVwUUpsLTFQZk05SF9mblVlSEpqM1pVZzZCbUkwUHZVUVd6bkFseDlqWVh5NGM4TnpWWHozSms?oc=5"
   }
  ],
  "sentiment": {
