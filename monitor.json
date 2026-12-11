@@ -1,14 +1,13 @@
 {
- "updated": "11-12-2026 07:16 PKT",
+ "updated": "11-12-2026 07:31 PKT",
  "gold": {
-  "price": 3650.11,
-  "open": 3763.88,
+  "price": 3652.05,
+  "open": 3773.72,
   "high": 3816.36,
   "low": 3647.64,
-  "chg": -3.02,
+  "chg": -3.22,
   "src": "XAUUSD Spot",
   "spark": [
-   3763.86,
    3767.32,
    3759.92,
    3748.16,
@@ -55,14 +54,15 @@
    3666.61,
    3662.34,
    3650.22,
-   3650.11
+   3654.02,
+   3652.05
   ]
  },
  "markets": [
   {
    "name": "Silver (fut)",
-   "price": 42.625,
-   "chg": -6.25,
+   "price": 42.785,
+   "chg": -5.9,
    "spark": [
     51.101,
     51.881,
@@ -85,12 +85,12 @@
     44.634,
     44.924,
     45.467,
-    42.625
+    42.785
    ]
   },
   {
    "name": "Dollar Index",
-   "price": 105.58,
+   "price": 105.581,
    "chg": 0.89,
    "spark": [
     102.23,
@@ -114,13 +114,13 @@
     104.64,
     104.74,
     104.65,
-    105.58
+    105.581
    ]
   },
   {
    "name": "Oil WTI",
-   "price": 80.5,
-   "chg": -1.84,
+   "price": 80.43,
+   "chg": -1.93,
    "spark": [
     86.04,
     86.53,
@@ -143,7 +143,7 @@
     81.59,
     82.29,
     82.01,
-    80.5
+    80.43
    ]
   },
   {
@@ -176,9 +176,38 @@
    ]
   },
   {
+   "name": "EUR/USD",
+   "price": 1.0778,
+   "chg": -1.05,
+   "spark": [
+    1.1095,
+    1.105,
+    1.1025,
+    1.0998,
+    1.0993,
+    1.0972,
+    1.097,
+    1.0972,
+    1.0908,
+    1.0962,
+    1.097,
+    1.0972,
+    1.0933,
+    1.0883,
+    1.0858,
+    1.0844,
+    1.0813,
+    1.0822,
+    1.0871,
+    1.0866,
+    1.0892,
+    1.0778
+   ]
+  },
+  {
    "name": "GBP/USD",
-   "price": 1.2912,
-   "chg": -1.06,
+   "price": 1.2908,
+   "chg": -1.09,
    "spark": [
     1.3277,
     1.3231,
@@ -201,13 +230,13 @@
     1.2998,
     1.3016,
     1.305,
-    1.2912
+    1.2908
    ]
   },
   {
    "name": "USD/JPY",
-   "price": 161.565,
-   "chg": 0.29,
+   "price": 161.619,
+   "chg": 0.33,
    "spark": [
     159.734,
     159.875,
@@ -230,13 +259,13 @@
     160.332,
     160.734,
     161.094,
-    161.565
+    161.619
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1452.53,
-   "chg": 0.3,
+   "price": 1454.72,
+   "chg": 0.45,
    "spark": [
     1421.45,
     1421.66,
@@ -285,13 +314,13 @@
     1447.88,
     1462.56,
     1456.56,
-    1452.53
+    1454.39
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 47027.9,
-   "chg": 0.32,
+   "price": 47003.9,
+   "chg": 0.27,
    "spark": [
     47411.1,
     47520.0,
@@ -340,7 +369,7 @@
     46866.6,
     47313.5,
     47213.0,
-    47027.9
+    47010.0
    ]
   }
  ],
@@ -357,18 +386,25 @@
  "cal_mode": "upcoming",
  "news": [
   {
-   "ts": 1796955401.694735,
+   "ts": 1796956300.793621,
+   "title": "Oil falls after US House vote to curb Iran war, Netanyahu ouster",
+   "src": "Investing.com",
+   "link": "https://www.investing.com/news/commodities-news/oil-falls-after-us-house-vote-to-curb-iran-war-netanyahu-ouster-5080882",
+   "t": "11 Dec \u00b7 07:31 AM"
+  },
+  {
+   "ts": 1796956300.793621,
    "title": "Oil prices mixed as Middle East shipping risks offset supply glu",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/oil-prices-steady-as-supply-outlook-us-inventory-build-weigh-5077925",
-   "t": "11 Dec \u00b7 07:16 AM"
+   "t": "11 Dec \u00b7 07:31 AM"
   },
   {
-   "ts": 1796955401.694735,
+   "ts": 1796956300.793621,
    "title": "Morning Bid: Fed delivers lump of coal",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/morning-bid-fed-delivers-lump-of-coal-5078948",
-   "t": "11 Dec \u00b7 07:16 AM"
+   "t": "11 Dec \u00b7 07:31 AM"
   },
   {
    "ts": 1796954158.0,
@@ -489,24 +525,6 @@
     "For markets, the main point is the direction of travel. When the last of the dovish forecasters moves to a hike, the debate shifts from whether the Fed tightens again to how many times. A March hike to 4.25% to 4.50% would match the Fed's every-other-meeting pace of recent months, and HSBC's forecast of a pause after that leaves room for the more aggressive views to prove right if core inflation does not cool as expected.",
     "The next major test is the January meeting, where several banks expect the next move. If the Fed holds then, the March meeting would come into sharper focus, and HSBC's timing would look well placed."
    ]
-  },
-  {
-   "ts": 1796936802.0,
-   "title": "Light Friday calendar after a big kiwi week: RBNZ hike no match for a surging US dollar",
-   "src": "investingLive",
-   "link": "https://investinglive.com/forex/light-friday-calendar-after-a-big-kiwi-week-rbnz-hike-no-match-for-a-surging-us-dollar/",
-   "t": "11 Dec \u00b7 02:06 AM",
-   "body": [
-    "NZD/USD looks likely to stay weak while the gap between US and New Zealand rates holds and the Fed keeps talking about more hikes. Bounces after a hawkish RBNZ may be sold into rather than chased, especially with the US dollar index at multi-month highs. The PMI matters mostly at the edges. A strong reading would support the case for a February RBNZ hike but is unlikely to turn the trend on its own. For AUD/NZD, the RBNZ's steeper projected rate path gives the kiwi some relative support on the crosses, even as it struggles against the greenback.",
-    "New Zealand's central bank did what a currency normally wants, raising rates and promising more, but with the Fed hiking too and US core inflation firming, the kiwi ended the week in the dollar's shadow.",
-    "Friday's economic calendar in Asia is about as light as it gets, though New Zealand does offer something to start the session. The Business NZ manufacturing PMI for November is due at 21:30 GMT (4:30pm US Eastern time on Thursday). The prior reading was 54.9, comfortably in expansion territory above the 50 mark. Later, Singapore's final third-quarter unemployment rate lands at 01:30 GMT (8:30pm US Eastern time), expected unchanged at 2%. That's about it.",
-    "The quiet slate is a chance to look back on what has been a big week for the New Zealand dollar, and not a kind one.",
-    "On Wednesday the Reserve Bank of New Zealand raised its Official Cash Rate by 25 basis points to 3%, as widely expected. The bank said further increases are likely to be needed, and its updated projections now point to a peak of around 3.5%. In normal times that is a currency-supportive message, and the kiwi did lift modestly on the announcement. But the bank also stressed that it would not necessarily move at every meeting and that decisions remain data dependent, which left the market with a measured, rather than urgent, tightening cycle to price.",
-    "The RBNZ's hawkishness was quickly overshadowed. Later that day the Federal Reserve hiked by 25 basis points, unanimously, and signalled more tightening ahead in 2027. Then on Thursday US November inflation data came in line with forecasts, with headline CPI at 3.7% and core at 2.9%, offering no relief to those hoping the Fed's tightening cycle is close to ending. The US dollar index pushed to a 21-month high above 105, with US equities under pressure, and the New Zealand dollar was the weakest of the major currencies against the greenback on the day, down around 1.2%. The RBNZ-driven gains were wiped out and then some.",
-    "None of this would surprise Bank of America. As we covered earlier in the week, the bank's strategists, in a note reported by Bloomberg, recommended buying dips in the US dollar. They forecast three consecutive Fed hikes, in December, January and March, and see dollar strength lasting into the second half of 2027. They also argued that dollar positioning is not crowded, leaving room for the rally to extend. The bank flagged what could turn it: an end to the Fed's hiking cycle, a slowdown in artificial intelligence investment, or lower energy prices.",
-    "For NZD traders, the problem is simple arithmetic. The RBNZ is tightening, but so is the Fed, from a higher starting point, so the interest rate gap that has weighed on the kiwi for months is not closing. Until that changes, a hike from Wellington looks more like a speed bump than a turning point.",
-    "Today's PMI is unlikely to shift that picture on its own, but a firm reading would at least support the RBNZ's view that further tightening is warranted, and that its next move is still likely to be up."
-   ]
   }
  ],
  "tweets": [
@@ -553,8 +571,9 @@
  },
  "err": [
   "FXStreet: HTTP Error 403: Forbidden",
-  "article: 2/10 no body",
+  "article: 3/10 no body",
   "ff-tweets https://www.forexfactory.com/rss: HTTP Error 403: Forbidden",
-  "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden"
+  "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden",
+  "ff-tweets google-news: HTTP Error 429: Too Many Requests"
  ]
 }
