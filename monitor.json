@@ -1,14 +1,13 @@
 {
- "updated": "11-12-2026 19:16 PKT",
+ "updated": "11-12-2026 19:31 PKT",
  "gold": {
-  "price": 3719.98,
-  "open": 3785.31,
-  "high": 3795.52,
+  "price": 3728.65,
+  "open": 3765.16,
+  "high": 3782.51,
   "low": 3642.59,
-  "chg": -1.73,
+  "chg": -0.97,
   "src": "XAUUSD Spot",
   "spark": [
-   3647.17,
    3650.15,
    3644.61,
    3649.48,
@@ -55,14 +54,44 @@
    3722.73,
    3720.3,
    3717.4,
-   3719.98
+   3727.29,
+   3728.65
   ]
  },
  "markets": [
   {
+   "name": "Silver (fut)",
+   "price": 43.76,
+   "chg": -0.33,
+   "spark": [
+    51.881,
+    49.972,
+    49.031,
+    46.785,
+    47.288,
+    44.999,
+    44.318,
+    41.035,
+    43.147,
+    40.76,
+    40.052,
+    43.167,
+    42.918,
+    42.798,
+    44.237,
+    45.926,
+    45.683,
+    44.634,
+    44.924,
+    45.467,
+    43.903,
+    43.76
+   ]
+  },
+  {
    "name": "Dollar Index",
-   "price": 105.289,
-   "chg": -0.36,
+   "price": 105.269,
+   "chg": -0.38,
    "spark": [
     102.91,
     103.17,
@@ -85,13 +114,13 @@
     104.74,
     104.65,
     105.67,
-    105.289
+    105.269
    ]
   },
   {
    "name": "Oil WTI",
-   "price": 77.49,
-   "chg": -5.4,
+   "price": 77.17,
+   "chg": -5.79,
    "spark": [
     86.53,
     88.74,
@@ -114,13 +143,13 @@
     82.29,
     82.01,
     81.91,
-    77.49
+    77.17
    ]
   },
   {
    "name": "US 10Y Yield",
-   "price": 4.891,
-   "chg": -0.77,
+   "price": 4.881,
+   "chg": -0.97,
    "spark": [
     4.998,
     5.103,
@@ -143,13 +172,13 @@
     5.004,
     4.937,
     4.929,
-    4.891
+    4.881
    ]
   },
   {
    "name": "EUR/USD",
-   "price": 1.0811,
-   "chg": -0.75,
+   "price": 1.0806,
+   "chg": -0.79,
    "spark": [
     1.1095,
     1.105,
@@ -172,13 +201,13 @@
     1.0871,
     1.0866,
     1.0892,
-    1.0811
+    1.0806
    ]
   },
   {
    "name": "GBP/USD",
-   "price": 1.2945,
-   "chg": -0.81,
+   "price": 1.2942,
+   "chg": -0.83,
    "spark": [
     1.3277,
     1.3231,
@@ -201,13 +230,13 @@
     1.2998,
     1.3016,
     1.305,
-    1.2945
+    1.2942
    ]
   },
   {
    "name": "USD/JPY",
-   "price": 161.13,
-   "chg": 0.02,
+   "price": 161.16,
+   "chg": 0.04,
    "spark": [
     159.734,
     159.875,
@@ -230,13 +259,13 @@
     160.332,
     160.734,
     161.094,
-    161.13
+    161.16
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1441.31,
-   "chg": -0.48,
+   "price": 1438.08,
+   "chg": -0.7,
    "spark": [
     1526.42,
     1507.73,
@@ -285,13 +314,13 @@
     1458.52,
     1452.02,
     1443.22,
-    1441.31
+    1438.08
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 46530.3,
-   "chg": -0.74,
+   "price": 46447.2,
+   "chg": -0.92,
    "spark": [
     50571.9,
     50668.2,
@@ -340,7 +369,7 @@
     46911.3,
     46721.9,
     46547.3,
-    46540.8
+    46447.2
    ]
   }
  ],
@@ -357,55 +386,46 @@
  "cal_mode": "upcoming",
  "news": [
   {
-   "ts": 1796998605.61207,
+   "ts": 1796999503.6541,
+   "title": "Bets on Trump tariff U-turn slash cost of aluminium for US buyers",
+   "src": "Investing.com",
+   "link": "https://www.investing.com/news/commodities-news/bets-on-trump-tariff-uturn-slash-cost-of-aluminium-for-us-buyers-5082110",
+   "t": "11 Dec \u00b7 07:31 PM"
+  },
+  {
+   "ts": 1796999503.6541,
+   "title": "IEA cuts forecast for world oil surplus in 2027 amid Ukraine, Iran conflicts",
+   "src": "Investing.com",
+   "link": "https://www.investing.com/news/commodities-news/iea-cuts-forecast-for-world-oil-surplus-in-2027-amid-ukraine-iran-conflicts-5082102",
+   "t": "11 Dec \u00b7 07:31 PM"
+  },
+  {
+   "ts": 1796999503.6541,
    "title": "Oil falls over 5% after US House vote to curb Iran war, Netanyahu ouster",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/oil-falls-after-us-house-vote-to-curb-iran-war-netanyahu-ouster-5080882",
-   "t": "11 Dec \u00b7 07:16 PM"
+   "t": "11 Dec \u00b7 07:31 PM"
   },
   {
-   "ts": 1796998605.61207,
+   "ts": 1796999503.6541,
    "title": "Morning Bid: Don\u2019t fight the Fed",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/morning-bid-dont-fight-the-fed-5081731",
-   "t": "11 Dec \u00b7 07:16 PM"
+   "t": "11 Dec \u00b7 07:31 PM"
   },
   {
-   "ts": 1796998605.61207,
+   "ts": 1796999503.6541,
    "title": "Oil tumbles 5% to lowest since August as Iran war risk premium fades",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/oil-heads-for-weekly-loss-as-supply-outlook-outweighs-middle-east-risks-5080834",
-   "t": "11 Dec \u00b7 07:16 PM"
+   "t": "11 Dec \u00b7 07:31 PM"
   },
   {
-   "ts": 1796998605.61207,
+   "ts": 1796999503.6541,
    "title": "Oil prices mixed as Middle East shipping risks offset supply glu",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/oil-prices-steady-as-supply-outlook-us-inventory-build-weigh-5077925",
-   "t": "11 Dec \u00b7 07:16 PM"
-  },
-  {
-   "ts": 1796995228.0,
-   "title": "Morning Kickstart: USD and yields move lower as stocks stabilize after Thursday\u2019s rout",
-   "src": "investingLive",
-   "link": "https://investinglive.com/technical-analysis/morning-kickstart-usd-and-yields-move-lower-as-stocks-stabilize-after-thursday-s-rout/",
-   "t": "11 Dec \u00b7 06:20 PM",
-   "body": [
-    "The US dollar is lower across the board as traders enter the final trading day of what has been an eventful week. US yields are also moving lower, while US stocks are trying to find their footing after yesterday\u2019s broad-based rout.",
-    "The Dow industrial average, S&P 500, Nasdaq Composite, Nasdaq 100 and Russell 2000 all fell by at least 2.91%. The Dow shed some 1,586 points, while the Nasdaq 100 tumbled 872 points. All 11 sectors of the S&P 500 closed lower. images.investinglive.com",
-    "Markets continue to digest Wednesday\u2019s 25-basis-point rate hike by the Federal Reserve and the prospects for additional tightening in 2027. Higher borrowing costs also raise questions about the financing of the massive capital expenditures associated with the buildout of AI infrastructure and data centers.",
-    "When the cost of money goes higher, the returns required to justify those investments go higher as well.",
-    "This morning, there is some relief from the US debt market and a sharp decline in crude oil prices. However, with the Nasdaq 100 futures implying a gain of just 80 points after yesterday\u2019s 872-point decline, the buyers still have a lot of work to do.",
-    "The CHF is the strongest and the USD is the weakest of the major currencies as the North American session gets underway.",
-    "The greenback is giving back some of yesterday\u2019s gains, with the largest declines coming against the CHF, NZD and EUR.",
-    "Interestingly, the CAD is also moving higher against the USD despite the sharp decline in crude oil prices. That speaks to the broad-based nature of the dollar selling this morning.",
-    "Looking at the low-to-high trading ranges for the major currency pairs versus their respective 22-day average trading ranges shows that most of the pairs have already completed a normal day's worth of trading activity. Does the trends continue is what traders will be pondering with the greater than average moves so far in most of the major currency pairs.",
-    "The USDCHF leads the way with a trading range of 162% of its average over the last 22 trading days. The NZDUSD and EURUSD have also comfortably exceeded their respective averages.",
-    "The USDJPY is the only pair that has yet to complete its average trading range.",
-    "A lot of the activity has already taken place in the Asian and European sessions. That increases the importance of the technical levels as traders enter the North American session.",
-    "Of course, there is nothing that says a currency pair cannot trade 150%, 200% or more of its average trading range. However, if you are looking to chase a move that has already extended well beyond its average, you want to have a good reason to do so and a technical level to define and limit your risk.",
-    "The focus will increasingly shift toward the Bank of Japan as we head into next week."
-   ]
+   "t": "11 Dec \u00b7 07:31 PM"
   },
   {
    "ts": 1796988295.0,
@@ -480,21 +500,6 @@
     "On the 1 hour chart, we have a resistance zone around the 3,750 level where the price got rejected from several times in the past days. If the price gets there, we can expect the sellers to step in, with a defined risk above the resistance, to position for a drop into the 3,500 level, with the 3,600 support as the first target. The buyers, on the other hand, will want to see the price breaking higher to increase the bullish bets into the downward trendline next. The red lines define the average daily range for today.",
     "Today we conclude the week with a few Fed speakers likely commenting on the US CPI data and the FOMC decision. Keep also an eye on potentially positive US-Iran news."
    ]
-  },
-  {
-   "ts": 1796975143.0,
-   "title": "French inflation falls back below 3% in November",
-   "src": "investingLive",
-   "link": "https://investinglive.com/news/french-inflation-falls-back-below-3-in-november/",
-   "t": "11 Dec \u00b7 12:45 PM",
-   "body": [
-    "French inflation pressures are seen easing further in November, with headline annual inflation dropping back below 3%. The final estimates mark a slightly lower revision but the trend is all the same as what we saw with the initial report.",
-    "Of note, energy price inflation was the main culprit for the easing in price pressures - slowing down after four consecutive months of acceleration. French energy prices still increased by 18.6% in November compared to the same month last year but that is still softer than the 24.1% estimate in October.",
-    "Adding to this though, there is also a further slowdown in services inflation. Of note, services prices increased by 2.3% in November compared to the same month last year but that is down from the 2.6% estimate in October. In turn, that is also dragging down core prices as French core annual inflation dropped to 1.5% in November from 1.7% in October.",
-    "From the perspective of the ECB, the latter developments are arguably more reassuring. Energy prices can be rather fickle but easing services and core inflation suggest that underlying price pressures in France are also softening.",
-    "That won't necessarily settle the monetary policy debate for the euro area as a whole but it does offer some encouragement that elevated headline inflation is not being accompanied by a renewed build-up in underlying price pressures in France.",
-    "The timing is also a little convenient as we are starting to see the euro area economy slow as well, although the risk to inflation is still the potential for second-round effects to materialise. And that is something that policymakers need to be mindful about going into next year."
-   ]
   }
  ],
  "tweets": [
@@ -523,16 +528,16 @@
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNR0pTN2lmOVIxYUJFWWx4Qzg3ZFBmZjFUS1otTXp6b0dUdGdKMmctU3NGRHVEbmVWT1Z1M0JvUXpfT0xJZ09WVzliY09aVWg2QkYwVFVDQkw0aDNzUnZ2NE50cTBISG1PczdObm5ubXVibnk1QW1JMGtLMXhOYkxYWmx6WmMyVkE2QzlMSzNOYW1rQk5HMkZrdWxR0gGfAUFVX3lxTE9PWm9KOXJocThlNFl4WG1FY3pSaTRUc3FEV2xZYjA1SHRqNmRVTGRPdFdVMjB4emxHV0xpcU9qTWtyU1FuUkJydmxJakZEQzE2dXJ3emw5THdhNEFpSW9XazdvckYybzFSVkJBcVR6N2xSSmtGMmwxbEJlV1ByeW93OW03S2VWZkgwUmtLWDl6dXFGd1cyLURxQzVIN1BsZw?oc=5"
   },
   {
-   "ts": 1796885820.0,
-   "title": "Fed review: Why we question the pace of rate hikes in 2027",
-   "src": "ForexFactory",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNci0wUEkzX3owYmRGWDdQZjNZR2YtOFZzRnVIUWRNSlJnUG1falJBWGd5UHhxaC1nX1BsX21HZUtKWjZGWmUxMXB6eTNXUW5kUmg4NGZHWjVRaURPWnlpX3UxcHhwLWs4c1BUX0NKNTlybmlqdlBfdzlvTE9PajIwazlEUUlnMkXSAYwBQVVfeXFMTUpHTS1JRkVoamhYd1pScXRIQkRIUGgxZDFjbDV2eFdRa1hIeFE3WnVvT3hQSkFPaTBjUVpocG0zNlAwUl9LeWN1MHJDZWhyVjNnSVYzRVh2bDdJMndtWXY2SVBYQzI2bm9nSlRlRGt2SEd2M0VTVERsVFJUSGhKNkFHb2pQT2JkTTJ6dTY?oc=5"
-  },
-  {
    "ts": 1796880480.0,
    "title": "Gold is heading for its worst year since 2013 with market looking for a bottom",
    "src": "ForexFactory",
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNOUtRTkpXdTY4UEtsemE1TWRBWWlpazVydncteFFJZXJ3cHpyRkE3RXVEREFSQmdKSGt6cC1hVHRoZ3lROEpPd05ZZGc4eXhrQkhrZ0FlUGlnektXYTl6Y0pRQk5uNzNXd0ZKaFZmR2xMZ0RpVF84NW5QbjdhdmRjNk5ybzlYeW42REHSAY8BQVVfeXFMUGZmXzRTSkYtOVNnd0JIX2J0VzFTczVDUmhCT1lzamVwMjZWNFZhYVg1c3Npa1ZWWHFjdXZCY1VkN3BkSzR6WXY2Yi1KU2c5Q1FWUE9EZEtLaFVwUUpsLTFQZk05SF9mblVlSEpqM1pVZzZCbUkwUHZVUVd6bkFseDlqWVh5NGM4TnpWWHozSms?oc=5"
+  },
+  {
+   "ts": 1796878320.0,
+   "title": "Gold 1M Scalping: Catching Fresh Momentum",
+   "src": "ForexFactory",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMHRpMElkSjhiZjB1LXNBbWc2MTNPbHVJMWgzUkZBcEFNMXVqQXY5T25yd3IyaFNkRHpjbV8zNU1mU3hwZlFkMF9NUEI0V3ZyazM4eURWQnpmZlZOMDFKTFAwZkVzNjZ5U1h3aUtweUxzdjJfZGp2akV4VzExN0FteWtQMlF1VFBfb3lDMg?oc=5"
   }
  ],
  "sentiment": {
@@ -541,9 +546,8 @@
  },
  "err": [
   "FXStreet: HTTP Error 403: Forbidden",
-  "article: 4/10 no body",
+  "article: 6/10 no body",
   "ff-tweets https://www.forexfactory.com/rss: HTTP Error 403: Forbidden",
-  "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden",
-  "ff-tweets google-news: HTTP Error 429: Too Many Requests"
+  "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden"
  ]
 }
