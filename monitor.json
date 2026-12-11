@@ -1,14 +1,13 @@
 {
- "updated": "11-12-2026 14:01 PKT",
+ "updated": "11-12-2026 14:16 PKT",
  "gold": {
-  "price": 3710.43,
-  "open": 3767.28,
+  "price": 3728.63,
+  "open": 3766.21,
   "high": 3816.36,
   "low": 3642.59,
-  "chg": -1.51,
+  "chg": -1.0,
   "src": "XAUUSD Spot",
   "spark": [
-   3688.0,
    3684.16,
    3684.06,
    3683.65,
@@ -55,14 +54,15 @@
    3708.68,
    3710.77,
    3712.58,
-   3710.43
+   3727.18,
+   3728.63
   ]
  },
  "markets": [
   {
    "name": "Silver (fut)",
-   "price": 43.635,
-   "chg": -0.61,
+   "price": 43.66,
+   "chg": -0.55,
    "spark": [
     51.881,
     49.972,
@@ -85,13 +85,13 @@
     44.924,
     45.467,
     43.903,
-    43.635
+    43.66
    ]
   },
   {
    "name": "Dollar Index",
-   "price": 105.097,
-   "chg": -0.54,
+   "price": 105.065,
+   "chg": -0.57,
    "spark": [
     102.91,
     103.17,
@@ -114,13 +114,13 @@
     104.74,
     104.65,
     105.67,
-    105.097
+    105.065
    ]
   },
   {
    "name": "Oil WTI",
-   "price": 77.92,
-   "chg": -4.87,
+   "price": 77.99,
+   "chg": -4.79,
    "spark": [
     86.53,
     88.74,
@@ -143,7 +143,7 @@
     82.29,
     82.01,
     81.91,
-    77.92
+    77.99
    ]
   },
   {
@@ -177,8 +177,8 @@
   },
   {
    "name": "EUR/USD",
-   "price": 1.0837,
-   "chg": -0.51,
+   "price": 1.0833,
+   "chg": -0.54,
    "spark": [
     1.1095,
     1.105,
@@ -201,13 +201,13 @@
     1.0871,
     1.0866,
     1.0892,
-    1.0837
+    1.0833
    ]
   },
   {
    "name": "GBP/USD",
-   "price": 1.2968,
-   "chg": -0.63,
+   "price": 1.2964,
+   "chg": -0.66,
    "spark": [
     1.3277,
     1.3231,
@@ -230,12 +230,12 @@
     1.2998,
     1.3016,
     1.305,
-    1.2968
+    1.2964
    ]
   },
   {
    "name": "USD/JPY",
-   "price": 161.062,
+   "price": 161.063,
    "chg": -0.02,
    "spark": [
     159.734,
@@ -259,13 +259,13 @@
     160.332,
     160.734,
     161.094,
-    161.062
+    161.063
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1436.0,
-   "chg": -0.85,
+   "price": 1441.67,
+   "chg": -0.45,
    "spark": [
     1446.85,
     1441.87,
@@ -314,13 +314,13 @@
     1447.5,
     1432.35,
     1437.57,
-    1436.0
+    1441.67
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 46392.9,
-   "chg": -1.03,
+   "price": 46539.5,
+   "chg": -0.72,
    "spark": [
     48543.6,
     48561.8,
@@ -369,7 +369,7 @@
     46798.8,
     46250.6,
     46473.8,
-    46392.9
+    46538.1
    ]
   }
  ],
@@ -386,25 +386,44 @@
  "cal_mode": "upcoming",
  "news": [
   {
-   "ts": 1796979699.251672,
-   "title": "Oil falls 5% after US House vote to curb Iran war, Netanyahu ouster",
+   "ts": 1796980602.059212,
+   "title": "Oil falls after US House vote to curb Iran war, Netanyahu ouster",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/oil-falls-after-us-house-vote-to-curb-iran-war-netanyahu-ouster-5080882",
-   "t": "11 Dec \u00b7 02:01 PM"
+   "t": "11 Dec \u00b7 02:16 PM"
   },
   {
-   "ts": 1796979699.251672,
+   "ts": 1796980602.059212,
+   "title": "Oil tumbles 5% to lowest since August as Iran war risk premium fades",
+   "src": "Investing.com",
+   "link": "https://www.investing.com/news/commodities-news/oil-heads-for-weekly-loss-as-supply-outlook-outweighs-middle-east-risks-5080834",
+   "t": "11 Dec \u00b7 02:16 PM"
+  },
+  {
+   "ts": 1796980602.059212,
    "title": "Oil prices mixed as Middle East shipping risks offset supply glu",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/oil-prices-steady-as-supply-outlook-us-inventory-build-weigh-5077925",
-   "t": "11 Dec \u00b7 02:01 PM"
+   "t": "11 Dec \u00b7 02:16 PM"
   },
   {
-   "ts": 1796979699.251672,
-   "title": "Morning Bid: Fed delivers lump of coal",
-   "src": "Investing.com",
-   "link": "https://www.investing.com/news/commodities-news/morning-bid-fed-delivers-lump-of-coal-5078948",
-   "t": "11 Dec \u00b7 02:01 PM"
+   "ts": 1796979489.0,
+   "title": "Gold hit by liquidation flows as equity selloff deepens, while Eisenkot raises hopes of Iran de-escalation",
+   "src": "investingLive",
+   "link": "https://investinglive.com/commodities/gold-hit-by-liquidation-flows-as-equity-selloff-deepens-while-eisenkot-raises-hopes-of-iran-de-escalation/",
+   "t": "11 Dec \u00b7 01:58 PM",
+   "body": [
+    "Gold came under pressure yesterday as the stock market selloff likely triggered some liquidation in precious metals, a pattern we\u2019ve already seen during previous equity market downturns.",
+    "It\u2019s hard to find a clear catalyst for the stock market selloff though. It should have happened immediately after the hawkish FOMC decision and Warsh\u2019s remarks, but instead, equities started falling about an hour after the US CPI data came in broadly as expected.",
+    "Anyway, the stock market weakness continues to be a drag on gold but there are also some positive developments that could support the precious metal. In fact, the US dollar and real yields have been falling notably this morning.",
+    "This is in part the consequence of a dovish repricing on increased growth concerns due to the stock market weakness. But there\u2019s also another potential driver, and that is the selloff in oil prices after Eisenkot was sworn in as Israel\u2019s 15th prime minister yesterday after winning the confidence vote.",
+    "Eisenkot has been less hawkish than Netanyahu. He previously said that he sees no imminent need to restart strikes on Iran, which Netanyahu has lobbied for. The market therefore might be betting on a broad de-escalation and potentially an end to the war, and maybe even the reopening of the Strait of Hormuz.",
+    "This could be positive for gold as US dollar and real yields will likely fall on a dovish repricing in interest rate expectations, while an improving growth outlook should support the stock market.",
+    "On the daily chart, we can see that gold (CFD contract) dropped yesterday likely due to equity-driven liquidations. The price is now trading right in the middle of the major downward trendline and the key 3,500 support, so there\u2019s not much we can glean from this timeframe. We need to zoom in to see some more details.",
+    "On the 4 hour chart, we can see the price broke below the upward trendline and extended the drop as more sellers piled in to target the 3,500 level. The price bounced near the 3,600 swing point which could now act as support. If we get another dip into the support, we can expect the buyers to step in there, with a defined risk below it, to position for a rally into the downward trendline. The sellers, on the other hand, will look for a break lower to increase the bearish bets into the 3,500 level next.",
+    "On the 1 hour chart, we have a resistance zone around the 3,750 level where the price got rejected from several times in the past days. If the price gets there, we can expect the sellers to step in, with a defined risk above the resistance, to position for a drop into the 3,500 level, with the 3,600 support as the first target. The buyers, on the other hand, will want to see the price breaking higher to increase the bullish bets into the downward trendline next. The red lines define the average daily range for today.",
+    "Today we conclude the week with a few Fed speakers likely commenting on the US CPI data and the FOMC decision. Keep also an eye on potentially positive US-Iran news."
+   ]
   },
   {
    "ts": 1796975143.0,
@@ -516,17 +535,6 @@
     "The muted reaction reflects how hard it is to fight the interest rate gap. With the Fed hiking and signalling more, the difference between US and Japanese rates continues to favour the dollar, even with the Bank of Japan expected to raise rates as well. Verbal warnings can slow the yen's fall, but they rarely reverse it unless they are backed by action or a change in the rate outlook.",
     "Traders are also watching for signs of what officials call excessive volatility. A rapid move toward 162 or beyond, particularly in thin trading, would raise the risk of intervention. For now, the yen remains weak, and the warnings are getting louder."
    ]
-  },
-  {
-   "ts": 1796951783.0,
-   "title": "PBOC sets USD/ CNY reference rate for today at 6.7088 (vs. estimate at 6.6902)",
-   "src": "investingLive",
-   "link": "https://investinglive.com/central-banks/pboc-sets-usd-cny-reference-rate-for-today-at-6-7088-vs-estimate-at-6-6902/",
-   "t": "11 Dec \u00b7 06:16 AM",
-   "body": [
-    "The PBOC allows the yuan to fluctuate within a +/- 2% range, around this reference rate. More here on this.",
-    "PBOC injects 256 billion yuan of overnight reverse repurchase operations, rate 1.25%"
-   ]
   }
  ],
  "tweets": [
@@ -541,6 +549,12 @@
    "title": "Swiss National Bank leaves SNB policy rate unchanged at 0%",
    "src": "ForexFactory",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNR0pTN2lmOVIxYUJFWWx4Qzg3ZFBmZjFUS1otTXp6b0dUdGdKMmctU3NGRHVEbmVWT1Z1M0JvUXpfT0xJZ09WVzliY09aVWg2QkYwVFVDQkw0aDNzUnZ2NE50cTBISG1PczdObm5ubXVibnk1QW1JMGtLMXhOYkxYWmx6WmMyVkE2QzlMSzNOYW1rQk5HMkZrdWxR0gGfAUFVX3lxTE9PWm9KOXJocThlNFl4WG1FY3pSaTRUc3FEV2xZYjA1SHRqNmRVTGRPdFdVMjB4emxHV0xpcU9qTWtyU1FuUkJydmxJakZEQzE2dXJ3emw5THdhNEFpSW9XazdvckYybzFSVkJBcVR6N2xSSmtGMmwxbEJlV1ByeW93OW03S2VWZkgwUmtLWDl6dXFGd1cyLURxQzVIN1BsZw?oc=5"
+  },
+  {
+   "ts": 1796885820.0,
+   "title": "Fed review: Why we question the pace of rate hikes in 2027",
+   "src": "ForexFactory",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNci0wUEkzX3owYmRGWDdQZjNZR2YtOFZzRnVIUWRNSlJnUG1falJBWGd5UHhxaC1nX1BsX21HZUtKWjZGWmUxMXB6eTNXUW5kUmg4NGZHWjVRaURPWnlpX3UxcHhwLWs4c1BUX0NKNTlybmlqdlBfdzlvTE9PajIwazlEUUlnMkXSAYwBQVVfeXFMTUpHTS1JRkVoamhYd1pScXRIQkRIUGgxZDFjbDV2eFdRa1hIeFE3WnVvT3hQSkFPaTBjUVpocG0zNlAwUl9LeWN1MHJDZWhyVjNnSVYzRVh2bDdJMndtWXY2SVBYQzI2bm9nSlRlRGt2SEd2M0VTVERsVFJUSGhKNkFHb2pQT2JkTTJ6dTY?oc=5"
   },
   {
    "ts": 1796880480.0,
@@ -559,12 +573,6 @@
    "title": "U.S. cannot bring troops back home as Iran must not have a nuclear weapon, Trump says",
    "src": "ForexFactory",
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTng1S2xrNDhCa3VDalg4cjlpOXphR0t1UTZQeklLMmhRYzJaeXBVbl9BS05SeUdxYWR5OUg3YzhKSDMwbFdfVUZrMUl1TGxSX1V0ZWpaaHFGd1YycmVWWk5HMDJDS1BQdmg5ZUtPUnJUOGp6NUhDM2N6VDJKMjJLdnRIVzJ3UUJnVXfSAY8BQVVfeXFMTnJCV04yalpsaHhDc2xGQWdlLUFKaEJYTUpnWk9QRXZPRS1yRWVMd2pIQndQYnRlc3pxd2UwaHBDQkRqUUU4QnI3SlRqMEZScWtNN3dMc2tjdEZIQ0NIUml2RlpocHJUdTRuZ2NSY2R2YXRXTkI5T1hERkQzeWpuTTBoLXJqQVd0MUsyTkxHaFE?oc=5"
-  },
-  {
-   "ts": 1796868840.0,
-   "title": "AUD/USD Outlook: Relative Rates, Risk Appetite Fuel Downside Risks",
-   "src": "ForexFactory",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQenlyWmI4RmNvYXZuTGR3VUNGRVNxdDVKckIyc2c0VERQMkpTeHJoQnFwWHZaSHBnZVpjRnFtWTE3NjIzRC13YUEwSGdqX0ZROXBrVFJmTndrYWFRWnN2ekFKVWRsdWxxXzUwaHowRVMwRUc4Z0gzSDJIaWNiMDlqU0VOU3FhaE5ncC1zdDVuRDNSRFp4RHZPQ2JvUHNpMmxu0gGmAUFVX3lxTE9oM3UtbW1aTUlySDVfSmZyU1pWMGc3OG5Fcmh4SlZYZEpJTjRiUEpBLVZCMmhmR2daUmJXc1I0SF9NNmI5UlpiZzR0dnI0a2ZMczA1dEtNNDFlTUk1eUVpcEVnMWVJdVZ2YUdXaGJxUWxCQjdCSkYtTmtEdHNWZnA4YlRob2ZFNFZybDdOdkhEMF9ZcnNzVTNlQzYySDhyNW9fM2FtSHc?oc=5"
   }
  ],
  "sentiment": {
