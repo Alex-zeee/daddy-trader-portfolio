@@ -1,14 +1,13 @@
 {
- "updated": "11-12-2026 11:16 PKT",
+ "updated": "11-12-2026 11:31 PKT",
  "gold": {
-  "price": 3650.94,
-  "open": 3777.11,
+  "price": 3650.28,
+  "open": 3776.53,
   "high": 3816.36,
   "low": 3642.59,
   "chg": -3.34,
   "src": "XAUUSD Spot",
   "spark": [
-   3722.61,
    3717.51,
    3710.3,
    3708.87,
@@ -55,14 +54,15 @@
    3648.25,
    3654.14,
    3649.9,
-   3650.94
+   3652.83,
+   3650.28
   ]
  },
  "markets": [
   {
    "name": "Silver (fut)",
-   "price": 42.86,
-   "chg": -2.38,
+   "price": 42.75,
+   "chg": -2.63,
    "spark": [
     51.881,
     49.972,
@@ -85,13 +85,13 @@
     44.924,
     45.467,
     43.903,
-    42.86
+    42.75
    ]
   },
   {
    "name": "Dollar Index",
-   "price": 105.614,
-   "chg": -0.05,
+   "price": 105.569,
+   "chg": -0.1,
    "spark": [
     102.91,
     103.17,
@@ -114,36 +114,7 @@
     104.74,
     104.65,
     105.67,
-    105.614
-   ]
-  },
-  {
-   "name": "Oil WTI",
-   "price": 79.22,
-   "chg": -3.28,
-   "spark": [
-    86.53,
-    88.74,
-    88.56,
-    85.72,
-    86.01,
-    83.26,
-    83.21,
-    83.98,
-    80.17,
-    82.05,
-    83.68,
-    83.08,
-    82.4,
-    86.41,
-    86.99,
-    84.36,
-    83.15,
-    81.59,
-    82.29,
-    82.01,
-    81.91,
-    79.22
+    105.569
    ]
   },
   {
@@ -173,6 +144,35 @@
     5.004,
     4.937,
     4.929
+   ]
+  },
+  {
+   "name": "EUR/USD",
+   "price": 1.0777,
+   "chg": -1.06,
+   "spark": [
+    1.1095,
+    1.105,
+    1.1025,
+    1.0998,
+    1.0993,
+    1.0972,
+    1.097,
+    1.0972,
+    1.0908,
+    1.0962,
+    1.097,
+    1.0972,
+    1.0933,
+    1.0883,
+    1.0858,
+    1.0844,
+    1.0813,
+    1.0822,
+    1.0871,
+    1.0866,
+    1.0892,
+    1.0777
    ]
   },
   {
@@ -206,8 +206,8 @@
   },
   {
    "name": "USD/JPY",
-   "price": 161.529,
-   "chg": 0.27,
+   "price": 161.484,
+   "chg": 0.24,
    "spark": [
     159.734,
     159.875,
@@ -230,13 +230,13 @@
     160.332,
     160.734,
     161.094,
-    161.529
+    161.484
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1441.06,
-   "chg": -0.5,
+   "price": 1443.59,
+   "chg": -0.32,
    "spark": [
     1437.24,
     1443.42,
@@ -285,13 +285,13 @@
     1448.15,
     1450.28,
     1443.41,
-    1441.06
+    1443.59
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 46540.8,
-   "chg": -0.72,
+   "price": 46650.4,
+   "chg": -0.48,
    "spark": [
     48231.0,
     48516.5,
@@ -340,7 +340,7 @@
     46613.7,
     46660.8,
     46571.5,
-    46560.3
+    46652.5
    ]
   }
  ],
@@ -357,25 +357,25 @@
  "cal_mode": "upcoming",
  "news": [
   {
-   "ts": 1796969803.717163,
+   "ts": 1796970703.721426,
    "title": "Oil falls after US House vote to curb Iran war, Netanyahu ouster",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/oil-falls-after-us-house-vote-to-curb-iran-war-netanyahu-ouster-5080882",
-   "t": "11 Dec \u00b7 11:16 AM"
+   "t": "11 Dec \u00b7 11:31 AM"
   },
   {
-   "ts": 1796969803.717163,
+   "ts": 1796970703.721426,
    "title": "Oil prices mixed as Middle East shipping risks offset supply glu",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/oil-prices-steady-as-supply-outlook-us-inventory-build-weigh-5077925",
-   "t": "11 Dec \u00b7 11:16 AM"
+   "t": "11 Dec \u00b7 11:31 AM"
   },
   {
-   "ts": 1796969803.717163,
+   "ts": 1796970703.721426,
    "title": "Morning Bid: Fed delivers lump of coal",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/morning-bid-fed-delivers-lump-of-coal-5078948",
-   "t": "11 Dec \u00b7 11:16 AM"
+   "t": "11 Dec \u00b7 11:31 AM"
   },
   {
    "ts": 1796963717.0,
@@ -546,6 +546,7 @@
   "FXStreet: HTTP Error 403: Forbidden",
   "article: 3/10 no body",
   "ff-tweets https://www.forexfactory.com/rss: HTTP Error 403: Forbidden",
-  "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden"
+  "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden",
+  "ff-tweets google-news: HTTP Error 429: Too Many Requests"
  ]
 }
