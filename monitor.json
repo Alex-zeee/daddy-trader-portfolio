@@ -1,14 +1,13 @@
 {
- "updated": "13-12-2026 03:46 PKT",
+ "updated": "13-12-2026 04:01 PKT",
  "gold": {
-  "price": 3729.39,
-  "open": 3729.02,
+  "price": 3729.64,
+  "open": 3729.0,
   "high": 3730.65,
   "low": 3725.92,
-  "chg": 0.01,
+  "chg": 0.02,
   "src": "XAUUSD Spot",
   "spark": [
-   3729.08,
    3729.1,
    3728.99,
    3728.98,
@@ -55,7 +54,8 @@
    3729.39,
    3729.5,
    3729.5,
-   3729.39
+   3729.61,
+   3729.64
   ]
  },
  "markets": [
@@ -261,10 +261,9 @@
   },
   {
    "name": "Ethereum",
-   "price": 1469.41,
-   "chg": 1.42,
+   "price": 1464.0,
+   "chg": 1.05,
    "spark": [
-    1447.88,
     1462.56,
     1456.56,
     1448.01,
@@ -311,15 +310,15 @@
     1463.12,
     1462.56,
     1467.05,
-    1469.41
+    1468.41,
+    1464.0
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 48051.5,
-   "chg": 2.38,
+   "price": 47887.2,
+   "chg": 2.03,
    "spark": [
-    46866.6,
     47313.5,
     47213.0,
     46707.8,
@@ -366,7 +365,8 @@
     47753.8,
     47792.1,
     47986.9,
-    48051.5
+    48024.8,
+    47887.2
    ]
   }
  ],
@@ -423,32 +423,32 @@
  "cal_mode": "past",
  "news": [
   {
-   "ts": 1797115603.517663,
+   "ts": 1797116505.49805,
    "title": "Why silver must wait until next summer to outshine gold: strategist",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/why-silver-must-wait-until-next-summer-to-outshine-gold-strategist-5083632",
-   "t": "13 Dec \u00b7 03:46 AM"
+   "t": "13 Dec \u00b7 04:01 AM"
   },
   {
-   "ts": 1797115603.517663,
+   "ts": 1797116505.49805,
    "title": "Oil falls on US House vote to curb Iran war, Netanyahu departure",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/oil-falls-after-us-house-vote-to-curb-iran-war-netanyahu-ouster-5080882",
-   "t": "13 Dec \u00b7 03:46 AM"
+   "t": "13 Dec \u00b7 04:01 AM"
   },
   {
-   "ts": 1797115603.517663,
+   "ts": 1797116505.49805,
    "title": "Oil plummets 6% to lowest since August as Iran war risk premium fades",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/oil-heads-for-weekly-loss-as-supply-outlook-outweighs-middle-east-risks-5080834",
-   "t": "13 Dec \u00b7 03:46 AM"
+   "t": "13 Dec \u00b7 04:01 AM"
   },
   {
-   "ts": 1797115603.517663,
+   "ts": 1797116505.49805,
    "title": "Iran announces second shutdown on Saturday to face gas shortages, flu spread",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/iran-announces-second-shutdown-on-saturday-to-face-gas-shortages-flu-spread-5082567",
-   "t": "13 Dec \u00b7 03:46 AM"
+   "t": "13 Dec \u00b7 04:01 AM"
   },
   {
    "ts": 1797027553.0,
@@ -565,6 +565,12 @@
  ],
  "tweets": [
   {
+   "ts": 1797060826.0,
+   "title": "Fed's Waller: Supported a 25 bps hike because dot plot showed an appropriately hawkish signal",
+   "src": "ForexFactory",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQT2Yyc3VqR1U3Nzh1RnE5OExhRm4wUlVBUjB5LXdvcG5iOElrcjNyeW5QaDFLMmpmM0FjRFJUWDczUmMwT05nMVdBWDJiNEtRendYc3JOUzAzV1VxVGhQNWhSVEg4WS1tdE9zNjBlZzJHTmZhTWFYXzRQUWdORzMzLVRtYXhxQzBtM3ZqeDZB0gGTAUFVX3lxTE5zU0dJODM5bWhOQTlHRDhOZmJOYVFoN3EzeFpaYVFJVHpPeGo0bzA2UXQ1bXYxRy1vYWxILVVXQ01IeDlkSVNXNWR4UE1GMUZadUVvdmxOUjhfbW1ZY0tfM0piczJfSnlteDF5WFEtOVcySUVkYmV0dzFHb2YxeXVSaktMZGhvRnhxSGZBeUprNDFrYw?oc=5"
+  },
+  {
    "ts": 1797058140.0,
    "title": "Canadian household net wealth dips as real estate drag meets softer income growth",
    "src": "ForexFactory",
@@ -593,12 +599,6 @@
    "title": "The Conference Board Leading Economic Index (LEI) for Australia Ticked Up in October",
    "src": "ForexFactory",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbTNkVHZ0NUxjSFllSW1zeVNQXzdQR05ZZVJxNmtvVnV2Snh5cXIxaUQ3MEUydGlpQ0t1RjI2SDNWM2VJWE9MZGo3Z2llV3FyYzJFTzA2SHlqajdfdlM1emVIQkEzV1o0MWdMMDVXclhYVGt6X1RILWpTd05CVDFlS1B2eDFvQ3prRl8ycGN3QkMyWElaUE1OZ9IBngFBVV95cUxQdlRHbXlTUW1CU3k2WWVub0xSc3FNUGl3X0dNb0ZzUVhSdE5GOFp2Z3VPRGEtYXAtUmdfRVFnS2t0VWFpeWdJclVHS0RfM0luTWFYMW15bDBFQlpGX1pzUFVzSUVaR2hNMWxOUnlhSHFjYm9QYnRNMFFQQ0pJYXg3bDlYZVJZMGxEc2wwZ1dFTXR3dEdMSHFNdy1xZ1Vxdw?oc=5"
-  },
-  {
-   "ts": 1796985754.0,
-   "title": "China Says To Ensure Stable Economy Nexy Year",
-   "src": "ForexFactory",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdC1YZFpHMzVDYUZvT1g1QVVEOEZ4ejNRSks2Q0JLYUUwSktCVEFuZ05JMUs1emdYTWlhVEUyaHF4WWpxMG5tZkdlNUgxS0lyLUU1WGdxTlZ4Z2RfallhQUFidWp0MXI2N29OWTRmN2IxR3ZxU3hYckRyTWs3VTRDaU9uczQ4T1hFeUlOaUlSeG3SAZYBQVVfeXFMUGdzWTREQWIzYWFCbmhLNkJoaVRKZG44UDdMWlhRY0tnZzVqSU94QjlBbHBYLXdfVTNsVVNrSXVkVjdaZDlVeDA1dXF4Rk5fMHZPcnRyWVNnZ1E1UXNHUXdhczdLZDY0cEg4NDQtODJWS2tjZWRMUlA4ZGRZenJ1WGJWcWFNajgzeGdULWNEOV80TndUVXR3?oc=5"
   }
  ],
  "sentiment": {
