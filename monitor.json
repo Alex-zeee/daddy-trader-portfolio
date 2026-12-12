@@ -1,14 +1,13 @@
 {
- "updated": "12-12-2026 17:01 PKT",
+ "updated": "12-12-2026 17:16 PKT",
  "gold": {
-  "price": 3729.08,
-  "open": 3731.81,
+  "price": 3729.0,
+  "open": 3728.34,
   "high": 3733.43,
   "low": 3684.87,
-  "chg": -0.07,
+  "chg": 0.02,
   "src": "XAUUSD Spot",
   "spark": [
-   3728.7,
    3729.07,
    3729.08,
    3729.04,
@@ -55,7 +54,8 @@
    3729.1,
    3728.99,
    3728.98,
-   3729.08
+   3729.06,
+   3729.0
   ]
  },
  "markets": [
@@ -85,6 +85,34 @@
     45.467,
     43.903,
     43.292
+   ]
+  },
+  {
+   "name": "Dollar Index",
+   "price": 105.51,
+   "chg": -0.15,
+   "spark": [
+    103.17,
+    103.41,
+    103.55,
+    103.49,
+    103.86,
+    103.9,
+    103.81,
+    104.32,
+    103.81,
+    103.67,
+    104.01,
+    104.39,
+    104.72,
+    104.84,
+    105.04,
+    104.9,
+    104.64,
+    104.74,
+    104.65,
+    105.67,
+    105.51
    ]
   },
   {
@@ -233,8 +261,8 @@
   },
   {
    "name": "Ethereum",
-   "price": 1463.42,
-   "chg": 1.01,
+   "price": 1463.91,
+   "chg": 1.04,
    "spark": [
     1469.88,
     1463.5,
@@ -283,13 +311,13 @@
     1462.38,
     1462.88,
     1463.29,
-    1463.42
+    1463.91
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 47644.0,
-   "chg": 1.52,
+   "price": 47649.9,
+   "chg": 1.53,
    "spark": [
     48128.1,
     47865.8,
@@ -338,7 +366,7 @@
     47622.7,
     47692.9,
     47639.9,
-    47644.0
+    47649.9
    ]
   }
  ],
@@ -395,39 +423,39 @@
  "cal_mode": "past",
  "news": [
   {
-   "ts": 1797076903.276162,
+   "ts": 1797077802.761949,
    "title": "Oil falls on US House vote to curb Iran war, Netanyahu departure",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/oil-falls-after-us-house-vote-to-curb-iran-war-netanyahu-ouster-5080882",
-   "t": "12 Dec \u00b7 05:01 PM"
+   "t": "12 Dec \u00b7 05:16 PM"
   },
   {
-   "ts": 1797076903.276162,
+   "ts": 1797077802.761949,
    "title": "Oil plummets 6% to lowest since August as Iran war risk premium fades",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/oil-heads-for-weekly-loss-as-supply-outlook-outweighs-middle-east-risks-5080834",
-   "t": "12 Dec \u00b7 05:01 PM"
+   "t": "12 Dec \u00b7 05:16 PM"
   },
   {
-   "ts": 1797076903.276162,
+   "ts": 1797077802.761949,
    "title": "Iran announces second shutdown on Saturday to face gas shortages, flu spread",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/iran-announces-second-shutdown-on-saturday-to-face-gas-shortages-flu-spread-5082567",
-   "t": "12 Dec \u00b7 05:01 PM"
+   "t": "12 Dec \u00b7 05:16 PM"
   },
   {
-   "ts": 1797076903.276162,
+   "ts": 1797077802.761949,
    "title": "Bets on Trump tariff U-turn slash cost of aluminium for US buyers",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/bets-on-trump-tariff-uturn-slash-cost-of-aluminium-for-us-buyers-5082110",
-   "t": "12 Dec \u00b7 05:01 PM"
+   "t": "12 Dec \u00b7 05:16 PM"
   },
   {
-   "ts": 1797076903.276162,
+   "ts": 1797077802.761949,
    "title": "IEA cuts forecast for world oil surplus in 2027 amid Ukraine, Iran conflicts",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/iea-cuts-forecast-for-world-oil-surplus-in-2027-amid-ukraine-iran-conflicts-5082102",
-   "t": "12 Dec \u00b7 05:01 PM"
+   "t": "12 Dec \u00b7 05:16 PM"
   },
   {
    "ts": 1797027553.0,
@@ -565,7 +593,6 @@
   "FXStreet: HTTP Error 403: Forbidden",
   "article: 5/10 no body",
   "ff-tweets https://www.forexfactory.com/rss: HTTP Error 403: Forbidden",
-  "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden",
-  "ff-tweets google-news: HTTP Error 429: Too Many Requests"
+  "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden"
  ]
 }
