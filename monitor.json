@@ -1,14 +1,13 @@
 {
- "updated": "12-12-2026 17:16 PKT",
+ "updated": "12-12-2026 17:31 PKT",
  "gold": {
-  "price": 3729.0,
-  "open": 3728.34,
+  "price": 3728.99,
+  "open": 3723.68,
   "high": 3733.43,
   "low": 3684.87,
-  "chg": 0.02,
+  "chg": 0.14,
   "src": "XAUUSD Spot",
   "spark": [
-   3729.07,
    3729.08,
    3729.04,
    3728.98,
@@ -55,7 +54,8 @@
    3728.99,
    3728.98,
    3729.06,
-   3729.0
+   3729.09,
+   3728.99
   ]
  },
  "markets": [
@@ -261,8 +261,8 @@
   },
   {
    "name": "Ethereum",
-   "price": 1463.91,
-   "chg": 1.04,
+   "price": 1465.58,
+   "chg": 1.16,
    "spark": [
     1469.88,
     1463.5,
@@ -311,13 +311,13 @@
     1462.38,
     1462.88,
     1463.29,
-    1463.91
+    1465.58
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 47649.9,
-   "chg": 1.53,
+   "price": 47703.9,
+   "chg": 1.64,
    "spark": [
     48128.1,
     47865.8,
@@ -366,7 +366,7 @@
     47622.7,
     47692.9,
     47639.9,
-    47649.9
+    47703.9
    ]
   }
  ],
@@ -423,39 +423,39 @@
  "cal_mode": "past",
  "news": [
   {
-   "ts": 1797077802.761949,
+   "ts": 1797078704.762233,
    "title": "Oil falls on US House vote to curb Iran war, Netanyahu departure",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/oil-falls-after-us-house-vote-to-curb-iran-war-netanyahu-ouster-5080882",
-   "t": "12 Dec \u00b7 05:16 PM"
+   "t": "12 Dec \u00b7 05:31 PM"
   },
   {
-   "ts": 1797077802.761949,
+   "ts": 1797078704.762233,
    "title": "Oil plummets 6% to lowest since August as Iran war risk premium fades",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/oil-heads-for-weekly-loss-as-supply-outlook-outweighs-middle-east-risks-5080834",
-   "t": "12 Dec \u00b7 05:16 PM"
+   "t": "12 Dec \u00b7 05:31 PM"
   },
   {
-   "ts": 1797077802.761949,
+   "ts": 1797078704.762233,
    "title": "Iran announces second shutdown on Saturday to face gas shortages, flu spread",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/iran-announces-second-shutdown-on-saturday-to-face-gas-shortages-flu-spread-5082567",
-   "t": "12 Dec \u00b7 05:16 PM"
+   "t": "12 Dec \u00b7 05:31 PM"
   },
   {
-   "ts": 1797077802.761949,
+   "ts": 1797078704.762233,
    "title": "Bets on Trump tariff U-turn slash cost of aluminium for US buyers",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/bets-on-trump-tariff-uturn-slash-cost-of-aluminium-for-us-buyers-5082110",
-   "t": "12 Dec \u00b7 05:16 PM"
+   "t": "12 Dec \u00b7 05:31 PM"
   },
   {
-   "ts": 1797077802.761949,
+   "ts": 1797078704.762233,
    "title": "IEA cuts forecast for world oil surplus in 2027 amid Ukraine, Iran conflicts",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/iea-cuts-forecast-for-world-oil-surplus-in-2027-amid-ukraine-iran-conflicts-5082102",
-   "t": "12 Dec \u00b7 05:16 PM"
+   "t": "12 Dec \u00b7 05:31 PM"
   },
   {
    "ts": 1797027553.0,
@@ -593,6 +593,7 @@
   "FXStreet: HTTP Error 403: Forbidden",
   "article: 5/10 no body",
   "ff-tweets https://www.forexfactory.com/rss: HTTP Error 403: Forbidden",
-  "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden"
+  "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden",
+  "ff-tweets google-news: HTTP Error 429: Too Many Requests"
  ]
 }
