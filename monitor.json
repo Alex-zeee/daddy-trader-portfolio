@@ -1,14 +1,13 @@
 {
- "updated": "14-12-2026 01:46 PKT",
+ "updated": "14-12-2026 02:01 PKT",
  "gold": {
-  "price": 3728.99,
+  "price": 3729.09,
   "open": 3729.42,
   "high": 3730.35,
   "low": 3728.94,
   "chg": -0.01,
   "src": "XAUUSD Spot",
   "spark": [
-   3729.86,
    3729.82,
    3729.76,
    3729.84,
@@ -55,37 +54,11 @@
    3728.98,
    3729.1,
    3729.1,
-   3728.99
+   3729.06,
+   3729.09
   ]
  },
  "markets": [
-  {
-   "name": "Silver (fut)",
-   "price": 43.682,
-   "chg": -0.5,
-   "spark": [
-    49.031,
-    46.785,
-    47.288,
-    44.999,
-    44.318,
-    41.035,
-    43.147,
-    40.76,
-    40.052,
-    43.167,
-    42.918,
-    42.798,
-    44.237,
-    45.926,
-    45.683,
-    44.634,
-    44.924,
-    45.467,
-    43.903,
-    43.682
-   ]
-  },
   {
    "name": "Dollar Index",
    "price": 105.51,
@@ -258,10 +231,9 @@
   },
   {
    "name": "Ethereum",
-   "price": 1477.24,
-   "chg": 1.35,
+   "price": 1478.81,
+   "chg": 1.46,
    "spark": [
-    1443.1,
     1444.65,
     1448.8,
     1451.5,
@@ -308,15 +280,15 @@
     1477.5,
     1476.6,
     1476.1,
-    1477.24
+    1477.55,
+    1478.81
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 47938.5,
-   "chg": 0.71,
+   "price": 47944.3,
+   "chg": 0.72,
    "spark": [
-    46697.2,
     46751.9,
     46932.7,
     47153.3,
@@ -363,7 +335,8 @@
     47966.3,
     47952.2,
     47937.8,
-    47938.5
+    47914.9,
+    47944.3
    ]
   }
  ],
@@ -428,25 +401,25 @@
  "cal_mode": "upcoming",
  "news": [
   {
-   "ts": 1797194803.556949,
-   "title": "Iran says five tankers hit naval mines in Strait of Hormuz",
+   "ts": 1797195704.837884,
+   "title": "Iran says mines hit five tankers in Strait of Hormuz, US denies any ships hit",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz-5084013",
-   "t": "14 Dec \u00b7 01:46 AM"
+   "t": "14 Dec \u00b7 02:01 AM"
   },
   {
-   "ts": 1797194803.556949,
+   "ts": 1797195704.837884,
    "title": "Why silver must wait until next summer to outshine gold: strategist",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/why-silver-must-wait-until-next-summer-to-outshine-gold-strategist-5083632",
-   "t": "14 Dec \u00b7 01:46 AM"
+   "t": "14 Dec \u00b7 02:01 AM"
   },
   {
-   "ts": 1797194803.556949,
+   "ts": 1797195704.837884,
    "title": "Oil falls on US House vote to curb Iran war, Netanyahu departure",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/oil-falls-after-us-house-vote-to-curb-iran-war-netanyahu-ouster-5080882",
-   "t": "14 Dec \u00b7 01:46 AM"
+   "t": "14 Dec \u00b7 02:01 AM"
   },
   {
    "ts": 1797027553.0,
@@ -630,6 +603,7 @@
   "FXStreet: HTTP Error 403: Forbidden",
   "article: 3/10 no body",
   "ff-tweets https://www.forexfactory.com/rss: HTTP Error 403: Forbidden",
-  "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden"
+  "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden",
+  "ff-tweets google-news: HTTP Error 429: Too Many Requests"
  ]
 }
