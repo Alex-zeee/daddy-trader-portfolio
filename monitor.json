@@ -1,14 +1,13 @@
 {
- "updated": "13-12-2026 11:46 PKT",
+ "updated": "13-12-2026 12:01 PKT",
  "gold": {
-  "price": 3729.83,
-  "open": 3729.0,
-  "high": 3730.65,
-  "low": 3728.78,
-  "chg": 0.02,
+  "price": 3729.76,
+  "open": 3729.37,
+  "high": 3729.95,
+  "low": 3728.93,
+  "chg": 0.01,
   "src": "XAUUSD Spot",
   "spark": [
-   3729.4,
    3729.47,
    3729.5,
    3729.46,
@@ -55,7 +54,8 @@
    3729.84,
    3729.76,
    3729.78,
-   3729.83
+   3729.86,
+   3729.76
   ]
  },
  "markets": [
@@ -258,10 +258,9 @@
   },
   {
    "name": "Ethereum",
-   "price": 1489.62,
-   "chg": 2.2,
+   "price": 1483.14,
+   "chg": 1.76,
    "spark": [
-    1432.35,
     1437.57,
     1453.1,
     1460.01,
@@ -308,15 +307,15 @@
     1470.27,
     1474.2,
     1486.98,
-    1489.4
+    1485.64,
+    1483.14
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 48502.7,
-   "chg": 1.89,
+   "price": 48271.2,
+   "chg": 1.4,
    "spark": [
-    46250.6,
     46473.8,
     46828.3,
     46807.7,
@@ -363,7 +362,8 @@
     47936.4,
     48077.9,
     48412.0,
-    48502.7
+    48338.7,
+    48271.2
    ]
   }
  ],
@@ -428,32 +428,32 @@
  "cal_mode": "upcoming",
  "news": [
   {
-   "ts": 1797144402.885732,
+   "ts": 1797145306.1431,
    "title": "Why silver must wait until next summer to outshine gold: strategist",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/why-silver-must-wait-until-next-summer-to-outshine-gold-strategist-5083632",
-   "t": "13 Dec \u00b7 11:46 AM"
+   "t": "13 Dec \u00b7 12:01 PM"
   },
   {
-   "ts": 1797144402.885732,
+   "ts": 1797145306.1431,
    "title": "Oil falls on US House vote to curb Iran war, Netanyahu departure",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/oil-falls-after-us-house-vote-to-curb-iran-war-netanyahu-ouster-5080882",
-   "t": "13 Dec \u00b7 11:46 AM"
+   "t": "13 Dec \u00b7 12:01 PM"
   },
   {
-   "ts": 1797144402.885732,
+   "ts": 1797145306.1431,
    "title": "Oil plummets 6% to lowest since August as Iran war risk premium fades",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/oil-heads-for-weekly-loss-as-supply-outlook-outweighs-middle-east-risks-5080834",
-   "t": "13 Dec \u00b7 11:46 AM"
+   "t": "13 Dec \u00b7 12:01 PM"
   },
   {
-   "ts": 1797144402.885732,
+   "ts": 1797145306.1431,
    "title": "Iran announces second shutdown on Saturday to face gas shortages, flu spread",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/iran-announces-second-shutdown-on-saturday-to-face-gas-shortages-flu-spread-5082567",
-   "t": "13 Dec \u00b7 11:46 AM"
+   "t": "13 Dec \u00b7 12:01 PM"
   },
   {
    "ts": 1797027553.0,
@@ -614,6 +614,7 @@
   "FXStreet: HTTP Error 403: Forbidden",
   "article: 4/10 no body",
   "ff-tweets https://www.forexfactory.com/rss: HTTP Error 403: Forbidden",
-  "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden"
+  "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden",
+  "ff-tweets google-news: HTTP Error 429: Too Many Requests"
  ]
 }
