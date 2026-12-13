@@ -1,14 +1,13 @@
 {
- "updated": "14-12-2026 04:01 PKT",
+ "updated": "14-12-2026 04:16 PKT",
  "gold": {
-  "price": 3731.23,
+  "price": 3730.17,
   "open": 3729.57,
-  "high": 3731.57,
+  "high": 3732.04,
   "low": 3727.93,
-  "chg": 0.04,
+  "chg": 0.02,
   "src": "XAUUSD Spot",
   "spark": [
-   3729.83,
    3729.76,
    3729.87,
    3729.86,
@@ -55,14 +54,15 @@
    3730.73,
    3730.8,
    3730.78,
-   3731.23
+   3731.83,
+   3730.17
   ]
  },
  "markets": [
   {
    "name": "Silver (fut)",
    "price": 43.682,
-   "chg": -0.5,
+   "chg": 0.9,
    "spark": [
     49.031,
     46.785,
@@ -83,41 +83,14 @@
     44.924,
     45.467,
     43.903,
+    43.292,
     43.682
-   ]
-  },
-  {
-   "name": "Dollar Index",
-   "price": 105.493,
-   "chg": -0.02,
-   "spark": [
-    103.41,
-    103.55,
-    103.49,
-    103.86,
-    103.9,
-    103.81,
-    104.32,
-    103.81,
-    103.67,
-    104.01,
-    104.39,
-    104.72,
-    104.84,
-    105.04,
-    104.9,
-    104.64,
-    104.74,
-    104.65,
-    105.67,
-    105.51,
-    105.493
    ]
   },
   {
    "name": "Oil WTI",
    "price": 77.2,
-   "chg": -5.75,
+   "chg": 0.0,
    "spark": [
     88.56,
     85.72,
@@ -138,6 +111,7 @@
     82.29,
     82.01,
     81.91,
+    77.2,
     77.2
    ]
   },
@@ -172,8 +146,8 @@
   },
   {
    "name": "EUR/USD",
-   "price": 1.0791,
-   "chg": 0.27,
+   "price": 1.0789,
+   "chg": 0.25,
    "spark": [
     1.105,
     1.1025,
@@ -196,12 +170,12 @@
     1.0866,
     1.0892,
     1.0762,
-    1.0791
+    1.0789
    ]
   },
   {
    "name": "GBP/USD",
-   "price": 1.292,
+   "price": 1.2919,
    "chg": 0.09,
    "spark": [
     1.3231,
@@ -225,13 +199,13 @@
     1.3016,
     1.305,
     1.2908,
-    1.292
+    1.2919
    ]
   },
   {
    "name": "USD/JPY",
-   "price": 161.372,
-   "chg": -0.12,
+   "price": 161.43,
+   "chg": -0.08,
    "spark": [
     159.875,
     159.78,
@@ -254,13 +228,13 @@
     160.734,
     161.094,
     161.56,
-    161.372
+    161.43
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1475.0,
-   "chg": 1.2,
+   "price": 1473.57,
+   "chg": 1.1,
    "spark": [
     1451.5,
     1455.65,
@@ -309,13 +283,13 @@
     1477.55,
     1475.59,
     1474.08,
-    1475.0
+    1473.57
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 47833.1,
-   "chg": 0.48,
+   "price": 47711.9,
+   "chg": 0.23,
    "spark": [
     47153.3,
     47433.4,
@@ -364,7 +338,7 @@
     47914.9,
     47862.0,
     47810.3,
-    47833.1
+    47709.5
    ]
   }
  ],
@@ -429,18 +403,35 @@
  "cal_mode": "upcoming",
  "news": [
   {
-   "ts": 1797202916.769312,
+   "ts": 1797203798.73209,
    "title": "Iran says mines hit five tankers in Strait of Hormuz, US denies any ships hit",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz-5084013",
-   "t": "14 Dec \u00b7 04:01 AM"
+   "t": "14 Dec \u00b7 04:16 AM"
   },
   {
-   "ts": 1797202916.769312,
+   "ts": 1797203798.73209,
    "title": "Why silver must wait until next summer to outshine gold: strategist",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/why-silver-must-wait-until-next-summer-to-outshine-gold-strategist-5083632",
-   "t": "14 Dec \u00b7 04:01 AM"
+   "t": "14 Dec \u00b7 04:16 AM"
+  },
+  {
+   "ts": 1797202266.0,
+   "title": "Iran claims five tankers hit Hormuz mines, US denies it: two stories for oil traders",
+   "src": "investingLive",
+   "link": "https://investinglive.com/commodities/iran-claims-five-tankers-hit-hormuz-mines-us-denies-it-two-stories-for-oil-traders/",
+   "t": "14 Dec \u00b7 03:51 AM",
+   "body": [
+    "Oil opens the week with a fresh Hormuz risk premium to price, even though the core claim is disputed. Markets tend to react first to headlines and wait for confirmation later, so crude is likely to be bid early on. Whether that holds depends on independent evidence. Reports from shipowners, maritime security agencies or satellite tracking showing damaged or diverted tankers would back Iran's account and could extend the move. Silence from the shipping industry would favour the US version and let the premium fade. The quieter cost is in shipping itself. Claims like these can push up war-risk insurance and make some owners reluctant to send ships through the strait whatever the truth, and that can tighten supply in effect even if no tanker was hit. The claim that some tankers were on routes Iran calls \"unauthorised\" is a reminder that Tehran is still trying to control traffic through the strait. For the oil market, that's the bigger long-term risk.",
+    "Iran and the US have given flatly contradictory accounts of Sunday in the Strait of Hormuz. That leaves oil markets to price a mine threat that one side says hit five tankers and the other says doesn't exist.",
+    "Iran and the United States gave sharply conflicting accounts of events in the Strait of Hormuz on Sunday. Iran's Revolutionary Guards said five tankers had hit naval mines and caught fire, and US forces flatly denied that any ships had been struck.",
+    "In two separate statements reported by Reuters, the Guards' navy said the incidents began in the early hours of Sunday and happened even though US military aircraft were escorting some of the vessels. The first statement said one tanker was hit in the eastern part of the strait and two more north of Ghannam Island, off Oman's Musandam Peninsula, while using routes Tehran regards as unauthorised. A second statement later in the day described two further incidents, one north of Qeshm Island and the other in the eastern part of the strait, saying both ships were engulfed in flames and explosions after hitting mines.",
+    "US Central Command rejected the account outright. In a post on X, it said no ships had hit sea mines while transiting the internationally recognised traffic lanes. It added that US forces had cleared all primary transit routes through the strait of mines earlier this year and that they remain clear.",
+    "Note the wording of the denial. Central Command's statement covers the recognised lanes, while Iran says at least some of the tankers were on routes outside those Tehran considers authorised. The two accounts may not be describing the same waters. Neither side's version had been independently confirmed at the time of the reports, and no shipowner, insurer or flag state had publicly identified a damaged vessel.",
+    "The Guards also made claims about US drones. They said the US military lost an MQ-9 drone overnight and that Iranian forces captured a US MQM-170 drone on Sunday in airspace over Qeshm Island. The Pentagon and Central Command did not immediately respond to requests for comment on those claims.",
+    "The episode adds another layer of uncertainty to the waterway, which remains at the centre of the conflict and of oil market risk. Traders will be watching for independent confirmation from the shipping industry. Until it comes, the strait is less a question of who is telling the truth than of how much risk the market is willing to price on claims it cannot yet check."
+   ]
   },
   {
    "ts": 1797202051.0,
@@ -463,6 +454,41 @@
     "The entire episode was unprecedented in Fed history and every action Powell and the Fed took to ignore the firing and support Cook was entirely discretionary.",
     "That same question of discretion could now fall to Warsh: to follow the president's orders, or Powell's precedent.",
     "The question for Warsh could be more complicated than Powell's was. Part of the reason the Supreme Court declined to lift the lower-court injunction blocking Trump's attempt to remove Cook was that the president had not provided Cook with adequate notice of the charges against her or a forum in which to respond."
+   ]
+  },
+  {
+   "ts": 1797201572.0,
+   "title": "Jefferies' Wood sees gold bottoming near $3,500 as central banks buy 675 tonnes",
+   "src": "investingLive",
+   "link": "https://investinglive.com/commodities/jefferies-wood-sees-gold-bottoming-near-3-500-as-central-banks-buy-675-tonnes/",
+   "t": "14 Dec \u00b7 03:39 AM",
+   "body": [
+    "Wood's call gives gold bulls a structural argument just as the Fed is pulling the other way. After Wednesday's hike, markets see around a 70% chance of another 25bp increase in January, which keeps the dollar firm and the cost of holding gold high. That puts the $3,500 area at the heart of the debate. A test of it with steady central bank buying would support Wood's thesis, while a clean break would point to the World Gold Council's bear case. Flows are worth watching: physically backed gold ETFs saw net outflows of around $1.6 billion in November, ending four straight months of inflows. In the near term, ETF outflows matter more than official-sector demand. Gold miners would likely lead any rebound, as they did after the late-November low.",
+    "Jefferies' Chris Wood argues gold's punishing 2026 selloff is ending around $3,500, with central banks and a cleaner speculative backdrop forming the floor, as long as the Fed doesn't keep tightening for too long.",
+    "Gold's bruising 2026 may be close to running its course, according to Jefferies' Christopher Wood, who sees the metal carving out a cyclical bottom around $3,500 an ounce. In his weekly GREED & fear note, reported by Business Standard, Wood said he expects gold to settle around that level after it hit an intraday low near $3,430 on 25 November. The metal is down roughly 12% this year, while silver has fallen about 36% after its record run in 2025.",
+    "The first and most important pillar is central bank demand. Wood points to net purchases of around 320 tonnes in the September quarter, up sharply from under 60 tonnes in the March quarter. That took buying for the first nine months of 2026 to around 675 tonnes, compared with about 640 tonnes a year earlier. In his view, that steady official buying is offsetting the drag from higher real interest rates.",
+    "Buying has continued since the third quarter. Central banks added a net 40 tonnes in October, their seventh straight month of purchases, and China's central bank bought around 20 tonnes in November, its 25th straight month as a buyer.",
+    "The second pillar is a newer type of buyer. Stablecoin issuer Tether has lifted its gold reserves from 63 tonnes at the end of 2024 to around 170 tonnes by September this year.",
+    "The third is positioning. Wood takes some comfort from the drop in Comex gold futures open interest from close to 600,000 contracts in July 2024 to around 353,000. That suggests much of the speculative excess has already been flushed out.",
+    "Wood sees prolonged monetary tightening under Fed Chair Kevin Warsh as the main threat to the call. That fits the World Gold Council's own analysis, which blames this year's decline mainly on a stronger US dollar and higher Treasury yields, both of which raise the cost of holding a metal that pays no interest. In its 2027 scenarios, which the council stresses are not forecasts, persistently high rates and a stronger dollar could push gold down a further 10% to 15%, while weaker growth and lower yields could support a rebound of 10% to 20%.",
+    "Wood's note also took in Bitcoin, where he is somewhat more hopeful than one of the coin's best-known supporters. He thinks Bitcoin peaked in its post-halving cycle at around $126,000 in October 2025, and notes that the coin has historically bottomed about a year after its cyclical peak. On that basis, its 5 December low just under $41,000, about 68% below the peak, could mark the bottom. That contrasts with SkyBridge Capital's Anthony Scaramucci, who said over the weekend that the selloff could easily deepen into the low $30,000s. Wood still prefers gold, having dropped Bitcoin from his long-term US dollar pension portfolio in January, partly over quantum computing risks."
+   ]
+  },
+  {
+   "ts": 1797201443.0,
+   "title": "Fed's Kashkari says inflation is 'still way too high' after two hikes, more seen in 2027",
+   "src": "investingLive",
+   "link": "https://investinglive.com/central-banks/fed-s-kashkari-says-inflation-is-still-way-too-high-after-two-hikes-more-seen-in-2027/",
+   "t": "14 Dec \u00b7 03:37 AM",
+   "body": [
+    "Kashkari's remarks back up the hawkish message from Wednesday's decision and the projections behind it. That leaves little room for markets to price an early end to the hiking cycle. The case is supportive for the US dollar and short-end Treasury yields. It's a headwind for gold, which has tended to fall in this environment as higher rates push up the cost of holding it. Against the yen, a Fed still leaning towards more hikes makes it harder for the Bank of Japan's expected move this week to narrow the rate gap, which keeps pressure on USD/JPY. His more measured comments on AI may give tech stocks some cover after last week's selloff, but they don't change the rates outlook.",
+    "Fresh from its second rate hike of the year, the Fed is giving no hint of a pause, with Kashkari stressing that inflation remains far too high and the job is unfinished.",
+    "The Federal Reserve's hawkish message carried into the weekend. Minneapolis Fed President Neel Kashkari stressed that the fight against inflation is not over, just days after policymakers raised interest rates for the second time this year.",
+    "Speaking on CBS's Face the Nation on Sunday, Kashkari said inflation remains \"way too high.\" He said Americans dislike rising prices and are bearing the cost, and that Fed officials intend to do the job required of them. His comments put him firmly among the policymakers who favour keeping pressure on prices rather than signalling a pause.",
+    "The Fed lifted borrowing costs on Wednesday as inflation continues to run above its 2% target, where it has stayed for close to six years. Most policymakers expect at least two more rate increases next year, pointing to a tightening cycle that still has some way to go.",
+    "Kashkari has been one of the earlier voices pushing for higher rates. In July he dissented from the Fed's decision to hold rates steady, preferring an increase. That move came at the September meeting. In his view, the fact that both the September and December hikes were unanimous shows how committed the committee is to bringing back price stability.",
+    "The interview also touched on artificial intelligence, a theme weighing heavily on equity markets. Kashkari said some AI spending could turn out to be misplaced in the near term. But he argued the technology is already delivering real gains for businesses, which suggests the investment boom rests on more than speculation.",
+    "For markets, the takeaway is consistency. Kashkari is the latest Fed official to signal that Wednesday's hike was not the last word, and with officials' projections pointing to more tightening, the bar for any shift towards a pause looks high. Upcoming inflation data will be the main test of whether that hawkish stance holds into the new year."
    ]
   },
   {
@@ -530,52 +556,6 @@
     "The odds of a January hike ticked higher on this and are at 80%.",
     "In terms of that Trump email, he said he read it and deleted it. Do you think he's still upset about not being named Chair?"
    ]
-  },
-  {
-   "ts": 1797007990.0,
-   "title": "Nasdaq leads stock rebound as yields fall and crude slides despite hawkish Fed talk",
-   "src": "investingLive",
-   "link": "https://investinglive.com/technical-analysis/nasdaq-leads-stock-rebound-as-yields-fall-and-crude-slides-despite-hawkish-fed-talk/",
-   "t": "11 Dec \u00b7 09:53 PM",
-   "body": [
-    "US stocks are rebounding after yesterday\u2019s rout, and Treasury yields are lower across the curve despite hawkish comments from Fed Presidents Austan Goolsbee and Tom Barkin. The Nasdaq 100 is leading the way, up 1.66%, while the Nasdaq Composite is up 1.35%. The S&P 500 is up 0.88%, the Dow is up 0.55%, and the Russell 2000 is up 0.54%.",
-    "The big tech names are leading, and the rebound has breadth. Advancers lead decliners 344 to 137 in the S&P 500, 78 to 23 in the Nasdaq 100, and 1,136 to 622 on the NYSE.",
-    "In the bond market, the 2-year yield is down 4.6 basis points to 4.725%, the 5-year is down 5.4 basis points to 4.721%, and the 10-year is down 5.4 basis points to 4.875%. The 30-year is down 4.5 basis points to 5.259%.",
-    "The US 2-year yield is lower on the week despite Wednesday\u2019s 25-basis-point Fed hike and hawkish comments from Goolsbee and Barkin (see below). The yield has slipped below its 100- and 200-hour moving averages at 4.785% and 4.810% and tested the rising trendline off the November lows near 4.70%. It\u2019s trading back near 4.73% after that test.",
-    "The trendline is the barometer. A break below 4.70% would open the door to 4.628%, the 38.2% retracement of the August-to-September rise. Below that, is the 100 day MA at 4.573%.",
-    "If the trendline holds, the hourly moving averages are the first hurdles on a bounce. It would take a move back above both to put the area near 4.887%, where three rallies have stalled, back in play.",
-    "WTI is down $5.35, or 6.53%, to $76.56 after trading as low as $75.68. Traders are taking some of the war premium out of crude after the US House backed a measure to curb the Iran war and Benjamin Netanyahu was ousted as Israel\u2019s prime minister. The market is also weighing the demand side. If higher rates slow growth, energy demand could soften just as traders begin to price in the possibility of more supply from the Persian Gulf.",
-    "Lower crude can take some pressure off headline inflation and support the broader stock market. It\u2019s a headwind for energy producers, especially if slower demand keeps prices under pressure.",
-    "WTI has been trading below its 100- and 200-hour moving averages since December 4. Today, sellers pushed the price below rising trendline support and then through the $79.07\u2013$79.67 floor. Crude is trading near $77.40 on the hourly chart, with the August low near $74.24 the next downside target.",
-    "The old floor is now the close risk for sellers. Stay below $79.07\u2013$79.67 and the sellers keep control. A move back above the zone would take some of the pressure off and put $81.37 and the 100-hour moving average at $81.49 back in play. The 200-hour moving average at $83.30 is the next hurdle for buyers.",
-    "Goolsbee supported Wednesday\u2019s 25-basis-point hike and said the Fed may already be behind. Growth has been solid, the job market is stable, and progress on inflation has stalled. Services inflation is his barometer. He sees signs that strong demand is keeping prices elevated, and if inflation worsens, he\u2019s open to a steeper path for rate hikes.",
-    "Barkin also defended the hike, but his bias is toward gradual tightening. Businesses are telling him they intend to pass along higher costs, and he expects that to show up in Q1 prices. He sees inflation expectations holding steady, and for him the test of the stock selloff is whether it starts to curb consumer spending or business investment. Both officials rotate into voting seats in 2027.",
-    "For now, lower yields are giving stocks room to rebound. The question for the Fed is whether cheaper energy translates into broader inflation relief. Goolsbee\u2019s focus on sticky services and Barkin\u2019s warning about Q1 price increases give the market two ways to judge that in the months ahead.",
-    "The USD was lower at the start of the day but is giving back some of the gains."
-   ]
-  },
-  {
-   "ts": 1796995228.0,
-   "title": "Morning Kickstart: USD and yields move lower as stocks stabilize after Thursday\u2019s rout",
-   "src": "investingLive",
-   "link": "https://investinglive.com/technical-analysis/morning-kickstart-usd-and-yields-move-lower-as-stocks-stabilize-after-thursday-s-rout/",
-   "t": "11 Dec \u00b7 06:20 PM",
-   "body": [
-    "The US dollar is lower across the board as traders enter the final trading day of what has been an eventful week. US yields are also moving lower, while US stocks are trying to find their footing after yesterday\u2019s broad-based rout.",
-    "The Dow industrial average, S&P 500, Nasdaq Composite, Nasdaq 100 and Russell 2000 all fell by at least 2.91%. The Dow shed some 1,586 points, while the Nasdaq 100 tumbled 872 points. All 11 sectors of the S&P 500 closed lower. images.investinglive.com",
-    "Markets continue to digest Wednesday\u2019s 25-basis-point rate hike by the Federal Reserve and the prospects for additional tightening in 2027. Higher borrowing costs also raise questions about the financing of the massive capital expenditures associated with the buildout of AI infrastructure and data centers.",
-    "When the cost of money goes higher, the returns required to justify those investments go higher as well.",
-    "This morning, there is some relief from the US debt market and a sharp decline in crude oil prices. However, with the Nasdaq 100 futures implying a gain of just 80 points after yesterday\u2019s 872-point decline, the buyers still have a lot of work to do.",
-    "The CHF is the strongest and the USD is the weakest of the major currencies as the North American session gets underway.",
-    "The greenback is giving back some of yesterday\u2019s gains, with the largest declines coming against the CHF, NZD and EUR.",
-    "Interestingly, the CAD is also moving higher against the USD despite the sharp decline in crude oil prices. That speaks to the broad-based nature of the dollar selling this morning.",
-    "Looking at the low-to-high trading ranges for the major currency pairs versus their respective 22-day average trading ranges shows that most of the pairs have already completed a normal day's worth of trading activity. Does the trends continue is what traders will be pondering with the greater than average moves so far in most of the major currency pairs.",
-    "The USDCHF leads the way with a trading range of 162% of its average over the last 22 trading days. The NZDUSD and EURUSD have also comfortably exceeded their respective averages.",
-    "The USDJPY is the only pair that has yet to complete its average trading range.",
-    "A lot of the activity has already taken place in the Asian and European sessions. That increases the importance of the technical levels as traders enter the North American session.",
-    "Of course, there is nothing that says a currency pair cannot trade 150%, 200% or more of its average trading range. However, if you are looking to chase a move that has already extended well beyond its average, you want to have a good reason to do so and a technical level to define and limit your risk.",
-    "The focus will increasingly shift toward the Bank of Japan as we head into next week."
-   ]
   }
  ],
  "tweets": [
@@ -622,7 +602,7 @@
  },
  "err": [
   "FXStreet: HTTP Error 403: Forbidden",
-  "article: 2/9 no body",
+  "article: 2/10 no body",
   "ff-tweets https://www.forexfactory.com/rss: HTTP Error 403: Forbidden",
   "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden"
  ]
