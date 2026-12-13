@@ -1,14 +1,13 @@
 {
- "updated": "13-12-2026 19:46 PKT",
+ "updated": "13-12-2026 20:01 PKT",
  "gold": {
-  "price": 3730.08,
+  "price": 3730.07,
   "open": 3729.42,
   "high": 3730.18,
   "low": 3729.25,
   "chg": 0.02,
   "src": "XAUUSD Spot",
   "spark": [
-   3729.83,
    3729.76,
    3729.84,
    3729.87,
@@ -55,7 +54,8 @@
    3729.84,
    3730.08,
    3730.0,
-   3730.08
+   3729.99,
+   3730.07
   ]
  },
  "markets": [
@@ -258,10 +258,9 @@
   },
   {
    "name": "Ethereum",
-   "price": 1481.89,
-   "chg": 1.67,
+   "price": 1482.81,
+   "chg": 1.74,
    "spark": [
-    1439.69,
     1440.8,
     1444.0,
     1444.87,
@@ -308,15 +307,15 @@
     1474.36,
     1472.07,
     1480.4,
-    1481.89
+    1480.74,
+    1482.81
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 47906.7,
-   "chg": 0.64,
+   "price": 48004.1,
+   "chg": 0.84,
    "spark": [
-    46677.5,
     46710.4,
     46945.3,
     46766.7,
@@ -363,7 +362,8 @@
     47659.9,
     47738.3,
     47867.9,
-    47906.8
+    47934.9,
+    48004.1
    ]
   }
  ],
@@ -428,25 +428,25 @@
  "cal_mode": "upcoming",
  "news": [
   {
-   "ts": 1797173202.268341,
+   "ts": 1797174106.39715,
    "title": "Why silver must wait until next summer to outshine gold: strategist",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/why-silver-must-wait-until-next-summer-to-outshine-gold-strategist-5083632",
-   "t": "13 Dec \u00b7 07:46 PM"
+   "t": "13 Dec \u00b7 08:01 PM"
   },
   {
-   "ts": 1797173202.268341,
+   "ts": 1797174106.39715,
    "title": "Oil falls on US House vote to curb Iran war, Netanyahu departure",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/oil-falls-after-us-house-vote-to-curb-iran-war-netanyahu-ouster-5080882",
-   "t": "13 Dec \u00b7 07:46 PM"
+   "t": "13 Dec \u00b7 08:01 PM"
   },
   {
-   "ts": 1797173202.268341,
+   "ts": 1797174106.39715,
    "title": "Oil plummets 6% to lowest since August as Iran war risk premium fades",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/oil-heads-for-weekly-loss-as-supply-outlook-outweighs-middle-east-risks-5080834",
-   "t": "13 Dec \u00b7 07:46 PM"
+   "t": "13 Dec \u00b7 08:01 PM"
   },
   {
    "ts": 1797027553.0,
@@ -630,6 +630,7 @@
   "FXStreet: HTTP Error 403: Forbidden",
   "article: 3/10 no body",
   "ff-tweets https://www.forexfactory.com/rss: HTTP Error 403: Forbidden",
-  "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden"
+  "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden",
+  "ff-tweets google-news: HTTP Error 429: Too Many Requests"
  ]
 }
