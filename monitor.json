@@ -1,14 +1,13 @@
 {
- "updated": "13-12-2026 22:16 PKT",
+ "updated": "13-12-2026 22:31 PKT",
  "gold": {
-  "price": 3730.17,
+  "price": 3730.1,
   "open": 3729.42,
   "high": 3730.29,
   "low": 3729.25,
   "chg": 0.02,
   "src": "XAUUSD Spot",
   "spark": [
-   3729.87,
    3729.86,
    3729.84,
    3729.76,
@@ -55,7 +54,8 @@
    3730.04,
    3729.98,
    3730.19,
-   3730.17
+   3730.21,
+   3730.1
   ]
  },
  "markets": [
@@ -258,8 +258,8 @@
   },
   {
    "name": "Ethereum",
-   "price": 1469.61,
-   "chg": 0.83,
+   "price": 1473.83,
+   "chg": 1.12,
    "spark": [
     1444.87,
     1440.92,
@@ -308,13 +308,13 @@
     1480.74,
     1480.72,
     1468.12,
-    1469.61
+    1473.83
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 47626.3,
-   "chg": 0.05,
+   "price": 47802.1,
+   "chg": 0.42,
    "spark": [
     46766.7,
     46612.2,
@@ -363,7 +363,7 @@
     47934.9,
     47826.1,
     47638.0,
-    47626.3
+    47802.1
    ]
   }
  ],
@@ -428,32 +428,32 @@
  "cal_mode": "upcoming",
  "news": [
   {
-   "ts": 1797182204.168179,
+   "ts": 1797183105.44203,
    "title": "Iran says five tankers hit naval mines in Strait of Hormuz",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz-5084013",
-   "t": "13 Dec \u00b7 10:16 PM"
+   "t": "13 Dec \u00b7 10:31 PM"
   },
   {
-   "ts": 1797182204.168179,
+   "ts": 1797183105.44203,
    "title": "Why silver must wait until next summer to outshine gold: strategist",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/why-silver-must-wait-until-next-summer-to-outshine-gold-strategist-5083632",
-   "t": "13 Dec \u00b7 10:16 PM"
+   "t": "13 Dec \u00b7 10:31 PM"
   },
   {
-   "ts": 1797182204.168179,
+   "ts": 1797183105.44203,
    "title": "Oil falls on US House vote to curb Iran war, Netanyahu departure",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/oil-falls-after-us-house-vote-to-curb-iran-war-netanyahu-ouster-5080882",
-   "t": "13 Dec \u00b7 10:16 PM"
+   "t": "13 Dec \u00b7 10:31 PM"
   },
   {
-   "ts": 1797182204.168179,
+   "ts": 1797183105.44203,
    "title": "Oil plummets 6% to lowest since August as Iran war risk premium fades",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/oil-heads-for-weekly-loss-as-supply-outlook-outweighs-middle-east-risks-5080834",
-   "t": "13 Dec \u00b7 10:16 PM"
+   "t": "13 Dec \u00b7 10:31 PM"
   },
   {
    "ts": 1797027553.0,
@@ -614,6 +614,7 @@
   "FXStreet: HTTP Error 403: Forbidden",
   "article: 4/10 no body",
   "ff-tweets https://www.forexfactory.com/rss: HTTP Error 403: Forbidden",
-  "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden"
+  "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden",
+  "ff-tweets google-news: HTTP Error 429: Too Many Requests"
  ]
 }
