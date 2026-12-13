@@ -1,14 +1,13 @@
 {
- "updated": "13-12-2026 10:31 PKT",
+ "updated": "13-12-2026 10:46 PKT",
  "gold": {
-  "price": 3729.87,
-  "open": 3729.02,
+  "price": 3729.81,
+  "open": 3729.01,
   "high": 3730.65,
   "low": 3728.78,
   "chg": 0.02,
   "src": "XAUUSD Spot",
   "spark": [
-   3729.4,
    3729.41,
    3729.48,
    3729.49,
@@ -55,7 +54,8 @@
    3729.87,
    3729.82,
    3729.76,
-   3729.87
+   3729.87,
+   3729.81
   ]
  },
  "markets": [
@@ -258,8 +258,8 @@
   },
   {
    "name": "Ethereum",
-   "price": 1486.31,
-   "chg": 1.98,
+   "price": 1488.48,
+   "chg": 2.12,
    "spark": [
     1447.5,
     1432.35,
@@ -308,13 +308,13 @@
     1469.84,
     1470.27,
     1474.2,
-    1486.31
+    1488.48
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 48402.1,
-   "chg": 1.68,
+   "price": 48459.7,
+   "chg": 1.8,
    "spark": [
     46798.8,
     46250.6,
@@ -363,89 +363,97 @@
     47924.8,
     47936.4,
     48077.9,
-    48402.1
+    48459.7
    ]
   }
  ],
  "calendar": [
   {
-   "ts": 1796844600.0,
-   "t": "Thu 10 Dec \u00b7 12:30 AM",
-   "title": "FOMC Press Conference",
-   "impact": "High",
-   "forecast": "",
-   "previous": ""
-  },
-  {
-   "ts": 1796909400.0,
-   "t": "Thu 10 Dec \u00b7 06:30 PM",
-   "title": "Core CPI m/m",
+   "ts": 1797341400.0,
+   "t": "Tue 15 Dec \u00b7 06:30 PM",
+   "title": "Core PPI m/m",
    "impact": "High",
    "forecast": "0.2%",
    "previous": "0.3%"
   },
   {
-   "ts": 1796909400.0,
-   "t": "Thu 10 Dec \u00b7 06:30 PM",
-   "title": "Core CPI y/y",
+   "ts": 1797341400.0,
+   "t": "Tue 15 Dec \u00b7 06:30 PM",
+   "title": "PPI m/m",
    "impact": "High",
-   "forecast": "2.9%",
-   "previous": "2.6%"
+   "forecast": "-0.2%",
+   "previous": "0.3%"
   },
   {
-   "ts": 1796909400.0,
-   "t": "Thu 10 Dec \u00b7 06:30 PM",
-   "title": "CPI m/m",
+   "ts": 1797427800.0,
+   "t": "Wed 16 Dec \u00b7 06:30 PM",
+   "title": "Core Retail Sales m/m",
    "impact": "High",
    "forecast": "-0.1%",
-   "previous": "0.4%"
+   "previous": "0.6%"
   },
   {
-   "ts": 1796909400.0,
-   "t": "Thu 10 Dec \u00b7 06:30 PM",
-   "title": "CPI y/y",
+   "ts": 1797427800.0,
+   "t": "Wed 16 Dec \u00b7 06:30 PM",
+   "title": "Retail Sales m/m",
    "impact": "High",
-   "forecast": "3.7%",
-   "previous": "3.7%"
+   "forecast": "0.0%",
+   "previous": "0.2%"
   },
   {
-   "ts": 1797015600.0,
-   "t": "Sat 12 Dec \u00b7 12:00 AM",
-   "title": "FOMC Member Waller Speaks",
+   "ts": 1797514200.0,
+   "t": "Thu 17 Dec \u00b7 06:30 PM",
+   "title": "Philly Fed Manufacturing Index",
+   "impact": "Medium",
+   "forecast": "11.8",
+   "previous": "6.3"
+  },
+  {
+   "ts": 1797606000.0,
+   "t": "Fri 18 Dec \u00b7 08:00 PM",
+   "title": "Revised UoM Consumer Sentiment",
+   "impact": "Medium",
+   "forecast": "55.8",
+   "previous": "55.7"
+  },
+  {
+   "ts": 1797606000.0,
+   "t": "Fri 18 Dec \u00b7 08:00 PM",
+   "title": "Revised UoM Inflation Expectations",
    "impact": "Medium",
    "forecast": "",
-   "previous": ""
+   "previous": "3.5%"
   }
  ],
- "cal_mode": "past",
+ "cal_mode": "upcoming",
  "news": [
   {
-   "ts": 1797139906.088682,
+   "ts": 1797140803.534682,
    "title": "Why silver must wait until next summer to outshine gold: strategist",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/why-silver-must-wait-until-next-summer-to-outshine-gold-strategist-5083632",
-   "t": "13 Dec \u00b7 10:31 AM"
+   "t": "13 Dec \u00b7 10:46 AM"
   },
   {
-   "ts": 1797139906.088682,
+   "ts": 1797140803.534682,
    "title": "Oil falls on US House vote to curb Iran war, Netanyahu departure",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/oil-falls-after-us-house-vote-to-curb-iran-war-netanyahu-ouster-5080882",
-   "t": "13 Dec \u00b7 10:31 AM"
+   "t": "13 Dec \u00b7 10:46 AM"
   },
   {
-   "ts": 1797139906.088682,
+   "ts": 1797140803.534682,
    "title": "Oil plummets 6% to lowest since August as Iran war risk premium fades",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/oil-heads-for-weekly-loss-as-supply-outlook-outweighs-middle-east-risks-5080834",
-   "t": "13 Dec \u00b7 10:31 AM"
+   "t": "13 Dec \u00b7 10:46 AM"
   },
   {
-   "ts": 1797139906.088682,
+   "ts": 1797140803.534682,
    "title": "Iran announces second shutdown on Saturday to face gas shortages, flu spread",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/iran-announces-second-shutdown-on-saturday-to-face-gas-shortages-flu-spread-5082567",
-   "t": "13 Dec \u00b7 10:31 AM"
+   "t": "13 Dec \u00b7 10:46 AM"
   },
   {
    "ts": 1797027553.0,
