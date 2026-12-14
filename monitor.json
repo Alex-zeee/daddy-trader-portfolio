@@ -1,14 +1,13 @@
 {
- "updated": "14-12-2026 13:46 PKT",
+ "updated": "14-12-2026 14:01 PKT",
  "gold": {
-  "price": 3690.41,
+  "price": 3693.73,
   "open": 3729.78,
   "high": 3749.85,
   "low": 3687.72,
-  "chg": -1.06,
+  "chg": -0.97,
   "src": "XAUUSD Spot",
   "spark": [
-   3728.98,
    3729.08,
    3729.75,
    3729.08,
@@ -55,14 +54,15 @@
    3693.66,
    3692.02,
    3688.85,
-   3690.41
+   3695.67,
+   3693.73
   ]
  },
  "markets": [
   {
    "name": "Silver (fut)",
-   "price": 42.9,
-   "chg": -0.91,
+   "price": 42.92,
+   "chg": -0.86,
    "spark": [
     46.785,
     47.288,
@@ -83,13 +83,13 @@
     45.467,
     43.903,
     43.292,
-    42.9
+    42.92
    ]
   },
   {
    "name": "Dollar Index",
-   "price": 105.638,
-   "chg": 0.12,
+   "price": 105.701,
+   "chg": 0.18,
    "spark": [
     103.55,
     103.49,
@@ -110,13 +110,13 @@
     104.65,
     105.67,
     105.51,
-    105.638
+    105.701
    ]
   },
   {
    "name": "Oil WTI",
-   "price": 77.86,
-   "chg": 0.85,
+   "price": 77.94,
+   "chg": 0.96,
    "spark": [
     85.72,
     86.01,
@@ -137,7 +137,7 @@
     82.01,
     81.91,
     77.2,
-    77.86
+    77.94
    ]
   },
   {
@@ -171,8 +171,8 @@
   },
   {
    "name": "EUR/USD",
-   "price": 1.0769,
-   "chg": 0.06,
+   "price": 1.0767,
+   "chg": 0.04,
    "spark": [
     1.1025,
     1.0998,
@@ -194,13 +194,13 @@
     1.0866,
     1.0892,
     1.0762,
-    1.0769
+    1.0767
    ]
   },
   {
    "name": "GBP/USD",
-   "price": 1.2891,
-   "chg": -0.13,
+   "price": 1.2889,
+   "chg": -0.14,
    "spark": [
     1.3216,
     1.3185,
@@ -222,13 +222,13 @@
     1.3016,
     1.305,
     1.2908,
-    1.2891
+    1.2889
    ]
   },
   {
    "name": "USD/JPY",
-   "price": 161.795,
-   "chg": 0.15,
+   "price": 161.776,
+   "chg": 0.13,
    "spark": [
     159.78,
     159.523,
@@ -250,15 +250,14 @@
     160.734,
     161.094,
     161.56,
-    161.795
+    161.776
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1472.43,
-   "chg": 0.22,
+   "price": 1467.83,
+   "chg": -0.09,
    "spark": [
-    1462.38,
     1462.88,
     1463.29,
     1465.49,
@@ -305,15 +304,15 @@
     1477.65,
     1483.19,
     1485.07,
-    1472.43
+    1471.06,
+    1467.83
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 46914.7,
-   "chg": -1.38,
+   "price": 46903.1,
+   "chg": -1.4,
    "spark": [
-    47622.7,
     47692.9,
     47639.9,
     47730.4,
@@ -360,7 +359,8 @@
     47430.5,
     47445.5,
     47302.4,
-    46914.7
+    47007.7,
+    46903.0
    ]
   }
  ],
@@ -425,18 +425,18 @@
  "cal_mode": "upcoming",
  "news": [
   {
-   "ts": 1797238010.379504,
+   "ts": 1797238903.441132,
    "title": "Gold slips as stronger dollar, hawkish Fed outlook weigh",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-slips-as-stronger-dollar-hawkish-fed-outlook-weigh-5084267",
-   "t": "14 Dec \u00b7 01:46 PM"
+   "t": "14 Dec \u00b7 02:01 PM"
   },
   {
-   "ts": 1797238010.379504,
+   "ts": 1797238903.441132,
    "title": "Iran says mines hit five tankers in Strait of Hormuz, US denies any ships hit",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz-5084013",
-   "t": "14 Dec \u00b7 01:46 PM"
+   "t": "14 Dec \u00b7 02:01 PM"
   },
   {
    "ts": 1797221253.0,
@@ -620,6 +620,7 @@
   "FXStreet: HTTP Error 403: Forbidden",
   "article: 2/10 no body",
   "ff-tweets https://www.forexfactory.com/rss: HTTP Error 403: Forbidden",
-  "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden"
+  "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden",
+  "ff-tweets google-news: HTTP Error 429: Too Many Requests"
  ]
 }
