@@ -1,14 +1,13 @@
 {
- "updated": "14-12-2026 18:01 PKT",
+ "updated": "14-12-2026 18:16 PKT",
  "gold": {
-  "price": 3710.82,
+  "price": 3695.39,
   "open": 3729.78,
   "high": 3749.85,
   "low": 3676.47,
-  "chg": -0.51,
+  "chg": -0.92,
   "src": "XAUUSD Spot",
   "spark": [
-   3726.77,
    3722.76,
    3712.81,
    3713.42,
@@ -55,14 +54,15 @@
    3704.06,
    3704.07,
    3713.78,
-   3710.82
+   3695.89,
+   3695.39
   ]
  },
  "markets": [
   {
    "name": "Silver (fut)",
-   "price": 43.38,
-   "chg": 0.2,
+   "price": 43.145,
+   "chg": -0.34,
    "spark": [
     46.785,
     47.288,
@@ -83,13 +83,13 @@
     45.467,
     43.903,
     43.292,
-    43.38
+    43.145
    ]
   },
   {
    "name": "Dollar Index",
-   "price": 105.745,
-   "chg": 0.22,
+   "price": 105.798,
+   "chg": 0.27,
    "spark": [
     103.55,
     103.49,
@@ -110,13 +110,13 @@
     104.65,
     105.67,
     105.51,
-    105.745
+    105.798
    ]
   },
   {
    "name": "Oil WTI",
-   "price": 77.72,
-   "chg": 0.67,
+   "price": 77.81,
+   "chg": 0.79,
    "spark": [
     85.72,
     86.01,
@@ -137,7 +137,7 @@
     82.01,
     81.91,
     77.2,
-    77.72
+    77.81
    ]
   },
   {
@@ -171,8 +171,8 @@
   },
   {
    "name": "EUR/USD",
-   "price": 1.076,
-   "chg": -0.02,
+   "price": 1.0757,
+   "chg": -0.04,
    "spark": [
     1.1025,
     1.0998,
@@ -194,13 +194,13 @@
     1.0866,
     1.0892,
     1.0762,
-    1.076
+    1.0757
    ]
   },
   {
    "name": "GBP/USD",
-   "price": 1.2878,
-   "chg": -0.23,
+   "price": 1.2875,
+   "chg": -0.25,
    "spark": [
     1.3216,
     1.3185,
@@ -222,13 +222,13 @@
     1.3016,
     1.305,
     1.2908,
-    1.2878
+    1.2875
    ]
   },
   {
    "name": "USD/JPY",
-   "price": 161.868,
-   "chg": 0.19,
+   "price": 161.902,
+   "chg": 0.21,
    "spark": [
     159.78,
     159.523,
@@ -250,13 +250,13 @@
     160.734,
     161.094,
     161.56,
-    161.868
+    161.902
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1449.97,
-   "chg": -1.3,
+   "price": 1447.02,
+   "chg": -1.51,
    "spark": [
     1471.13,
     1471.57,
@@ -305,13 +305,13 @@
     1455.25,
     1452.34,
     1449.75,
-    1449.97
+    1447.02
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 46809.0,
-   "chg": -1.6,
+   "price": 46729.5,
+   "chg": -1.77,
    "spark": [
     48000.1,
     48090.0,
@@ -360,7 +360,7 @@
     46851.9,
     46861.5,
     46791.7,
-    46805.7
+    46729.5
    ]
   }
  ],
@@ -425,18 +425,54 @@
  "cal_mode": "upcoming",
  "news": [
   {
-   "ts": 1797253301.293319,
+   "ts": 1797254208.374284,
    "title": "Gold slips as stronger dollar, hawkish Fed outlook weigh",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-slips-as-stronger-dollar-hawkish-fed-outlook-weigh-5084267",
-   "t": "14 Dec \u00b7 06:01 PM"
+   "t": "14 Dec \u00b7 06:16 PM"
   },
   {
-   "ts": 1797253301.293319,
+   "ts": 1797254208.374284,
    "title": "Iran says mines hit five tankers in Strait of Hormuz, US denies any ships hit",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz-5084013",
-   "t": "14 Dec \u00b7 06:01 PM"
+   "t": "14 Dec \u00b7 06:16 PM"
+  },
+  {
+   "ts": 1797253700.0,
+   "title": "Fed's Warsh may not be able to avoid the Cook case much longer",
+   "src": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html",
+   "t": "14 Dec \u00b7 06:08 PM",
+   "body": [
+    "An unprecedented White House hearing scheduled for Monday to weigh mortgage fraud allegations against Federal Reserve Governor Lisa Cook will put the spotlight on President Donald Trump's continued challenges to Fed independence.",
+    "And it could quickly bring that challenge to the desk of Trump's own Fed chairman, Kevin Warsh. Should the president fire Cook again, Warsh will be faced with a difficult choice: enforcing the president's decision or following the precedent of former Fed Chair Jerome Powell, who allowed Cook to remain in office while she challenged her firing.",
+    "A three-member panel is set to hear a presentation from the Justice Department on allegations that Cook fraudulently designated two homes as primary residences on mortgage applications. Cook has denied that her intent was to defraud lenders, who themselves have raised no objections. More than 15 months after the allegations surfaced, Cook has not been charged with any crime.",
+    "It is unclear if Cook will even attend the hearing. Cook's lawyers objected to the decision to have the Justice Department make the presentation, arguing that it was uncalled for in a \"personnel matter\" and said in a letter to the White House that the hearing was shaping up to be an ambush to gather evidence for a potential criminal prosecution.",
+    "If the panel recommends Cook's firing and the president follows through, the matter will almost certainly wind up in court again.",
+    "That's what happened in August 2025 when Bill Pulte, the director of the Federal Housing Finance Agency, first made the allegations public. Five days later, the president fired Cook through a letter posted on Truth Social. Three days after that, Cook sued in federal district court to stay the firing. On Sept. 9, a district court blocked the firing.",
+    "For those 14 days \u2013 between the firing and the district court ruling \u2013 Powell chose not to abide by the president's decision to fire Cook, clearly siding with Cook and against the president throughout the process.",
+    "The day after Cook's firing, the Fed under Powell issued a statement that accepted Cook's pledge to contest the firing in court and chose to take no action pending a court decision.",
+    "A Fed spokesperson went further, pointing out that the president could fire a Fed governor only for cause and framing the issue as a matter of Fed independence.",
+    "In a September 2025 filing to the Supreme Court, where the case would eventually land, Cook's attorney confirmed that Powell took no action to enforce the president's firing: \"She has participated fully in Federal Reserve business, including the September [Fed] meeting, at which she voted to lower the United States' target interest rates.\"",
+    "Powell went further, showing support for Cook and Fed independence by appearing at the Supreme Court hearing in January when justices heard oral arguments in the case.",
+    "The entire episode was unprecedented in Fed history and every action Powell and the Fed took to ignore the firing and support Cook was entirely discretionary.",
+    "That same question of discretion could now fall to Warsh: to follow the president's orders or Powell's precedent.",
+    "The question for Warsh could be more complicated than Powell's was. Part of the reason the Supreme Court declined to lift the lower-court injunction blocking Trump's attempt to remove Cook was that the president had not provided Cook with adequate notice of the charges against her or a forum in which to respond."
+   ]
+  },
+  {
+   "ts": 1797251475.0,
+   "title": "investingLive European news wrap: Risk sentiment deteriorates; no clear catalyst except Trump's hawkish Iran remarks",
+   "src": "investingLive",
+   "link": "https://investinglive.com/news/investinglive-european-news-wrap-risk-sentiment-deteriorates-no-clear-catalyst-except-trump-s-hawkish-iran-remarks/",
+   "t": "14 Dec \u00b7 05:31 PM",
+   "body": [
+    "There's been no major development over the session, with markets trading in a risk-off mode. The only notable catalyst today was Trump's hawkish remarks on Iran. He said that Eisenkot's position for Iran is similar to Netanyahu's and added that the US might go on the offensive against Tehran to finish it all up. His comments supported a rebound in oil prices and might have weighed on growth expectations.",
+    "The only economic release was the Swiss consumer confidence which improved to -36 in November, beating expectations of -40 and rising from -45 in the previous month. The data didn't change anything for the SNB's rate outlook though, and there was no market reaction to the release.",
+    "In the American session, we get the Canadian CPI report. Headline CPI Y/Y is expected at 2.6% vs 3.1% prior, while the M/M measure is seen at -0.4% vs 0.2% prior. The most closely watched underlying inflation measure, that is the Trimmed Mean CPI Y/Y, is expected at 1.9% vs 1.8% prior. As a reminder, lower headline inflation is widely expected due to the big commodity selloff in November.",
+    "The data is unlikely to change much, though, after the Bank of Canada raised interest rates by 25 bps to 2.75% last week, and basically signalled the end of the tightening cycle. In fact, the most important line from the statement was \"this removes the monetary policy stimulus that the economy previously needed and reduces the risk that cost pressures spread broadly and become persistent inflation\". The market took that peak signal as in the prior statement the Bank said \"there could be a need to increase the policy rate further\"."
+   ]
   },
   {
    "ts": 1797248394.0,
@@ -549,32 +585,6 @@
     "Big four bank forecasts for the RBA cash rate (as of 14 December 2026)",
     "Current cash rate: 4.85%. The RBA delivered 125bp of hikes in 2026."
    ]
-  },
-  {
-   "ts": 1797210945.0,
-   "title": "PBOC sets USD/ CNY reference rate for today at 6.7057 (vs. estimate at 6.6842)",
-   "src": "investingLive",
-   "link": "https://investinglive.com/central-banks/pboc-sets-usd-cny-reference-rate-for-today-at-6-7057-vs-estimate-at-6-6842/",
-   "t": "14 Dec \u00b7 06:15 AM",
-   "body": [
-    "The PBOC allows the yuan to fluctuate within a +/- 2% range, around this reference rate. More here on this.",
-    "PBOC injects 319 billion yuan of overnight reverse repurchase operations, rate 1.25%"
-   ]
-  },
-  {
-   "ts": 1797208011.0,
-   "title": "PBOC is expected to set the USD/CNY reference rate at 6.6842 \u2013 Reuters estimate",
-   "src": "investingLive",
-   "link": "https://investinglive.com/central-banks/pboc-is-expected-to-set-the-usd-cny-reference-rate-at-6-6842-reuters-estimate/",
-   "t": "14 Dec \u00b7 05:26 AM",
-   "body": [
-    "The People\u2019s Bank of China is due to set the daily USD/CNY reference rate at around 0115 GMT (2115 US Eastern time), a fixing that remains one of the most closely watched signals in Asian foreign exchange markets.",
-    "China operates a managed floating exchange rate system, under which the renminbi (yuan) is allowed to trade within a prescribed band around a central reference rate, or midpoint, set each trading day by the PBOC. The current trading band permits the currency to move plus or minus 2% from the official midpoint during onshore trading hours.",
-    "Each morning, the PBOC determines the midpoint based on a range of inputs. These include the previous day\u2019s closing price, movements in major currencies, particularly the US dollar, broader international FX conditions, and domestic economic considerations such as capital flows, growth momentum and financial stability objectives. The midpoint is not a purely mechanical calculation, allowing policymakers discretion to guide market expectations.",
-    "Once the midpoint is announced, onshore USD/CNY is free to trade within the allowable band. If market pressures push the yuan toward either edge of that range, the central bank may step in to smooth volatility. Intervention can take the form of direct buying or selling of yuan, adjustments to liquidity conditions, or guidance through state-owned banks.",
-    "As a result, the daily fixing is often interpreted as a policy signal rather than just a technical reference point. A stronger-than-expected CNY midpoint is typically read as a sign the PBOC is leaning against depreciation pressure, while a weaker fixing for the CNY can indicate tolerance for a softer currency, often in response to dollar strength or domestic economic headwinds.",
-    "In periods of heightened global volatility, such as shifts in US rate expectations, trade tensions or capital flow pressures, the fixing takes on added significance. For investors, it provides insight into Beijing\u2019s currency priorities, balancing competitiveness, capital stability and financial market confidence."
-   ]
   }
  ],
  "tweets": [
@@ -583,12 +593,6 @@
    "title": "China New Yuan Loans Rebounded in November",
    "src": "ForexFactory",
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQS2FqdzdOTUR4Y0pBOHpHMEh0ODlqR29xX09uY2tJa085eTVobE1CbFZpeTFwYlNONDhydUhrenFSdmhxUU5zNTBQVE5UVm90OEpPSGRWWldJZ1V1RWFoOHN4MWFJR2hYTWlrOENxS0tUbktBSFRLZU90QUtOWlFCaDJuVmtENGhBRlp6M9IBkgFBVV95cUxONnpFdUt1MlI5UWNNQ0ZuRE1JSTZaS282TDRIUUZzRFRwRjBPTklzMlF0Z091ZkRQU0tNRmo3U1A4bklHZHlwa2VZZWw2TnFad05qYi0yVjVkcW9wMVR2RTBlZ3FxT0UtV0hMX3VIbVEzUmlzX21NNjdSQV9SZS11dUFZLVNuVDN3dWc4M0hVOExWZw?oc=5"
-  },
-  {
-   "ts": 1797231604.0,
-   "title": "Trump on Iran war: We may go offensive",
-   "src": "ForexFactory",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWnVKT0p1YzQwa291d19OaEI0Z0EtaU9mNzJoSWhTRFpzcVJWWHh2cUdpWkgtR3RQT3BIVFVaakMwZ1NFT2NWSzFNc3MxYk1wR1d6SUJNY0VyUWtvaThjV1U0Qkl1eW53SjlhVkszaW5HazMxMFJPQTgtWWhjU2JJZmh4NGxLd9IBiwFBVV95cUxQdDd6TWpnZjBfeGRtR2NzUmttdHV2RExNRjRSZXN6NEtUOE4zbWxfTzhVVUJZM1ZoVzhOS2pORjVsYUljMmd4TUk2MjNsd0JvcVdud2c3bm4wYWJNVk90aUFnLXJPZ3hiZ0RuejJ2ZnJCSXdMTUhYUmFybmw2X0tfN3RIS2thdUF1MGJJ?oc=5"
   },
   {
    "ts": 1797165720.0,
@@ -613,6 +617,12 @@
    "title": "Canadian household net wealth dips as real estate drag meets softer income growth",
    "src": "ForexFactory",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQU0tCUGRRQkxJeEdIYUhYbnZHdXVtU2VQR0I0MUIxUHdNRUhNd0d1amdWd09pTjFoMm5jdHh1Z1lVSmtBaEVzRWo1dDk2ODJhNndMdTFRcTB0WEs2RlZhamRkYzNGRG8tWVZldHBkdGtnZ2NwZUZ5Mmxqbm11REc5dVpHY3V6dlBkZWhvYTBkbE5rRlZGZ3fSAZsBQVVfeXFMUGNiRDZFX0h6ZXFjMTBkV3FRd3FMZ2FKdk9XaXZjWWp0amRIZi15SnRGSDJpMWI1RjhObEd4UXFXYVBGd0hYd1k4SnljZ19HV21QdEM0OEZMVmszaVZGXzBlNU9vNXJwWkFPTFp3MENIWEdqMnJSTmJRbGJra2VQWEpBd29UVnpkS1FlSFUyQVc1ZFpqVk5LUEgtX0U?oc=5"
+  },
+  {
+   "ts": 1797017038.0,
+   "title": "IRGC rejected US offer of $200m-$300m in Gulf-funded medicine, US offer included proposed 72-hour pause in Iran attacks on ships - Axios",
+   "src": "ForexFactory",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQ1lIaEJhTEVOSXJ0dU1OYlgyTlh3ZzZKYVp4cVVBbXJkU2FQYk04dU8tb1RrS1ZKczB3TGk0TWNCWkVYc25feXdhZ0doUTIzdnpPTWp0OWd3allYYnY1V2xvVjBBakFGQkF2dFBFWTBudXpSM1k0X3ZVcTdHTEo5NFp6d3Y4aGdMdk9ZUjQzLXU4bHRMVG1N0gGcAUFVX3lxTE9HRDlZa2pQdkJvVUk1T3FBcFdTUFFLcFYtVnFnOG15Y3NiVU9FVld6UkpCc2ZjWUxZNXkzSkZQRGFLdjIzMGZNRTl6SUZRQmFrcjl6cjd4aGRuOGR0dnpWamlGVEtmQWZWNnZVOGZCQmIwTVptc1BlZ0hQaTcyWGFsbGF0dC1wcGVuTUtJMVVsUF9GcDVJSHdCYTdINw?oc=5"
   }
  ],
  "sentiment": {
