@@ -1,14 +1,13 @@
 {
- "updated": "14-12-2026 06:01 PKT",
+ "updated": "14-12-2026 06:16 PKT",
  "gold": {
-  "price": 3732.59,
+  "price": 3732.33,
   "open": 3729.78,
   "high": 3749.85,
   "low": 3727.93,
-  "chg": 0.08,
+  "chg": 0.07,
   "src": "XAUUSD Spot",
   "spark": [
-   3729.85,
    3729.77,
    3729.77,
    3729.84,
@@ -55,14 +54,43 @@
    3739.2,
    3733.84,
    3735.36,
-   3732.59
+   3730.32,
+   3732.33
   ]
  },
  "markets": [
   {
+   "name": "Silver (fut)",
+   "price": 44.325,
+   "chg": 2.39,
+   "spark": [
+    49.031,
+    46.785,
+    47.288,
+    44.999,
+    44.318,
+    41.035,
+    43.147,
+    40.76,
+    40.052,
+    43.167,
+    42.918,
+    42.798,
+    44.237,
+    45.926,
+    45.683,
+    44.634,
+    44.924,
+    45.467,
+    43.903,
+    43.292,
+    44.325
+   ]
+  },
+  {
    "name": "Dollar Index",
-   "price": 105.508,
-   "chg": -0.0,
+   "price": 105.49,
+   "chg": -0.02,
    "spark": [
     103.41,
     103.55,
@@ -84,13 +112,13 @@
     104.65,
     105.67,
     105.51,
-    105.508
+    105.49
    ]
   },
   {
    "name": "Oil WTI",
-   "price": 77.66,
-   "chg": 0.6,
+   "price": 77.78,
+   "chg": 0.75,
    "spark": [
     88.56,
     85.72,
@@ -112,7 +140,7 @@
     82.01,
     81.91,
     77.2,
-    77.66
+    77.78
    ]
   },
   {
@@ -146,8 +174,8 @@
   },
   {
    "name": "EUR/USD",
-   "price": 1.0786,
-   "chg": 0.23,
+   "price": 1.0787,
+   "chg": 0.24,
    "spark": [
     1.1025,
     1.0998,
@@ -169,13 +197,13 @@
     1.0866,
     1.0892,
     1.0762,
-    1.0786
+    1.0787
    ]
   },
   {
    "name": "GBP/USD",
-   "price": 1.2915,
-   "chg": 0.06,
+   "price": 1.2916,
+   "chg": 0.07,
    "spark": [
     1.3216,
     1.3185,
@@ -197,13 +225,13 @@
     1.3016,
     1.305,
     1.2908,
-    1.2915
+    1.2916
    ]
   },
   {
    "name": "USD/JPY",
-   "price": 161.421,
-   "chg": -0.09,
+   "price": 161.43,
+   "chg": -0.08,
    "spark": [
     159.78,
     159.523,
@@ -225,13 +253,13 @@
     160.734,
     161.094,
     161.56,
-    161.421
+    161.43
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1475.45,
-   "chg": 0.43,
+   "price": 1471.19,
+   "chg": 0.14,
    "spark": [
     1454.04,
     1456.73,
@@ -280,13 +308,13 @@
     1474.08,
     1469.16,
     1475.07,
-    1475.45
+    1471.19
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 47714.2,
-   "chg": 0.3,
+   "price": 47547.7,
+   "chg": -0.05,
    "spark": [
     47378.9,
     47434.0,
@@ -335,7 +363,7 @@
     47810.3,
     47570.5,
     47696.0,
-    47714.2
+    47547.7
    ]
   }
  ],
@@ -400,18 +428,69 @@
  "cal_mode": "upcoming",
  "news": [
   {
-   "ts": 1797210105.265016,
+   "ts": 1797211006.56539,
    "title": "Iran says mines hit five tankers in Strait of Hormuz, US denies any ships hit",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz-5084013",
-   "t": "14 Dec \u00b7 06:01 AM"
+   "t": "14 Dec \u00b7 06:16 AM"
   },
   {
-   "ts": 1797210105.265016,
+   "ts": 1797211006.56539,
    "title": "Why silver must wait until next summer to outshine gold: strategist",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/why-silver-must-wait-until-next-summer-to-outshine-gold-strategist-5083632",
-   "t": "14 Dec \u00b7 06:01 AM"
+   "t": "14 Dec \u00b7 06:16 AM"
+  },
+  {
+   "ts": 1797208011.0,
+   "title": "PBOC is expected to set the USD/CNY reference rate at 6.6842 \u2013 Reuters estimate",
+   "src": "investingLive",
+   "link": "https://investinglive.com/central-banks/pboc-is-expected-to-set-the-usd-cny-reference-rate-at-6-6842-reuters-estimate/",
+   "t": "14 Dec \u00b7 05:26 AM",
+   "body": [
+    "The People\u2019s Bank of China is due to set the daily USD/CNY reference rate at around 0115 GMT (2115 US Eastern time), a fixing that remains one of the most closely watched signals in Asian foreign exchange markets.",
+    "China operates a managed floating exchange rate system, under which the renminbi (yuan) is allowed to trade within a prescribed band around a central reference rate, or midpoint, set each trading day by the PBOC. The current trading band permits the currency to move plus or minus 2% from the official midpoint during onshore trading hours.",
+    "Each morning, the PBOC determines the midpoint based on a range of inputs. These include the previous day\u2019s closing price, movements in major currencies, particularly the US dollar, broader international FX conditions, and domestic economic considerations such as capital flows, growth momentum and financial stability objectives. The midpoint is not a purely mechanical calculation, allowing policymakers discretion to guide market expectations.",
+    "Once the midpoint is announced, onshore USD/CNY is free to trade within the allowable band. If market pressures push the yuan toward either edge of that range, the central bank may step in to smooth volatility. Intervention can take the form of direct buying or selling of yuan, adjustments to liquidity conditions, or guidance through state-owned banks.",
+    "As a result, the daily fixing is often interpreted as a policy signal rather than just a technical reference point. A stronger-than-expected CNY midpoint is typically read as a sign the PBOC is leaning against depreciation pressure, while a weaker fixing for the CNY can indicate tolerance for a softer currency, often in response to dollar strength or domestic economic headwinds.",
+    "In periods of heightened global volatility, such as shifts in US rate expectations, trade tensions or capital flow pressures, the fixing takes on added significance. For investors, it provides insight into Beijing\u2019s currency priorities, balancing competitiveness, capital stability and financial market confidence."
+   ]
+  },
+  {
+   "ts": 1797207602.0,
+   "title": "Goldman sees S&P 500 at 8,700 by end-2027 as defensive rally hinges on earnings, not P/Es",
+   "src": "investingLive",
+   "link": "https://investinglive.com/stocks/goldman-sees-s-p-500-at-8-700-by-end-2027-as-defensive-rally-hinges-on-earnings-not-p-es/",
+   "t": "14 Dec \u00b7 05:20 AM",
+   "body": [
+    "Goldman's message is that the AI-led correction is a rotation, not a recession scare. Stock prices imply growth expectations have been cut by only around half a percentage point, far less than in the late-2018 selloff. That supports the 8,700 year-end target, but it also means the bottom may not be in. Goldman's positioning gauge has only just turned negative and remains well above levels seen at past major lows. For defensive sectors, earnings revisions are the signal to watch: a further slide in health care estimates would be the first sign the rotation is running out of road. Two macro threads connect here. Lower oil prices would help the economic outlook, one of Goldman's three catalysts for a bottom, while renewed confidence in AI earnings could quickly reverse the flow out of tech. The steady narrowing of the gap between the AI and non-AI trades suggests that rebalancing is already under way.",
+    "Goldman still sees the S&P 500 at 8,700 by the end of next year, and argues that whether defensive stocks keep leading depends on their earnings estimates holding up, not on how expensive they look.",
+    "Goldman Sachs still expects the S&P 500 to reach 8,700 by the end of 2027, and says the rally in defensive stocks will be decided more by earnings than by how expensive the sectors look. In a report dated 11 December, Goldman strategist Ben Snider and colleagues said the rotation into defensives depends mainly on corporate earnings expectations and investor sentiment toward artificial intelligence, as reported by Seeking Alpha.",
+    "The target implies a gain of roughly 23% from the index's 10 December level, with Goldman projecting earnings growth of 11% in both 2027 and 2028. It comes as the market is working through a correction. The S&P 500 has fallen 10% from its 6 October record high, while the index excluding AI-related stocks has gained 3%, with consumer staples leading the move into defensive sectors.",
+    "Valuations have become a common worry among investors. The consumer staples sector trades at 23 times forward earnings, in the 93rd percentile of its 30-year history. Goldman argues the headline figure is misleading, because a few large companies inflate the sector average. The median staples stock trades at around 17 times earnings, while Costco and Walmart trade at about 46 and 39 times respectively. Short interest in staples and utilities has also climbed to levels near the highest since 1995.",
+    "The bigger risk, in Goldman's view, is earnings estimates. Its analysis of the past 20 years found that six-month sector returns have tracked changes in earnings forecasts more closely than starting valuations. Upward revisions in consumer staples only modestly outnumber downward ones, and the balance in health care has turned negative over the past month. Deteriorating earnings expectations would be a greater threat to defensive outperformance than high valuations.",
+    "On the broader market, Goldman said the shift away from AI has restored market breadth to its long-term average after one of its narrowest readings in decades, making the market less dependent on a handful of companies. Its investor positioning gauge fell to about -0.4 from +0.7 a week earlier, as margin debt declined and passive equity fund inflows slowed. That moves the market closer to conditions associated with a bottom, though positioning remains well above the levels reached in past major selloffs.",
+    "The strategists named three possible catalysts to end the correction: a sharper reduction in positioning, renewed confidence in AI-related earnings, or an improvement in the economic outlook. Unlike the late-2018 selloff, investors appear relatively unconcerned about growth, with market pricing implying only around half a percentage point has been shaved off US growth expectations.",
+    "For investors seeking defensive exposure without paying stretched multiples, Goldman screened for 27 defensive stocks trading below 20 times forward earnings with expected earnings growth of at least 5% in both 2027 and 2028. Examples include UnitedHealth Group, CVS Health and Amgen. The bank also continues to favour companies with strong free cash flow and steady share buybacks, citing their limited recent correlation with AI-related stocks."
+   ]
+  },
+  {
+   "ts": 1797206569.0,
+   "title": "Japan firms trim inflation view to 2.5% as big manufacturers' mood hits a 35-year high",
+   "src": "investingLive",
+   "link": "https://investinglive.com/central-banks/japan-firms-trim-inflation-view-to-2-5-as-big-manufacturers-mood-hits-a-35-year-high/",
+   "t": "14 Dec \u00b7 05:02 AM",
+   "body": [
+    "The Tankan gives the BoJ what it needs for Friday without adding urgency to go faster. Sentiment at multi-decade highs and inflation expectations anchored around 2.5% fit a steady hiking path rather than a rush, which suggests little change in pricing for a move to 1.5%. The bigger test for the yen is the pace after December. A tick lower in firms' near-term inflation view gives some room to argue for patience, which could keep the yen soft. One detail stands out for currency watchers. Firms built their plans for this fiscal year around a dollar averaging about 155 yen, while the market has been trading around 160. That gap flatters exporters' profits and helps explain why big manufacturers expect earnings to jump around 22% this year, supportive for Japanese stocks after last week's tech-led selloff. Longer-dated JGB yields should take their cue from the BoJ's guidance on Friday rather than from this survey.",
+    "Japanese companies are more upbeat than at any time since the early 1990s, yet their inflation expectations have slipped a touch, giving the BoJ a strong economy to hike into without pressure to speed up.",
+    "Japanese companies expect inflation to settle around 2.5% over the coming years, a slightly softer near-term outlook than three months ago, as business sentiment climbed to levels last seen in the early 1990s, according to the Bank of Japan's December Tankan survey.",
+    "Firms expect consumer prices to rise an average 2.5% a year from now, down from 2.6% in the September survey, Reuters reported. Their expectation for annual inflation three years ahead also eased to 2.5% from 2.6%, while the five-year outlook was unchanged at 2.5%. For a central bank trying to show that inflation is anchored around its 2% target, a stable reading slightly above target across all horizons is close to ideal. Expectations aren't accelerating, but they aren't fading either.",
+    "The headline sentiment readings were striking. The index for big manufacturers rose to +27 from +24, beating the +26 median forecast and reaching its highest level since May 1991. That marks a clear step up from September, when the gauge was already at its strongest in eight years. Big non-manufacturers edged up to +36 from +35, and sentiment among small manufacturers and non-manufacturers rose to +18 and +17 respectively, both the highest since August 1991.",
+    "The outlook three months ahead is cooler, as is typical. Big manufacturers expect their index to slip to +23 and non-manufacturers to +31, both broadly in line with or better than forecasts. That fits last week's Reuters Tankan, which showed manufacturers' confidence easing from a five-year high as rising costs began to bite.",
+    "Price pressures remain broad. Among big non-manufacturers, more firms reported rising selling prices than three months ago, while big manufacturers' output price index held steady even as input costs stayed high. Labour remains tight, with the employment index for all firms at -38, meaning far more companies report too few workers than too many. Firms also report that borrowing costs are rising, a sign that earlier BoJ hikes are feeding through.",
+    "On investment, big companies plan to raise capital spending by around 11.4% this fiscal year, close to forecasts, while smaller firms expect a cut of about 3.6%, a weaker reading than economists had expected. Big manufacturers project a roughly 22% jump in recurring profits, helped by a yen that has been much weaker than the roughly 155 per dollar they had assumed.",
+    "The survey lands days before the BoJ's policy meeting ends on Friday, when it is widely expected to raise its policy rate to 1.5%. Record-level sentiment and anchored inflation expectations support that move, while the slight easing in near-term price expectations gives policymakers room to keep the pace of further tightening gradual."
+   ]
   },
   {
    "ts": 1797205768.0,
@@ -503,64 +582,6 @@
     "The entire episode was unprecedented in Fed history and every action Powell and the Fed took to ignore the firing and support Cook was entirely discretionary.",
     "That same question of discretion could now fall to Warsh: to follow the president's orders, or Powell's precedent.",
     "The question for Warsh could be more complicated than Powell's was. Part of the reason the Supreme Court declined to lift the lower-court injunction blocking Trump's attempt to remove Cook was that the president had not provided Cook with adequate notice of the charges against her or a forum in which to respond."
-   ]
-  },
-  {
-   "ts": 1797201572.0,
-   "title": "Jefferies' Wood sees gold bottoming near $3,500 as central banks buy 675 tonnes",
-   "src": "investingLive",
-   "link": "https://investinglive.com/commodities/jefferies-wood-sees-gold-bottoming-near-3-500-as-central-banks-buy-675-tonnes/",
-   "t": "14 Dec \u00b7 03:39 AM",
-   "body": [
-    "Wood's call gives gold bulls a structural argument just as the Fed is pulling the other way. After Wednesday's hike, markets see around a 70% chance of another 25bp increase in January, which keeps the dollar firm and the cost of holding gold high. That puts the $3,500 area at the heart of the debate. A test of it with steady central bank buying would support Wood's thesis, while a clean break would point to the World Gold Council's bear case. Flows are worth watching: physically backed gold ETFs saw net outflows of around $1.6 billion in November, ending four straight months of inflows. In the near term, ETF outflows matter more than official-sector demand. Gold miners would likely lead any rebound, as they did after the late-November low.",
-    "Jefferies' Chris Wood argues gold's punishing 2026 selloff is ending around $3,500, with central banks and a cleaner speculative backdrop forming the floor, as long as the Fed doesn't keep tightening for too long.",
-    "Gold's bruising 2026 may be close to running its course, according to Jefferies' Christopher Wood, who sees the metal carving out a cyclical bottom around $3,500 an ounce. In his weekly GREED & fear note, reported by Business Standard, Wood said he expects gold to settle around that level after it hit an intraday low near $3,430 on 25 November. The metal is down roughly 12% this year, while silver has fallen about 36% after its record run in 2025.",
-    "The first and most important pillar is central bank demand. Wood points to net purchases of around 320 tonnes in the September quarter, up sharply from under 60 tonnes in the March quarter. That took buying for the first nine months of 2026 to around 675 tonnes, compared with about 640 tonnes a year earlier. In his view, that steady official buying is offsetting the drag from higher real interest rates.",
-    "Buying has continued since the third quarter. Central banks added a net 40 tonnes in October, their seventh straight month of purchases, and China's central bank bought around 20 tonnes in November, its 25th straight month as a buyer.",
-    "The second pillar is a newer type of buyer. Stablecoin issuer Tether has lifted its gold reserves from 63 tonnes at the end of 2024 to around 170 tonnes by September this year.",
-    "The third is positioning. Wood takes some comfort from the drop in Comex gold futures open interest from close to 600,000 contracts in July 2024 to around 353,000. That suggests much of the speculative excess has already been flushed out.",
-    "Wood sees prolonged monetary tightening under Fed Chair Kevin Warsh as the main threat to the call. That fits the World Gold Council's own analysis, which blames this year's decline mainly on a stronger US dollar and higher Treasury yields, both of which raise the cost of holding a metal that pays no interest. In its 2027 scenarios, which the council stresses are not forecasts, persistently high rates and a stronger dollar could push gold down a further 10% to 15%, while weaker growth and lower yields could support a rebound of 10% to 20%.",
-    "Wood's note also took in Bitcoin, where he is somewhat more hopeful than one of the coin's best-known supporters. He thinks Bitcoin peaked in its post-halving cycle at around $126,000 in October 2025, and notes that the coin has historically bottomed about a year after its cyclical peak. On that basis, its 5 December low just under $41,000, about 68% below the peak, could mark the bottom. That contrasts with SkyBridge Capital's Anthony Scaramucci, who said over the weekend that the selloff could easily deepen into the low $30,000s. Wood still prefers gold, having dropped Bitcoin from his long-term US dollar pension portfolio in January, partly over quantum computing risks."
-   ]
-  },
-  {
-   "ts": 1797201443.0,
-   "title": "Fed's Kashkari says inflation is 'still way too high' after two hikes, more seen in 2027",
-   "src": "investingLive",
-   "link": "https://investinglive.com/central-banks/fed-s-kashkari-says-inflation-is-still-way-too-high-after-two-hikes-more-seen-in-2027/",
-   "t": "14 Dec \u00b7 03:37 AM",
-   "body": [
-    "Kashkari's remarks back up the hawkish message from Wednesday's decision and the projections behind it. That leaves little room for markets to price an early end to the hiking cycle. The case is supportive for the US dollar and short-end Treasury yields. It's a headwind for gold, which has tended to fall in this environment as higher rates push up the cost of holding it. Against the yen, a Fed still leaning towards more hikes makes it harder for the Bank of Japan's expected move this week to narrow the rate gap, which keeps pressure on USD/JPY. His more measured comments on AI may give tech stocks some cover after last week's selloff, but they don't change the rates outlook.",
-    "Fresh from its second rate hike of the year, the Fed is giving no hint of a pause, with Kashkari stressing that inflation remains far too high and the job is unfinished.",
-    "The Federal Reserve's hawkish message carried into the weekend. Minneapolis Fed President Neel Kashkari stressed that the fight against inflation is not over, just days after policymakers raised interest rates for the second time this year.",
-    "Speaking on CBS's Face the Nation on Sunday, Kashkari said inflation remains \"way too high.\" He said Americans dislike rising prices and are bearing the cost, and that Fed officials intend to do the job required of them. His comments put him firmly among the policymakers who favour keeping pressure on prices rather than signalling a pause.",
-    "The Fed lifted borrowing costs on Wednesday as inflation continues to run above its 2% target, where it has stayed for close to six years. Most policymakers expect at least two more rate increases next year, pointing to a tightening cycle that still has some way to go.",
-    "Kashkari has been one of the earlier voices pushing for higher rates. In July he dissented from the Fed's decision to hold rates steady, preferring an increase. That move came at the September meeting. In his view, the fact that both the September and December hikes were unanimous shows how committed the committee is to bringing back price stability.",
-    "The interview also touched on artificial intelligence, a theme weighing heavily on equity markets. Kashkari said some AI spending could turn out to be misplaced in the near term. But he argued the technology is already delivering real gains for businesses, which suggests the investment boom rests on more than speculation.",
-    "For markets, the takeaway is consistency. Kashkari is the latest Fed official to signal that Wednesday's hike was not the last word, and with officials' projections pointing to more tightening, the bar for any shift towards a pause looks high. Upcoming inflation data will be the main test of whether that hawkish stance holds into the new year."
-   ]
-  },
-  {
-   "ts": 1797027553.0,
-   "title": "investingLive Americas FX news wrap 11 Dec: It\u2019s a Wrap: Fed talks hikes as oil slides 6%",
-   "src": "investingLive",
-   "link": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-11-dec-it-s-a-wrap-fed-talks-hikes-as-oil-slides-6/",
-   "t": "12 Dec \u00b7 03:19 AM",
-   "body": [
-    "The Fed\u2019s quiet period ended and there was plenty of Fed speak to go around. After Wednesday\u2019s 25-basis-point hike to 4.00%\u20134.25%, Waller, Cook, Goolsbee and Barkin all kept the focus on inflation. The question heading into 2027 is how quickly the Fed will need to move if services inflation stays high and businesses keep passing higher costs on to customers.",
-    "Oil had the bigger move on Friday. WTI was down about 6% late in the session, Treasury yields fell, and gold and silver rebounded. Buyers stepped back into chip stocks after Thursday\u2019s selloff, lifting the Nasdaq and S&P 500. The Dow and Russell 2000 still finished lower, which gives some perspective on how far the rebound reached.",
-    "The dollar was lower against all seven major currencies on the late U.S. screen. It lost the most against the New Zealand dollar and held up best against sterling. EURUSD traded as high as 1.0849 before easing back to 1.0783, giving up much of its intraday advance.",
-    "The 10-year yield fell about 2.2 basis points more than the 2-year on the late-session screen. Cheaper oil helped take some pressure off the longer end, while the smaller move in the 2-year was consistent with a Fed still talking about additional tightening. Financial News",
-    "The Philadelphia Semiconductor Index rose 4.2% after losing 4.7% Thursday. Nvidia gained 1.4% on the day but still lost more than 8% for the week. The rebound also left some AI infrastructure names behind. IREN fell 12%, CoreWeave lost 7%, and Nebius dropped 6.6% as investors continued to wrestle with how the data-center buildout will be financed.",
-    "Oil\u2019s slide showed up on both sides of the equity market. Energy was the weakest S&P 500 sector, down 4.9%, while lower fuel costs helped lift United Airlines 10.8%. The S&P 500 still lost 3.2% for the week and the Nasdaq Composite fell 2.5%.",
-    "Energy and banks weighed on European equities. The STOXX 600 fell more than 2% early before finishing down 0.64%. investinglive.com",
-    "Christopher Waller said the December projections sent the signal he wanted after supporting Wednesday\u2019s quarter-point move. The median projection implied two more quarter-point hikes in 2027, and Waller discussed the possibility of two or three. He sees little progress in core inflation and said inflation needs to come down and stay down before the Fed can cut. He also said monthly job growth of 0 to 50,000 could be the new normal, which helps explain why November\u2019s negative payroll print did little to change his view.",
-    "Austan Goolsbee said inflation progress had stalled and warned that the Fed might already be late. Services prices are his biggest concern. With growth solid and the labor market stable, he sees signs that strong demand is keeping inflation elevated after the initial supply shocks. If inflation worsens, he said the Fed may need to hike more aggressively.",
-    "Thomas Barkin said businesses were seeing widespread cost pressures and intended to pass them on, with a potentially significant impact in the first quarter. He sees strong consumption without clear evidence of broad overheating and favors a gradual approach. His barometer for the equity selloff is whether it starts to change what consumers spend and what businesses invest.",
-    "Lisa Cook said inflation had become more broad-based and was the main reason for Wednesday\u2019s hike. She sees a broadly balanced labor market and is putting more weight on the unemployment rate because the payroll signal has been hard to read. She also indicated that two or three additional hikes could be in order.",
-    "WTI was down $4.95, or 6.04%, to $76.96 on the late-session screen. The U.S. House vote to limit military action against Iran and Gadi Eisenkot\u2019s replacement of Benjamin Netanyahu as Israel\u2019s prime minister raised hopes for de-escalation. The IEA still sees a global oil surplus in 2027, though it lowered its estimate after attacks on energy infrastructure. For traders, the next barometer is whether those political developments translate into safer shipping and more reliable flows through the Strait of Hormuz. InvestingLive\u2019s crude oil coverage",
-    "Spot gold rose 1.27% to $3,730.05 and silver gained 1.84% to $43.90 on the supplied screen. A softer dollar and lower Treasury yields helped give both metals some breathing room after Thursday\u2019s pressure. Copper was down 1.24%, so the gains in precious metals came alongside weakness in an industrial metal.",
-    "Bitcoin was down 0.26% at $46,751. It sat out the Nasdaq rebound even as the dollar and yields moved lower."
    ]
   }
  ],
