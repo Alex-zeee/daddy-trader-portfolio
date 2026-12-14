@@ -1,14 +1,13 @@
 {
- "updated": "14-12-2026 09:16 PKT",
+ "updated": "14-12-2026 09:31 PKT",
  "gold": {
-  "price": 3704.1,
+  "price": 3704.91,
   "open": 3729.78,
   "high": 3749.85,
-  "low": 3700.96,
-  "chg": -0.69,
+  "low": 3700.47,
+  "chg": -0.67,
   "src": "XAUUSD Spot",
   "spark": [
-   3730.04,
    3729.98,
    3730.19,
    3730.21,
@@ -55,14 +54,15 @@
    3703.08,
    3703.05,
    3703.9,
-   3704.1
+   3704.75,
+   3704.91
   ]
  },
  "markets": [
   {
    "name": "Silver (fut)",
-   "price": 43.45,
-   "chg": 0.36,
+   "price": 43.365,
+   "chg": 0.17,
    "spark": [
     49.031,
     46.785,
@@ -84,13 +84,13 @@
     45.467,
     43.903,
     43.292,
-    43.45
+    43.365
    ]
   },
   {
    "name": "Dollar Index",
-   "price": 105.488,
-   "chg": -0.02,
+   "price": 105.481,
+   "chg": -0.03,
    "spark": [
     103.41,
     103.55,
@@ -112,13 +112,13 @@
     104.65,
     105.67,
     105.51,
-    105.488
+    105.481
    ]
   },
   {
    "name": "Oil WTI",
-   "price": 77.87,
-   "chg": 0.87,
+   "price": 77.89,
+   "chg": 0.89,
    "spark": [
     88.56,
     85.72,
@@ -140,7 +140,7 @@
     82.01,
     81.91,
     77.2,
-    77.87
+    77.89
    ]
   },
   {
@@ -174,8 +174,8 @@
   },
   {
    "name": "EUR/USD",
-   "price": 1.0789,
-   "chg": 0.25,
+   "price": 1.0792,
+   "chg": 0.28,
    "spark": [
     1.1025,
     1.0998,
@@ -197,13 +197,13 @@
     1.0866,
     1.0892,
     1.0762,
-    1.0789
+    1.0792
    ]
   },
   {
    "name": "GBP/USD",
-   "price": 1.2917,
-   "chg": 0.07,
+   "price": 1.2921,
+   "chg": 0.1,
    "spark": [
     1.3216,
     1.3185,
@@ -225,13 +225,41 @@
     1.3016,
     1.305,
     1.2908,
-    1.2917
+    1.2921
+   ]
+  },
+  {
+   "name": "USD/JPY",
+   "price": 161.351,
+   "chg": -0.13,
+   "spark": [
+    159.78,
+    159.523,
+    159.504,
+    159.381,
+    159.707,
+    158.931,
+    159.009,
+    159.262,
+    159.215,
+    159.281,
+    159.561,
+    159.611,
+    160.71,
+    160.578,
+    160.935,
+    160.74,
+    160.332,
+    160.734,
+    161.094,
+    161.56,
+    161.351
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1469.98,
-   "chg": 0.06,
+   "price": 1469.0,
+   "chg": -0.01,
    "spark": [
     1456.99,
     1461.05,
@@ -280,13 +308,13 @@
     1457.46,
     1480.73,
     1470.75,
-    1469.98
+    1469.29
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 47263.2,
-   "chg": -0.65,
+   "price": 47196.8,
+   "chg": -0.79,
    "spark": [
     47449.9,
     47541.4,
@@ -335,7 +363,7 @@
     47128.4,
     47649.6,
     47331.9,
-    47267.2
+    47196.8
    ]
   }
  ],
@@ -400,25 +428,46 @@
  "cal_mode": "upcoming",
  "news": [
   {
-   "ts": 1797221799.644898,
+   "ts": 1797222706.911157,
    "title": "Gold slips as stronger dollar, hawkish Fed outlook weigh",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-slips-as-stronger-dollar-hawkish-fed-outlook-weigh-5084267",
-   "t": "14 Dec \u00b7 09:16 AM"
+   "t": "14 Dec \u00b7 09:31 AM"
   },
   {
-   "ts": 1797221799.644898,
+   "ts": 1797222706.911157,
    "title": "Iran says mines hit five tankers in Strait of Hormuz, US denies any ships hit",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz-5084013",
-   "t": "14 Dec \u00b7 09:16 AM"
+   "t": "14 Dec \u00b7 09:31 AM"
   },
   {
-   "ts": 1797221799.644898,
+   "ts": 1797222706.911157,
    "title": "Why silver must wait until next summer to outshine gold: strategist",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/why-silver-must-wait-until-next-summer-to-outshine-gold-strategist-5083632",
-   "t": "14 Dec \u00b7 09:16 AM"
+   "t": "14 Dec \u00b7 09:31 AM"
+  },
+  {
+   "ts": 1797218951.0,
+   "title": "NAB now sees four RBA rate cuts in 2027 starting in May, taking the cash rate to 3.85%",
+   "src": "investingLive",
+   "link": "https://investinglive.com/central-banks/nab-now-sees-four-rba-rate-cuts-in-2027-starting-in-may-taking-the-cash-rate-to-3-85/",
+   "t": "14 Dec \u00b7 08:29 AM",
+   "body": [
+    "NAB's shift makes it the most dovish of Australia's big four banks and puts pressure on market pricing for the RBA. If the data turns as NAB expects, an earlier and deeper easing cycle would weigh on the Australian dollar. The RBA would be moving towards cuts while the Federal Reserve is still raising rates, which widens the interest rate gap against the Aussie. The near-term test is the labour market. NAB's case depends on jobs growth softening in the first half of 2027, and the inflation peak it expects in the fourth quarter has yet to show up in the data. For Australian shares, lower expected borrowing costs support rate-sensitive sectors such as property and consumer stocks. Bank margins, though, tend to face pressure when rates fall.",
+    "NAB now expects the RBA to unwind most of this year's hikes in 2027, starting in May, as evidence mounts that Australia's economy is slowing faster than the central bank expects.",
+    "National Australia Bank has brought forward its forecast for Reserve Bank of Australia rate cuts to May 2027 and doubled the amount of easing it expects next year, as evidence builds that the Australian economy is slowing more quickly than anticipated.",
+    "NAB's economists now expect four 25 basis point cuts over the course of 2027, taking the cash rate to 3.85% by year end from 4.85% now. That would reverse four of the five increases the RBA delivered during 2026, when it raised rates by a total of 125 basis points. Previously, NAB had forecast a more modest cycle of two cuts starting in August.",
+    "The bank said the change reflects growing evidence that restrictive monetary policy is weighing on the economy and that the slowdown gathered pace in the fourth quarter. Its own November business survey showed business conditions falling to their weakest level since the global financial crisis, excluding the pandemic period. NAB also flagged the risk that domestic demand weakens faster than expected.",
+    "NAB's forecasts are now well below consensus and below the RBA's own projections. It expects GDP growth of just 1% in 2027 and the unemployment rate to rise towards 5.5% by early 2028. The labour market is the key to its call: the bank expects jobs growth to soften in the first half of 2027, which would reduce the risk of inflation becoming entrenched and open the door to earlier cuts.",
+    "Inflation remains the main obstacle in the near term. Headline inflation stood at 4.9% in October, and NAB expects both headline and core inflation to peak in the fourth quarter of 2026. Because underlying price pressures remain persistent, the bank does not expect the RBA to cut at its February or March meetings.",
+    "NAB also noted a shift in tone from the central bank. At its final meeting of 2026, when it kept the cash rate at 4.85%, the RBA described labour market conditions as balanced, which NAB sees as a significant change.",
+    "The new call makes NAB the most aggressive of Australia's four major banks in forecasting easing. ANZ, Commonwealth Bank and Westpac all expect the first cut later in 2027 and two cuts in total over the year, leaving the cash rate at 4.35% by December 2027.",
+    "For the Australian dollar, an earlier and deeper RBA easing cycle would come as the US Federal Reserve is still raising rates, a combination that would widen the interest rate gap between the two economies.",
+    "Big four bank forecasts for the RBA cash rate (as of 14 December 2026)",
+    "Current cash rate: 4.85%. The RBA delivered 125bp of hikes in 2026."
+   ]
   },
   {
    "ts": 1797210945.0,
@@ -515,23 +564,6 @@
     "Against that, the structural supports look strong. The firm's base case has central banks buying around 875 tonnes in 2027, with a range of roughly 765 to 955 tonnes across its scenarios. That compares with an average of under 500 tonnes a year between 2010 and 2021. It notes that the dollar's share of global reserves has fallen to about 41% from a peak near 62% in 2001, while gold's share has risen to about 27%.",
     "Private demand is also robust. Chinese retail buyers took a record of nearly 1,300 tonnes in the first three quarters of 2026 despite high prices, and global gold funds attracted around $41 billion over the year to the time of writing. State Street also points to global debt of more than $365 trillion, with governments holding a record share, as a long-term reason to own gold as protection against inflation eroding the value of that debt.",
     "The team recommends a strategic allocation to gold of 3% to 10% and expects the metal to grind higher over 2027 rather than spike. For investors, the message is that the structural case remains intact even if the Fed keeps the near-term path bumpy."
-   ]
-  },
-  {
-   "ts": 1797203686.0,
-   "title": "NZD outlook cut across four years as NZIER forecasters lift growth and inflation views",
-   "src": "investingLive",
-   "link": "https://investinglive.com/forex/nzd-outlook-cut-across-four-years-as-nzier-forecasters-lift-growth-and-inflation-views/",
-   "t": "14 Dec \u00b7 04:14 AM",
-   "body": [
-    "The consensus lowers expectations for the kiwi without turning outright bearish. Forecasters still expect the trade-weighted index to climb gradually from here, just from a lower base and at a slower pace than they thought three months ago. Two things in the survey cut against each other. Higher short-term rate forecasts from 2028 and inflation above the target band point to a central bank that keeps tightening, which normally supports the currency. A wider current account deficit, now seen at around NZ$22 billion this year, is a longer-running drag. The weaker currency is itself part of the inflation problem, since a softer kiwi makes imported fuel more expensive. That loop gives the RBNZ reason to keep a hawkish tone after this month's hike to 3%. For NZD/USD traders, the survey suggests buying on dips may be more rewarding than chasing a quick recovery, but it isn't a call to sell.",
-    "New Zealand's forecasters see a stronger economy and hotter near-term inflation. They have still cut their outlook for the kiwi in every year to 2030, partly because it starts from a much lower point than in September.",
-    "New Zealand's forecasters have marked down their outlook for the local currency even as they upgrade the economy, according to the latest NZIER Consensus Forecasts. The survey averages forecasts from the major banks, the Reserve Bank of New Zealand and the Treasury, rather than reflecting NZIER's own view, and it shows the trade-weighted index (TWI) revised lower in every year through to March 2030.",
-    "The TWI is now expected to average 65.0 in the year to March 2027, down from 67.3 in the September survey. The recovery path that follows is lower too: 66.6 in the year to March 2028, 68.6 the year after, and 69.9 by March 2030, compared with 71.2 previously. NZIER notes that much of the downgrade reflects a far lower starting point than three months ago, which suggests forecasters are adjusting to a currency that has already fallen rather than predicting a fresh slide. The range of views is fairly wide. For the year to March 2028, the lowest forecast is 63.5 and the highest 68.1.",
-    "The rest of the survey explains why that weakness matters. Annual CPI inflation is now forecast to reach 3.8% by March 2027, up from 3.2% in September and above the RBNZ's 1% to 3% target band. The December quarter alone is expected to show a 1.2% rise, largely because of higher fuel prices. A weaker kiwi adds to those pressures by making imports, including fuel, more expensive. Inflation is expected to drop back to around 2% from 2028 as the fuel effect fades.",
-    "Interest rate expectations have moved up in response. The 90-day bank bill rate is forecast to average 3.1% in the year to March 2027, unchanged, before rising to 3.8% in 2028, up from 3.5% previously. NZIER says the higher path is consistent with further monetary tightening. Ten-year government bond yields are seen at around 4.7% to 4.8%.",
-    "The growth picture is brighter in the near term. Annual average GDP growth for the year to March 2027 has been upgraded to 2.2% from 1.7%, with quarterly growth of 0.5% in the September and December 2026 quarters and 0.7% in the March 2027 quarter. Export growth is revised up to 6.1% from 4.4%, household spending to 1.2% from 0.7%, and residential investment to 6.8% from 3.9%. Beyond 2027, growth is seen at 2.6% in 2028 and 2.7% in 2029 and 2030, slightly below September's forecasts.",
-    "Not every number is encouraging. The current account deficit is expected to widen to around NZ$22 billion in the year to March 2027, from about NZ$19 billion previously. Unemployment has been revised slightly higher, seen at 5.6% in 2027 before falling to 4.5% by 2030. Today's soft November card spending figures are also an early test of the upgraded household spending forecast."
    ]
   }
  ],
