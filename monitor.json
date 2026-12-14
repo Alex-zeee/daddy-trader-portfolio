@@ -1,14 +1,13 @@
 {
- "updated": "14-12-2026 20:31 PKT",
+ "updated": "14-12-2026 20:46 PKT",
  "gold": {
-  "price": 3672.9,
+  "price": 3673.98,
   "open": 3730.01,
   "high": 3749.85,
   "low": 3672.15,
-  "chg": -1.53,
+  "chg": -1.5,
   "src": "XAUUSD Spot",
   "spark": [
-   3703.05,
    3703.9,
    3704.75,
    3703.05,
@@ -55,14 +54,15 @@
    3682.57,
    3678.03,
    3674.82,
-   3672.9
+   3674.59,
+   3673.98
   ]
  },
  "markets": [
   {
    "name": "Silver (fut)",
-   "price": 42.49,
-   "chg": -1.85,
+   "price": 42.58,
+   "chg": -1.64,
    "spark": [
     46.785,
     47.288,
@@ -83,12 +83,12 @@
     45.467,
     43.903,
     43.292,
-    42.49
+    42.58
    ]
   },
   {
    "name": "Dollar Index",
-   "price": 105.895,
+   "price": 105.886,
    "chg": 0.36,
    "spark": [
     103.55,
@@ -110,13 +110,13 @@
     104.65,
     105.67,
     105.51,
-    105.895
+    105.886
    ]
   },
   {
    "name": "Oil WTI",
-   "price": 78.02,
-   "chg": 1.06,
+   "price": 78.15,
+   "chg": 1.23,
    "spark": [
     85.72,
     86.01,
@@ -137,7 +137,7 @@
     82.01,
     81.91,
     77.2,
-    78.02
+    78.15
    ]
   },
   {
@@ -169,8 +169,8 @@
   },
   {
    "name": "EUR/USD",
-   "price": 1.0749,
-   "chg": -0.12,
+   "price": 1.0748,
+   "chg": -0.13,
    "spark": [
     1.1025,
     1.0998,
@@ -192,13 +192,13 @@
     1.0866,
     1.0892,
     1.0762,
-    1.0749
+    1.0748
    ]
   },
   {
    "name": "GBP/USD",
-   "price": 1.2861,
-   "chg": -0.36,
+   "price": 1.2865,
+   "chg": -0.33,
    "spark": [
     1.3216,
     1.3185,
@@ -220,12 +220,12 @@
     1.3016,
     1.305,
     1.2908,
-    1.2861
+    1.2865
    ]
   },
   {
    "name": "USD/JPY",
-   "price": 161.881,
+   "price": 161.876,
    "chg": 0.2,
    "spark": [
     159.78,
@@ -248,13 +248,13 @@
     160.734,
     161.094,
     161.56,
-    161.881
+    161.876
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1466.66,
-   "chg": -0.17,
+   "price": 1463.35,
+   "chg": -0.39,
    "spark": [
     1465.69,
     1462.74,
@@ -303,13 +303,13 @@
     1449.75,
     1451.76,
     1452.66,
-    1466.66
+    1463.35
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 47103.9,
-   "chg": -0.98,
+   "price": 47084.7,
+   "chg": -1.02,
    "spark": [
     47959.4,
     47870.1,
@@ -358,7 +358,7 @@
     46791.7,
     46855.3,
     46625.0,
-    47103.9
+    47084.5
    ]
   }
  ],
@@ -423,11 +423,11 @@
  "cal_mode": "upcoming",
  "news": [
   {
-   "ts": 1797262309.461999,
+   "ts": 1797263216.21588,
    "title": "Gold slips as stronger dollar, hawkish Fed outlook weigh",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-slips-as-stronger-dollar-hawkish-fed-outlook-weigh-5084267",
-   "t": "14 Dec \u00b7 08:31 PM"
+   "t": "14 Dec \u00b7 08:46 PM"
   },
   {
    "ts": 1797256131.0,
@@ -629,7 +629,6 @@
   "FXStreet: HTTP Error 403: Forbidden",
   "article: 1/10 no body",
   "ff-tweets https://www.forexfactory.com/rss: HTTP Error 403: Forbidden",
-  "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden",
-  "ff-tweets google-news: HTTP Error 429: Too Many Requests"
+  "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden"
  ]
 }
