@@ -1,14 +1,13 @@
 {
- "updated": "15-12-2026 21:46 PKT",
+ "updated": "15-12-2026 22:01 PKT",
  "gold": {
-  "price": 3694.26,
-  "open": 3662.07,
+  "price": 3700.76,
+  "open": 3660.85,
   "high": 3712.23,
   "low": 3654.13,
-  "chg": 0.88,
+  "chg": 1.09,
   "src": "XAUUSD Spot",
   "spark": [
-   3704.16,
    3703.25,
    3698.25,
    3697.09,
@@ -55,14 +54,15 @@
    3696.19,
    3700.57,
    3693.59,
-   3694.26
+   3699.42,
+   3700.76
   ]
  },
  "markets": [
   {
    "name": "Silver (fut)",
-   "price": 43.1,
-   "chg": 3.28,
+   "price": 43.145,
+   "chg": 3.39,
    "spark": [
     46.785,
     47.288,
@@ -84,13 +84,13 @@
     43.903,
     43.292,
     41.73,
-    43.1
+    43.145
    ]
   },
   {
    "name": "Dollar Index",
-   "price": 105.864,
-   "chg": -0.05,
+   "price": 105.838,
+   "chg": -0.08,
    "spark": [
     103.55,
     103.49,
@@ -112,13 +112,13 @@
     105.67,
     105.51,
     105.92,
-    105.864
+    105.838
    ]
   },
   {
    "name": "Oil WTI",
-   "price": 75.89,
-   "chg": -2.1,
+   "price": 75.85,
+   "chg": -2.15,
    "spark": [
     85.72,
     86.01,
@@ -140,13 +140,13 @@
     81.91,
     77.2,
     77.52,
-    75.89
+    75.85
    ]
   },
   {
    "name": "US 10Y Yield",
-   "price": 4.861,
-   "chg": 0.04,
+   "price": 4.853,
+   "chg": -0.12,
    "spark": [
     5.121,
     5.103,
@@ -168,13 +168,13 @@
     4.929,
     4.883,
     4.859,
-    4.861
+    4.853
    ]
   },
   {
    "name": "EUR/USD",
-   "price": 1.0761,
-   "chg": -0.22,
+   "price": 1.0765,
+   "chg": -0.18,
    "spark": [
     1.1025,
     1.0998,
@@ -197,13 +197,13 @@
     1.0892,
     1.0762,
     1.0785,
-    1.0761
+    1.0765
    ]
   },
   {
    "name": "GBP/USD",
-   "price": 1.284,
-   "chg": -0.6,
+   "price": 1.2844,
+   "chg": -0.57,
    "spark": [
     1.3216,
     1.3185,
@@ -226,7 +226,7 @@
     1.305,
     1.2908,
     1.2917,
-    1.284
+    1.2844
    ]
   },
   {
@@ -260,10 +260,9 @@
   },
   {
    "name": "Ethereum",
-   "price": 1380.94,
-   "chg": -0.19,
+   "price": 1384.04,
+   "chg": 0.03,
    "spark": [
-    1477.5,
     1476.6,
     1476.1,
     1477.55,
@@ -310,15 +309,15 @@
     1397.09,
     1389.02,
     1383.52,
-    1380.94
+    1383.59,
+    1384.04
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 44861.2,
-   "chg": -1.84,
+   "price": 44984.3,
+   "chg": -1.57,
    "spark": [
-    47966.3,
     47952.2,
     47937.8,
     47914.9,
@@ -365,67 +364,27 @@
     45772.7,
     45019.4,
     45010.7,
-    44861.2
+    44943.0,
+    44984.3
    ]
   }
  ],
- "calendar": [
-  {
-   "ts": 1797427800.0,
-   "t": "Wed 16 Dec \u00b7 06:30 PM",
-   "title": "Core Retail Sales m/m",
-   "impact": "High",
-   "forecast": "-0.1%",
-   "previous": "0.6%"
-  },
-  {
-   "ts": 1797427800.0,
-   "t": "Wed 16 Dec \u00b7 06:30 PM",
-   "title": "Retail Sales m/m",
-   "impact": "High",
-   "forecast": "0.0%",
-   "previous": "0.2%"
-  },
-  {
-   "ts": 1797514200.0,
-   "t": "Thu 17 Dec \u00b7 06:30 PM",
-   "title": "Philly Fed Manufacturing Index",
-   "impact": "Medium",
-   "forecast": "12.3",
-   "previous": "6.3"
-  },
-  {
-   "ts": 1797606000.0,
-   "t": "Fri 18 Dec \u00b7 08:00 PM",
-   "title": "Revised UoM Consumer Sentiment",
-   "impact": "Medium",
-   "forecast": "55.8",
-   "previous": "55.7"
-  },
-  {
-   "ts": 1797606000.0,
-   "t": "Fri 18 Dec \u00b7 08:00 PM",
-   "title": "Revised UoM Inflation Expectations",
-   "impact": "Medium",
-   "forecast": "",
-   "previous": "3.5%"
-  }
- ],
- "cal_mode": "upcoming",
+ "calendar": [],
+ "cal_mode": "past",
  "news": [
   {
-   "ts": 1797353211.280932,
+   "ts": 1797354110.372099,
    "title": "Gold pares gains after firm U.S. producer price gauge",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-rises-as-lower-oil-prices-ease-inflation-concerns-dollar-caps-gains-5086373",
-   "t": "15 Dec \u00b7 09:46 PM"
+   "t": "15 Dec \u00b7 10:01 PM"
   },
   {
-   "ts": 1797353211.280932,
+   "ts": 1797354110.372099,
    "title": "UBS 2027 precious metals outlook: Here are the targets for gold and silver prices",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/ubs-2027-precious-metals-outlook-here-are-the-targets-for-gold-and-silver-prices-5087279",
-   "t": "15 Dec \u00b7 09:46 PM"
+   "t": "15 Dec \u00b7 10:01 PM"
   },
   {
    "ts": 1797350372.0,
@@ -609,9 +568,11 @@
   "label": "Extreme Fear"
  },
  "err": [
+  "cal-thisweek: HTTP Error 429: Too Many Requests",
   "FXStreet: HTTP Error 403: Forbidden",
   "article: 2/10 no body",
   "ff-tweets https://www.forexfactory.com/rss: HTTP Error 403: Forbidden",
-  "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden"
+  "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden",
+  "ff-tweets google-news: HTTP Error 429: Too Many Requests"
  ]
 }
