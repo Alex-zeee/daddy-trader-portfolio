@@ -1,14 +1,13 @@
 {
- "updated": "15-12-2026 19:46 PKT",
+ "updated": "15-12-2026 20:01 PKT",
  "gold": {
-  "price": 3683.25,
-  "open": 3683.74,
+  "price": 3695.23,
+  "open": 3677.58,
   "high": 3712.23,
   "low": 3654.13,
-  "chg": -0.01,
+  "chg": 0.48,
   "src": "XAUUSD Spot",
   "spark": [
-   3695.88,
    3695.73,
    3694.54,
    3694.18,
@@ -55,14 +54,15 @@
    3679.53,
    3679.9,
    3680.09,
-   3683.25
+   3695.34,
+   3695.23
   ]
  },
  "markets": [
   {
    "name": "Silver (fut)",
-   "price": 42.775,
-   "chg": 2.5,
+   "price": 43.395,
+   "chg": 3.99,
    "spark": [
     46.785,
     47.288,
@@ -84,13 +84,13 @@
     43.903,
     43.292,
     41.73,
-    42.775
+    43.395
    ]
   },
   {
    "name": "Dollar Index",
-   "price": 105.881,
-   "chg": -0.04,
+   "price": 105.839,
+   "chg": -0.08,
    "spark": [
     103.55,
     103.49,
@@ -112,13 +112,13 @@
     105.67,
     105.51,
     105.92,
-    105.881
+    105.839
    ]
   },
   {
    "name": "Oil WTI",
-   "price": 76.56,
-   "chg": -1.24,
+   "price": 77.02,
+   "chg": -0.64,
    "spark": [
     85.72,
     86.01,
@@ -140,13 +140,13 @@
     81.91,
     77.2,
     77.52,
-    76.56
+    77.02
    ]
   },
   {
    "name": "US 10Y Yield",
-   "price": 4.873,
-   "chg": 0.29,
+   "price": 4.875,
+   "chg": 0.33,
    "spark": [
     5.121,
     5.103,
@@ -168,13 +168,13 @@
     4.929,
     4.883,
     4.859,
-    4.873
+    4.875
    ]
   },
   {
    "name": "EUR/USD",
-   "price": 1.0755,
-   "chg": -0.28,
+   "price": 1.0756,
+   "chg": -0.27,
    "spark": [
     1.1025,
     1.0998,
@@ -197,13 +197,13 @@
     1.0892,
     1.0762,
     1.0785,
-    1.0755
+    1.0756
    ]
   },
   {
    "name": "GBP/USD",
-   "price": 1.283,
-   "chg": -0.67,
+   "price": 1.2832,
+   "chg": -0.66,
    "spark": [
     1.3216,
     1.3185,
@@ -226,13 +226,13 @@
     1.305,
     1.2908,
     1.2917,
-    1.283
+    1.2832
    ]
   },
   {
    "name": "USD/JPY",
-   "price": 161.963,
-   "chg": 0.34,
+   "price": 161.937,
+   "chg": 0.33,
    "spark": [
     159.78,
     159.523,
@@ -255,15 +255,14 @@
     161.094,
     161.56,
     161.41,
-    161.963
+    161.937
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1388.35,
-   "chg": 0.35,
+   "price": 1390.21,
+   "chg": 0.48,
    "spark": [
-    1480.72,
     1468.12,
     1477.5,
     1476.6,
@@ -310,15 +309,15 @@
     1385.5,
     1401.05,
     1397.09,
-    1388.35
+    1389.02,
+    1389.88
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 45082.8,
+   "price": 45085.2,
    "chg": -1.35,
    "spark": [
-    47826.1,
     47638.0,
     47966.3,
     47952.2,
@@ -365,7 +364,8 @@
     45304.1,
     45830.3,
     45772.7,
-    45082.4
+    45019.4,
+    45085.2
    ]
   }
  ],
@@ -430,25 +430,18 @@
  "cal_mode": "upcoming",
  "news": [
   {
-   "ts": 1797346011.618189,
+   "ts": 1797346900.741245,
+   "title": "Gold pares gains after firm U.S. producer price gauge",
+   "src": "Investing.com",
+   "link": "https://www.investing.com/news/commodities-news/gold-rises-as-lower-oil-prices-ease-inflation-concerns-dollar-caps-gains-5086373",
+   "t": "15 Dec \u00b7 08:01 PM"
+  },
+  {
+   "ts": 1797346900.741245,
    "title": "UBS 2027 precious metals outlook: Here are the targets for gold and silver prices",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/ubs-2027-precious-metals-outlook-here-are-the-targets-for-gold-and-silver-prices-5087279",
-   "t": "15 Dec \u00b7 07:46 PM"
-  },
-  {
-   "ts": 1797346011.618189,
-   "title": "Gold rises as oil eases ahead of U.S. inflation gauge",
-   "src": "Investing.com",
-   "link": "https://www.investing.com/news/commodities-news/gold-rises-as-lower-oil-prices-ease-inflation-concerns-dollar-caps-gains-5086373",
-   "t": "15 Dec \u00b7 07:46 PM"
-  },
-  {
-   "ts": 1797346011.618189,
-   "title": "Gold falls amid firmer dollar as eyes turn to global cenbanks after hawkish Fed",
-   "src": "Investing.com",
-   "link": "https://www.investing.com/news/commodities-news/gold-slips-as-stronger-dollar-hawkish-fed-outlook-weigh-5084267",
-   "t": "15 Dec \u00b7 07:46 PM"
+   "t": "15 Dec \u00b7 08:01 PM"
   },
   {
    "ts": 1797342622.0,
@@ -578,6 +571,23 @@
     "So, that is quite the divergence in terms of expectations and makes it even harder to argue for a sustained recovery in the aussie. That is besides the fact that the currency also needs risk sentiment to improve and pick up again to try and even muster a rebound.",
     "For this week, I'd keep an eye on where AUD/USD looks to settle relative to the key support region above. A weekly close below 0.6415 would strengthen the case for another leg lower. On the flip side, a push back above 0.6479 and 0.6500 would at least suggest that buyers still got a little fight in them left in the tank. But make no mistake, the aussie is on thin ice here and buyers are running out of room to manoeuvre."
    ]
+  },
+  {
+   "ts": 1797323397.0,
+   "title": "Gold remains trapped in a range amid hawkish Fed and Iran tensions as focus shifts to US PMIs",
+   "src": "investingLive",
+   "link": "https://investinglive.com/commodities/gold-remains-trapped-in-a-range-amid-hawkish-fed-and-iran-tensions-as-focus-shifts-to-us-pmis/",
+   "t": "15 Dec \u00b7 01:29 PM",
+   "body": [
+    "Gold is recovering some of yesterday\u2019s losses, with the moves lacking any fundamental catalyst. The price action remains mostly rangebound, and at this point, it seems like it\u2019s going to extend further unless we get some major market-moving comment from a Fed member, a big surprise in tomorrow\u2019s US PMIs or some meaningful development in the Middle East.",
+    "As a reminder, gold came under some pressure yesterday, with Trump\u2019s hawkish remarks on Iran potentially being the culprit. In fact, Trump said that Eisenkot has a similar position to Netanyahu on Iran and added that the US might also go on offensive and finish it all up.",
+    "In terms of macro developments, there\u2019s been nothing of note yesterday. The most important data this week are the US Flash PMIs tomorrow. Softer than expected data could trigger a dovish repricing and potentially support gold as the US dollar and real yields would likely come under pressure. Hot data, on the other hand, could weigh on the precious metal and might even trigger a breakout of the recent range.",
+    "Looking ahead, gold will need further dovish repricing either from weaker data, a less hawkish Fed or an end to the Iran war. Keep in mind, though, that a dovish repricing from a renewed stock market rout could trigger liquidations and weigh on the precious metal.",
+    "On the daily chart, we can see that gold (CFD contract) is trading right in the middle of the major downward trendline and the key 3,500 support, so there\u2019s not much we can glean from this timeframe. We need to zoom in to see some more details.",
+    "On the 4 hour chart, we have a minor support zone around the 3,630 level. We can expect the buyers to continue to step in there, with a defined risk below it, to position for a rally into the major downward trendline. The sellers, on the other hand, will look for a break lower to increase the bearish bets into the 3,500 level next.",
+    "On the 1 hour chart, we have a resistance zone around the 3,750 level where the price got rejected from several times in the past weeks. The sellers will likely continue to step in around the resistance, with a defined risk above it, to keep targeting new lows. The buyers, on the other hand, will look for a break higher to pile in for a rally into the major downward trendline next. The red lines define the average daily range for today.",
+    "Today we have the US PPI report. Tomorrow, we get the US Retail Sales and the US Flash PMIs. On Thursday, we get the latest US Jobless Claims figures. Keep in mind that we will hear from lots of Fed speakers this week who might deliver market-moving comments."
+   ]
   }
  ],
  "tweets": [
@@ -624,8 +634,9 @@
  },
  "err": [
   "FXStreet: HTTP Error 403: Forbidden",
-  "article: 3/10 no body",
+  "article: 2/10 no body",
   "ff-tweets https://www.forexfactory.com/rss: HTTP Error 403: Forbidden",
-  "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden"
+  "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden",
+  "ff-tweets google-news: HTTP Error 429: Too Many Requests"
  ]
 }
