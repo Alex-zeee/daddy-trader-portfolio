@@ -1,14 +1,13 @@
 {
- "updated": "15-12-2026 05:16 PKT",
+ "updated": "15-12-2026 05:31 PKT",
  "gold": {
-  "price": 3671.97,
-  "open": 3739.7,
-  "high": 3746.67,
+  "price": 3682.45,
+  "open": 3733.93,
+  "high": 3744.9,
   "low": 3654.13,
-  "chg": -1.81,
+  "chg": -1.38,
   "src": "XAUUSD Spot",
   "spark": [
-   3704.07,
    3713.78,
    3695.89,
    3705.14,
@@ -55,10 +54,38 @@
    3657.86,
    3663.28,
    3669.32,
-   3671.97
+   3680.24,
+   3682.45
   ]
  },
  "markets": [
+  {
+   "name": "Silver (fut)",
+   "price": 42.075,
+   "chg": -2.81,
+   "spark": [
+    46.785,
+    47.288,
+    44.999,
+    44.318,
+    41.035,
+    43.147,
+    40.76,
+    40.052,
+    43.167,
+    42.918,
+    42.798,
+    44.237,
+    45.926,
+    45.683,
+    44.634,
+    44.924,
+    45.467,
+    43.903,
+    43.292,
+    42.075
+   ]
+  },
   {
    "name": "Dollar Index",
    "price": 105.929,
@@ -88,8 +115,8 @@
   },
   {
    "name": "Oil WTI",
-   "price": 77.23,
-   "chg": 0.04,
+   "price": 77.34,
+   "chg": 0.18,
    "spark": [
     85.72,
     86.01,
@@ -110,40 +137,13 @@
     82.01,
     81.91,
     77.2,
-    77.23
-   ]
-  },
-  {
-   "name": "US 10Y Yield",
-   "price": 4.859,
-   "chg": -0.49,
-   "spark": [
-    5.121,
-    5.103,
-    5.066,
-    5.052,
-    4.912,
-    4.918,
-    4.904,
-    4.848,
-    4.936,
-    4.923,
-    5.054,
-    5.076,
-    5.076,
-    5.022,
-    5.004,
-    5.004,
-    4.937,
-    4.929,
-    4.883,
-    4.859
+    77.34
    ]
   },
   {
    "name": "EUR/USD",
-   "price": 1.0743,
-   "chg": -0.38,
+   "price": 1.0741,
+   "chg": -0.41,
    "spark": [
     1.1025,
     1.0998,
@@ -166,13 +166,13 @@
     1.0892,
     1.0762,
     1.0785,
-    1.0743
+    1.0741
    ]
   },
   {
    "name": "GBP/USD",
-   "price": 1.2845,
-   "chg": -0.56,
+   "price": 1.2843,
+   "chg": -0.58,
    "spark": [
     1.3216,
     1.3185,
@@ -195,13 +195,13 @@
     1.305,
     1.2908,
     1.2917,
-    1.2845
+    1.2843
    ]
   },
   {
    "name": "USD/JPY",
-   "price": 161.825,
-   "chg": 0.26,
+   "price": 161.842,
+   "chg": 0.27,
    "spark": [
     159.78,
     159.523,
@@ -224,13 +224,13 @@
     161.094,
     161.56,
     161.41,
-    161.825
+    161.842
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1382.15,
-   "chg": -0.1,
+   "price": 1389.18,
+   "chg": 0.41,
    "spark": [
     1466.34,
     1469.84,
@@ -279,13 +279,13 @@
     1423.63,
     1374.86,
     1383.54,
-    1382.6
+    1389.18
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 45600.0,
-   "chg": -0.22,
+   "price": 45763.6,
+   "chg": 0.14,
    "spark": [
     47858.7,
     47924.8,
@@ -334,7 +334,7 @@
     46352.0,
     45300.0,
     45700.0,
-    45600.0
+    45763.6
    ]
   }
  ],
@@ -399,18 +399,55 @@
  "cal_mode": "upcoming",
  "news": [
   {
-   "ts": 1797293801.2164,
+   "ts": 1797294707.610715,
    "title": "Gold falls amid firmer dollar as eyes turn to global cenbanks after hawkish Fed",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-slips-as-stronger-dollar-hawkish-fed-outlook-weigh-5084267",
-   "t": "15 Dec \u00b7 05:16 AM"
+   "t": "15 Dec \u00b7 05:31 AM"
   },
   {
-   "ts": 1797293801.2164,
+   "ts": 1797294707.610715,
    "title": "Xi, Trump split on tariffs ahead of trade talks at G20 summit",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/xi-trump-split-on-tariffs-ahead-of-trade-talks-at-g20-summit-5085759",
-   "t": "15 Dec \u00b7 05:16 AM"
+   "t": "15 Dec \u00b7 05:31 AM"
+  },
+  {
+   "ts": 1797291842.0,
+   "title": "The RBA sells gold again, reviving memories of two sales made near multi-decade lows",
+   "src": "investingLive",
+   "link": "https://investinglive.com/commodities/the-rba-sells-gold-again-reviving-memories-of-two-sales-made-near-multi-decade-lows/",
+   "t": "15 Dec \u00b7 04:44 AM",
+   "body": [
+    "For the gold market, history matters less than the direction of official demand. In the 1990s, steady central bank selling capped prices for years. Today, net official buying is still running at hundreds of tonnes a quarter, so a single disclosed sale is unlikely to change the trend. The bigger signal is the RBA's rule-based rebalancing. If other reserve managers adopt similar bands, large rallies could trigger routine selling, which would temper upside at the margin, while falls could trigger buying. The 1999 Washington Agreement is a reminder that coordinated central bank behaviour moves prices far more than any one seller. Traders should watch the World Gold Council's monthly figures for signs of other trimmers.",
+    "Central banks' gold sales have a reputation for bad timing, but the RBA's latest shares their reasoning, not their price.",
+    "The Reserve Bank of Australia's disclosure on Tuesday that it had sold about 36 tonnes of gold, almost half its holdings, has drawn a lively reaction on social media, and for good reason. For gold watchers, central bank sales come with history attached. Two of the most famous, Australia's own in 1997 and Britain's between 1999 and 2002, are still held up as cautionary tales about selling at the wrong time. Setting the RBA's latest move beside them shows what's familiar about it, and what isn't.",
+    "Australia, 1997The RBA has been here before. Over the first half of 1997, it sold 167 tonnes, cutting its holdings from 247 tonnes to the 80 tonnes it kept until this year. As it did this time, the bank sold gradually, taking care not to disrupt the market, and disclosed the sales only once they were done. The gold had been on its books at the old official price of US$35 an ounce, so the sale locked in a large accounting gain. But it came after almost two decades of falling gold prices, at roughly A$450 an ounce by one estimate. In 2020, as gold hit US$2,000 for the first time, opposition lawmaker Andrew Leigh ranked it as the worst market decision in the bank's history.",
+    "Britain, 1999 to 2002The UK's sales became even more notorious. In May 1999, the Treasury announced plans to cut Britain's roughly 715 tonnes of gold to about 300 tonnes. It went on to sell about 395 tonnes across 17 auctions between July 1999 and March 2002. Announcing the programme in advance proved costly: the price fell about 10% before the first auction and hit a low near US$253 in July 1999. The average sale price was about US$275 an ounce, raising roughly US$3.5 billion. Traders have called that stretch of the market \"Brown's Bottom\" ever since, after then-Chancellor Gordon Brown. Within months, a group of European central banks, including the Bank of England, signed the Washington Agreement on Gold, capping their combined sales, and the price jumped from around US$260 to about US$330 in two weeks.",
+    "What's familiarThe reasoning has barely changed. Britain's Treasury argued that selling gold would make its reserves less volatile, and its own analysis suggested volatility could fall by about a fifth. The RBA said much the same on Tuesday: gold's rally had made it too large a share of reserves, raising volatility and reducing liquidity. In both cases, the proceeds went into foreign currency assets that earn interest, which gold doesn't.",
+    "What's differentThe price, above all. The 1997 and 1999 sales came near the end of a long bear market, when central banks were net sellers year after year. This time, the RBA sold at an average of about US$4,140 an ounce, after a long rally, and at a time when central banks globally have been among gold's most reliable buyers. That's below the peaks reached early this year, but many times the levels of the 1990s. At that average price, the 167 tonnes sold in 1997 would be worth around US$22 billion, and Britain's 395 tonnes about US$53 billion.",
+    "The method also differs from Britain's. The RBA sold quietly, over about 10 weeks from late September, and said nothing until it had finished, avoiding the advance warning that hurt the UK. It has also adopted a rule rather than making a one-off decision. Gold will now be rebalanced within tolerance bands around a 10% weight, which means the bank could buy as well as sell if prices move sharply.",
+    "Hindsight is easy, and defenders of the 1997 sale have long pointed out that the RBA booked a sizeable profit and earned interest on the proceeds for decades. Whether this sale ages better depends on where gold goes next, which, as Assistant Governor Christopher Kent stressed, the bank says it isn't trying to predict."
+   ]
+  },
+  {
+   "ts": 1797290606.0,
+   "title": "Small next to daily volume? Three better ways to judge big gold and bitcoin trades",
+   "src": "investingLive",
+   "link": "https://investinglive.com/education/small-next-to-daily-volume-three-better-ways-to-judge-big-gold-and-bitcoin-trades/",
+   "t": "15 Dec \u00b7 04:23 AM",
+   "body": [
+    "For traders, the practical shift is from gross volume to net flow. In bitcoin, watch where long-dormant coins move: exchange deposit addresses point to selling, while fresh self-custody wallets point to holding. Daily new supply of about 450 BTC is a useful benchmark for any batch. In gold, the quarterly central bank figures from the World Gold Council matter more than London or New York turnover, because they track the buyer setting the floor. Order book depth near the current price is the best real-time gauge of how far a large order can push a market. In thin holiday trading, that depth tends to shrink, so the same size of order can have more impact over the next few weeks.",
+    "Daily volume measures how busy a market is, not how much it's changing hands for keeps, and that's why \"small compared with volume\" so often undersells a big trade.",
+    "Two stories from the past few days offer a neat lesson in how to size a market move. On Saturday, 29 Casascius physical bitcoins were spent in a single burst, moving 634 BTC worth about $31 million. These are metal coins and bars minted more than a decade ago, with bitcoin locked inside. On Tuesday, the Reserve Bank of Australia revealed it had sold about 36 tonnes of gold, almost half its holdings. The reflex in market commentary, including our own (shame on me!), is to reach for the same reassurance in both cases: the amounts are small next to daily trading volume. That comparison is easy to make, but it often points the wrong way.",
+    "Why volume flattersMost of what trades in a day is churn. Market makers, high-frequency firms and day traders buy and sell with each other, often many times over, and many of them finish the day with little or no net position. That activity matters for liquidity, but it doesn't change who ultimately owns the asset. Gold is a good example. London's over-the-counter market alone has been estimated to turn over the equivalent of hundreds of tonnes a day, with futures trading in New York on top of that. Yet the gold bought to be held for the long term is a small fraction of that turnover.",
+    "Traders who use Market Profile have a name for the participants who do change ownership. The framework was developed by J. Peter Steidlmayer at the Chicago Board of Trade in the 1980s and popularised by James Dalton and his co-authors in books such as Markets in Profile. It separates the day-time-frame trader from the other-time-frame buyer or seller. The second group includes pension funds, central banks, long-term investors and anyone else trading to hold rather than to flip. When they buy, they take supply out of circulation. When they sell, they put it back. Over time, it's their net imbalance, not the gross churn around it, that moves price.",
+    "Most daily volume is churn. Net flows from longer-term buyers and sellers are what move price over time.",
+    "Yardstick one: new supplyBitcoin offers the cleanest comparison. Since the 2024 halving, the network creates 3.125 BTC with each block, or roughly 450 BTC a day. The 634 BTC that moved on Saturday is therefore more than a full day's new supply, coming from coins that hadn't moved since 2013. Whether it matters depends on where the coins go. If they land at exchanges and are sold, they add to the float of coins available to buyers. If they move into new self-custody wallets, they stay out of circulation.",
+    "Yardstick two: the marginal buyerFor gold, the question is who has been doing the net buying. Central banks are one of the market's biggest sources of steady demand. The World Gold Council estimates they bought a net 321 tonnes in the third quarter, 675 tonnes in the first nine months of the year and about 40 tonnes in October. Against that, the RBA's 36 tonnes is close to a month of net official buying. It isn't a market-moving shock, but it's a meaningful offset to one of gold's key supports rather than a rounding error. Because the council's figures are net, the RBA's sales from late September onwards are already included in them.",
+    "Yardstick three: depth and patienceThe size of an order also matters less than how quickly it has to be filled. The order book within 1% or 2% of the current price is often far thinner than daily volume suggests, so an impatient seller can move a market with an amount that looks tiny on paper. A patient one can sell a lot quietly. The RBA sold over about 10 weeks and finished before a pick-up in volatility in mid-November, which is why its sale was absorbed without obvious disruption. The 29 Casascius spends, by contrast, came in a two-hour cluster, though moving coins on the blockchain isn't the same as selling them.",
+    "The takeaway for readers is simple. When a headline says a trade is small compared with daily volume, ask three questions. How does it compare with new supply? How does it compare with the net buying or selling of long-term holders? And how patient is the seller? The answers say far more about the likely price effect than the volume figure alone."
+   ]
   },
   {
    "ts": 1797288036.0,
@@ -507,34 +544,6 @@
     "The $3,682 level is particularly interesting because it represents the December 4 value area low. Meanwhile, Monday's session low at the time of writing was $3,675.80.",
     "Stabilization within this region could create the conditions for a recovery attempt. Sustained trading below it would reinforce the bearish picture.",
     "Friday's low of $3,662.30 provides another structural reference should Monday's selling pressure extend further."
-   ]
-  },
-  {
-   "ts": 1797269758.0,
-   "title": "Gold slips despite lower yields as sellers defend the 100-hour MA",
-   "src": "investingLive",
-   "link": "https://investinglive.com/technical-analysis/gold-slips-despite-lower-yields-as-sellers-defend-the-100-hour-ma/",
-   "t": "14 Dec \u00b7 10:35 PM",
-   "body": [
-    "Gold is trading down on the day by about $71 or -1.9% near $3661. The high for the day extended up to $3747.68. At session highs, the price was higher on the day. What next for the precious metal",
-    "As mentioned, gold is trading near $3,661 and testing the rising trend line off the December lows. The move to new session lows comes after the pair tested the falling 100 hour moving average earlier in the day near $3747. The inability to move back above that moving average gave the sellers the go-ahead to push to the downside.",
-    "Recall from last week, the price was above that 100 hour moving average but ran into resistance sellers against an old channel trendline on Thursday near $3848. Sellers against that level led to a sharp fall back below the moving averages to a low on Friday is trading near $3639 before the rebound into the close and into early trading today.",
-    "The rising trend line near $3,660 is the first barometer for both buyers and sellers. A break below it with momentum would give sellers the go-ahead to target channel support near $3,600. Conversely, if buyers hold the trend line here at $3660, the first target on a bounce is the 200-hour moving average near $3,727, followed by the 100-hour moving average near $3,740. Get above the 100 hour moving average, and stay above it, and buyers have room to make another run at the topside trendline that stalled the rise last week.",
-    "Taking a broader look at the price action going back in time to April to August 2025 (see the 4 hour chart), The November lows at $3426 and $3500 mattered. Those levels capped rallies from April through August 2025. When gold came back down in November, buyers showed up in that same area. If $3,600 gives way, that former ceiling is the next major support zone. The upper edge near $3,500 comes first, followed by the November low at $3,426.32.",
-    "Gold had been trending lower as Treasury yields moved higher. That made sense. Gold pays no interest, and rising yields increase the opportunity cost of holding it. The Fed raised its policy rate by 25 basis points last Wednesday to 4.00%\u20134.25%, and Treasury yields have eased since the decision. They\u2019re lower across the curve again today, with the two-year down 3.2 basis points to 4.725% and the 10-year down 3.8 basis points to 4.845%.",
-    "That would ordinarily give gold some support. Instead, gold is lower, and the stronger dollar today is one reason. The dollar is trading near a 21-month high (despite lower yields), making dollar-priced gold more expensive for overseas buyers. The Treasury snapshot also tracks nominal yields. Gold\u2019s opportunity cost is more closely tied to real yields, which account for expected inflation.",
-    "For traders, the tell is how gold responds with nominal yields moving in its favor. Buyers had a shot at the 100-hour moving average and sellers held the line. Now buyers have a level to lean against near $3,660. If it gives way, the focus shifts to $3,600.",
-    "In the video above, I start with the hourly chart and the trend line buyers are trying to defend, then zoom out to the four-hour chart to show why the $3,426\u2013$3,500 area matters if sellers extend the move."
-   ]
-  },
-  {
-   "ts": 1797256131.0,
-   "title": "Fed's Musalem: Economy strong enough to support rate hikes, core inflation near 3.5% and broad",
-   "src": "investingLive",
-   "link": "https://investinglive.com/central-banks/fed-s-musalem-economy-strong-enough-to-support-rate-hikes-core-inflation-near-3-5-and-broad/",
-   "t": "14 Dec \u00b7 06:48 PM",
-   "body": [
-    "Musalem is putting a timeline on the hawkish consensus: \"a few more increases through the spring\" is plural and open-ended, implying hikes at multiple meetings into Q2 2027 rather than one-and-done. He still calls policy accommodative, says financial conditions aren't restrictive with banks and capital markets lending freely, and argues the economy is running at or above potential and can absorb tightening. That's the Hammack-Logan argument nearly word for word, and it again rejects the Bowman view that markets have done some of the Fed's work. The supply-plus-demand diagnosis matters because it means hikes aren't just leaning against a transitory energy shock; AI-driven demand is a target too. The goalpost line is a pointed rejection of any talk about tolerating 3% inflation, and it keeps the 2028 deadline firm. With core near 3.5% and broadening, he's signaling that the Fed's path still runs well above where front-end pricing has been. That's dollar-supportive."
    ]
   }
  ],
