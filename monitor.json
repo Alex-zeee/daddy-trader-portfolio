@@ -1,14 +1,13 @@
 {
- "updated": "16-12-2026 03:01 PKT",
+ "updated": "16-12-2026 03:16 PKT",
  "gold": {
-  "price": 3703.5,
-  "open": 3665.77,
+  "price": 3703.78,
+  "open": 3665.73,
   "high": 3726.08,
   "low": 3654.97,
-  "chg": 1.03,
+  "chg": 1.04,
   "src": "XAUUSD Spot",
   "spark": [
-   3702.33,
    3701.41,
    3699.21,
    3699.52,
@@ -55,14 +54,15 @@
    3709.96,
    3705.6,
    3704.17,
-   3703.5
+   3703.59,
+   3703.78
   ]
  },
  "markets": [
   {
    "name": "Silver (fut)",
-   "price": 43.005,
-   "chg": 3.06,
+   "price": 42.955,
+   "chg": 2.94,
    "spark": [
     46.785,
     47.288,
@@ -84,13 +84,41 @@
     43.903,
     43.292,
     41.73,
-    43.005
+    42.955
+   ]
+  },
+  {
+   "name": "Dollar Index",
+   "price": 105.805,
+   "chg": -0.11,
+   "spark": [
+    103.55,
+    103.49,
+    103.86,
+    103.9,
+    103.81,
+    104.32,
+    103.81,
+    103.67,
+    104.01,
+    104.39,
+    104.72,
+    104.84,
+    105.04,
+    104.9,
+    104.64,
+    104.74,
+    104.65,
+    105.67,
+    105.51,
+    105.92,
+    105.805
    ]
   },
   {
    "name": "Oil WTI",
-   "price": 76.1,
-   "chg": -1.83,
+   "price": 76.12,
+   "chg": -1.81,
    "spark": [
     85.72,
     86.01,
@@ -112,7 +140,7 @@
     81.91,
     77.2,
     77.52,
-    76.1
+    76.12
    ]
   },
   {
@@ -145,8 +173,8 @@
   },
   {
    "name": "EUR/USD",
-   "price": 1.0769,
-   "chg": -0.15,
+   "price": 1.0763,
+   "chg": -0.2,
    "spark": [
     1.1025,
     1.0998,
@@ -169,13 +197,13 @@
     1.0892,
     1.0762,
     1.0785,
-    1.0769
+    1.0763
    ]
   },
   {
    "name": "GBP/USD",
-   "price": 1.2846,
-   "chg": -0.55,
+   "price": 1.2852,
+   "chg": -0.5,
    "spark": [
     1.3216,
     1.3185,
@@ -198,13 +226,13 @@
     1.305,
     1.2908,
     1.2917,
-    1.2846
+    1.2852
    ]
   },
   {
    "name": "USD/JPY",
-   "price": 161.795,
-   "chg": 0.24,
+   "price": 161.768,
+   "chg": 0.22,
    "spark": [
     159.78,
     159.523,
@@ -227,13 +255,13 @@
     161.094,
     161.56,
     161.41,
-    161.795
+    161.768
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1395.1,
-   "chg": 0.83,
+   "price": 1399.5,
+   "chg": 1.15,
    "spark": [
     1469.16,
     1475.07,
@@ -282,13 +310,13 @@
     1406.23,
     1402.17,
     1397.44,
-    1395.1
+    1399.5
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 45092.8,
-   "chg": -1.33,
+   "price": 45141.3,
+   "chg": -1.22,
    "spark": [
     47570.5,
     47696.0,
@@ -337,7 +365,7 @@
     45412.2,
     45366.2,
     45175.7,
-    45081.0
+    45136.1
    ]
   }
  ],
@@ -386,25 +414,45 @@
  "cal_mode": "upcoming",
  "news": [
   {
-   "ts": 1797372101.086444,
+   "ts": 1797372999.93144,
    "title": "Gold prices climb over 1% as dollar weakens after mixed U.S. PPI report",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-rises-as-lower-oil-prices-ease-inflation-concerns-dollar-caps-gains-5086373",
-   "t": "16 Dec \u00b7 03:01 AM"
+   "t": "16 Dec \u00b7 03:16 AM"
   },
   {
-   "ts": 1797372101.086444,
+   "ts": 1797372999.93144,
    "title": "Oil prices fall to four-month low as demand worries outweigh shipping threats",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/oil-prices-fall-to-fourmonth-low-as-demand-worries-outweigh-shipping-threats-5088032",
-   "t": "16 Dec \u00b7 03:01 AM"
+   "t": "16 Dec \u00b7 03:16 AM"
   },
   {
-   "ts": 1797372101.086444,
+   "ts": 1797372999.93144,
    "title": "UBS 2027 precious metals outlook: Here are the targets for gold and silver prices",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/ubs-2027-precious-metals-outlook-here-are-the-targets-for-gold-and-silver-prices-5087279",
-   "t": "16 Dec \u00b7 03:01 AM"
+   "t": "16 Dec \u00b7 03:16 AM"
+  },
+  {
+   "ts": 1797371825.0,
+   "title": "Morgan Stanley (still) says buy the dip, JPMorgan cuts its target: one Fed, two S&P 500 views",
+   "src": "investingLive",
+   "link": "https://investinglive.com/stock-market-update/morgan-stanley-says-buy-the-dip-jpmorgan-cuts-its-target-one-fed-two-s-p-500-views/",
+   "t": "16 Dec \u00b7 02:57 AM",
+   "body": [
+    "Selling was broad on Tuesday, with all 11 S&P 500 sectors lower and the Dow down 1.6%, leaving both the Dow and the Nasdaq in the red for 2026. The VIX, a gauge of expected stock market swings, rose to around 25, which points to unease rather than panic. Energy was the weakest sector as US crude slipped towards $76, a reminder that cheaper oil helps the inflation outlook but hurts producers. US retail sales for November, due Wednesday, are the next test: a strong reading could revive rate worries, while a weak one could shift attention to growth.",
+    "---Morgan Stanley and JPMorgan expect similar profit growth in 2027 but disagree on the Fed, and Tuesday's slide through the November low has given the cautious camp the first point.",
+    "Two of Wall Street's biggest banks have looked at the same Federal Reserve meeting and reached opposite conclusions about US stocks. Morgan Stanley says the Fed's tough talk has peaked and investors should buy the dip. JPMorgan calls monetary policy the biggest risk to its outlook and has cut its end-2027 target for the S&P 500 to 7,700 from 8,200.",
+    "The market has already put the more optimistic view under pressure. The S&P 500 fell 1.3% on Tuesday to close near 6,893, slightly below the 20 November closing low of about 6,910. Morgan Stanley's argument, published a day earlier, was that stocks were re-testing that low and offering another chance to buy.",
+    "A small break does not settle the matter. Mike Wilson, the bank's chief US equity strategist, had warned that the index could briefly dip below its lows, and said this would not change his positive view for the next three to six months. The longer the index stays below that level, however, the harder the re-test argument becomes to defend.",
+    "His case rests largely on the bond market. The Fed raised rates by a quarter point last week, to a range of 4% to 4.25%, and its projections pointed to further increases in 2027. Even so, the two-year Treasury yield, which is sensitive to rate expectations, fell after the meeting. Wilson believes bond traders are paying less attention to those projections and more to Chair Kevin Warsh, who acknowledged that financial conditions had tightened and that forward-looking inflation measures had eased.",
+    "Oil is central to that view. Morgan Stanley notes that Brent crude has dropped from nearly $118 a barrel in October to around $85, while US petrol prices are down more than 20% since the end of September. With tariff pressure fading too, the bank thinks the Fed will have less reason to sound tough.",
+    "JPMorgan is less confident. Its strategists had assumed the Fed would put growth first, and they now see that as open to question. They fear that further tightening could turn weak sentiment into weaker growth, and that funding for artificial intelligence projects could become harder to secure.",
+    "What makes the split striking is how little the banks disagree on profits. Morgan Stanley expects S&P 500 earnings to grow 14% in 2027, and JPMorgan about 13%. Yet Morgan Stanley's end-2027 target is 8,700, a full 1,000 points higher. The gap is less about what companies will earn than about what investors will be willing to pay for those earnings, and that depends heavily on the Fed.",
+    "Comments on Tuesday gave both sides something to work with. New York Fed President John Williams described inflation as much too high and said some further tightening would probably be appropriate next year, which supports JPMorgan's caution. The two-year yield nevertheless slipped again, to around 4.67%, in line with Wilson's argument that bond traders are looking further ahead.",
+    "Morgan Stanley acknowledges that it could be wrong if the Fed is slow to respond to falling inflation, raising fears of a policy mistake. For investors, three things should show which bank is closer to the mark: whether the S&P 500 can climb back above its November low, whether inflation keeps easing, and whether the Fed's January message softens."
+   ]
   },
   {
    "ts": 1797367762.0,
@@ -500,21 +548,6 @@
     "On the 4 hour chart, we have a minor downward trendline defining the bearish structure. If we get a rebound, we can expect the sellers to lean on the trendline, with a defined risk above it, to keep targeting a break below the major upward trendline and new lows. The buyers, on the other hand, will look for a break higher to increase the bullish bets into the next trendline around the 1.10 handle.",
     "On the 1 hour chart, we have a minor resistance zone around the 1.0750 level where the price got rejected from several times in the past days. The sellers will likely continue to step in around the resistance, with a defined risk above it, to keep pushing into new lows. The buyers, on the other hand, will look for a break higher to pile in for a rally into new highs. The red lines define the average daily range for today.",
     "Today we have the US PPI report. Tomorrow, we get the US Retail Sales and the US Flash PMIs. On Thursday, we have the ECB rate decision and the latest US Jobless Claims figures. Keep in mind that we will hear from lots of Fed speakers this week who might deliver market-moving comments."
-   ]
-  },
-  {
-   "ts": 1797341412.0,
-   "title": "US November PPI 5.7% vs 5.9% expected",
-   "src": "investingLive",
-   "link": "https://investinglive.com/news/us-november-ppi-vs-5-9-expected/",
-   "t": "15 Dec \u00b7 06:30 PM",
-   "body": [
-    "The monthly numbers are a touch higher but I think the signals are in the annual number because of the negative revisions. We saw a spike higher in USD and a slump in bonds but that reversed shortly after the release.",
-    "When you look at it holistically, there are still some real problems and that is why the Fed is worried. Core PPI ex food, energy and trade rose 0.4% for a second month, and intermediate inputs are firming. Now some of that is in the obvious pass-throughs, as airline flights rose 2.7% in November. My rough read is that November core PCE lands around 0.25\u20130.30% m/m, in line with or slightly above core CPI's 0.245%.",
-    "Final demand PPI is up 5.7% y/y and the core measure (ex food, energy, trade) is up 4.9%. Compare that with CPI at 3.7% and core CPI at 2.9%. Intermediate stages are running at 8\u201313.5% y/y. The Fed is worried about that getting passed through in annual price resets and I tend to think they're right, as some companies have openly said they're raising prices at least 7%.",
-    "For background, the Producer Price Index from the Bureau of Labor Statistics measures what US producers receive for their goods, services and construction. It tracks inflation from the seller's side, while CPI tracks it from the buyer's. It's released at 8:30 am ET, usually within days of CPI. The headline final demand index covers output bought by consumers and businesses, government and export markets, and services make up about two-thirds of it. Markets watch two core gauges: one excludes food and energy, and a narrower one also strips out trade services, which reflect volatile wholesale and retail margins.",
-    "The report's biggest market role now is feeding core PCE estimates. Portfolio management fees, airfares, physician care and hospital services all flow directly into the Fed's preferred inflation measure, so economists combine CPI and PPI to forecast core PCE weeks before its release. The intermediate demand indexes still serve as a pipeline indicator, showing cost pressure building at earlier stages of production.",
-    "For context, the 6.5% annual reading in October was up from 6.3% in September and the biggest 12-month rise since November 2022"
    ]
   }
  ],
