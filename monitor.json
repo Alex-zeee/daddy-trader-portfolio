@@ -1,14 +1,13 @@
 {
- "updated": "15-12-2026 15:01 PKT",
+ "updated": "15-12-2026 15:16 PKT",
  "gold": {
-  "price": 3705.22,
-  "open": 3689.91,
+  "price": 3704.3,
+  "open": 3681.69,
   "high": 3717.33,
   "low": 3654.13,
-  "chg": 0.41,
+  "chg": 0.61,
   "src": "XAUUSD Spot",
   "spark": [
-   3665.69,
    3667.68,
    3667.49,
    3663.21,
@@ -55,14 +54,15 @@
    3698.29,
    3698.43,
    3704.2,
-   3705.22
+   3704.53,
+   3704.3
   ]
  },
  "markets": [
   {
    "name": "Silver (fut)",
-   "price": 42.975,
-   "chg": 2.98,
+   "price": 43.005,
+   "chg": 3.06,
    "spark": [
     46.785,
     47.288,
@@ -84,13 +84,13 @@
     43.903,
     43.292,
     41.73,
-    42.975
+    43.005
    ]
   },
   {
    "name": "Dollar Index",
-   "price": 105.985,
-   "chg": 0.06,
+   "price": 105.955,
+   "chg": 0.03,
    "spark": [
     103.55,
     103.49,
@@ -112,13 +112,13 @@
     105.67,
     105.51,
     105.92,
-    105.985
+    105.955
    ]
   },
   {
    "name": "Oil WTI",
-   "price": 76.99,
-   "chg": -0.68,
+   "price": 76.88,
+   "chg": -0.83,
    "spark": [
     85.72,
     86.01,
@@ -140,7 +140,7 @@
     81.91,
     77.2,
     77.52,
-    76.99
+    76.88
    ]
   },
   {
@@ -172,8 +172,8 @@
   },
   {
    "name": "EUR/USD",
-   "price": 1.0742,
-   "chg": -0.4,
+   "price": 1.0743,
+   "chg": -0.38,
    "spark": [
     1.1025,
     1.0998,
@@ -196,13 +196,13 @@
     1.0892,
     1.0762,
     1.0785,
-    1.0742
+    1.0743
    ]
   },
   {
    "name": "GBP/USD",
-   "price": 1.284,
-   "chg": -0.59,
+   "price": 1.2843,
+   "chg": -0.58,
    "spark": [
     1.3216,
     1.3185,
@@ -225,13 +225,42 @@
     1.305,
     1.2908,
     1.2917,
-    1.284
+    1.2843
+   ]
+  },
+  {
+   "name": "USD/JPY",
+   "price": 161.903,
+   "chg": 0.31,
+   "spark": [
+    159.78,
+    159.523,
+    159.504,
+    159.381,
+    159.707,
+    158.931,
+    159.009,
+    159.262,
+    159.215,
+    159.281,
+    159.561,
+    159.611,
+    160.71,
+    160.578,
+    160.935,
+    160.74,
+    160.332,
+    160.734,
+    161.094,
+    161.56,
+    161.41,
+    161.903
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1373.25,
-   "chg": -0.75,
+   "price": 1379.56,
+   "chg": -0.29,
    "spark": [
     1474.36,
     1472.07,
@@ -280,13 +309,13 @@
     1364.21,
     1367.56,
     1373.26,
-    1373.25
+    1379.56
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 44880.0,
-   "chg": -1.79,
+   "price": 45050.0,
+   "chg": -1.42,
    "spark": [
     47659.9,
     47738.3,
@@ -335,7 +364,7 @@
     44096.7,
     44542.0,
     44888.4,
-    44880.1
+    45050.0
    ]
   }
  ],
@@ -400,25 +429,41 @@
  "cal_mode": "upcoming",
  "news": [
   {
-   "ts": 1797328903.320781,
+   "ts": 1797329806.300399,
    "title": "Gold rises as lower oil prices ease inflation concerns, dollar caps gains",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-rises-as-lower-oil-prices-ease-inflation-concerns-dollar-caps-gains-5086373",
-   "t": "15 Dec \u00b7 03:01 PM"
+   "t": "15 Dec \u00b7 03:16 PM"
   },
   {
-   "ts": 1797328903.320781,
+   "ts": 1797329806.300399,
    "title": "Gold falls amid firmer dollar as eyes turn to global cenbanks after hawkish Fed",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-slips-as-stronger-dollar-hawkish-fed-outlook-weigh-5084267",
-   "t": "15 Dec \u00b7 03:01 PM"
+   "t": "15 Dec \u00b7 03:16 PM"
   },
   {
-   "ts": 1797328903.320781,
+   "ts": 1797329806.300399,
    "title": "Xi, Trump split on tariffs ahead of trade talks at G20 summit",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/xi-trump-split-on-tariffs-ahead-of-trade-talks-at-g20-summit-5085759",
-   "t": "15 Dec \u00b7 03:01 PM"
+   "t": "15 Dec \u00b7 03:16 PM"
+  },
+  {
+   "ts": 1797326892.0,
+   "title": "FX chart of the day: AUD/USD staring down the abyss?",
+   "src": "investingLive",
+   "link": "https://investinglive.com/technical-analysis/fx-chart-of-the-day-aud-usd-staring-down-the-abyss/",
+   "t": "15 Dec \u00b7 02:28 PM",
+   "body": [
+    "It's been quite a rough few weeks for the aussie and things don't look to be getting any better to start this week. The technical picture is starting to become rather ominous with AUD/USD poised for a third straight week of declines amid the more dour risk mood and strong dollar.",
+    "AUD/USD has now slipped below the 0.6500 mark as well as the 61.8 Fib retracement level of the swing higher from last year, seen at around 0.6480. That leaves sellers knocking on the door of a key support region around 0.6415-55 as defined by the swing lows from July and November last year.",
+    "The major worry for buyers? Well, there won't be much in the way of notable technical support beyond that until we start talking about 0.6200 and/or perhaps 0.6000 next. That's quite a chasm for the pair to fall into if sellers can really make a break for it.",
+    "And for now, the fundamentals aren't exactly offering much of any relief either for the aussie.",
+    "While the RBA is on pause, the Fed is still on a modest tightening path. Currently, Fed funds futures are pricing in roughly 50 bps of rate hikes through June next year. n contrast, RBA cash rate futures are pricing in around 26 bps of rate cuts over the same period. Yes, you heard that right.",
+    "So, that is quite the divergence in terms of expectations and makes it even harder to argue for a sustained recovery in the aussie. That is besides the fact that the currency also needs risk sentiment to improve and pick up again to try and even muster a rebound.",
+    "For this week, I'd keep an eye on where AUD/USD looks to settle relative to the key support region above. A weekly close below 0.6415 would strengthen the case for another leg lower. On the flip side, a push back above 0.6479 and 0.6500 would at least suggest that buyers still got a little fight in them left in the tank. But make no mistake, the aussie is on thin ice here and buyers are running out of room to manoeuvre."
+   ]
   },
   {
    "ts": 1797323397.0,
@@ -517,32 +562,9 @@
     "Small caps also give access to companies at different stages of development. Companies are widely seen as staying private for longer, but the age of companies when they list rises and falls with market conditions. Citing research by University of Florida professor Jay Ritter, the report notes that the median age of US companies at their initial public offering has been about nine years across more than 9,300 listings since 1980. The median market value after listing in 2025 was about $1.2 billion, well within small-cap territory.",
     "What it means for investorsThe firm's broader point is that a portfolio built only on mega-cap technology stocks and private buyouts may leave gaps. Adding listed small caps, it argues, brings exposure to different sectors, business models and stages of growth. As the report notes, diversification doesn't protect against market losses, and smaller companies can be more volatile and less liquid than larger ones."
    ]
-  },
-  {
-   "ts": 1797294337.0,
-   "title": "Credit strains and AI financing could tilt Warsh's Fed dovish, CITIC Securities says",
-   "src": "investingLive",
-   "link": "https://investinglive.com/central-banks/credit-strains-and-ai-financing-could-tilt-warsh-s-fed-dovish-citic-securities-says/",
-   "t": "15 Dec \u00b7 05:25 AM",
-   "body": [
-    "The note is a counterweight to the Fed's own guidance. Markets have priced the dot plot's path of two more rises in 2027, and a Treasury curve at its flattest since late 2024 shows how seriously investors take the hawkish message. If CITIC's reading gains traction, the front end of the curve has the most room to move, with expected rate rises being priced out first. That would weigh on the US dollar and give some relief to Asian currencies, including the yuan. It would also ease some of the pressure on gold, which has struggled this year as markets priced in rate rises and higher yields. The key trigger CITIC identifies, stress in credit and AI financing, means Oracle and other hyperscaler debt could become an unexpected lead indicator for Fed policy.",
-    "A Chinese brokerage argues the Fed's unanimous hike says more about the committee than about Warsh, and that credit strains could give him room to soften next year.",
-    "The Federal Reserve's unanimous rate rise last week shouldn't be read as proof that Chair Kevin Warsh is more hawkish than markets assume, according to CITIC Securities, one of China's largest brokerages. In a research note, the firm argued that a Warsh-led Fed could have more room to turn dovish next year, even though the committee's own projections point to further rate rises.",
-    "The Fed raised its benchmark rate by a quarter point to a range of 4.00% to 4.25% on December 9, its second increase this year, in a 12-0 vote. Its updated projections showed a median rate of 4.6% by the end of 2027, implying two more quarter-point rises, with the committee only narrowly split between two and three. Warsh didn't submit a projection of his own.",
-    "CITIC's view is that the vote says less about Warsh than it appears to. As chair, he holds just one of 12 votes on the rate-setting committee, and the firm argues he is constrained by a hawkish majority. In its reading, Warsh is trying to steer a narrow path between keeping long-term inflation expectations in check and protecting liquidity in credit markets. CITIC pointed to three ways he has signalled restraint: declining to submit his own rate forecast, keeping the latest rise to 25 basis points, and continuing purchases of short-term Treasury bills to keep markets functioning smoothly.",
-    "CITIC was careful not to suggest a quick turn. It said employment conditions and broad-based price pressures would limit how fast the Fed could ease in the near term. The Fed's own projections back that caution: officials expect total PCE inflation of 3.7% this year, falling to 2.4% next year, with unemployment edging up from 4.1% to 4.2%.",
-    "The note also addresses a question many investors have asked since Warsh took over: whether he will break with President Donald Trump, who has pressed for lower borrowing costs. CITIC said December's hike doesn't signal such a break. Instead, it sees a chair working within the committee's majority view for now, while keeping the option of a softer stance if financial conditions deteriorate.",
-    "For markets, the takeaway is a gap between the Fed's stated path and how some outside observers expect it to evolve. The dot plot points to tighter policy in 2027. CITIC's analysis suggests that path is less fixed than it looks, and that the committee's makeup and the health of credit markets could matter as much as the inflation data."
-   ]
   }
  ],
  "tweets": [
-  {
-   "ts": 1797321960.0,
-   "title": "First major redesign of euro banknotes revealed",
-   "src": "ForexFactory",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRDVJdGJXdjFQUm42NXd6NEVKeUt2Z0dzLS0zSmZSSFVlZnkzZm9TWkozdlo0eF90ZHJMS0J0V3l6dHE3OTNOSi05d05CSk55dDN0NmUwSWF3YkY0Y0F4SVk4Z2NxVXhmY0tNcTAycGEya1pFS0pQY2JodmhiVF9LSFBOcTNKZ2ZtUG90blpyMmlBTlnSAZgBQVVfeXFMTWtkRFpYQXJBY1BLanNRMnRRWGx5eUtLT1FWNkcyY19GR0RhSVR5dUxsZDdCMmdBWk9qRTkxOW1ZaUNwUDRBZjhQeHJrV0lmOWJCdFVJWlpBalRQM3puQ1dKdFJTNmhKR3hZWWRFeWlyRXcxbjluc05mMG5TVDFLT3Z4V0xpRmRrU2E3b1JFaVVlNWNnU285VF8?oc=5"
-  },
   {
    "ts": 1797305040.0,
    "title": "A United Fed",
@@ -572,6 +594,12 @@
    "title": "Weekly Forex Forecast: Major Markets Face Pressure as US Rates Shape Investor Sentiment",
    "src": "ForexFactory",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcUQ4djJwZGVSUG9SRnBrNzY2WVp6NUNKcW1aTVdhRjhhcFc3VVpyUWFIaWNDZzBkbnJJdGQyQlhBMUhJZW96T01ycjFFWjhoM182WldPQVVGS1ZwVzRXc3gzM1U2bHB2WW9fZUN5ZVVNeHVDVkprZG9vM3c2YlVHcGZwb3ZzU3lJMTlpVElCZVpiblI3eWRVdnJR0gGfAUFVX3lxTE5oSDd0RWF2VTdSaXpYbXg0djdiNFowU3pKcWg3UHA1M3U0QUZGaFBHRDBrMHpseWxJNUJ3WlNTM1l0WTNtZWI1Y0NiZFJxVHJ6NDdvazlsUjJSbjJUaEt2UWJENTFBLWdoUWtwMElkQk8xYTV3d3NUc0x3V3pXU1JHYm5uMmptdjRmd2RnWElfRXRwX1VaeG5kaXAtMGI3WQ?oc=5"
+  },
+  {
+   "ts": 1797150992.0,
+   "title": "FOMC Summary of Economic Projections, December 2026",
+   "src": "ForexFactory",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMWJHdDYxcXI2MlJyWFVLQWItZ0QzYUpLVnh5QjlLcXZpX3NkbFNqREYxSXg0aGZJUXRmbUxPa0J0SU5yWmV6eVZqX2kxZ3c3SlZ6VTg0dkxPYUdMVndndGNSZ081eW1iN1NsOXZES0lWdzd3OXRNU0l5QmtvelpZeE1jQ2dOeThQTVhuSmxuRUNqMWw5c2Jr0gGcAUFVX3lxTFBvZi10bjRvajlaeGhrYXRYRk5HTGl6M2stTzQwaFFzemw2cEZ4YkNzbTJ1VDFBZlI4RjhCaXhEbmZkNmNXWTQwTUphMVFkelRHTmpuYWIxeWhhYzY2TUFPb2dKSGdacHJPdFE1YmZQdjdZMlQzSlZ3bzUtVE16aEVBSDBWZW94MG9tUUpNLU5SMnAtSmRjYXpXUHFLNw?oc=5"
   }
  ],
  "sentiment": {
