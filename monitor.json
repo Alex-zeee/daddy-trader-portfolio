@@ -1,14 +1,13 @@
 {
- "updated": "17-12-2026 03:46 PKT",
+ "updated": "17-12-2026 04:01 PKT",
  "gold": {
-  "price": 3651.24,
-  "open": 3697.47,
-  "high": 3706.65,
+  "price": 3656.97,
+  "open": 3699.75,
+  "high": 3703.43,
   "low": 3613.89,
-  "chg": -1.25,
+  "chg": -1.16,
   "src": "XAUUSD Spot",
   "spark": [
-   3649.69,
    3655.82,
    3660.58,
    3657.21,
@@ -55,7 +54,8 @@
    3649.24,
    3648.86,
    3648.85,
-   3651.24
+   3654.01,
+   3656.97
   ]
  },
  "markets": [
@@ -90,7 +90,7 @@
   },
   {
    "name": "Dollar Index",
-   "price": 106.563,
+   "price": 106.569,
    "chg": 0.8,
    "spark": [
     103.55,
@@ -114,7 +114,7 @@
     105.51,
     105.92,
     105.72,
-    106.563
+    106.569
    ]
   },
   {
@@ -177,8 +177,8 @@
   },
   {
    "name": "EUR/USD",
-   "price": 1.0672,
-   "chg": -0.66,
+   "price": 1.0671,
+   "chg": -0.67,
    "spark": [
     1.0998,
     1.0993,
@@ -201,13 +201,13 @@
     1.0762,
     1.0785,
     1.0743,
-    1.0672
+    1.0671
    ]
   },
   {
    "name": "GBP/USD",
-   "price": 1.2759,
-   "chg": -0.69,
+   "price": 1.2756,
+   "chg": -0.72,
    "spark": [
     1.3185,
     1.3205,
@@ -230,13 +230,13 @@
     1.2908,
     1.2917,
     1.2849,
-    1.2759
+    1.2756
    ]
   },
   {
    "name": "USD/JPY",
-   "price": 162.143,
-   "chg": 0.24,
+   "price": 162.211,
+   "chg": 0.28,
    "spark": [
     159.523,
     159.504,
@@ -259,15 +259,14 @@
     161.56,
     161.41,
     161.762,
-    162.143
+    162.211
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1356.85,
-   "chg": -1.62,
+   "price": 1355.06,
+   "chg": -1.75,
    "spark": [
-    1383.54,
     1389.16,
     1388.54,
     1381.09,
@@ -314,15 +313,15 @@
     1350.32,
     1352.0,
     1348.41,
-    1356.85
+    1353.31,
+    1355.06
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 44027.4,
-   "chg": -0.48,
+   "price": 43891.2,
+   "chg": -0.79,
    "spark": [
-    45700.0,
     45680.3,
     45539.1,
     45207.1,
@@ -369,7 +368,8 @@
     43736.8,
     43764.8,
     43910.3,
-    44027.4
+    43850.7,
+    43894.5
    ]
   }
  ],
@@ -402,32 +402,32 @@
  "cal_mode": "upcoming",
  "news": [
   {
-   "ts": 1797461212.949409,
+   "ts": 1797462099.559361,
    "title": "Gold declines as U.S. dollar surges on reinforced Fed rate hike expectations",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-prices-slip-as-dollar-strengthens-on-fed-hike-expectations-5088837",
-   "t": "17 Dec \u00b7 03:46 AM"
+   "t": "17 Dec \u00b7 04:01 AM"
   },
   {
-   "ts": 1797461212.949409,
+   "ts": 1797462099.559361,
    "title": "USDA\u2019s $8 billion diesel aid for farmers to come in February, farm chief says",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/usdas-8-billion-diesel-aid-for-farmers-to-come-in-february-farm-chief-says-5090716",
-   "t": "17 Dec \u00b7 03:46 AM"
+   "t": "17 Dec \u00b7 04:01 AM"
   },
   {
-   "ts": 1797461212.949409,
+   "ts": 1797462099.559361,
    "title": "Gold vs silver 2027 outlook: Two different bets on the rebound",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-vs-silver-2027-outlook-two-different-bets-on-the-rebound-93CH-5090210",
-   "t": "17 Dec \u00b7 03:46 AM"
+   "t": "17 Dec \u00b7 04:01 AM"
   },
   {
-   "ts": 1797461212.949409,
+   "ts": 1797462099.559361,
    "title": "Are central banks about to turn net gold sellers? UBS answers",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/are-central-banks-about-to-turn-net-gold-sellers-ubs-answers-5089860",
-   "t": "17 Dec \u00b7 03:46 AM"
+   "t": "17 Dec \u00b7 04:01 AM"
   },
   {
    "ts": 1797456639.0,
@@ -579,6 +579,7 @@
   "FXStreet: HTTP Error 403: Forbidden",
   "article: 4/10 no body",
   "ff-tweets https://www.forexfactory.com/rss: HTTP Error 403: Forbidden",
-  "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden"
+  "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden",
+  "ff-tweets google-news: HTTP Error 429: Too Many Requests"
  ]
 }
