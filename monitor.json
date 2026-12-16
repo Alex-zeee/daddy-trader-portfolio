@@ -1,14 +1,13 @@
 {
- "updated": "16-12-2026 10:01 PKT",
+ "updated": "16-12-2026 10:16 PKT",
  "gold": {
-  "price": 3689.64,
-  "open": 3704.79,
+  "price": 3692.95,
+  "open": 3703.18,
   "high": 3726.08,
   "low": 3671.07,
-  "chg": -0.41,
+  "chg": -0.28,
   "src": "XAUUSD Spot",
   "spark": [
-   3703.03,
    3708.3,
    3717.35,
    3724.31,
@@ -55,41 +54,44 @@
    3693.36,
    3686.08,
    3689.41,
-   3689.64
+   3693.23,
+   3692.95
   ]
  },
  "markets": [
   {
-   "name": "Dollar Index",
-   "price": 105.92,
-   "chg": 0.39,
+   "name": "Silver (fut)",
+   "price": 42.875,
+   "chg": -0.15,
    "spark": [
-    103.55,
-    103.49,
-    103.86,
-    103.9,
-    103.81,
-    104.32,
-    103.81,
-    103.67,
-    104.01,
-    104.39,
-    104.72,
-    104.84,
-    105.04,
-    104.9,
-    104.64,
-    104.74,
-    104.65,
-    105.67,
-    105.51,
-    105.92
+    46.785,
+    47.288,
+    44.999,
+    44.318,
+    41.035,
+    43.147,
+    40.76,
+    40.052,
+    43.167,
+    42.918,
+    42.798,
+    44.237,
+    45.926,
+    45.683,
+    44.634,
+    44.924,
+    45.467,
+    43.903,
+    43.292,
+    41.73,
+    42.938,
+    42.875
    ]
   },
   {
    "name": "Oil WTI",
-   "price": 76.08,
-   "chg": -1.86,
+   "price": 76.46,
+   "chg": 0.5,
    "spark": [
     85.72,
     86.01,
@@ -111,7 +113,8 @@
     81.91,
     77.2,
     77.52,
-    76.08
+    76.08,
+    76.46
    ]
   },
   {
@@ -144,8 +147,8 @@
   },
   {
    "name": "EUR/USD",
-   "price": 1.0743,
-   "chg": 0.0,
+   "price": 1.0745,
+   "chg": 0.01,
    "spark": [
     1.0998,
     1.0993,
@@ -168,13 +171,13 @@
     1.0762,
     1.0785,
     1.0743,
-    1.0743
+    1.0745
    ]
   },
   {
    "name": "GBP/USD",
-   "price": 1.2818,
-   "chg": -0.24,
+   "price": 1.2817,
+   "chg": -0.25,
    "spark": [
     1.3185,
     1.3205,
@@ -197,13 +200,13 @@
     1.2908,
     1.2917,
     1.2849,
-    1.2818
+    1.2817
    ]
   },
   {
    "name": "USD/JPY",
-   "price": 162.007,
-   "chg": 0.15,
+   "price": 162.02,
+   "chg": 0.16,
    "spark": [
     159.523,
     159.504,
@@ -226,13 +229,13 @@
     161.56,
     161.41,
     161.762,
-    162.007
+    162.02
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1409.08,
-   "chg": 2.17,
+   "price": 1406.74,
+   "chg": 2.0,
    "spark": [
     1483.19,
     1485.07,
@@ -281,13 +284,13 @@
     1396.46,
     1400.97,
     1408.41,
-    1409.08
+    1406.79
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 44997.4,
-   "chg": 1.72,
+   "price": 44955.6,
+   "chg": 1.62,
    "spark": [
     47445.5,
     47302.4,
@@ -336,7 +339,7 @@
     44776.2,
     44765.2,
     44998.0,
-    45009.3
+    44955.6
    ]
   }
  ],
@@ -385,25 +388,32 @@
  "cal_mode": "upcoming",
  "news": [
   {
-   "ts": 1797397304.260311,
+   "ts": 1797398204.282971,
+   "title": "Oil rebounds on US inventory draw, shipping tensions",
+   "src": "Investing.com",
+   "link": "https://www.investing.com/news/commodities-news/oil-prices-edge-higher-on-us-inventory-draw-5088737",
+   "t": "16 Dec \u00b7 10:16 AM"
+  },
+  {
+   "ts": 1797398204.282971,
    "title": "Gold prices slip as dollar strengthens on Fed hike expectations",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-prices-slip-as-dollar-strengthens-on-fed-hike-expectations-5088837",
-   "t": "16 Dec \u00b7 10:01 AM"
+   "t": "16 Dec \u00b7 10:16 AM"
   },
   {
-   "ts": 1797397304.260311,
+   "ts": 1797398204.282971,
    "title": "Gold prices climb over 1% as dollar weakens after mixed U.S. PPI report",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-rises-as-lower-oil-prices-ease-inflation-concerns-dollar-caps-gains-5086373",
-   "t": "16 Dec \u00b7 10:01 AM"
+   "t": "16 Dec \u00b7 10:16 AM"
   },
   {
-   "ts": 1797397304.260311,
+   "ts": 1797398204.282971,
    "title": "Oil prices fall to four-month low as demand worries outweigh shipping threats",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/oil-prices-fall-to-fourmonth-low-as-demand-worries-outweigh-shipping-threats-5088032",
-   "t": "16 Dec \u00b7 10:01 AM"
+   "t": "16 Dec \u00b7 10:16 AM"
   },
   {
    "ts": 1797387907.0,
@@ -507,26 +517,6 @@
     "Other central banks matter far more to the gold market. China's added about 20 tonnes in November alone, its 25th consecutive month of buying. Steady demand of that kind can help to limit price falls, but it has not prevented them this year, as higher US interest rates and a stronger dollar have made gold less attractive to hold.",
     "South Korea's next reserve figures are due in early January. They will show the first purchase, but the real test is whether more follow. Regular buying would suggest a lasting change in policy. A long pause would make this look more like a trial run."
    ]
-  },
-  {
-   "ts": 1797371825.0,
-   "title": "Morgan Stanley (still) says buy the dip, JPMorgan cuts its target: one Fed, two S&P 500 views",
-   "src": "investingLive",
-   "link": "https://investinglive.com/stock-market-update/morgan-stanley-says-buy-the-dip-jpmorgan-cuts-its-target-one-fed-two-s-p-500-views/",
-   "t": "16 Dec \u00b7 02:57 AM",
-   "body": [
-    "Selling was broad on Tuesday, with all 11 S&P 500 sectors lower and the Dow down 1.6%, leaving both the Dow and the Nasdaq in the red for 2026. The VIX, a gauge of expected stock market swings, rose to around 25, which points to unease rather than panic. Energy was the weakest sector as US crude slipped towards $76, a reminder that cheaper oil helps the inflation outlook but hurts producers. US retail sales for November, due Wednesday, are the next test: a strong reading could revive rate worries, while a weak one could shift attention to growth.",
-    "---Morgan Stanley and JPMorgan expect similar profit growth in 2027 but disagree on the Fed, and Tuesday's slide through the November low has given the cautious camp the first point.",
-    "Two of Wall Street's biggest banks have looked at the same Federal Reserve meeting and reached opposite conclusions about US stocks. Morgan Stanley says the Fed's tough talk has peaked and investors should buy the dip. JPMorgan calls monetary policy the biggest risk to its outlook and has cut its end-2027 target for the S&P 500 to 7,700 from 8,200.",
-    "The market has already put the more optimistic view under pressure. The S&P 500 fell 1.3% on Tuesday to close near 6,893, slightly below the 20 November closing low of about 6,910. Morgan Stanley's argument, published a day earlier, was that stocks were re-testing that low and offering another chance to buy.",
-    "A small break does not settle the matter. Mike Wilson, the bank's chief US equity strategist, had warned that the index could briefly dip below its lows, and said this would not change his positive view for the next three to six months. The longer the index stays below that level, however, the harder the re-test argument becomes to defend.",
-    "His case rests largely on the bond market. The Fed raised rates by a quarter point last week, to a range of 4% to 4.25%, and its projections pointed to further increases in 2027. Even so, the two-year Treasury yield, which is sensitive to rate expectations, fell after the meeting. Wilson believes bond traders are paying less attention to those projections and more to Chair Kevin Warsh, who acknowledged that financial conditions had tightened and that forward-looking inflation measures had eased.",
-    "Oil is central to that view. Morgan Stanley notes that Brent crude has dropped from nearly $118 a barrel in October to around $85, while US petrol prices are down more than 20% since the end of September. With tariff pressure fading too, the bank thinks the Fed will have less reason to sound tough.",
-    "JPMorgan is less confident. Its strategists had assumed the Fed would put growth first, and they now see that as open to question. They fear that further tightening could turn weak sentiment into weaker growth, and that funding for artificial intelligence projects could become harder to secure.",
-    "What makes the split striking is how little the banks disagree on profits. Morgan Stanley expects S&P 500 earnings to grow 14% in 2027, and JPMorgan about 13%. Yet Morgan Stanley's end-2027 target is 8,700, a full 1,000 points higher. The gap is less about what companies will earn than about what investors will be willing to pay for those earnings, and that depends heavily on the Fed.",
-    "Comments on Tuesday gave both sides something to work with. New York Fed President John Williams described inflation as much too high and said some further tightening would probably be appropriate next year, which supports JPMorgan's caution. The two-year yield nevertheless slipped again, to around 4.67%, in line with Wilson's argument that bond traders are looking further ahead.",
-    "Morgan Stanley acknowledges that it could be wrong if the Fed is slow to respond to falling inflation, raising fears of a policy mistake. For investors, three things should show which bank is closer to the mark: whether the S&P 500 can climb back above its November low, whether inflation keeps easing, and whether the Fed's January message softens."
-   ]
   }
  ],
  "tweets": [
@@ -555,16 +545,16 @@
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSVMxRDNzNjYzalg0M29Yb1U2YThUVzdBMXdrOFRmUVNNWk5tNi1FU0xnN1E2VjBFbVltYV9ZVTZZaTVKbEcwaW5WNFQtX1FBTDg0R1RCZy1VOTFsN3cteWxyY1N3YVVkZHNZTFpodTlXcWN1QjRIRzBZMHloQ0tLV25KNC1ZQzh4RTZ5V2JB0gGTAUFVX3lxTE1SQy15YkozMTJoOTF0bG9ZVC1sRUlEeHZLYXpuSjZ1eGVJUm50NXBKZ0VoRWFRbFV1WDctb1Y4cHhlVkhJR19KUFNjQUtvX2xicWM4SHJiT1ZPVVczMUc4cjBBTWpuLTFBOExHV3M5Sm0weUdDN1djWV92QktGQ3BYSzAxaUZ5QnhkcVZVN3ItUkJ6TQ?oc=5"
   },
   {
+   "ts": 1797338518.0,
+   "title": "US Producer Price Index - November 2026",
+   "src": "ForexFactory",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTklUNE9pQ2xNZU9mTDFMMTV5a1FzV2d6M3Y2MUJoektoX0ctX0FwVERqOWpVUXYxTDdSY0VRNDdKMlVmX0Q4UlpGOWktYjJzT3FGRzIxcTNqY2lyU0pTRUhtMWRnTnJXUU5VN2EzcllPdDlZbGVMR1Y4c2MxS2xPRzJEZElaUdIBiwFBVV95cUxPSDhKcTNsVzJ6M01BRHBPSkNDMy00OFhlQjVuNnh2MDBhSWQ1ZUgyN3o2c0dsTmRuc0Y4M1NZeUpBYkxUWGppRUxoNjg3OWNBYjdyS1RUdElnSUh4azVpVHgza0lOS0Faa2VJWHZWWWVJUGZ1MXh3TklHRkM4ZjlZNndVTzNKSm1lM1pV?oc=5"
+  },
+  {
    "ts": 1797328933.0,
    "title": "German Zew Economic Expectations Rise in November",
    "src": "ForexFactory",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPc2lkdGZHTEY4a3JrMk8zYWFidzUwQ1BkLVNyQUc3YlBZVFkzZU9lZXBqdWN1RlVOa21od1QwSGpXR3gwa3daVnFlZ2JaZjdtY2pXMS0yOFZMVFlIbDhNV0pfV1o0V25fRlZUYjVqUDQ2akRoc3VpOENDWFV4SnpiWnNJZ3dmSlJtZk5NaVhHcnNwekRoZFHSAZsBQVVfeXFMTWQxd2FhekUxVjlyaGlMb3ItOW92XzNSazV3MklQWFJXcVp0TzJZYzRPNjFzbzByYlJ3UE1DTWJBX3NoenFKd1pjMFNDeGE0cGFQTTFZVTA1OXRsTUtaUTFPbVY2aFZaMEw3eF9QOGFaYXM4dFdOZW5kdy05Mk1GRDhlTElTUlZSanV2RHVUcmxOaVcxTXdadkpjMjA?oc=5"
-  },
-  {
-   "ts": 1797324118.0,
-   "title": "US Producer Price Index - November 2026",
-   "src": "ForexFactory",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTklUNE9pQ2xNZU9mTDFMMTV5a1FzV2d6M3Y2MUJoektoX0ctX0FwVERqOWpVUXYxTDdSY0VRNDdKMlVmX0Q4UlpGOWktYjJzT3FGRzIxcTNqY2lyU0pTRUhtMWRnTnJXUU5VN2EzcllPdDlZbGVMR1Y4c2MxS2xPRzJEZElaUdIBiwFBVV95cUxPSDhKcTNsVzJ6M01BRHBPSkNDMy00OFhlQjVuNnh2MDBhSWQ1ZUgyN3o2c0dsTmRuc0Y4M1NZeUpBYkxUWGppRUxoNjg3OWNBYjdyS1RUdElnSUh4azVpVHgza0lOS0Faa2VJWHZWWWVJUGZ1MXh3TklHRkM4ZjlZNndVTzNKSm1lM1pV?oc=5"
   }
  ],
  "sentiment": {
@@ -573,7 +563,7 @@
  },
  "err": [
   "FXStreet: HTTP Error 403: Forbidden",
-  "article: 3/10 no body",
+  "article: 4/10 no body",
   "ff-tweets https://www.forexfactory.com/rss: HTTP Error 403: Forbidden",
   "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden"
  ]
