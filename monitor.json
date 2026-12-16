@@ -1,14 +1,13 @@
 {
- "updated": "16-12-2026 23:01 PKT",
+ "updated": "16-12-2026 23:16 PKT",
  "gold": {
-  "price": 3622.36,
-  "open": 3724.1,
-  "high": 3725.92,
+  "price": 3619.56,
+  "open": 3719.57,
+  "high": 3723.29,
   "low": 3613.89,
-  "chg": -2.73,
+  "chg": -2.69,
   "src": "XAUUSD Spot",
   "spark": [
-   3680.29,
    3682.38,
    3684.12,
    3679.75,
@@ -55,14 +54,15 @@
    3624.54,
    3626.79,
    3621.67,
-   3622.36
+   3620.47,
+   3619.56
   ]
  },
  "markets": [
   {
    "name": "Silver (fut)",
-   "price": 41.955,
-   "chg": -2.29,
+   "price": 41.79,
+   "chg": -2.67,
    "spark": [
     46.785,
     47.288,
@@ -85,13 +85,13 @@
     43.292,
     41.73,
     42.938,
-    41.955
+    41.79
    ]
   },
   {
    "name": "Dollar Index",
-   "price": 106.594,
-   "chg": 0.83,
+   "price": 106.646,
+   "chg": 0.88,
    "spark": [
     103.55,
     103.49,
@@ -114,13 +114,42 @@
     105.51,
     105.92,
     105.72,
-    106.594
+    106.646
+   ]
+  },
+  {
+   "name": "Oil WTI",
+   "price": 78.45,
+   "chg": 3.12,
+   "spark": [
+    85.72,
+    86.01,
+    83.26,
+    83.21,
+    83.98,
+    80.17,
+    82.05,
+    83.68,
+    83.08,
+    82.4,
+    86.41,
+    86.99,
+    84.36,
+    83.15,
+    81.59,
+    82.29,
+    82.01,
+    81.91,
+    77.2,
+    77.52,
+    76.08,
+    78.45
    ]
   },
   {
    "name": "US 10Y Yield",
-   "price": 4.909,
-   "chg": 1.45,
+   "price": 4.895,
+   "chg": 1.16,
    "spark": [
     5.121,
     5.103,
@@ -143,13 +172,13 @@
     4.883,
     4.859,
     4.839,
-    4.909
+    4.895
    ]
   },
   {
    "name": "EUR/USD",
-   "price": 1.0669,
-   "chg": -0.69,
+   "price": 1.0668,
+   "chg": -0.7,
    "spark": [
     1.0998,
     1.0993,
@@ -172,13 +201,13 @@
     1.0762,
     1.0785,
     1.0743,
-    1.0669
+    1.0668
    ]
   },
   {
    "name": "GBP/USD",
-   "price": 1.2734,
-   "chg": -0.89,
+   "price": 1.2739,
+   "chg": -0.85,
    "spark": [
     1.3185,
     1.3205,
@@ -201,12 +230,12 @@
     1.2908,
     1.2917,
     1.2849,
-    1.2734
+    1.2739
    ]
   },
   {
    "name": "USD/JPY",
-   "price": 162.218,
+   "price": 162.219,
    "chg": 0.28,
    "spark": [
     159.523,
@@ -230,13 +259,13 @@
     161.56,
     161.41,
     161.762,
-    162.218
+    162.219
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1313.32,
-   "chg": -4.77,
+   "price": 1314.66,
+   "chg": -4.68,
    "spark": [
     1446.24,
     1431.76,
@@ -285,13 +314,13 @@
     1313.14,
     1310.77,
     1313.98,
-    1313.32
+    1314.66
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 42655.9,
-   "chg": -3.58,
+   "price": 42555.8,
+   "chg": -3.8,
    "spark": [
     46769.1,
     46483.9,
@@ -340,65 +369,51 @@
     42796.3,
     42816.7,
     42651.6,
-    42655.9
+    42555.5
    ]
   }
  ],
- "calendar": [
-  {
-   "ts": 1797514200.0,
-   "t": "Thu 17 Dec \u00b7 06:30 PM",
-   "title": "Philly Fed Manufacturing Index",
-   "impact": "Medium",
-   "forecast": "12.3",
-   "previous": "6.3"
-  },
-  {
-   "ts": 1797606000.0,
-   "t": "Fri 18 Dec \u00b7 08:00 PM",
-   "title": "Revised UoM Consumer Sentiment",
-   "impact": "Medium",
-   "forecast": "55.8",
-   "previous": "55.7"
-  },
-  {
-   "ts": 1797606000.0,
-   "t": "Fri 18 Dec \u00b7 08:00 PM",
-   "title": "Revised UoM Inflation Expectations",
-   "impact": "Medium",
-   "forecast": "",
-   "previous": "3.5%"
-  }
- ],
- "cal_mode": "upcoming",
+ "calendar": [],
+ "cal_mode": "past",
  "news": [
   {
-   "ts": 1797444107.772121,
+   "ts": 1797445014.93499,
    "title": "Gold prices drop amid firmer dollar, Fed rate hike expectations",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-prices-slip-as-dollar-strengthens-on-fed-hike-expectations-5088837",
-   "t": "16 Dec \u00b7 11:01 PM"
+   "t": "16 Dec \u00b7 11:16 PM"
   },
   {
-   "ts": 1797444107.772121,
+   "ts": 1797445014.93499,
    "title": "Gold vs silver 2027 outlook: Two different bets on the rebound",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-vs-silver-2027-outlook-two-different-bets-on-the-rebound-93CH-5090210",
-   "t": "16 Dec \u00b7 11:01 PM"
+   "t": "16 Dec \u00b7 11:16 PM"
   },
   {
-   "ts": 1797444107.772121,
+   "ts": 1797445014.93499,
    "title": "Are central banks about to turn net gold sellers? UBS answers",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/are-central-banks-about-to-turn-net-gold-sellers-ubs-answers-5089860",
-   "t": "16 Dec \u00b7 11:01 PM"
+   "t": "16 Dec \u00b7 11:16 PM"
   },
   {
-   "ts": 1797444107.772121,
+   "ts": 1797445014.93499,
    "title": "Are precious metals poised for another rally? BTIG points to two key signals",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/are-precious-metals-poised-for-another-rally-btig-points-to-two-key-signals-5089138",
-   "t": "16 Dec \u00b7 11:01 PM"
+   "t": "16 Dec \u00b7 11:16 PM"
+  },
+  {
+   "ts": 1797441534.0,
+   "title": "Atlanta Fed GDPNow Q4 tracker 1.7% vs 1.5% prior",
+   "src": "investingLive",
+   "link": "https://investinglive.com/news/atlanta-fed-gdpnow-q4-tracker-1-7-vs-1-5-prior/",
+   "t": "16 Dec \u00b7 10:18 PM",
+   "body": [
+    "Today's US retail sales report was flat but wholesale inventories rose, adding a tailwind. They're also seeing a lift from government spending.",
+    "Assuming the GDPNow estimate holds, that puts 2026 US real GDP growth at:"
+   ]
   },
   {
    "ts": 1797437549.0,
@@ -488,23 +503,6 @@
     "Waiting has a cost, too. From $3,679 to $3,684, there\u2019s $16 to $21 an ounce of room back to $3,700. Wait for buyers to prove themselves and some of that move could be gone. Even at $3,700, gold would still be well below yesterday\u2019s breakout level.",
     "If I come back in four hours and gold is still hovering around $3,680, I\u2019ll ask myself, how much progress did sellers make the last time they tried to push it lower?"
    ]
-  },
-  {
-   "ts": 1797411764.0,
-   "title": "Gold remains stuck in a tight range amid lack of major catalysts as focus shifts to US PMI data",
-   "src": "investingLive",
-   "link": "https://investinglive.com/commodities/gold-remains-stuck-in-a-tight-range-amid-lack-of-major-catalysts-as-focus-shifts-to-us-pmi-data/",
-   "t": "16 Dec \u00b7 02:02 PM",
-   "body": [
-    "Gold has been consolidating in a tight range this week with lack of major catalysts likely contributing to the choppy price action. In fact, we haven\u2019t got any major development since the hawkish FOMC decision, as even the US CPI data failed to trigger major moves since it came out in line with expectations.",
-    "These market conditions could extend further unless we get some major market-moving comment from a Fed member, a big surprise in today\u2019s US PMIs or some meaningful development in the Middle East.",
-    "The focus today will be on the US Flash PMIs. Softer than expected data could trigger a dovish repricing and potentially support gold as the US dollar and real yields would likely come under pressure. Hot data, on the other hand, could weigh on the precious metal and might even trigger a breakout of the recent range.",
-    "Looking ahead, gold will need further dovish repricing either from weaker data, a less hawkish Fed or an end to the Iran war. Keep in mind, though, that a dovish repricing from a renewed stock market rout could trigger liquidations and weigh on the precious metal.",
-    "On the daily chart, we can see that gold (CFD contract) is still consolidating right in the middle of the major downward trendline and the key 3,500 support, so there\u2019s not much we can glean from this timeframe. We need to zoom in to see some more details.",
-    "On the 4 hour chart, we have a minor support zone around the 3,630 level. We can expect the buyers to continue to step in there, with a defined risk below it, to position for a rally into the major downward trendline. The sellers, on the other hand, will look for a break lower to increase the bearish bets into the 3,500 level next.",
-    "On the 1 hour chart, we have a resistance zone around the 3,750 level where the price got rejected from several times in the past weeks. The sellers will likely continue to step in around the resistance, with a defined risk above it, to keep targeting new lows. The buyers, on the other hand, will look for a break higher to pile in for a rally into the major downward trendline next. The red lines define the average daily range for today.",
-    "Today we have the US Retail Sales and the US Flash PMIs. Tomorrow, we get the latest US Jobless Claims figures. Keep in mind that we will hear from lots of Fed speakers this week who might deliver market-moving comments."
-   ]
   }
  ],
  "tweets": [
@@ -550,10 +548,10 @@
   "label": "Extreme Fear"
  },
  "err": [
+  "cal-thisweek: HTTP Error 429: Too Many Requests",
   "FXStreet: HTTP Error 403: Forbidden",
   "article: 4/10 no body",
   "ff-tweets https://www.forexfactory.com/rss: HTTP Error 403: Forbidden",
-  "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden",
-  "ff-tweets google-news: HTTP Error 429: Too Many Requests"
+  "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden"
  ]
 }
