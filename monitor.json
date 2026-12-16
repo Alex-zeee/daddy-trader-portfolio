@@ -1,14 +1,13 @@
 {
- "updated": "16-12-2026 23:16 PKT",
+ "updated": "16-12-2026 23:31 PKT",
  "gold": {
-  "price": 3619.56,
-  "open": 3719.57,
+  "price": 3619.69,
+  "open": 3715.21,
   "high": 3723.29,
   "low": 3613.89,
-  "chg": -2.69,
+  "chg": -2.57,
   "src": "XAUUSD Spot",
   "spark": [
-   3682.38,
    3684.12,
    3679.75,
    3685.28,
@@ -55,14 +54,15 @@
    3626.79,
    3621.67,
    3620.47,
-   3619.56
+   3618.85,
+   3619.69
   ]
  },
  "markets": [
   {
    "name": "Silver (fut)",
-   "price": 41.79,
-   "chg": -2.67,
+   "price": 41.795,
+   "chg": -2.66,
    "spark": [
     46.785,
     47.288,
@@ -85,13 +85,13 @@
     43.292,
     41.73,
     42.938,
-    41.79
+    41.795
    ]
   },
   {
    "name": "Dollar Index",
-   "price": 106.646,
-   "chg": 0.88,
+   "price": 106.637,
+   "chg": 0.87,
    "spark": [
     103.55,
     103.49,
@@ -114,13 +114,13 @@
     105.51,
     105.92,
     105.72,
-    106.646
+    106.637
    ]
   },
   {
    "name": "Oil WTI",
-   "price": 78.45,
-   "chg": 3.12,
+   "price": 78.39,
+   "chg": 3.04,
    "spark": [
     85.72,
     86.01,
@@ -143,13 +143,13 @@
     77.2,
     77.52,
     76.08,
-    78.45
+    78.39
    ]
   },
   {
    "name": "US 10Y Yield",
-   "price": 4.895,
-   "chg": 1.16,
+   "price": 4.889,
+   "chg": 1.03,
    "spark": [
     5.121,
     5.103,
@@ -172,13 +172,13 @@
     4.883,
     4.859,
     4.839,
-    4.895
+    4.889
    ]
   },
   {
    "name": "EUR/USD",
-   "price": 1.0668,
-   "chg": -0.7,
+   "price": 1.0669,
+   "chg": -0.69,
    "spark": [
     1.0998,
     1.0993,
@@ -201,13 +201,13 @@
     1.0762,
     1.0785,
     1.0743,
-    1.0668
+    1.0669
    ]
   },
   {
    "name": "GBP/USD",
-   "price": 1.2739,
-   "chg": -0.85,
+   "price": 1.2738,
+   "chg": -0.86,
    "spark": [
     1.3185,
     1.3205,
@@ -230,12 +230,12 @@
     1.2908,
     1.2917,
     1.2849,
-    1.2739
+    1.2738
    ]
   },
   {
    "name": "USD/JPY",
-   "price": 162.219,
+   "price": 162.207,
    "chg": 0.28,
    "spark": [
     159.523,
@@ -259,13 +259,13 @@
     161.56,
     161.41,
     161.762,
-    162.219
+    162.207
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1314.66,
-   "chg": -4.68,
+   "price": 1320.79,
+   "chg": -4.23,
    "spark": [
     1446.24,
     1431.76,
@@ -314,13 +314,13 @@
     1313.14,
     1310.77,
     1313.98,
-    1314.66
+    1320.79
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 42555.8,
-   "chg": -3.8,
+   "price": 42652.9,
+   "chg": -3.58,
    "spark": [
     46769.1,
     46483.9,
@@ -369,40 +369,65 @@
     42796.3,
     42816.7,
     42651.6,
-    42555.5
+    42652.9
    ]
   }
  ],
- "calendar": [],
- "cal_mode": "past",
+ "calendar": [
+  {
+   "ts": 1797514200.0,
+   "t": "Thu 17 Dec \u00b7 06:30 PM",
+   "title": "Philly Fed Manufacturing Index",
+   "impact": "Medium",
+   "forecast": "12.3",
+   "previous": "6.3"
+  },
+  {
+   "ts": 1797606000.0,
+   "t": "Fri 18 Dec \u00b7 08:00 PM",
+   "title": "Revised UoM Consumer Sentiment",
+   "impact": "Medium",
+   "forecast": "55.8",
+   "previous": "55.7"
+  },
+  {
+   "ts": 1797606000.0,
+   "t": "Fri 18 Dec \u00b7 08:00 PM",
+   "title": "Revised UoM Inflation Expectations",
+   "impact": "Medium",
+   "forecast": "",
+   "previous": "3.5%"
+  }
+ ],
+ "cal_mode": "upcoming",
  "news": [
   {
-   "ts": 1797445014.93499,
+   "ts": 1797445901.769475,
    "title": "Gold prices drop amid firmer dollar, Fed rate hike expectations",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-prices-slip-as-dollar-strengthens-on-fed-hike-expectations-5088837",
-   "t": "16 Dec \u00b7 11:16 PM"
+   "t": "16 Dec \u00b7 11:31 PM"
   },
   {
-   "ts": 1797445014.93499,
+   "ts": 1797445901.769475,
    "title": "Gold vs silver 2027 outlook: Two different bets on the rebound",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-vs-silver-2027-outlook-two-different-bets-on-the-rebound-93CH-5090210",
-   "t": "16 Dec \u00b7 11:16 PM"
+   "t": "16 Dec \u00b7 11:31 PM"
   },
   {
-   "ts": 1797445014.93499,
+   "ts": 1797445901.769475,
    "title": "Are central banks about to turn net gold sellers? UBS answers",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/are-central-banks-about-to-turn-net-gold-sellers-ubs-answers-5089860",
-   "t": "16 Dec \u00b7 11:16 PM"
+   "t": "16 Dec \u00b7 11:31 PM"
   },
   {
-   "ts": 1797445014.93499,
+   "ts": 1797445901.769475,
    "title": "Are precious metals poised for another rally? BTIG points to two key signals",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/are-precious-metals-poised-for-another-rally-btig-points-to-two-key-signals-5089138",
-   "t": "16 Dec \u00b7 11:16 PM"
+   "t": "16 Dec \u00b7 11:31 PM"
   },
   {
    "ts": 1797441534.0,
@@ -507,12 +532,6 @@
  ],
  "tweets": [
   {
-   "ts": 1797436440.0,
-   "title": "$200 Million in Stolen Nvidia Chips Recovered In California, Two Men Arrested",
-   "src": "ForexFactory",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPc0xoRjdHY2QtMlFNdWh0QmhEbkQtTksxbkVGM0RGYmw4QnpJdUFWWnVKMHJDdWdxY3BZQldWcWNoRXFwSTQ4NnlyQXQzckEzR2ptV1lsQS1qWFNSUDJsbEF4Z0lQZS1LNVNCaVk1am1waXl5WG9zaEV2M3dpTkx4TzV6RlY1RXdqR2FOQ0NrVkpfTlXSAZgBQVVfeXFMT09nTzc5dng0bWdHZ1JDbmk4YmEwbURQMnNLV1JEdHZWeWR4YzlaMTBhdEhpTl9RN2tHbVJwdGJINFg1cGJIbG1YWi0wbFRvc1IyLVV4RlhiMXFSSmxmWS1DMjBhaGk2OFJ3Rk1ocnhMRFdqWjFVajFBSVNZeS0zekhmc0tWWUNrbE4yRDNUbkFPQnQ5WTNRZXY?oc=5"
-  },
-  {
    "ts": 1797428700.0,
    "title": "US business activity growth slides to nine-month low in December as manufacturing output falls, cost pressures intensify",
    "src": "ForexFactory",
@@ -541,6 +560,12 @@
    "title": "Japan Trade Balance Total (Seasonally Adjusted)",
    "src": "ForexFactory",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZ3VBUl94WVNFbG5MWkp6NS1Ra0k0cWh4M3dmSGNHUkVaNGt1clpYNjFoN1pGR1B5OHJUUXd2WXpQVzdncFlzTlZsTzhkNG53X0ZsVXFreTZ0TENLWGx0dFFPZUJLOHFhMU81dnQ5c2hMNzhUOU9TWUhYREd4N3ZBYWlZX09iYVVzQW9SbGF5SkPSAZYBQVVfeXFMT0R1YVlUQm5OQ0hfMFQ5U2pkNU9tZWpYamVkcktBd2QyTUx4Z29aeGhYQm5vTWZ5Unh1M29lZWVhRlBxOUdraWR5cVNiSWhiRDloakhXOFZjY3VYVnhHOS1SR0N6YTItVHdzblhCekpfRVdYcDhfZGZneXd6cFl6NmIweWs3NmRjVG5SOVh0dWx2elh4OHdB?oc=5"
+  },
+  {
+   "ts": 1797369480.0,
+   "title": "BoC's Macklem: Inflation has been too high",
+   "src": "ForexFactory",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVzlMdElhWkhucGdnbTVVWVZTTzVZMm5PZmxBUVk0RGVybGQ1akIxUERRS1VMOFZjdFU1V1BmbEZlQlNjbTltRHFkTDRwbEVKZzJtMnpTWENNTEZYQUc5bnkwZHhHeEd4T2NWSmFROWhQdTVfVnRFWkp2WkF0b2F5WnJyWGd2S2FteWfSAY8BQVVfeXFMT1hLMnd0N0pDVl8zc3FlVTduanhLNW40U2R3QVhzU0wxVjJ6b0F4YlhlMUVzYXNGaDZLS0lDa2JmeUxidzU3MWFITU1GT2JXYWt0NTlKM0YxVU1Kc01rLU9CQkVQUlI5c05sVUE0OExMc2lvaW4xdUxFb3ZMdnBxYmVzSUhmc2dSd2RLN0RMOTA?oc=5"
   }
  ],
  "sentiment": {
@@ -548,7 +573,6 @@
   "label": "Extreme Fear"
  },
  "err": [
-  "cal-thisweek: HTTP Error 429: Too Many Requests",
   "FXStreet: HTTP Error 403: Forbidden",
   "article: 4/10 no body",
   "ff-tweets https://www.forexfactory.com/rss: HTTP Error 403: Forbidden",
