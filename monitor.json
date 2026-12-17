@@ -1,14 +1,13 @@
 {
- "updated": "17-12-2026 04:46 PKT",
+ "updated": "17-12-2026 05:01 PKT",
  "gold": {
-  "price": 3663.98,
-  "open": 3696.18,
+  "price": 3660.32,
+  "open": 3687.1,
   "high": 3702.38,
   "low": 3613.89,
-  "chg": -0.87,
+  "chg": -0.73,
   "src": "XAUUSD Spot",
   "spark": [
-   3660.72,
    3657.31,
    3658.95,
    3659.35,
@@ -55,14 +54,15 @@
    3665.41,
    3671.37,
    3663.83,
-   3663.98
+   3661.2,
+   3660.32
   ]
  },
  "markets": [
   {
    "name": "Silver (fut)",
-   "price": 42.745,
-   "chg": -0.45,
+   "price": 42.735,
+   "chg": -0.47,
    "spark": [
     46.785,
     47.288,
@@ -85,13 +85,42 @@
     43.292,
     41.73,
     42.938,
-    42.745
+    42.735
+   ]
+  },
+  {
+   "name": "Dollar Index",
+   "price": 106.586,
+   "chg": 0.82,
+   "spark": [
+    103.55,
+    103.49,
+    103.86,
+    103.9,
+    103.81,
+    104.32,
+    103.81,
+    103.67,
+    104.01,
+    104.39,
+    104.72,
+    104.84,
+    105.04,
+    104.9,
+    104.64,
+    104.74,
+    104.65,
+    105.67,
+    105.51,
+    105.92,
+    105.72,
+    106.586
    ]
   },
   {
    "name": "Oil WTI",
-   "price": 78.77,
-   "chg": 3.54,
+   "price": 78.79,
+   "chg": 3.56,
    "spark": [
     85.72,
     86.01,
@@ -114,7 +143,7 @@
     77.2,
     77.52,
     76.08,
-    78.77
+    78.79
    ]
   },
   {
@@ -177,7 +206,7 @@
   },
   {
    "name": "GBP/USD",
-   "price": 1.2761,
+   "price": 1.2762,
    "chg": -0.68,
    "spark": [
     1.3185,
@@ -201,12 +230,12 @@
     1.2908,
     1.2917,
     1.2849,
-    1.2761
+    1.2762
    ]
   },
   {
    "name": "USD/JPY",
-   "price": 162.121,
+   "price": 162.119,
    "chg": 0.22,
    "spark": [
     159.523,
@@ -230,15 +259,14 @@
     161.56,
     161.41,
     161.762,
-    162.121
+    162.119
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1354.49,
-   "chg": -1.79,
+   "price": 1360.74,
+   "chg": 0.14,
    "spark": [
-    1389.16,
     1388.54,
     1381.09,
     1379.69,
@@ -285,15 +313,15 @@
     1352.0,
     1348.41,
     1353.31,
-    1354.6
+    1358.81,
+    1360.84
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 43936.6,
-   "chg": -0.68,
+   "price": 44049.3,
+   "chg": 0.16,
    "spark": [
-    45680.3,
     45539.1,
     45207.1,
     45147.3,
@@ -340,7 +368,8 @@
     43764.8,
     43910.3,
     43850.7,
-    43936.6
+    43980.8,
+    44055.3
    ]
   }
  ],
@@ -373,32 +402,39 @@
  "cal_mode": "upcoming",
  "news": [
   {
-   "ts": 1797464805.172616,
+   "ts": 1797465707.901693,
+   "title": "US, Colombia tie up trade deal easing tariffs on key exports",
+   "src": "Investing.com",
+   "link": "https://www.investing.com/news/commodities-news/us-colombia-tie-up-trade-deal-easing-tariffs-on-key-exports-5091303",
+   "t": "17 Dec \u00b7 05:01 AM"
+  },
+  {
+   "ts": 1797465707.901693,
    "title": "Gold declines as U.S. dollar surges on reinforced Fed rate hike expectations",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-prices-slip-as-dollar-strengthens-on-fed-hike-expectations-5088837",
-   "t": "17 Dec \u00b7 04:46 AM"
+   "t": "17 Dec \u00b7 05:01 AM"
   },
   {
-   "ts": 1797464805.172616,
+   "ts": 1797465707.901693,
    "title": "USDA\u2019s $8 billion diesel aid for farmers to come in February, farm chief says",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/usdas-8-billion-diesel-aid-for-farmers-to-come-in-february-farm-chief-says-5090716",
-   "t": "17 Dec \u00b7 04:46 AM"
+   "t": "17 Dec \u00b7 05:01 AM"
   },
   {
-   "ts": 1797464805.172616,
+   "ts": 1797465707.901693,
    "title": "Gold vs silver 2027 outlook: Two different bets on the rebound",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-vs-silver-2027-outlook-two-different-bets-on-the-rebound-93CH-5090210",
-   "t": "17 Dec \u00b7 04:46 AM"
+   "t": "17 Dec \u00b7 05:01 AM"
   },
   {
-   "ts": 1797464805.172616,
+   "ts": 1797465707.901693,
    "title": "Are central banks about to turn net gold sellers? UBS answers",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/are-central-banks-about-to-turn-net-gold-sellers-ubs-answers-5089860",
-   "t": "17 Dec \u00b7 04:46 AM"
+   "t": "17 Dec \u00b7 05:01 AM"
   },
   {
    "ts": 1797461573.0,
@@ -502,22 +538,6 @@
     "Today's US retail sales report was flat but wholesale inventories rose, adding a tailwind. They're also seeing a lift from government spending.",
     "Assuming the GDPNow estimate holds, that puts 2026 US real GDP growth at:"
    ]
-  },
-  {
-   "ts": 1797437549.0,
-   "title": "USDCAD Technicals: The USDCAD stretches to a new high going back to March 2025. What next?",
-   "src": "investingLive",
-   "link": "https://investinglive.com/technical-analysis/usdcad-technicals-the-usdcad-stretches-to-a-new-high-going-back-to-march-2025-what-next/",
-   "t": "16 Dec \u00b7 09:12 PM",
-   "body": [
-    "USDCAD is pressing toward 1.4475, and the rate story between Canada and the US is doing most of the work. The Fed is still signaling more tightening, while softer Canadian inflation gives the Bank of Canada room to wait. The broader U.S. dollar rally is adding to the move. Fundamentally,",
-    "The USDCAD has been trading above and below a key swing area between 1.4401 and 1.4414 over the last few trading days. That area goes back to March and April 2025 swing highs.",
-    "Yesterday, the price reached a high of 1.4447. In the first hour of trading today, it stepped down to 1.4400, just a pip below the lower end of that swing area. Buyers stepped in and pushed the price higher from there.",
-    "The rebound extended to 1.4473 in the European session, and the price returned to that high in early North American trading. That gives buyers a clear target. Getting and staying above 1.4473 would open the door for another leg higher.",
-    "Between those two tests of 1.4473, the price rotated lower and found willing buyers against a rising trendline. That line now cuts across near 1.4435. As long as the price stays above it, buyers have a level to lean against and keep the pressure on the highs.",
-    "A break below 1.4435 would give sellers some short-term control and turn the focus back to the 1.4401\u20131.4414 swing area. The rising 100-hour moving average at 1.44088 sits inside that area, adding another layer of support. Sellers would need to push through the moving average and then below 1.4401 to strengthen the bearish bias. Until then, buyers still have support to lean against on a pullback.",
-    "In the video above, I walk through the two tests of 1.4473, where buyers leaned against the rising trendline, and the levels sellers would need to break to shift the technical bias back to the downside."
-   ]
   }
  ],
  "tweets": [
@@ -559,12 +579,12 @@
   }
  ],
  "sentiment": {
-  "value": 6,
+  "value": 8,
   "label": "Extreme Fear"
  },
  "err": [
   "FXStreet: HTTP Error 403: Forbidden",
-  "article: 4/10 no body",
+  "article: 5/10 no body",
   "ff-tweets https://www.forexfactory.com/rss: HTTP Error 403: Forbidden",
   "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden"
  ]
