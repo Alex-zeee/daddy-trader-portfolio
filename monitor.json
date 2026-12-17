@@ -1,14 +1,13 @@
 {
- "updated": "17-12-2026 18:16 PKT",
+ "updated": "17-12-2026 18:31 PKT",
  "gold": {
-  "price": 3688.3,
-  "open": 3641.82,
+  "price": 3686.81,
+  "open": 3632.2,
   "high": 3697.68,
   "low": 3613.89,
-  "chg": 1.28,
+  "chg": 1.5,
   "src": "XAUUSD Spot",
   "spark": [
-   3671.97,
    3672.97,
    3682.17,
    3681.83,
@@ -55,43 +54,15 @@
    3682.1,
    3688.91,
    3688.28,
-   3688.3
+   3692.85,
+   3686.81
   ]
  },
  "markets": [
   {
-   "name": "Silver (fut)",
-   "price": 44.0,
-   "chg": 6.33,
-   "spark": [
-    47.288,
-    44.999,
-    44.318,
-    41.035,
-    43.147,
-    40.76,
-    40.052,
-    43.167,
-    42.918,
-    42.798,
-    44.237,
-    45.926,
-    45.683,
-    44.634,
-    44.924,
-    45.467,
-    43.903,
-    43.292,
-    41.73,
-    42.938,
-    41.381,
-    44.0
-   ]
-  },
-  {
    "name": "Dollar Index",
-   "price": 106.153,
-   "chg": -0.44,
+   "price": 106.135,
+   "chg": -0.45,
    "spark": [
     103.49,
     103.86,
@@ -114,13 +85,13 @@
     105.92,
     105.72,
     106.62,
-    106.153
+    106.135
    ]
   },
   {
    "name": "Oil WTI",
-   "price": 80.43,
-   "chg": 2.67,
+   "price": 80.41,
+   "chg": 2.64,
    "spark": [
     86.01,
     83.26,
@@ -143,7 +114,7 @@
     77.52,
     76.08,
     78.34,
-    80.43
+    80.41
    ]
   },
   {
@@ -151,7 +122,6 @@
    "price": 4.895,
    "chg": 1.16,
    "spark": [
-    5.121,
     5.103,
     5.066,
     5.052,
@@ -177,8 +147,8 @@
   },
   {
    "name": "EUR/USD",
-   "price": 1.0717,
-   "chg": -0.4,
+   "price": 1.0712,
+   "chg": -0.44,
    "spark": [
     1.0993,
     1.0972,
@@ -201,13 +171,13 @@
     1.0785,
     1.0743,
     1.076,
-    1.0717
+    1.0712
    ]
   },
   {
    "name": "GBP/USD",
-   "price": 1.2774,
-   "chg": -0.52,
+   "price": 1.2778,
+   "chg": -0.49,
    "spark": [
     1.3205,
     1.3147,
@@ -230,13 +200,13 @@
     1.2917,
     1.2849,
     1.2841,
-    1.2774
+    1.2778
    ]
   },
   {
    "name": "USD/JPY",
-   "price": 161.228,
-   "chg": -0.35,
+   "price": 161.355,
+   "chg": -0.27,
    "spark": [
     159.504,
     159.381,
@@ -259,13 +229,13 @@
     161.41,
     161.762,
     161.793,
-    161.228
+    161.355
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1440.99,
-   "chg": 6.05,
+   "price": 1435.24,
+   "chg": 5.62,
    "spark": [
     1389.02,
     1383.52,
@@ -314,13 +284,13 @@
     1421.8,
     1432.56,
     1439.47,
-    1440.99
+    1435.24
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 45522.7,
-   "chg": 3.51,
+   "price": 45446.3,
+   "chg": 3.33,
    "spark": [
     45019.4,
     45010.7,
@@ -369,7 +339,7 @@
     45379.6,
     45707.3,
     45548.4,
-    45518.2
+    45449.3
    ]
   }
  ],
@@ -402,11 +372,58 @@
  "cal_mode": "upcoming",
  "news": [
   {
-   "ts": 1797513341.0,
+   "ts": 1797514301.516221,
+   "title": "Gold ticks higher amid softer dollar, equity-market rally",
+   "src": "Investing.com",
+   "link": "https://www.investing.com/news/commodities-news/gold-edges-higher-but-stronger-dollar-and-fed-hike-bets-limit-upside-5091443",
+   "t": "17 Dec \u00b7 06:31 PM"
+  },
+  {
+   "ts": 1797514301.516221,
+   "title": "Oil advances as Iran shipping attacks offset glut warnings",
+   "src": "Investing.com",
+   "link": "https://www.investing.com/news/commodities-news/oil-extends-climb-on-iran-shipping-attacks-surprise-us-inventory-draw-5091350",
+   "t": "17 Dec \u00b7 06:31 PM"
+  },
+  {
+   "ts": 1797514301.516221,
+   "title": "US, Colombia tie up trade deal easing tariffs on key exports",
+   "src": "Investing.com",
+   "link": "https://www.investing.com/news/commodities-news/us-colombia-tie-up-trade-deal-easing-tariffs-on-key-exports-5091303",
+   "t": "17 Dec \u00b7 06:31 PM"
+  },
+  {
+   "ts": 1797514301.516221,
+   "title": "Gold declines as U.S. dollar surges on reinforced Fed rate hike expectations",
+   "src": "Investing.com",
+   "link": "https://www.investing.com/news/commodities-news/gold-prices-slip-as-dollar-strengthens-on-fed-hike-expectations-5088837",
+   "t": "17 Dec \u00b7 06:31 PM"
+  },
+  {
+   "ts": 1797514301.516221,
+   "title": "USDA\u2019s $8 billion diesel aid for farmers to come in February, farm chief says",
+   "src": "Investing.com",
+   "link": "https://www.investing.com/news/commodities-news/usdas-8-billion-diesel-aid-for-farmers-to-come-in-february-farm-chief-says-5090716",
+   "t": "17 Dec \u00b7 06:31 PM"
+  },
+  {
+   "ts": 1797514069.0,
    "title": "European Central Bank follows Fed with interest rate hike",
    "src": "CNBC",
    "link": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
-   "t": "17 Dec \u00b7 06:15 PM"
+   "t": "17 Dec \u00b7 06:27 PM",
+   "body": [
+    "The European Central Bank raised its key interest rate to 2.75% from 2.5% on Thursday, meeting market expectations with a third and final hike of 2026 amid continued inflationary pressures.",
+    "In new staff macroeconomic projections, the ECB forecast inflation would average 3.1% in 2026 and 2027, and not return to the bank's 2% target until 2029.",
+    "Energy prices in the euro zone were up 17.9% year-on-year in November, according to Eurostat data published earlier on Thursday, contributing to a headline inflation rate of 3.7%.",
+    "The 21-nation bloc started 2026 with inflation at just 1.7%, but prices began rising sharply after the Iran war began in late February.",
+    "\"The energy shock that started in March has proved more persistent over recent months,\" the ECB said in a statement Thursday.",
+    "\"This is expected to generate stronger inflationary pressures, especially in the near term. While the impact on underlying inflation and wages has been limited so far, the full effects of the shock are still unfolding.\"",
+    "Lorenzo Codogno, founder and chief economist at LC Macro Advisors, told CNBC the decision at the December meeting was \"absolutely as expected\" but left the possibility of future rate hikes \"still wide open.\"",
+    "\"The question is whether at some point companies, given that the state of demand is still decently good, will start moving prices higher. I think the chances are better than even, so I would expect prices to start moving higher in December and January, and that would be the trigger in my view,\" Codogno said.",
+    "It comes after the U.S. Federal Reserve hiked rates by 25 basis points on Dec. 9, and signaled the potential for two more increases in 2027.",
+    "The Bank of England, however, surprised traders when it unexpectedly held rates earlier on Thursday. Money market pricing had indicated a high probability of a hike."
+   ]
   },
   {
    "ts": 1797508310.0,
@@ -471,93 +488,6 @@
     "On the 1 hour chart, we have a resistance zone around the 3,750 level where the price got rejected from several times in the past weeks. If the price gets there, we can expect the sellers to step in around the resistance, with a defined risk above it, to keep targeting new lows. The buyers, on the other hand, will look for a break higher to pile in for a rally into the major downward trendline next. The red lines define the average daily range for today.",
     "Today we basically conclude the week with the latest US Jobless Claims figures, as there are no major economic releases or Fed speakers scheduled for tomorrow."
    ]
-  },
-  {
-   "ts": 1797493199.0,
-   "title": "FX chart of the day: USD/JPY continues to play with fire ahead of the BOJ",
-   "src": "investingLive",
-   "link": "https://investinglive.com/technical-analysis/fx-chart-of-the-day-usd-jpy-continues-to-play-with-fire-ahead-of-the-boj/",
-   "t": "17 Dec \u00b7 12:39 PM",
-   "body": [
-    "Just how much further are Japanese authorities willing to let this run go in USD/JPY?",
-    "The currency pair is now poised for a fourth straight week of gains, climbing further into relatively uncomfortable territory for Tokyo. After some initial hesitancy among buyers around the 161.00 mark, that level eventually gave way. And now, even the 162.00 mark is starting to give way.",
-    "From a technical perspective, there isn't much standing in the way of a run towards the July highs near 164.00 next. That especially since buyers have cleared the 160.00 level and then the late August to early September highs around the 160.20-35 region.",
-    "Besides that, the series of higher lows since September also underlines how much control buyers have had in recent months. At this stage, it would take a knock back down below 160.00 to really shake the confidence on the charts.",
-    "That being said, this is one of those instances where the technical development doesn't really tell the full story.",
-    "With the yen, intervention risks remain a key consideration and has been the case all through the year mostly. And at this stage, we are getting close to levels that prompted Japan and the US to jointly intervene in July.",
-    "Sure, Japanese authorities have constantly pointed out that they are more concerned with the speed and nature of currency moves than any particular exchange rate. But with USD/JPY now nudging back to the July highs, I can't imagine them being too happy and willing to let that slide so easily even if the pace of the move is considerably more \"gradual\".",
-    "For this week, there's still the BOJ decision tomorrow to keep in consideration. A 25 bps rate hike to 1.50% is widely expected, so delivering on that alone might not do the yen much good. What matters more now would be whether BOJ governor Ueda gives markets reason to expect a more aggressive pace of rate hikes next year.",
-    "Just remember that the Fed itself is back in tightening mode. As such, Japan raising interest rates at its current pace doesn't necessarily mean the interest rate gap with the US will narrow by much.",
-    "Now, what if the BOJ fails to offer the yen any meaningful relief tomorrow? What else is there on the horizon before year-end?",
-    "With a stronger dollar still in play and liquidity set to thin out over the holidays, I would not be surprised whatsoever if currency intervention becomes a pressing consideration for Tokyo. In fact, it fits into how they have been conducting their business in previous episodes this year i.e. intervening during thinner markets.",
-    "For USD/JPY buyers, the risk here is that upside gains may be much harder to chase once the BOJ is over and done with. That especially if the central bank doesn't deliver anything of note and leaving it all for Tokyo officials to take action again in not letting the yen slide any further in ending the year."
-   ]
-  },
-  {
-   "ts": 1797465661.0,
-   "title": "Europe\u2019s major central banks poised to follow the Fed with year-end rate hikes",
-   "src": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
-   "t": "17 Dec \u00b7 05:01 AM",
-   "body": [
-    "Two major central banks are expected to follow the Federal Reserve with interest rate hikes on Thursday, as energy costs keep inflation elevated.",
-    "Policymakers at the Bank of England and the European Central Bank, or ECB, are set to reveal their final monetary policy decisions of the year at 7 a.m. ET and 8.15 a.m. ET respectively.",
-    "On Wednesday, markets were pricing in close to an 80% chance that the Bank of England will raise its key interest rate by 25 basis points at its December meeting, which would be its second hike of the year.",
-    "A quarter-point hike would take the Bank of England's Bank Rate to 4.25%. It lifted rates in November for the first time since 2023, as it warned that U.K. inflation was expected to reach near 5% by mid-2027.",
-    "The U.K.'s annual inflation rate remained static at 3.6% in November, lower than expected but well above the Bank of England's 2% target. Britain, a net energy importer, is vulnerable to external shocks like those seen in the wake of Russia's full-scale invasion of Ukraine and the Iran war.",
-    "The ECB is expected to raise rates for a third time this year on Thursday.",
-    "Markets are pricing in a 97.3% chance of a 25-basis-point hike to 2.75%, according to LSEG data, though investors are split on whether there will be further increases in the first quarter of next year. Market pricing suggests a roughly 50% chance of another 25-basis-point hike in early 2027.",
-    "The ECB recommenced rate hikes earlier in 2026, with 25-basis-point increases in June and September, after energy shocks tied to the Iran war pushed inflation well above its 2% target.",
-    "Eurostat estimated euro zone inflation eased to 3.7% in November from 4% in October. Energy prices rose 18.1% from a year earlier. Core inflation, which excludes volatile drivers like energy and food, fell to 2.4% from 2.6%.",
-    "Fresh projections on Thursday could indicate the ECB's approach to tackling elevated energy risks tied to the Iran war. In September it projected headline inflation of 2.5% in 2027 and 2.1% in 2028.",
-    "S&P Global's flash euro zone composite purchasing managers' index fell to 51.3 in December from 51.9 in November. \"This suggests that the eurozone economy has lost momentum at the end of the year, increasing the probability that this week's ECB rate hike will be the last one in the current hiking cycle,\" said Carsten Brzeski, global head of macro for ING, in a note on Wednesday."
-   ]
-  },
-  {
-   "ts": 1797253700.0,
-   "title": "Fed's Warsh may not be able to avoid the Cook case much longer",
-   "src": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html",
-   "t": "14 Dec \u00b7 06:08 PM",
-   "body": [
-    "An unprecedented White House hearing scheduled for Monday to weigh mortgage fraud allegations against Federal Reserve Governor Lisa Cook will put the spotlight on President Donald Trump's continued challenges to Fed independence.",
-    "And it could quickly bring that challenge to the desk of Trump's own Fed chairman, Kevin Warsh. Should the president fire Cook again, Warsh will be faced with a difficult choice: enforcing the president's decision or following the precedent of former Fed Chair Jerome Powell, who allowed Cook to remain in office while she challenged her firing.",
-    "A three-member panel is set to hear a presentation from the Justice Department on allegations that Cook fraudulently designated two homes as primary residences on mortgage applications. Cook has denied that her intent was to defraud lenders, who themselves have raised no objections. More than 15 months after the allegations surfaced, Cook has not been charged with any crime.",
-    "It is unclear if Cook will even attend the hearing. Cook's lawyers objected to the decision to have the Justice Department make the presentation, arguing that it was uncalled for in a \"personnel matter\" and said in a letter to the White House that the hearing was shaping up to be an ambush to gather evidence for a potential criminal prosecution.",
-    "If the panel recommends Cook's firing and the president follows through, the matter will almost certainly wind up in court again.",
-    "That's what happened in August 2025 when Bill Pulte, the director of the Federal Housing Finance Agency, first made the allegations public. Five days later, the president fired Cook through a letter posted on Truth Social. Three days after that, Cook sued in federal district court to stay the firing. On Sept. 9, a district court blocked the firing.",
-    "For those 14 days \u2013 between the firing and the district court ruling \u2013 Powell chose not to abide by the president's decision to fire Cook, clearly siding with Cook and against the president throughout the process.",
-    "The day after Cook's firing, the Fed under Powell issued a statement that accepted Cook's pledge to contest the firing in court and chose to take no action pending a court decision.",
-    "A Fed spokesperson went further, pointing out that the president could fire a Fed governor only for cause and framing the issue as a matter of Fed independence.",
-    "In a September 2025 filing to the Supreme Court, where the case would eventually land, Cook's attorney confirmed that Powell took no action to enforce the president's firing: \"She has participated fully in Federal Reserve business, including the September [Fed] meeting, at which she voted to lower the United States' target interest rates.\"",
-    "Powell went further, showing support for Cook and Fed independence by appearing at the Supreme Court hearing in January when justices heard oral arguments in the case.",
-    "The entire episode was unprecedented in Fed history and every action Powell and the Fed took to ignore the firing and support Cook was entirely discretionary.",
-    "That same question of discretion could now fall to Warsh: to follow the president's orders or Powell's precedent.",
-    "The question for Warsh could be more complicated than Powell's was. Part of the reason the Supreme Court declined to lift the lower-court injunction blocking Trump's attempt to remove Cook was that the president had not provided Cook with adequate notice of the charges against her or a forum in which to respond."
-   ]
-  },
-  {
-   "ts": 1797246452.0,
-   "title": "India\u2019s retail inflation jumps to 6.17% in November, undershooting forecasts",
-   "src": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/14/india-inflation-november-food-oil.html",
-   "t": "14 Dec \u00b7 04:07 PM",
-   "body": [
-    "India's retail inflation rose to 6.17% in November from 6.09% in October, just days after the country's central bank raised benchmark interest rates by a higher-than-expected 50 basis points to curb inflation.",
-    "The headline inflation number was below economists' expectations for a 6.30% rise, according to a Reuters poll. November marked the 13th consecutive month of rising inflation in the world's fastest-growing economy, according to data from LSEG.",
-    "Rural inflation hit 6.74% in November, compared with 5.46% in cities, India's Ministry of Statistics and Program Implementation said in a Monday release. The inflation was mainly driven by food prices, the data showed. In November, food inflation rose 9.04% from 8.94% a month ago.",
-    "While food inflation has picked up, core inflation has been stable due to softer gold prices, said Gaura Sengupta, chief economist at India's IDFC First Bank. Her firm, which has forecasted the November print at 6.4%, now expects inflation to peak in the quarter ending December.",
-    "She added that inflation is expected to hover around 6% over the next two quarters, with deficient rainfall posing a key threat to winter crops.",
-    "India is among the countries most vulnerable to the supply disruptions caused by the Iran war as it imports nearly 85% of its fuel needs and relies on the energy supply chain through the Strait of Hormuz. But while global oil prices have cooled in November, higher food prices are emerging as a bigger challenge due to the adverse impact of the El Ni\u00f1o climate event.",
-    "There has been a broad-based increase in food inflation as \"prevailing El Ni\u00f1o conditions continued to adversely impact the farm sector,\" Sanjay Malhotra, Reserve Bank of India's governor, said on Dec 4.",
-    "From June to September \u2014 a key season for India's mostly rain-fed farms and reservoirs \u2014 the country received its lowest rainfall in more than a decade. Several parts of key farm states such as Maharashtra, Andhra Pradesh, Punjab, and Haryana are facing extreme drought conditions.",
-    "While the share of farming in India's economy is around 17%, it provides a livelihood to roughly 46.1% of India's workforce, making it an important pillar of consumer spending. Farm produce is also pivotal in curbing supply-side inflation domestically.",
-    "The central bank earlier this month revised its headline inflation estimates, forecasting it to \"remain above or close to 6% over the next three quarters.\" It expects retail inflation for this year at 5.3%, rising to 6.3% in the third quarter but moderating to 6.1% in the fourth quarter.",
-    "Analysts estimate that inflation will remain above the RBI's threshold of 6% for three consecutive quarters, with some expecting the central bank to undertake two more rate hikes.",
-    "\"If our headline inflation forecasts are correct \u2013 3 consecutive quarters of more than 6% and FY28 average at 5.2% - then it is likely that the RBI will have to do 50bps [basis points] more rate hikes,\" to maintain an acceptable level of real policy rates, Citi said in a report post the RBI decision on Dec. 4.",
-    "Despite rising food and fuel prices over the last several months, India's economy has exceeded expectations, growing at 7.8% in the June quarter, and 7.9% in the three months to September, supported by strong consumption.",
-    "This has provided the central bank with extra headroom to fight inflation, which would otherwise squeeze the spending power of households and slow down the economy."
-   ]
   }
  ],
  "tweets": [
@@ -604,8 +534,7 @@
  },
  "err": [
   "FXStreet: HTTP Error 403: Forbidden",
-  "Investing.com: HTTP Error 502: Bad Gateway",
-  "article: 1/9 no body",
+  "article: 5/10 no body",
   "ff-tweets https://www.forexfactory.com/rss: HTTP Error 403: Forbidden",
   "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden"
  ]
