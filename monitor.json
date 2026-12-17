@@ -1,14 +1,13 @@
 {
- "updated": "17-12-2026 15:01 PKT",
+ "updated": "17-12-2026 15:16 PKT",
  "gold": {
-  "price": 3678.77,
-  "open": 3665.11,
+  "price": 3683.14,
+  "open": 3654.75,
   "high": 3687.32,
   "low": 3613.89,
-  "chg": 0.37,
+  "chg": 0.78,
   "src": "XAUUSD Spot",
   "spark": [
-   3648.86,
    3648.85,
    3654.01,
    3665.41,
@@ -55,14 +54,15 @@
    3685.44,
    3682.96,
    3678.09,
-   3678.77
+   3682.83,
+   3683.14
   ]
  },
  "markets": [
   {
    "name": "Silver (fut)",
-   "price": 43.485,
-   "chg": 5.08,
+   "price": 43.57,
+   "chg": 5.29,
    "spark": [
     47.288,
     44.999,
@@ -85,13 +85,13 @@
     41.73,
     42.938,
     41.381,
-    43.485
+    43.57
    ]
   },
   {
    "name": "Dollar Index",
-   "price": 106.279,
-   "chg": -0.32,
+   "price": 106.304,
+   "chg": -0.3,
    "spark": [
     103.49,
     103.86,
@@ -114,13 +114,13 @@
     105.92,
     105.72,
     106.62,
-    106.279
+    106.304
    ]
   },
   {
    "name": "Oil WTI",
-   "price": 79.24,
-   "chg": 1.15,
+   "price": 79.11,
+   "chg": 0.98,
    "spark": [
     86.01,
     83.26,
@@ -143,7 +143,7 @@
     77.52,
     76.08,
     78.34,
-    79.24
+    79.11
    ]
   },
   {
@@ -176,9 +176,38 @@
    ]
   },
   {
+   "name": "EUR/USD",
+   "price": 1.0704,
+   "chg": -0.51,
+   "spark": [
+    1.0993,
+    1.0972,
+    1.097,
+    1.0972,
+    1.0908,
+    1.0962,
+    1.097,
+    1.0972,
+    1.0933,
+    1.0883,
+    1.0858,
+    1.0844,
+    1.0813,
+    1.0822,
+    1.0871,
+    1.0866,
+    1.0892,
+    1.0762,
+    1.0785,
+    1.0743,
+    1.076,
+    1.0704
+   ]
+  },
+  {
    "name": "GBP/USD",
-   "price": 1.2782,
-   "chg": -0.45,
+   "price": 1.2785,
+   "chg": -0.44,
    "spark": [
     1.3205,
     1.3147,
@@ -201,13 +230,13 @@
     1.2917,
     1.2849,
     1.2841,
-    1.2782
+    1.2785
    ]
   },
   {
    "name": "USD/JPY",
-   "price": 161.957,
-   "chg": 0.1,
+   "price": 161.925,
+   "chg": 0.08,
    "spark": [
     159.504,
     159.381,
@@ -230,13 +259,13 @@
     161.41,
     161.762,
     161.793,
-    161.957
+    161.925
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1408.18,
-   "chg": 3.63,
+   "price": 1410.67,
+   "chg": 3.82,
    "spark": [
     1385.5,
     1401.05,
@@ -285,13 +314,13 @@
     1405.85,
     1401.17,
     1405.58,
-    1408.18
+    1410.67
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 44926.4,
-   "chg": 2.15,
+   "price": 45171.9,
+   "chg": 2.71,
    "spark": [
     45304.1,
     45830.3,
@@ -340,7 +369,7 @@
     45172.6,
     44848.5,
     44910.5,
-    44926.4
+    45171.9
    ]
   }
  ],
@@ -373,39 +402,54 @@
  "cal_mode": "upcoming",
  "news": [
   {
-   "ts": 1797501709.095021,
+   "ts": 1797502612.798623,
    "title": "Gold edges higher, but stronger dollar and Fed hike bets limit upside",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-edges-higher-but-stronger-dollar-and-fed-hike-bets-limit-upside-5091443",
-   "t": "17 Dec \u00b7 03:01 PM"
+   "t": "17 Dec \u00b7 03:16 PM"
   },
   {
-   "ts": 1797501709.095021,
+   "ts": 1797502612.798623,
    "title": "Oil extends sharp gains on Iran shipping attacks, U.S. inventory draw",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/oil-extends-climb-on-iran-shipping-attacks-surprise-us-inventory-draw-5091350",
-   "t": "17 Dec \u00b7 03:01 PM"
+   "t": "17 Dec \u00b7 03:16 PM"
   },
   {
-   "ts": 1797501709.095021,
+   "ts": 1797502612.798623,
    "title": "US, Colombia tie up trade deal easing tariffs on key exports",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/us-colombia-tie-up-trade-deal-easing-tariffs-on-key-exports-5091303",
-   "t": "17 Dec \u00b7 03:01 PM"
+   "t": "17 Dec \u00b7 03:16 PM"
   },
   {
-   "ts": 1797501709.095021,
+   "ts": 1797502612.798623,
    "title": "Gold declines as U.S. dollar surges on reinforced Fed rate hike expectations",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-prices-slip-as-dollar-strengthens-on-fed-hike-expectations-5088837",
-   "t": "17 Dec \u00b7 03:01 PM"
+   "t": "17 Dec \u00b7 03:16 PM"
   },
   {
-   "ts": 1797501709.095021,
+   "ts": 1797502612.798623,
    "title": "USDA\u2019s $8 billion diesel aid for farmers to come in February, farm chief says",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/usdas-8-billion-diesel-aid-for-farmers-to-come-in-february-farm-chief-says-5090716",
-   "t": "17 Dec \u00b7 03:01 PM"
+   "t": "17 Dec \u00b7 03:16 PM"
+  },
+  {
+   "ts": 1797501624.0,
+   "title": "Eurozone November final CPI +3.7% vs +3.7% y/y prelim",
+   "src": "investingLive",
+   "link": "https://investinglive.com/news/eurozone-november-final-cpi-3-7-vs-3-7-y-y-prelim/",
+   "t": "17 Dec \u00b7 03:00 PM",
+   "body": [
+    "There are no changes to the preliminary estimates here, with the final report reaffirming some moderation in euro area inflation pressures in November.",
+    "While that is a welcome development for the ECB, headline annual inflation is still running closer to 4% and that remains a problem. Meanwhile, core annual inflation is seen easing a touch but underlying price pressures have not subsided entirely.",
+    "At the same time as the release above, we're also seeing euro area wage growth pick up to 3.4% in Q3 - as compared to 3.0% in Q2. But wait, why does this matter?",
+    "Well, higher wages can translate into higher operating costs for businesses, particularly in labour-intensive services industries. If businesses pass those costs on to consumers, then it could make the final stretch of bringing inflation back to 2% more difficult. So, there's your additional food for thought for the day.",
+    "Anyway, the unchanged inflation readings shouldn't do much to alter market expectations ahead of the ECB policy decision later today. However, the acceleration in wage growth offers another reason for policymakers to remain cautious about the inflation outlook going into next year.",
+    "For markets, the bigger question today is whether the ECB sees the latest moderation in inflation as being sustainable or if it remains concerned about persistent domestic price pressures. That language painting and communication will be the crucial thing to look out for in terms of how policymakers are guiding expectations for 2027."
+   ]
   },
   {
    "ts": 1797495982.0,
@@ -479,38 +523,9 @@
     "Today's USD/CNY rate is the first time CNY has been set firmer than expected since March.",
     "PBOC injects 262.5 billion yuan of overnight reverse repurchase operations, rate 1.25%"
    ]
-  },
-  {
-   "ts": 1797468311.0,
-   "title": "Anthropic to help pay interest on $5.25 billion data centre bond as yield nears 11%",
-   "src": "investingLive",
-   "link": "https://investinglive.com/stocks/anthropic-to-help-pay-interest-on-5-25-billion-data-centre-bond-as-yield-nears-11/",
-   "t": "17 Dec \u00b7 05:45 AM",
-   "body": [
-    "The sale sets a new reference point for AI project debt, and similar developers may now find it hard to borrow for much less. Companies with large building plans and weaker credit are the most exposed, while cash-rich technology giants gain an advantage because they can fund their own sites. Chip and equipment makers could feel it later if expensive debt slows orders. For credit investors, the high yield is an attraction, but also a sign that the market sees a real risk of delays or default.",
-    "A $19 billion lease, a famous AI tenant and Google's support still weren't enough to bring the borrowing cost below 10%.",
-    "Investors have demanded a yield of nearly 11% to fund a Kentucky data centre for Anthropic, the company behind the Claude artificial intelligence (AI) models, and Anthropic has agreed to pay part of the interest bill itself.",
-    "TeraWulf, which is building the site, said on Wednesday that it had priced $5.25 billion of bonds due in 2031. They carry an interest rate of 10.25% and were sold slightly below face value, which lifts the return to investors to about 10.9%.",
-    "Under an agreement between the companies, TeraWulf will bear 8.5625 percentage points of that rate and Anthropic the remaining 1.6875. On the full amount, Anthropic's share works out at roughly $89 million a year. TeraWulf's would be about $450 million.",
-    "Bloomberg described the arrangement as the first known case of an AI customer helping to carry its landlord's borrowing costs.",
-    "The yield is around 3.7 percentage points above the average for bonds with similar credit ratings, according to reports on the sale. That is striking for a project with some strong names attached.",
-    "Anthropic has signed a 20-year lease worth about $19 billion. Google is supporting part of that commitment, and contractor Fluor has agreed to delivery milestones.",
-    "The protection has gaps, however. Google's support for each lease is reported to begin only when the final data hall is running, and to end once Anthropic has held investment-grade credit ratings for at least three months. Until the buildings are finished, bondholders are exposed to delays and cost overruns, although TeraWulf has guaranteed completion.",
-    "The tenant is a risk too. Anthropic does not yet have the investment-grade ratings that would release Google from its support. Bond investors are being asked to lend for five years to a project whose main customer is still building its business in a fast-changing industry.",
-    "The wider market has also turned more cautious. Bonds sold in June by Applied Digital, another data centre developer, at 7% were recently yielding about 9.7%. Debt issued by CoreWeave, which rents out AI computing power, has traded at yields of 15% to 16%.",
-    "For Anthropic, the payments are a cost of securing computing power without building the site itself. They are modest beside the $19 billion lease, but they show that a signed contract with a leading AI company is no longer enough to guarantee cheap funding.",
-    "They also raise the true price of the deal. If higher borrowing costs spread, AI companies could face a choice between paying more for capacity, slowing their expansion or owning more of the infrastructure themselves.",
-    "TeraWulf has limited its share of the interest, but it remains heavily exposed. Its annual interest cost on these bonds alone would be well above its revenue for the past year, so the project depends on being completed and the lease payments starting on time. The campus is due to be delivered in stages between late 2027 and the second quarter of 2028."
-   ]
   }
  ],
  "tweets": [
-  {
-   "ts": 1797479940.0,
-   "title": "NZ: GDP grows slowly",
-   "src": "ForexFactory",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1nVGhlajhNVi1zYzZqUUh6b0J1Q2RJa0l6WWplemtlMGpRSHB6UWdGUVpkTVhuU0JBeVJDbHM0SllmVFQ5NGIwVUliRUtrZmtPQW9WQVNqTjRRZmxRNnoyS0p2QlYxN054OHJnRXln0gFzQVVfeXFMT0FidXpJeXdtOEhJM0c3c2huMy1jNnB6U25lV2pxbEpaN0E1WmZieXRQNlpQalZaekJwZDhPcHV2MUI4RXRWTm1nZ2EzMXJsejNYVGw3TENSdVNyVVltcXRlU3AtTTI0OVN0bzJSZkFxRFM0aw?oc=5"
-  },
   {
    "ts": 1797466439.0,
    "title": "Trump: Proud to announce that I have agreed to allow two great American tech companies, Amazon and Microsoft, to sign White House Accord",
@@ -540,6 +555,12 @@
    "title": "Trump Says He Wants A Deal To End The Ukraine War, Stressing That Negotiations Require Both Sides.",
    "src": "ForexFactory",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNV18zcVUtSElvRjI5NHdyc25mNi10U1ZFSG5oRGREd3E1WjFNN0NDblh2MXBfc2NQSXVOd1JyYWxxbTZIWUtoZ25TdVNhSE9uOEtDTTBKUFJWaTNQSzMweVlHeTV0UUs2MG90NkNwUGJnd05Kd3RNemVyYWk2Y3NjY9IBhgFBVV95cUxObXQ4ejRxaEZDY1pndHlhSzFpVjNnTUdzRWxQbm5Kc2VEWnFRZ3JmanlCdGtZRVhEbmNxbW1KVHFyOHhLMExlNlUxVGtZbTlqTERIU3FELVY2VnVpd3o5N1ZYR3NXc1UxOVdKZHozMHBHZEFQMktyMnNURlJiekFMNm1TbVFVUQ?oc=5"
+  },
+  {
+   "ts": 1797406715.0,
+   "title": "Consumer price inflation, UK: November 2026",
+   "src": "ForexFactory",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWlVkRWszbVhfVXZjRXhNY3h5MWxSU2kxdWIyeGdoZlZhUkd6QjJLTXFleDRaSUo3TlM0VUVKdGpIdTlYalpleXpPQmJMXzVHU3Jua2FKMHUxVS10VmhGZ3dGbldHdDN3dGt2SXgzM1ZTUVhqbjFmNEp6cU90VUlzOE1PMXFacjhfbFJN0gGQAUFVX3lxTE9KS19ONkxyNXhWUXZySktIYl85clpwd2JPWEhwVzVvVzdOS2JOSnduekpET1N6QWlzdTlIdl9BOXBXN1I2cUNsX05vZFotX3FpVFlUeXR6OHJJT2hBeHZKVVI4WEVaYm5QZjJ4d2hfS1VrenI0ajNuOXJhOGdLOXg4X1FUQTA4aVp6UVQ4dFpNUQ?oc=5"
   }
  ],
  "sentiment": {
