@@ -1,20 +1,20 @@
 {
- "updated": "17-12-2026 15:16 PKT",
+ "updated": "17-12-2026 15:31 PKT",
  "market": "open",
  "src": "XAUUSD-spot",
  "err": null,
  "bias": {
-  "dir": "BUY",
-  "strength": 66,
-  "price": 3682.83,
-  "rsi": 52,
+  "dir": "NEUTRAL",
+  "strength": 0,
+  "price": 3678.41,
+  "rsi": 49,
   "tf": "M15"
  },
  "liq": {
   "above": [
-   3685.55,
-   3687.32,
-   3688.3
+   3688.3,
+   3693.44,
+   3693.58
   ],
   "below": [
    3670.68,
@@ -45,7 +45,7 @@
    "entry": 3681.0,
    "sl": 3687.84,
    "tp": 3656.44,
-   "status": "Active",
+   "status": "SL Hit",
    "note": "ICT Unicorn (Breaker + FVG): Breaker + FVG overlap"
   }
  ],
