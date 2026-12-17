@@ -1,13 +1,13 @@
 {
- "updated": "17-12-2026 07:31 PKT",
+ "updated": "17-12-2026 07:46 PKT",
  "market": "open",
  "src": "XAUUSD-spot",
  "err": null,
  "bias": {
   "dir": "BUY",
   "strength": 100,
-  "price": 3681.83,
-  "rsi": 69,
+  "price": 3682.1,
+  "rsi": 63,
   "tf": "M15"
  },
  "liq": {
@@ -35,6 +35,18 @@
    "tp": 3702.38,
    "status": "SL Hit",
    "note": "ICT ICT 2022 Model: NY Low swept -> MSS -> FVG"
+  },
+  {
+   "id": "2026-12-17T02:30:00+00:00",
+   "ts": "2026-12-17T02:30:00+00:00",
+   "date": "17-12-2026 07:30 PKT",
+   "pair": "XAUUSD",
+   "type": "SELL",
+   "entry": 3677.52,
+   "sl": 3684.7,
+   "tp": 3655.91,
+   "status": "Active",
+   "note": "ICT Liquidity Hunt + CISD: NY High liquidity hunt -> CISD"
   }
  ],
  "tp_hits": [
