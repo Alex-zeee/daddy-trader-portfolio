@@ -1,14 +1,13 @@
 {
- "updated": "17-12-2026 17:01 PKT",
+ "updated": "17-12-2026 17:17 PKT",
  "gold": {
-  "price": 3678.61,
-  "open": 3660.16,
+  "price": 3679.18,
+  "open": 3656.87,
   "high": 3688.09,
   "low": 3613.89,
-  "chg": 0.5,
+  "chg": 0.61,
   "src": "XAUUSD Spot",
   "spark": [
-   3662.99,
    3664.25,
    3658.59,
    3670.03,
@@ -55,14 +54,15 @@
    3675.11,
    3677.26,
    3678.17,
-   3678.61
+   3677.84,
+   3679.18
   ]
  },
  "markets": [
   {
    "name": "Silver (fut)",
-   "price": 43.44,
-   "chg": 4.98,
+   "price": 43.41,
+   "chg": 4.9,
    "spark": [
     47.288,
     44.999,
@@ -85,13 +85,13 @@
     41.73,
     42.938,
     41.381,
-    43.44
+    43.41
    ]
   },
   {
    "name": "Dollar Index",
-   "price": 106.267,
-   "chg": -0.33,
+   "price": 106.303,
+   "chg": -0.3,
    "spark": [
     103.49,
     103.86,
@@ -114,13 +114,13 @@
     105.92,
     105.72,
     106.62,
-    106.267
+    106.303
    ]
   },
   {
    "name": "Oil WTI",
-   "price": 80.03,
-   "chg": 2.16,
+   "price": 79.96,
+   "chg": 2.07,
    "spark": [
     86.01,
     83.26,
@@ -143,7 +143,7 @@
     77.52,
     76.08,
     78.34,
-    80.03
+    79.96
    ]
   },
   {
@@ -177,8 +177,8 @@
   },
   {
    "name": "EUR/USD",
-   "price": 1.0702,
-   "chg": -0.54,
+   "price": 1.07,
+   "chg": -0.56,
    "spark": [
     1.0993,
     1.0972,
@@ -201,13 +201,42 @@
     1.0785,
     1.0743,
     1.076,
-    1.0702
+    1.07
+   ]
+  },
+  {
+   "name": "GBP/USD",
+   "price": 1.2739,
+   "chg": -0.79,
+   "spark": [
+    1.3205,
+    1.3147,
+    1.3086,
+    1.3095,
+    1.3035,
+    1.3112,
+    1.3113,
+    1.3107,
+    1.3096,
+    1.3041,
+    1.3015,
+    1.3017,
+    1.2966,
+    1.2985,
+    1.2998,
+    1.3016,
+    1.305,
+    1.2908,
+    1.2917,
+    1.2849,
+    1.2841,
+    1.2739
    ]
   },
   {
    "name": "USD/JPY",
-   "price": 161.934,
-   "chg": 0.09,
+   "price": 161.859,
+   "chg": 0.04,
    "spark": [
     159.504,
     159.381,
@@ -230,13 +259,13 @@
     161.41,
     161.762,
     161.793,
-    161.934
+    161.859
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1432.5,
-   "chg": 5.42,
+   "price": 1437.12,
+   "chg": 5.76,
    "spark": [
     1397.09,
     1389.02,
@@ -285,13 +314,13 @@
     1405.58,
     1421.8,
     1432.56,
-    1432.5
+    1437.12
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 45690.9,
-   "chg": 3.89,
+   "price": 45727.3,
+   "chg": 3.97,
    "spark": [
     45772.7,
     45019.4,
@@ -340,7 +369,7 @@
     44910.5,
     45379.6,
     45707.3,
-    45690.9
+    45727.3
    ]
   }
  ],
@@ -373,39 +402,55 @@
  "cal_mode": "upcoming",
  "news": [
   {
-   "ts": 1797508900.797843,
+   "ts": 1797509827.27099,
    "title": "Gold ticks higher amid softer dollar, equity-market rally",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-edges-higher-but-stronger-dollar-and-fed-hike-bets-limit-upside-5091443",
-   "t": "17 Dec \u00b7 05:01 PM"
+   "t": "17 Dec \u00b7 05:17 PM"
   },
   {
-   "ts": 1797508900.797843,
+   "ts": 1797509827.27099,
    "title": "Oil advances as Iran shipping attacks offset glut warnings",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/oil-extends-climb-on-iran-shipping-attacks-surprise-us-inventory-draw-5091350",
-   "t": "17 Dec \u00b7 05:01 PM"
+   "t": "17 Dec \u00b7 05:17 PM"
   },
   {
-   "ts": 1797508900.797843,
+   "ts": 1797509827.27099,
    "title": "US, Colombia tie up trade deal easing tariffs on key exports",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/us-colombia-tie-up-trade-deal-easing-tariffs-on-key-exports-5091303",
-   "t": "17 Dec \u00b7 05:01 PM"
+   "t": "17 Dec \u00b7 05:17 PM"
   },
   {
-   "ts": 1797508900.797843,
+   "ts": 1797509827.27099,
    "title": "Gold declines as U.S. dollar surges on reinforced Fed rate hike expectations",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-prices-slip-as-dollar-strengthens-on-fed-hike-expectations-5088837",
-   "t": "17 Dec \u00b7 05:01 PM"
+   "t": "17 Dec \u00b7 05:17 PM"
   },
   {
-   "ts": 1797508900.797843,
+   "ts": 1797509827.27099,
    "title": "USDA\u2019s $8 billion diesel aid for farmers to come in February, farm chief says",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/usdas-8-billion-diesel-aid-for-farmers-to-come-in-february-farm-chief-says-5090716",
-   "t": "17 Dec \u00b7 05:01 PM"
+   "t": "17 Dec \u00b7 05:17 PM"
+  },
+  {
+   "ts": 1797508310.0,
+   "title": "ECB preview: A rate hike is fully priced in, but will Lagarde signal another one in March?",
+   "src": "investingLive",
+   "link": "https://investinglive.com/central-banks/ecb-preview-a-rate-hike-is-fully-priced-in-but-will-lagarde-signal-another-one-in-march/",
+   "t": "17 Dec \u00b7 04:51 PM",
+   "body": [
+    "The ECB is widely expected to raise interest rates by 25 bps today, bringing the deposit rate from 2.50% to 2.75%. All 73 economists surveyed by Reuters expect a hike, with financial markets having fully priced in the move too. This would mark the third rate hike of the year as the energy shock stemming from the Iran war continued to put upward pressure on inflation.",
+    "The latest Eurozone inflation data showed headline CPI easing to 3.7% in November from 4.0% in October, while core inflation fell to 2.4% from 2.6%, pointing to more contained inflationary pressures. The main concern for the ECB remains the potential second-round effects of higher energy prices through increased wage demands and higher corporate selling prices in early 2027. Moreover, the depreciation of the euro adds further upside risks to inflation through higher import costs.",
+    "On the other hand, economic momentum has been deteriorating, with the latest flash PMIs showing a marked slowdown in economic activity, while recent wage agreements have been relatively encouraging.",
+    "With today's rate hike a done deal, the focus will be on the updated economic projections, the statement and Lagarde\u2019s press conference. The ECB is expected to revise its 2027 inflation forecast higher from the 2.5% projected in September, reflecting higher energy prices and a weaker euro. The more interesting figures will be the 2028 inflation projection, which previously stood at 2.1%. Inflation converging towards the 2% target over the medium term would strengthen the case for a more cautious approach to further tightening.",
+    "In terms of forward guidance, the ECB is expected to maintain its meeting-by-meeting, data-dependent approach, leaving the door open to another rate hike without committing to it. One thing to watch closely is whether Lagarde repeats her October comment that the \u201cdirection of travel is clear\u201d, which was interpreted as a signal that further tightening was likely. Repeating that language today would reaffirm a hawkish bias.",
+    "Markets are currently pricing in around a 70% probability of another 25 bps hike in March, which would bring the deposit rate to 3%. If Lagarde maintains a hawkish stance, expressing concerns about persistent inflationary pressures and signalling that further tightening remains likely, we could see markets fully pricing in a March hike, providing some support for the euro.",
+    "On the other hand, if she places greater emphasis on weakening economic activity, subdued wage growth and limited evidence of second-round effects, we could see a dovish repricing in interest rate expectations weighing on the single currency. Given the current market pricing, the bigger risk for the euro could be a dovish surprise, especially if Lagarde gives the impression that today's rate hike might be the last of the cycle."
+   ]
   },
   {
    "ts": 1797502711.0,
@@ -474,29 +519,6 @@
     "Now, what if the BOJ fails to offer the yen any meaningful relief tomorrow? What else is there on the horizon before year-end?",
     "With a stronger dollar still in play and liquidity set to thin out over the holidays, I would not be surprised whatsoever if currency intervention becomes a pressing consideration for Tokyo. In fact, it fits into how they have been conducting their business in previous episodes this year i.e. intervening during thinner markets.",
     "For USD/JPY buyers, the risk here is that upside gains may be much harder to chase once the BOJ is over and done with. That especially if the central bank doesn't deliver anything of note and leaving it all for Tokyo officials to take action again in not letting the yen slide any further in ending the year."
-   ]
-  },
-  {
-   "ts": 1797472205.0,
-   "title": "Gold may have a renewed source of support: fear that AI could break encryption",
-   "src": "investingLive",
-   "link": "https://investinglive.com/commodities/gold-may-have-a-renewed-source-of-support-fear-that-ai-could-break-encryption/",
-   "t": "17 Dec \u00b7 06:50 AM",
-   "body": [
-    "Buying by individual investors can help to steady gold prices, but it is rarely enough on its own to outweigh a strong dollar and rising interest rates. Higher demand would be likely to show up first in sales of bars and coins, and in the extra amount dealers charge above the market price. Bitcoin is worth watching alongside gold, because security fears could push the two in opposite directions. If the dollar keeps climbing, though, both could fall together.",
-    "A gold bar has no password, and Citi thinks that old-fashioned quality could win it some new buyers in the age of AI.",
-    "Artificial intelligence (AI) may be creating a new reason to own one of the world's oldest investments.",
-    "Citi analysts said in a note that concerns about AI undermining encryption, the technology that protects bank accounts, payments and digital assets, could encourage more individual investors to buy physical gold.",
-    "The bank is not predicting a collapse in financial security. It said widespread upgrades could prevent many of the potential threats. Its point is about confidence: a steady flow of worrying headlines, or further cyber incidents, could leave some people wanting an asset that does not depend on a computer system.",
-    "Markets had an early test this month. Bitcoin fell from above $60,000 to about $41,000 in a few days after US authorities urged a faster move to stronger encryption. The warnings followed AI-related research into weaknesses in some security methods, including work published by Anthropic.",
-    "Gold moved the other way at first, with US futures rising almost 3% on 3 December.",
-    "There was no evidence that Bitcoin's encryption had been broken, and some analysts blamed forced selling and misleading online claims for much of the fall. Even so, the episode supports Citi's argument that fear alone can move money.",
-    "Citi has also urged caution about treating gold as protection against losses in cryptocurrencies. The two have not had a strong or reliable relationship in the past, and both can suffer when the dollar strengthens or US interest rates rise.",
-    "Physical gold has drawbacks of its own. It pays no interest, costs money to store and insure, and can be stolen. Investors who hold gold through a fund or an online account are still relying on digital systems.",
-    "UBS has linked gold's future to AI from a different direction: whether the huge sums being invested in the technology pay off.",
-    "Its main forecast is for gold to reach $5,000 an ounce by the end of 2027. If the AI boom collapses and drags down the economy, it sees gold at $5,500, helped by falling interest rates, a weaker dollar and demand for protection.",
-    "If AI succeeds and delivers strong growth, UBS sees gold at just $3,800. Investors would have less need for a safe haven and more reason to own shares.",
-    "For now, more familiar forces are in control. Gold fell more than 2% on Wednesday, touching a two-week low of around $3,620 an ounce. Silver, platinum and palladium fell too."
    ]
   }
  ],
