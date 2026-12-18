@@ -1,14 +1,13 @@
 {
- "updated": "18-12-2026 16:31 PKT",
+ "updated": "18-12-2026 16:47 PKT",
  "gold": {
-  "price": 3651.95,
-  "open": 3677.08,
+  "price": 3649.55,
+  "open": 3678.33,
   "high": 3719.88,
   "low": 3643.65,
-  "chg": -0.68,
+  "chg": -0.78,
   "src": "XAUUSD Spot",
   "spark": [
-   3690.52,
    3688.5,
    3686.56,
    3689.7,
@@ -55,14 +54,15 @@
    3651.92,
    3650.4,
    3653.32,
-   3651.95
+   3649.75,
+   3649.55
   ]
  },
  "markets": [
   {
    "name": "Silver (fut)",
-   "price": 42.785,
-   "chg": -1.24,
+   "price": 42.765,
+   "chg": -1.29,
    "spark": [
     44.999,
     44.318,
@@ -85,13 +85,13 @@
     42.938,
     41.381,
     43.322,
-    42.785
+    42.765
    ]
   },
   {
    "name": "Dollar Index",
-   "price": 106.126,
-   "chg": 0.07,
+   "price": 106.114,
+   "chg": 0.06,
    "spark": [
     103.86,
     103.9,
@@ -114,13 +114,13 @@
     105.72,
     106.62,
     106.05,
-    106.126
+    106.114
    ]
   },
   {
    "name": "Oil WTI",
-   "price": 80.08,
-   "chg": -1.75,
+   "price": 80.19,
+   "chg": -1.62,
    "spark": [
     83.26,
     83.21,
@@ -143,7 +143,7 @@
     76.08,
     78.34,
     81.51,
-    80.08
+    80.19
    ]
   },
   {
@@ -177,8 +177,8 @@
   },
   {
    "name": "EUR/USD",
-   "price": 1.0717,
-   "chg": 0.42,
+   "price": 1.0718,
+   "chg": 0.44,
    "spark": [
     1.0972,
     1.097,
@@ -201,13 +201,42 @@
     1.0743,
     1.076,
     1.0672,
-    1.0717
+    1.0718
+   ]
+  },
+  {
+   "name": "GBP/USD",
+   "price": 1.2799,
+   "chg": 0.3,
+   "spark": [
+    1.3147,
+    1.3086,
+    1.3095,
+    1.3035,
+    1.3112,
+    1.3113,
+    1.3107,
+    1.3096,
+    1.3041,
+    1.3015,
+    1.3017,
+    1.2966,
+    1.2985,
+    1.2998,
+    1.3016,
+    1.305,
+    1.2908,
+    1.2917,
+    1.2849,
+    1.2841,
+    1.276,
+    1.2799
    ]
   },
   {
    "name": "USD/JPY",
-   "price": 161.466,
-   "chg": -0.42,
+   "price": 161.443,
+   "chg": -0.43,
    "spark": [
     159.381,
     159.707,
@@ -230,13 +259,13 @@
     161.762,
     161.793,
     162.144,
-    161.466
+    161.443
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1439.02,
-   "chg": 0.25,
+   "price": 1441.43,
+   "chg": 0.42,
    "spark": [
     1374.82,
     1368.47,
@@ -285,13 +314,13 @@
     1432.07,
     1426.89,
     1439.3,
-    1439.02
+    1441.43
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 44424.1,
-   "chg": -0.78,
+   "price": 44491.9,
+   "chg": -0.63,
    "spark": [
     44037.9,
     43747.4,
@@ -340,7 +369,7 @@
     44656.9,
     44368.4,
     44576.5,
-    44424.1
+    44492.0
    ]
   }
  ],
@@ -365,25 +394,25 @@
  "cal_mode": "upcoming",
  "news": [
   {
-   "ts": 1797593508.993077,
+   "ts": 1797594430.385828,
    "title": "Gold heads for second weekly loss as Fed rate hike bets weigh on bullion",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-prices-hold-gains-as-dollar-rally-stalls-tech-stocks-revive-risk-appetite-5094025",
-   "t": "18 Dec \u00b7 04:31 PM"
+   "t": "18 Dec \u00b7 04:47 PM"
   },
   {
-   "ts": 1797593508.993077,
+   "ts": 1797594430.385828,
    "title": "Shipping costs to stay elevated until Mideast conflict ends, Goldman Sachs says",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/shipping-costs-to-stay-elevated-until-mideast-conflict-ends-goldman-sachs-says-5094139",
-   "t": "18 Dec \u00b7 04:31 PM"
+   "t": "18 Dec \u00b7 04:47 PM"
   },
   {
-   "ts": 1797593508.993077,
+   "ts": 1797594430.385828,
    "title": "Gold rises, futures climb over 2% amid weaker dollar and tech-powered equity rally",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-edges-higher-but-stronger-dollar-and-fed-hike-bets-limit-upside-5091443",
-   "t": "18 Dec \u00b7 04:31 PM"
+   "t": "18 Dec \u00b7 04:47 PM"
   },
   {
    "ts": 1797591310.0,
@@ -544,6 +573,7 @@
   "FXStreet: HTTP Error 403: Forbidden",
   "article: 3/10 no body",
   "ff-tweets https://www.forexfactory.com/rss: HTTP Error 403: Forbidden",
-  "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden"
+  "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden",
+  "ff-tweets google-news: HTTP Error 503: Service Unavailable"
  ]
 }
