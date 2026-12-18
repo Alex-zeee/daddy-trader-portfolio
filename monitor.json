@@ -1,14 +1,13 @@
 {
- "updated": "18-12-2026 23:46 PKT",
+ "updated": "19-12-2026 00:01 PKT",
  "gold": {
-  "price": 3656.63,
-  "open": 3706.25,
+  "price": 3655.6,
+  "open": 3708.95,
   "high": 3716.48,
   "low": 3628.54,
-  "chg": -1.34,
+  "chg": -1.44,
   "src": "XAUUSD Spot",
   "spark": [
-   3671.27,
    3671.72,
    3667.66,
    3669.96,
@@ -55,14 +54,15 @@
    3658.51,
    3660.42,
    3657.31,
-   3656.63
+   3655.95,
+   3655.6
   ]
  },
  "markets": [
   {
    "name": "Silver (fut)",
-   "price": 43.095,
-   "chg": -0.52,
+   "price": 43.08,
+   "chg": -0.56,
    "spark": [
     44.999,
     44.318,
@@ -85,13 +85,13 @@
     42.938,
     41.381,
     43.322,
-    43.095
+    43.08
    ]
   },
   {
    "name": "Dollar Index",
-   "price": 106.268,
-   "chg": 0.21,
+   "price": 106.302,
+   "chg": 0.24,
    "spark": [
     103.86,
     103.9,
@@ -114,13 +114,13 @@
     105.72,
     106.62,
     106.05,
-    106.268
+    106.302
    ]
   },
   {
    "name": "Oil WTI",
-   "price": 81.26,
-   "chg": -0.31,
+   "price": 81.21,
+   "chg": -0.37,
    "spark": [
     83.26,
     83.21,
@@ -143,13 +143,13 @@
     76.08,
     78.34,
     81.51,
-    81.26
+    81.21
    ]
   },
   {
    "name": "US 10Y Yield",
-   "price": 4.983,
-   "chg": 0.24,
+   "price": 4.979,
+   "chg": 0.16,
    "spark": [
     5.066,
     5.052,
@@ -172,7 +172,7 @@
     4.839,
     4.895,
     4.971,
-    4.983
+    4.979
    ]
   },
   {
@@ -206,8 +206,8 @@
   },
   {
    "name": "GBP/USD",
-   "price": 1.2781,
-   "chg": 0.16,
+   "price": 1.2784,
+   "chg": 0.19,
    "spark": [
     1.3147,
     1.3086,
@@ -230,13 +230,13 @@
     1.2849,
     1.2841,
     1.276,
-    1.2781
+    1.2784
    ]
   },
   {
    "name": "USD/JPY",
-   "price": 161.579,
-   "chg": -0.35,
+   "price": 161.609,
+   "chg": -0.33,
    "spark": [
     159.381,
     159.707,
@@ -259,15 +259,14 @@
     161.762,
     161.793,
     162.144,
-    161.579
+    161.609
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1506.09,
-   "chg": 4.92,
+   "price": 1500.02,
+   "chg": 4.5,
    "spark": [
-    1350.32,
     1352.0,
     1348.41,
     1353.31,
@@ -314,15 +313,15 @@
     1495.4,
     1498.14,
     1494.58,
-    1506.09
+    1499.71,
+    1500.02
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 45877.1,
-   "chg": 2.46,
+   "price": 45772.1,
+   "chg": 2.23,
    "spark": [
-    43736.8,
     43764.8,
     43910.3,
     43850.7,
@@ -369,7 +368,8 @@
     45323.9,
     45433.3,
     45611.8,
-    45877.2
+    45751.1,
+    45772.1
    ]
   }
  ],
@@ -426,18 +426,18 @@
  "cal_mode": "past",
  "news": [
   {
-   "ts": 1797619613.843901,
+   "ts": 1797620510.512683,
    "title": "Gold heads for second straight weekly loss amid Fed rate hike bets, stable dollar",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-prices-hold-gains-as-dollar-rally-stalls-tech-stocks-revive-risk-appetite-5094025",
-   "t": "18 Dec \u00b7 11:46 PM"
+   "t": "19 Dec \u00b7 12:01 AM"
   },
   {
-   "ts": 1797619613.843901,
+   "ts": 1797620510.512683,
    "title": "Shipping costs to stay elevated until Mideast conflict ends, Goldman Sachs says",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/shipping-costs-to-stay-elevated-until-mideast-conflict-ends-goldman-sachs-says-5094139",
-   "t": "18 Dec \u00b7 11:46 PM"
+   "t": "19 Dec \u00b7 12:01 AM"
   },
   {
    "ts": 1797606026.0,
@@ -581,12 +581,6 @@
  ],
  "tweets": [
   {
-   "ts": 1797607658.0,
-   "title": "US consumer confidence improves in December",
-   "src": "ForexFactory",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOOUJtQW9aWDBUZ09zN2FrdFN6ZjN2OWw5N2lFcy1NR0E3WFJGQUREVUpmUjJaY29BUnRJdmI0ZnJfX1pJQW53bFNheGVzeWpTUDJoY0VyZnZOYVhNUFNCUUF4X1hZRkYwek1CT1FsQVNDWkJfcVJHVVV0ZklOTFdoVmcwWmdOYmVPR3hKZVBn0gGTAUFVX3lxTFBFM1pkRGVja0dKZTJ3VjNYajJYakVTaF9IMXZlVDRMRl8yNkFlSWFHNkFNdWYxUEZNOXRHSEdsdGdNdTFWMmliTkNWV0JjQlRWYVh6emJiX2lqY2hveTZLMGlzdEVfUlFiZTExVXFxdEFPQWl1bFF4U0c0emFPZXlkYmNzeEFNWmphMjVaSVhpLVNfVQ?oc=5"
-  },
-  {
    "ts": 1797583301.0,
    "title": "ECB's Moulin: Rate hikes unlikely to stifle french economic growth",
    "src": "ForexFactory",
@@ -599,7 +593,7 @@
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSFd5SHdja0R2ZTRDcGNFSDJnMXpMUlVkbUJYaUxCVWdRVlFLWC1qQkVIdUdNSnVDQTVIc0NGcmtxVXpTOElDWUVFWUtWd0FwSEotZjlKTjZ4a09hbHZ4Nkhua0EyX1hLNVREaEtLVjFXSzNZVG5yQW5BY095dFlSazk5V2R5MWFoeTJjRnc5QdIBlAFBVV95cUxOVExSV1A0U1VDU095UnZfOGFwYlNSRnZYeDRUeC1GNnlla3JHM1Q2aDJfT0pZZU40d3l5aUdkVmhhaEkxeC1Sa25wU3BuLWNKUXlsV2Y3cFRIVGx1MFpKS0V2bWdJdmxCYVFuTnVJMTd2SG1KNFowLW1QdEdlVURGNzZobHhqc3hTUFhBU1hBYjNPb09V?oc=5"
   },
   {
-   "ts": 1797580021.0,
+   "ts": 1797576711.0,
    "title": "BoJ's Governor Ueda: Underlying inflation is consistent with price goal",
    "src": "ForexFactory",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOY3FISWxRY215TE8xYWVzWXRTVTdpOXZJODdyaE5IblBBZlhKLXdIdlMtdmdGV0dmLUtuenlobUxQelltX2RGWEEyQ2FycmdlZ1R0SXNhMWY3NVJVcm1sUlJSYkk2R3doMFFWVmw3cXktaHlYY0xyaXQxNHZZcTZlUDREZ3c2WjcyWklsNHRUNHhWM2gwc1Z3S3hOMjBYZ2wybFHSAacBQVVfeXFMT0RJZ0JMbDVOQ1ZpbjNiUm9ETkZHeEI5RmR6a2ZMU2p0MnAxMVJOY2VhMUQyUTdsVHhsXzJSMi1PVnhaLXNpaExhS3dSeFJkYTEtNk1FRWZfbzdWMHJQNG52Rmc5LXRhbHljbjhsWjRDcUdQQWhWUmVsNzI2UW9FUk9vWDZBSnhKUjhwRmhmM0hrR0gtNUxhcUVBd05MVF9HbU4wQlVEZWc?oc=5"
@@ -615,6 +609,12 @@
    "title": "German producer prices in November 2026: +8.5% compared to November 2025",
    "src": "ForexFactory",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdjVWY3o3cXc1UjJhejJ2N1htT0JKUmc5bVVpaThZRXlXWURPb1k5eGdabUQ4aW10SmoxT05qSzV6RGlCRUZvOTZVZUwtWUppTFdJbDk1SnU1Wkp1ZTEzclczbnVnZGVrOTJGeWhldzc3Z2h6R1BIdEIwcVRmb3BWTTRxSVJnLUNCRHVlaHRFVC0xMHRwWkV3UtIBngFBVV95cUxOV180YzZEdFluazFhMGpxOTd2YWprV0gwaUw2clhBaXBnY20xWHBLWExveEVXQ0lhdTBXcmRmVU5uZFFUamI3c2huM05USUNXRVFGWFdPZHZHS19JajJBcHI0TUxCVnM0U1hEQjJMUHZpUHR1VUpnWHJ1T3R6ZjlzR2RzSDZfMk5sclBRSjhFRWJaVTVoS1ZqS1BjV19iUQ?oc=5"
+  },
+  {
+   "ts": 1797557233.0,
+   "title": "EZ ECB Press Conference",
+   "src": "ForexFactory",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBVaVpFQUk4NmV3XzltVHRrRUQ1aHJpNWN4ODcxTlBfZWhKc29ESDVZdEtWZVRGamhFY1FTNnVHM05vOXhHQ2FkLTljaTBlU195WEo4TUM4cjdjdU8tUlYyUlY4WWFvSVBRMF9mdllnUTQ?oc=5"
   }
  ],
  "sentiment": {
