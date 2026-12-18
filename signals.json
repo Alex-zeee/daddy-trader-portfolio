@@ -1,20 +1,20 @@
 {
- "updated": "18-12-2026 07:16 PKT",
+ "updated": "18-12-2026 07:31 PKT",
  "market": "open",
  "src": "XAUUSD-spot",
  "err": null,
  "bias": {
-  "dir": "BUY",
-  "strength": 100,
-  "price": 3698.46,
-  "rsi": 59,
+  "dir": "NEUTRAL",
+  "strength": 0,
+  "price": 3692.62,
+  "rsi": 47,
   "tf": "M15"
  },
  "liq": {
   "above": [
+   3711.54,
    3716.48,
-   3719.88,
-   3723.29
+   3719.88
   ],
   "below": [
    3685.41,
@@ -24,18 +24,6 @@
  },
  "idea": null,
  "signals": [
-  {
-   "id": "2026-12-17T02:30:00+00:00",
-   "ts": "2026-12-17T02:30:00+00:00",
-   "date": "17-12-2026 07:30 PKT",
-   "pair": "XAUUSD",
-   "type": "SELL",
-   "entry": 3677.52,
-   "sl": 3684.7,
-   "tp": 3655.91,
-   "status": "SL Hit",
-   "note": "ICT Liquidity Hunt + CISD: NY High liquidity hunt -> CISD"
-  },
   {
    "id": "2026-12-17T08:50:00+00:00",
    "ts": "2026-12-17T08:50:00+00:00",
