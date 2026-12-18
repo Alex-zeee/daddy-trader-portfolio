@@ -1,15 +1,13 @@
 {
- "updated": "18-12-2026 07:46 PKT",
+ "updated": "18-12-2026 08:16 PKT",
  "gold": {
-  "price": 3682.67,
-  "open": 3675.61,
+  "price": 3678.09,
+  "open": 3679.67,
   "high": 3719.88,
   "low": 3661.93,
-  "chg": 0.19,
+  "chg": -0.04,
   "src": "XAUUSD Spot",
   "spark": [
-   3673.31,
-   3671.59,
    3670.04,
    3674.19,
    3674.65,
@@ -55,14 +53,16 @@
    3698.46,
    3692.62,
    3678.44,
-   3682.67
+   3679.25,
+   3677.84,
+   3678.09
   ]
  },
  "markets": [
   {
    "name": "Silver (fut)",
-   "price": 42.895,
-   "chg": 3.66,
+   "price": 43.0,
+   "chg": 3.91,
    "spark": [
     47.288,
     44.999,
@@ -85,12 +85,12 @@
     41.73,
     42.938,
     41.381,
-    42.895
+    43.0
    ]
   },
   {
    "name": "Dollar Index",
-   "price": 105.95,
+   "price": 105.949,
    "chg": -0.63,
    "spark": [
     103.49,
@@ -114,13 +114,13 @@
     105.92,
     105.72,
     106.62,
-    105.95
+    105.949
    ]
   },
   {
    "name": "Oil WTI",
-   "price": 80.59,
-   "chg": 2.87,
+   "price": 80.66,
+   "chg": 2.96,
    "spark": [
     86.01,
     83.26,
@@ -143,7 +143,7 @@
     77.52,
     76.08,
     78.34,
-    80.59
+    80.66
    ]
   },
   {
@@ -177,8 +177,8 @@
   },
   {
    "name": "EUR/USD",
-   "price": 1.0738,
-   "chg": 0.62,
+   "price": 1.0735,
+   "chg": 0.6,
    "spark": [
     1.0972,
     1.097,
@@ -201,13 +201,13 @@
     1.0743,
     1.076,
     1.0672,
-    1.0738
+    1.0735
    ]
   },
   {
    "name": "GBP/USD",
-   "price": 1.2799,
-   "chg": 0.3,
+   "price": 1.28,
+   "chg": 0.31,
    "spark": [
     1.3147,
     1.3086,
@@ -230,13 +230,13 @@
     1.2849,
     1.2841,
     1.276,
-    1.2799
+    1.28
    ]
   },
   {
    "name": "USD/JPY",
-   "price": 161.032,
-   "chg": -0.69,
+   "price": 161.125,
+   "chg": -0.63,
    "spark": [
     159.381,
     159.707,
@@ -259,15 +259,14 @@
     161.762,
     161.793,
     162.144,
-    161.032
+    161.125
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1415.7,
-   "chg": -1.37,
+   "price": 1415.27,
+   "chg": -1.4,
    "spark": [
-    1400.97,
     1408.41,
     1403.78,
     1390.95,
@@ -314,15 +313,15 @@
     1435.42,
     1450.18,
     1448.05,
-    1415.42
+    1420.06,
+    1415.27
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 44331.1,
-   "chg": -0.99,
+   "price": 44382.7,
+   "chg": -0.88,
    "spark": [
-    44765.2,
     44998.0,
     44699.2,
     44345.0,
@@ -369,7 +368,8 @@
     44774.6,
     45190.0,
     45169.3,
-    44331.2
+    44478.2,
+    44382.7
    ]
   }
  ],
@@ -394,38 +394,67 @@
  "cal_mode": "upcoming",
  "news": [
   {
-   "ts": 1797562009.865366,
+   "ts": 1797563816.346385,
    "title": "Oil steady after two-day rally as Iran tanker attacks threaten supply",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/oil-steady-after-twoday-rally-as-iran-tanker-attacks-threaten-supply-5094053",
-   "t": "18 Dec \u00b7 07:46 AM"
+   "t": "18 Dec \u00b7 08:16 AM"
   },
   {
-   "ts": 1797562009.865366,
+   "ts": 1797563816.346385,
    "title": "Gold prices hold gains as dollar rally stalls, tech stocks revive risk appetite",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-prices-hold-gains-as-dollar-rally-stalls-tech-stocks-revive-risk-appetite-5094025",
-   "t": "18 Dec \u00b7 07:46 AM"
+   "t": "18 Dec \u00b7 08:16 AM"
   },
   {
-   "ts": 1797562009.865366,
+   "ts": 1797563816.346385,
    "title": "Gold rises, futures climb over 2% amid weaker dollar and tech-powered equity rally",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-edges-higher-but-stronger-dollar-and-fed-hike-bets-limit-upside-5091443",
-   "t": "18 Dec \u00b7 07:46 AM"
+   "t": "18 Dec \u00b7 08:16 AM"
   },
   {
-   "ts": 1797560871.0,
-   "title": "Japan core inflation surges to highest in a year as markets brace for BOJ decision",
+   "ts": 1797563430.0,
+   "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
    "src": "CNBC",
    "link": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
-   "t": "18 Dec \u00b7 07:27 AM",
+   "t": "18 Dec \u00b7 08:10 AM",
    "body": [
     "Japan's core inflation hit its highest level in a year, coming in at 2.6% in November, as high oil prices continued to feed through to durable goods in the country.",
     "The inflation figure was in line with the 2.6% forecast, and comes as the Bank of Japan is widely expected to hike rates to a 31-year high of 1.5% later today.",
     "Headline inflation climbed to 2.5% from 2.3%, while the so called \"core-core\" inflation metric \u2014 which excludes fresh food and energy \u2014 held steady at 2.2%.",
     "Energy prices jumped 7.7% year on year, appearing to be the largest inflation driver. Durable goods prices climbed 4.3% year on year, their fastest increase since June 2023. The high energy inflation also fed through to fuel and utilities bills, which saw a jump of 8.9% from 3.4% in the previous month.The central bank is increasingly concerned that growing demand related to artificial intelligence, rising crude oil prices and a weaker yen could push inflation above its 2% target.Bank of Japan Governor Kazuo Ueda said that monthly core inflation could exceed 3% toward the end of the financial year in March 2027 \u2014 which would be the highest reading that Japan has seen since November 2025.In its October monetary policy decision, the central bank said underlying inflation was broadly consistent with its 2% target, the first time in 13 years since it set the goal.Bank of America analysts said in a Dec. 11 note that falling rice prices had helped temper inflation despite a round of food price increases in the autumn. Therefore, inflation has been driven by non-energy goods rather than food.",
     "Food inflation softened to 1.9%, down from 2.7% in October.They expect another wave of food price hikes in the first quarter of 2027, ahead of a planned tax cut in April.On Monday, Japan's parliament managed to pass the tax reduction that will see consumption tax fall to 1% from the 8% currently from April 2027."
+   ]
+  },
+  {
+   "ts": 1797562751.0,
+   "title": "Bank of Japan signals more rate hikes after 7-2 vote: how soon is the next one?  Alt headlines:",
+   "src": "investingLive",
+   "link": "https://investinglive.com/central-banks/bank-of-japan-signals-more-rate-hikes-after-7-2-vote-how-soon-is-the-next-one-alt-headlines/",
+   "t": "18 Dec \u00b7 07:59 AM",
+   "body": [
+    "The message leans towards higher rates, which would normally support the yen and push up Japanese bond yields. But the hike was no surprise and two members opposed it, so the currency may need a firmer hint on timing to make a lasting gain. That puts the weight on Governor Ueda's press conference at 06:30 GMT (01:30 US Eastern). If he sounds patient, the yen could weaken again, which would raise the risk of Tokyo stepping in to support it. Japanese banks tend to gain from higher rates, while property companies and others with heavy debts feel the cost first.",
+    "The Bank of Japan has told markets that rates are still going up, but a 7-2 vote shows not everyone on the board is in a hurry.",
+    "The Bank of Japan has made it clear that Friday's interest rate rise is not meant to be the last. What it has not said is when the next one will come.",
+    "The bank lifted its key rate to around 1.5% from 1.25%, the highest in 31 years, and said it will continue to raise rates in response to the economy, prices and financial conditions. It gave no timetable.",
+    "The strongest clue is how it describes inflation. For years, the Bank of Japan's problem was prices that barely rose. It now says underlying inflation, which is its view of the trend once temporary swings are set aside, is broadly in line with its 2% target. The new concern is that it goes too far. Companies are becoming more willing to raise wages and prices, the bank said, and higher costs between businesses are clearly spreading to shoppers.",
+    "Oil and the yen are part of that story. The bank expects high crude prices to keep pushing up the cost of energy and goods, while a weak yen makes imports more expensive. Core inflation, which leaves out fresh food, reached 2.6% in November. The bank expects it to run clearly above 2% before easing back towards that level as the effect of oil fades.",
+    "It also believes it has room to act. Inflation-adjusted interest rates are still low, and the bank expects borrowing conditions to remain supportive even after this increase. In plain terms, it does not think rates are yet high enough to hold the economy back.",
+    "The vote shows the limits of that confidence. Seven members backed the hike and two did not. Toichiro Asada wanted more time to see how earlier increases are affecting the economy, because the impact comes with a delay. Ayano Sato also preferred to wait, citing greater uncertainty in both directions. At October's meeting the only dissent came from the other side, when Hajime Takata called for a hike that the rest of the board was not ready to make.",
+    "Before Friday's decision, many in the market expected the rate to reach 1.75% or 2% by June. Nothing in the statement rules that out, but three things could change the timing: the conflict in the Middle East, demand linked to artificial intelligence, and the yen. The bank named all three as risks.",
+    "Governor Ueda may offer more at his press conference at 06:30 GMT (01:30 US Eastern). Listen for anything on how quickly the board wants to move, and how much the yen is influencing it. A summary of the board's discussion is due on 28 December."
+   ]
+  },
+  {
+   "ts": 1797560762.0,
+   "title": "USD/JPY has extended its losses today towards 161.10 ahead of expected BOJ hike",
+   "src": "investingLive",
+   "link": "https://investinglive.com/central-banks/usd-jpy-has-extended-its-losses-today-towards-161-10-ahead-of-expected-boj-hike/",
+   "t": "18 Dec \u00b7 07:26 AM",
+   "body": [
+    "The Bank of Japan is expected some time after 0230 GMT / 2130 US Eastern time. Governor Kurpoda will speak at 0630 GMT / 0130 US Eastern time."
    ]
   },
   {
@@ -485,45 +514,6 @@
    "t": "18 Dec \u00b7 04:32 AM",
    "body": [
     "The BoJ announces its policy decision later today and is widely expected to raise its rate to 1.50% from 1.25%."
-   ]
-  },
-  {
-   "ts": 1797548498.0,
-   "title": "The yield curve is close to a recession signal. How much of its record belongs to oil?",
-   "src": "investingLive",
-   "link": "https://investinglive.com/commodities/the-yield-curve-is-close-to-a-recession-signal-how-much-of-its-record-belongs-to-oil/",
-   "t": "18 Dec \u00b7 04:01 AM",
-   "body": [
-    "Thursday showed how the two markets connect. As crude jumped, the 2-year and 10-year Treasury yields both rose by around 10 basis points, so the gap between them barely moved. If oil keeps climbing, the important question is which yield moves more. A faster rise in the 2-year would mean traders see more Fed hikes, which would flatten the curve and usually support the US dollar while weighing on gold and growth stocks. A faster rise in the 10-year would point to longer-lasting inflation worries. Bank shares are also worth watching, because lenders tend to earn less when the curve is flat.",
-    "The yield curve has a fine record of predicting recessions, but in some of them it was oil that did the damage.",
-    "One of the market's best-known recession signals is close to flashing again, just as attacks on oil tankers push crude prices higher. History suggests the two stories may be more connected than they look.",
-    "The signal is the US yield curve. The 10-year Treasury yield is now less than 0.2 percentage points above the 2-year, down from around 0.7 at the start of the year. If the gap turns negative, the curve is said to be inverted. Deutsche Bank macro strategist Henry Allen noted this week that an inversion came before each of the last 10 US recessions. He also argued that the relationship is as much correlation as causation.",
-    "Two past recessions show why. The curve inverted in February 1973, but it was October's oil embargo that sent crude prices up nearly fourfold. A deep recession began the following month. The curve gets the credit, yet it could not have known an embargo was coming.",
-    "The 1990 case is less tidy. The Federal Reserve had already raised rates and the economy was losing momentum when Iraq invaded Kuwait that August and oil prices surged. The recession is officially dated from July, a month earlier, so oil may have deepened the downturn rather than started it.",
-    "That does not make the curve useless. An inversion usually means the Fed has pushed short-term rates up to fight inflation, while investors expect slower growth later. An economy in that position has less room to absorb a shock. The curve may work better as a measure of how fragile things are than as a forecast of what will go wrong.",
-    "Oil can also affect the curve directly. Higher crude prices feed inflation, which encourages the Fed to raise rates and lifts the 2-year yield. Over time, expensive energy also squeezes consumers and businesses, which can hold down the 10-year. The result is a smaller gap between the two.",
-    "It would be easy to conclude that an inverted curve plus an oil shock equals recession. The most recent example says otherwise. In 2022, crude climbed above $120 a barrel after Russia invaded Ukraine, and the curve was inverted from July that year until September 2024. No recession followed.",
-    "Today's oil move is also smaller. Brent crude settled just under $90 a barrel on Thursday. It is up circa 7% in two days, but still below the $100 area reached around the start of October.",
-    "A second gauge is calmer too. Fed economists have found that the gap between today's 3-month Treasury yield and the one markets expect in 18 months is a better guide to recession risk. It stood at +37 basis points, or 0.37 percentage points, when Deutsche Bank's note was written. A positive figure means investors expect more rate rises, not the cuts that normally come with a downturn. That gauge has slipped up as well, though. In September 2023 it pointed to a 50% chance of recession within a year, and none arrived.",
-    "For traders, the useful question is not whether the curve inverts by a few hundredths of a point. It is whether several things happen together: the 2-year and 10-year gap turns negative, the near-term gauge starts to fall, and oil keeps climbing. Any one of them can be a false alarm, and 2022 showed that even two can be. If all three line up, the case for taking the warning seriously becomes much stronger, even if it is still not a certainty."
-   ]
-  },
-  {
-   "ts": 1797544422.0,
-   "title": "New Zealand trade deficit halves in November, but food inflation jumps to 3.2%",
-   "src": "investingLive",
-   "link": "https://investinglive.com/news/new-zealand-trade-deficit-halves-in-november-but-food-inflation-jumps-to-3-2/",
-   "t": "18 Dec \u00b7 02:53 AM",
-   "body": [
-    "The data pull the New Zealand dollar in the same direction, though neither is likely to move it far. A smaller trade gap is a modest positive, and firmer food prices support the case for another RBNZ hike, which could keep short-dated New Zealand yields supported. NZD/USD has been trading around 0.5340, close to its lowest since 2009, and a strong US dollar remains the bigger influence. AUD/NZD may give a cleaner read on the local data. Oil is the main outside risk: New Zealand relies on imported fuel, so another Iran war-driven rise in crude would hurt both the trade balance and inflation.",
-    "New Zealand's trade gap shrank and its grocery bill grew, and it's the grocery bill that the RBNZ is more likely to worry about.",
-    "New Zealand delivered one piece of good news and one awkward one on Friday. The monthly trade deficit more than halved in November and was smaller than expected, but food price inflation picked up sharply, an unhelpful development for a central bank that raised interest rates only last week.",
-    "The goods trade deficit was NZ$1.34 billion, compared with forecasts for about NZ$1.63 billion and a revised NZ$2.84 billion in October, according to Stats NZ. Exports rose to NZ$7.36 billion from NZ$6.87 billion, while imports fell to NZ$8.70 billion from NZ$9.71 billion.",
-    "Food prices rose 0.5% in the month and were 3.2% higher than a year earlier. That compares with an annual rate of 2.3% in October and is the fastest in at least five months. Food makes up nearly 19% of the consumer price basket, so it matters for overall inflation as well as household budgets.",
-    "Both headlines need some care. The trade figures are not adjusted for seasonal patterns, so comparing one month with the next can flatter or exaggerate the trend. October was also an unusually heavy month for imports, boosted by aircraft deliveries and a jump in petroleum. The longer view is less comfortable: the deficit for the year to November widened to NZ$8.56 billion, from about NZ$7.5 billion in the year to October. In other words, this November was much worse than last November, even though it was better than the month before.",
-    "The food number has a quirk too. Prices fell in November last year, and that weak month has now dropped out of the annual comparison. Part of the jump to 3.2% is therefore arithmetic rather than a sudden surge at the checkout. Still, a 0.5% rise in one month is not small, and it followed a 0.4% fall in October.",
-    "For the Reserve Bank of New Zealand, the food data matter more than the trade data. It lifted the official cash rate to 3% on December 9, its third increase this year, and said further rises were likely to be needed. Annual inflation was 3.7% in the September quarter, above its 1% to 3% target range, and the bank expects it to go higher before it falls. Food alone will not decide the next move, and policymakers usually try to look past short-term swings. But another category moving the wrong way makes it harder to argue that price pressure is fading.",
-    "The weak New Zealand dollar links the two reports. It raises the value of export earnings, which helps farmers and other exporters, but it also makes imported fuel, goods and some foods more expensive. The next official cash rate decision is on February 10, and the fourth-quarter consumer price report due before then will be the bigger test."
    ]
   }
  ],
