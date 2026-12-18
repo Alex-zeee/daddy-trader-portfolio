@@ -1,14 +1,13 @@
 {
- "updated": "19-12-2026 03:01 PKT",
+ "updated": "19-12-2026 03:16 PKT",
  "gold": {
-  "price": 3655.9,
-  "open": 3686.45,
+  "price": 3654.82,
+  "open": 3686.46,
   "high": 3711.54,
   "low": 3628.54,
-  "chg": -0.83,
+  "chg": -0.86,
   "src": "XAUUSD Spot",
   "spark": [
-   3646.15,
    3648.18,
    3651.92,
    3650.4,
@@ -55,14 +54,15 @@
    3652.01,
    3656.6,
    3655.56,
-   3655.9
+   3653.97,
+   3654.82
   ]
  },
  "markets": [
   {
    "name": "Silver (fut)",
-   "price": 43.14,
-   "chg": -0.42,
+   "price": 43.105,
+   "chg": -0.5,
    "spark": [
     44.999,
     44.318,
@@ -85,12 +85,12 @@
     42.938,
     41.381,
     43.322,
-    43.14
+    43.105
    ]
   },
   {
    "name": "Dollar Index",
-   "price": 106.446,
+   "price": 106.441,
    "chg": 0.37,
    "spark": [
     103.86,
@@ -114,13 +114,13 @@
     105.72,
     106.62,
     106.05,
-    106.446
+    106.441
    ]
   },
   {
    "name": "Oil WTI",
-   "price": 81.01,
-   "chg": -0.61,
+   "price": 81.05,
+   "chg": -0.56,
    "spark": [
     83.26,
     83.21,
@@ -143,7 +143,7 @@
     76.08,
     78.34,
     81.51,
-    81.01
+    81.05
    ]
   },
   {
@@ -264,8 +264,8 @@
   },
   {
    "name": "Ethereum",
-   "price": 1530.72,
-   "chg": 6.64,
+   "price": 1525.12,
+   "chg": 6.25,
    "spark": [
     1358.81,
     1368.54,
@@ -314,13 +314,13 @@
     1498.0,
     1497.23,
     1528.69,
-    1531.5
+    1525.12
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 46034.4,
-   "chg": 2.81,
+   "price": 45915.7,
+   "chg": 2.55,
    "spark": [
     43980.8,
     44314.7,
@@ -369,7 +369,7 @@
     45736.4,
     45626.2,
     45991.4,
-    46034.4
+    45915.7
    ]
   }
  ],
@@ -426,11 +426,11 @@
  "cal_mode": "past",
  "news": [
   {
-   "ts": 1797631310.514135,
+   "ts": 1797632205.037922,
    "title": "Gold drops about 2% for the week as dollar surges on reinforced Fed rate hike bets",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-prices-hold-gains-as-dollar-rally-stalls-tech-stocks-revive-risk-appetite-5094025",
-   "t": "19 Dec \u00b7 03:01 AM"
+   "t": "19 Dec \u00b7 03:16 AM"
   },
   {
    "ts": 1797625206.0,
@@ -618,6 +618,12 @@
    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1NZ2F6MzA0SlhrOWRrTE1McnNOS05VV080dnBMRmsxOVYxeFNwcUdhaDhzcTFtb0JjNGxOVzBqMzA3WTk5TG9Kc1o3ZnFWams3WDBNNlRWLWg3OEotY1E?oc=5"
   },
   {
+   "ts": 1797586260.0,
+   "title": "Bank of Japan hikes interest rates to 31-year high",
+   "src": "ForexFactory",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUUluOHM5ZFVLOWRYNnY0QWllaWhSN2VQSEVpTFMxTVkwcGlQY2FKUUNJQmF3c1VfZFB5Z21QV1h0Yi1ONjNGZTFPUmhxZGpKaWN4TDd2TTVGenZVOUVQdWNMVXQ4MXZrZFVQMFJSUnNhaS12VGVyNWZKS0syR3NJTlMwUmNWRnM1MklWTlBGMm7SAZYBQVVfeXFMTUVSbFh4Yk5Gelh3QnRQU05tZWdoaEZLZ1ZYMUZSak8wTWlVZ0lzOEoxQ29mX2txcUE4ZHMyMTBMZnppN0k0b2MydWRSdnFPUUNDckF3WlkwdXQ5MXNLbWpfcHhnSThlNlBxbHhibmJjek5BdS01MTI1dEhhRnlFMnMwRVVXZlZGWUVRV0s4LXhFLW9pUUtR?oc=5"
+  },
+  {
    "ts": 1797583301.0,
    "title": "ECB's Moulin: Rate hikes unlikely to stifle french economic growth",
    "src": "ForexFactory",
@@ -634,12 +640,6 @@
    "title": "BoJ's Governor Ueda: Underlying inflation is consistent with price goal",
    "src": "ForexFactory",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOY3FISWxRY215TE8xYWVzWXRTVTdpOXZJODdyaE5IblBBZlhKLXdIdlMtdmdGV0dmLUtuenlobUxQelltX2RGWEEyQ2FycmdlZ1R0SXNhMWY3NVJVcm1sUlJSYkk2R3doMFFWVmw3cXktaHlYY0xyaXQxNHZZcTZlUDREZ3c2WjcyWklsNHRUNHhWM2gwc1Z3S3hOMjBYZ2wybFHSAacBQVVfeXFMT0RJZ0JMbDVOQ1ZpbjNiUm9ETkZHeEI5RmR6a2ZMU2p0MnAxMVJOY2VhMUQyUTdsVHhsXzJSMi1PVnhaLXNpaExhS3dSeFJkYTEtNk1FRWZfbzdWMHJQNG52Rmc5LXRhbHljbjhsWjRDcUdQQWhWUmVsNzI2UW9FUk9vWDZBSnhKUjhwRmhmM0hrR0gtNUxhcUVBd05MVF9HbU4wQlVEZWc?oc=5"
-  },
-  {
-   "ts": 1797571889.0,
-   "title": "Gold with No Drama",
-   "src": "ForexFactory",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9yZkJ3ODY5TUNOSnFRUUpuVy1PbVZyN0dOcDZwZXFqcEhkMkRPTFlkZXoxdjF1TGlLUHhxdUtRUzREQVhxdW9wN3ZodG5IWGdKTGRGamNnNW0zLU5HbHc?oc=5"
   }
  ],
  "sentiment": {
