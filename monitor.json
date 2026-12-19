@@ -1,14 +1,13 @@
 {
- "updated": "19-12-2026 20:46 PKT",
+ "updated": "19-12-2026 21:02 PKT",
  "gold": {
-  "price": 3654.07,
-  "open": 3637.15,
+  "price": 3654.06,
+  "open": 3641.54,
   "high": 3663.24,
-  "low": 3635.31,
-  "chg": 0.47,
+  "low": 3641.54,
+  "chg": 0.34,
   "src": "XAUUSD Spot",
   "spark": [
-   3654.05,
    3653.97,
    3653.96,
    3654.04,
@@ -55,7 +54,8 @@
    3653.98,
    3654.06,
    3654.05,
-   3654.07
+   3653.97,
+   3654.06
   ]
  },
  "markets": [
@@ -261,10 +261,9 @@
   },
   {
    "name": "Ethereum",
-   "price": 1563.0,
-   "chg": 3.2,
+   "price": 1561.73,
+   "chg": 3.11,
    "spark": [
-    1479.23,
     1491.04,
     1486.11,
     1487.56,
@@ -311,15 +310,15 @@
     1561.79,
     1562.14,
     1558.53,
-    1563.0
+    1562.19,
+    1561.01
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 47337.9,
-   "chg": 3.58,
+   "price": 47156.9,
+   "chg": 3.19,
    "spark": [
-    45722.9,
     46241.1,
     46157.5,
     45847.5,
@@ -366,7 +365,8 @@
     47166.9,
     47263.9,
     47250.7,
-    47337.8
+    47208.1,
+    47141.3
    ]
   }
  ],
@@ -423,11 +423,11 @@
  "cal_mode": "past",
  "news": [
   {
-   "ts": 1797695211.829848,
+   "ts": 1797696131.910047,
    "title": "Gold drops about 2% for the week as dollar surges on reinforced Fed rate hike bets",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-prices-hold-gains-as-dollar-rally-stalls-tech-stocks-revive-risk-appetite-5094025",
-   "t": "19 Dec \u00b7 08:46 PM"
+   "t": "19 Dec \u00b7 09:02 PM"
   },
   {
    "ts": 1797631433.0,
@@ -611,6 +611,12 @@
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQT0h6S0psQlBrQzUwZGZRTnZ1T0VZTllfeW0tVFlLVGdlNURFdEpkckUzMGNQVWlMTnFyaVJyMVk1V01Vb005ZHJvOXlWRDdqWjFwTEpfWm9tZTZJMjdsZktLMUNiZXdpNUFiNEYtZHdYRTJRUFU1SUN5MW5oYUtYTWNBbU9uaGI2dGdaSUxjc0FMdTB0YjY1TmNwczlqZF9L0gGmAUFVX3lxTE9sMzRud0VaV0p0YVVRYTN4MzBWZWM0dThnUTc0bGZBcHU3RVFNSF9sTGR4cFZNbzFoTERWME1fQmZOX1RiczkxeVprNHRWanQybmtyUFBtQnNIdUR3UkJEMnVoOEQzcU9YXzVpd0hoLW42cERjbzY0dGpReGREbDdNUmd2WWlsa3h3RGRxS3RrQnFEQmlEd1ZGUWV5amt1dFlGRmw3WWc?oc=5"
   },
   {
+   "ts": 1797628311.0,
+   "title": "Trump: There's nothing Canada has that we need",
+   "src": "ForexFactory",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPM2R0LVU5dFdtaW82Y3hIQlZNZjB4UEJlU3VidFRqTWh6SFBJWkFGbE9XRmtqbmdmaGJZQkVCeG5JNV9pcnc0VDVINTBnZHhhUlZNVzRYdGN1dXlBWGF5OE9zVFkyaWJuV21HMEdWTndJWjh5Z2hmelNzQnViVGkyRW5nWmZ4emZWRDVqeTRkVdIBlAFBVV95cUxOazNZWjYyaVpzcGxIUEVnMGppaEdBSVRfTkZrcUtfcWFmcjZrcC1oSkJGWmhZcnA2RnA4ZVowVDU3ZnpmdnU0WjlkUEpWS1VXcnhIR0M2MW8tMzJUVG4zYTFxVEEyVzZ1a2VYVllBQjYxSFFpTjNQcjNIOFlBVGVnY2pnTFJNRUstSlZvQ05Pc3phQUNq?oc=5"
+  },
+  {
    "ts": 1797625780.0,
    "title": "German producer prices in November 2026: +8.5% compared to November 2025",
    "src": "ForexFactory",
@@ -627,12 +633,6 @@
    "title": "ANZ New Zealand Business Outlook: Signs of the recovery broadening",
    "src": "ForexFactory",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPeE83d2NGbGtIYmdvSlZQQnBMUnlSclFTdDRreVV2UW1qb1pSdFZkUzBlVk03T3RUNE5HM1BCY19IYnJJRzJxOEJFbGphT3gwYy1sT3VjQk5LNi04Y05JLXhjYl9YNC10SUp4LUtQakxPMkhQWnlOdlFNT2dnMlVfNV9aUDNCRzdTZS1MRGloa0LSAZYBQVVfeXFMTTh3ME5uVHFkbXhROUpZdGRLMDhwdXVpVnhueFNmUXpPVks1UzZGRHFCcEYzX2M1SmNsNklrd2pRREhULWlSMjJta2JjU0ZzUlYwelNVOUhUenp4ekNqVmdFandLNHlfWVFkSk0ybVNsajJSbFlUc2l3bTkwdy1KTTlUeWVoX3ZndzBtSGE3QzB1QVZiWmp3?oc=5"
-  },
-  {
-   "ts": 1797608560.0,
-   "title": "US consumer confidence improves in December",
-   "src": "ForexFactory",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOOUJtQW9aWDBUZ09zN2FrdFN6ZjN2OWw5N2lFcy1NR0E3WFJGQUREVUpmUjJaY29BUnRJdmI0ZnJfX1pJQW53bFNheGVzeWpTUDJoY0VyZnZOYVhNUFNCUUF4X1hZRkYwek1CT1FsQVNDWkJfcVJHVVV0ZklOTFdoVmcwWmdOYmVPR3hKZVBn0gGTAUFVX3lxTFBFM1pkRGVja0dKZTJ3VjNYajJYakVTaF9IMXZlVDRMRl8yNkFlSWFHNkFNdWYxUEZNOXRHSEdsdGdNdTFWMmliTkNWV0JjQlRWYVh6emJiX2lqY2hveTZLMGlzdEVfUlFiZTExVXFxdEFPQWl1bFF4U0c0emFPZXlkYmNzeEFNWmphMjVaSVhpLVNfVQ?oc=5"
   }
  ],
  "sentiment": {
