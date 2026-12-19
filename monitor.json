@@ -1,14 +1,13 @@
 {
- "updated": "19-12-2026 08:46 PKT",
+ "updated": "19-12-2026 09:02 PKT",
  "gold": {
-  "price": 3654.03,
-  "open": 3678.57,
+  "price": 3653.96,
+  "open": 3675.82,
   "high": 3679.72,
   "low": 3628.54,
-  "chg": -0.67,
+  "chg": -0.59,
   "src": "XAUUSD Spot",
   "spark": [
-   3641.76,
    3649.18,
    3646.62,
    3651.85,
@@ -55,7 +54,8 @@
    3654.04,
    3653.97,
    3653.97,
-   3654.03
+   3654.05,
+   3653.96
   ]
  },
  "markets": [
@@ -147,6 +147,35 @@
    ]
   },
   {
+   "name": "US 10Y Yield",
+   "price": 4.979,
+   "chg": 0.16,
+   "spark": [
+    5.066,
+    5.052,
+    4.912,
+    4.918,
+    4.904,
+    4.848,
+    4.936,
+    4.923,
+    5.054,
+    5.076,
+    5.076,
+    5.022,
+    5.004,
+    5.004,
+    4.937,
+    4.929,
+    4.883,
+    4.859,
+    4.839,
+    4.895,
+    4.971,
+    4.979
+   ]
+  },
+  {
    "name": "EUR/USD",
    "price": 1.0731,
    "chg": 0.55,
@@ -235,10 +264,9 @@
   },
   {
    "name": "Ethereum",
-   "price": 1556.65,
-   "chg": 2.78,
+   "price": 1556.47,
+   "chg": 2.76,
    "spark": [
-    1395.25,
     1401.26,
     1404.16,
     1405.85,
@@ -285,15 +313,15 @@
     1542.02,
     1560.75,
     1554.28,
-    1556.65
+    1557.05,
+    1556.47
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 46795.6,
-   "chg": 2.4,
+   "price": 46923.4,
+   "chg": 2.68,
    "spark": [
-    44968.4,
     45045.4,
     45059.1,
     45172.6,
@@ -340,7 +368,8 @@
     46220.8,
     46981.4,
     46730.9,
-    46795.6
+    46893.3,
+    46923.2
    ]
   }
  ],
@@ -397,11 +426,11 @@
  "cal_mode": "past",
  "news": [
   {
-   "ts": 1797652012.156586,
+   "ts": 1797652920.857731,
    "title": "Gold drops about 2% for the week as dollar surges on reinforced Fed rate hike bets",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-prices-hold-gains-as-dollar-rally-stalls-tech-stocks-revive-risk-appetite-5094025",
-   "t": "19 Dec \u00b7 08:46 AM"
+   "t": "19 Dec \u00b7 09:02 AM"
   },
   {
    "ts": 1797631433.0,
@@ -617,6 +646,7 @@
   "FXStreet: HTTP Error 403: Forbidden",
   "article: 1/10 no body",
   "ff-tweets https://www.forexfactory.com/rss: HTTP Error 403: Forbidden",
-  "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden"
+  "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden",
+  "ff-tweets google-news: HTTP Error 503: Service Unavailable"
  ]
 }
