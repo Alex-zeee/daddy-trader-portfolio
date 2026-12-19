@@ -1,14 +1,13 @@
 {
- "updated": "19-12-2026 09:46 PKT",
+ "updated": "19-12-2026 10:01 PKT",
  "gold": {
-  "price": 3654.04,
-  "open": 3672.41,
+  "price": 3653.97,
+  "open": 3676.19,
   "high": 3679.72,
   "low": 3628.54,
-  "chg": -0.5,
+  "chg": -0.6,
   "src": "XAUUSD Spot",
   "spark": [
-   3649.13,
    3647.13,
    3655.74,
    3655.06,
@@ -55,16 +54,16 @@
    3654.05,
    3653.97,
    3653.96,
-   3654.04
+   3654.04,
+   3653.97
   ]
  },
  "markets": [
   {
    "name": "Silver (fut)",
-   "price": 43.105,
-   "chg": -0.5,
+   "price": 42.746,
+   "chg": -1.33,
    "spark": [
-    44.999,
     44.318,
     41.035,
     43.147,
@@ -85,15 +84,14 @@
     42.938,
     41.381,
     43.322,
-    43.105
+    42.746
    ]
   },
   {
    "name": "Dollar Index",
-   "price": 106.441,
-   "chg": 0.37,
+   "price": 106.29,
+   "chg": 0.23,
    "spark": [
-    103.86,
     103.9,
     103.81,
     104.32,
@@ -114,15 +112,14 @@
     105.72,
     106.62,
     106.05,
-    106.441
+    106.29
    ]
   },
   {
    "name": "Oil WTI",
-   "price": 81.05,
-   "chg": -0.56,
+   "price": 81.25,
+   "chg": -0.32,
    "spark": [
-    83.26,
     83.21,
     83.98,
     80.17,
@@ -143,7 +140,7 @@
     76.08,
     78.34,
     81.51,
-    81.05
+    81.25
    ]
   },
   {
@@ -264,10 +261,9 @@
   },
   {
    "name": "Ethereum",
-   "price": 1556.13,
-   "chg": 2.74,
+   "price": 1556.19,
+   "chg": 2.75,
    "spark": [
-    1401.26,
     1404.16,
     1405.85,
     1401.17,
@@ -314,15 +310,15 @@
     1560.75,
     1554.28,
     1557.05,
-    1556.13
+    1554.89,
+    1556.19
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 46915.5,
-   "chg": 2.66,
+   "price": 46859.9,
+   "chg": 2.54,
    "spark": [
-    45045.4,
     45059.1,
     45172.6,
     44848.5,
@@ -369,7 +365,8 @@
     46981.4,
     46730.9,
     46893.3,
-    46915.5
+    46861.6,
+    46859.9
    ]
   }
  ],
@@ -426,11 +423,11 @@
  "cal_mode": "past",
  "news": [
   {
-   "ts": 1797655605.281192,
+   "ts": 1797656507.347373,
    "title": "Gold drops about 2% for the week as dollar surges on reinforced Fed rate hike bets",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-prices-hold-gains-as-dollar-rally-stalls-tech-stocks-revive-risk-appetite-5094025",
-   "t": "19 Dec \u00b7 09:46 AM"
+   "t": "19 Dec \u00b7 10:01 AM"
   },
   {
    "ts": 1797631433.0,
@@ -646,6 +643,7 @@
   "FXStreet: HTTP Error 403: Forbidden",
   "article: 1/10 no body",
   "ff-tweets https://www.forexfactory.com/rss: HTTP Error 403: Forbidden",
-  "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden"
+  "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden",
+  "ff-tweets google-news: HTTP Error 429: Too Many Requests"
  ]
 }
