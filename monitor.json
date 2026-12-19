@@ -1,14 +1,13 @@
 {
- "updated": "19-12-2026 08:16 PKT",
+ "updated": "19-12-2026 08:31 PKT",
  "gold": {
-  "price": 3654.07,
-  "open": 3678.32,
+  "price": 3654.06,
+  "open": 3677.57,
   "high": 3679.72,
   "low": 3628.54,
-  "chg": -0.66,
+  "chg": -0.64,
   "src": "XAUUSD Spot",
   "spark": [
-   3630.41,
    3637.54,
    3641.76,
    3649.18,
@@ -55,7 +54,8 @@
    3654.07,
    3654.06,
    3654.04,
-   3654.07
+   3653.97,
+   3654.06
   ]
  },
  "markets": [
@@ -115,35 +115,6 @@
     106.62,
     106.05,
     106.441
-   ]
-  },
-  {
-   "name": "Oil WTI",
-   "price": 81.05,
-   "chg": -0.56,
-   "spark": [
-    83.26,
-    83.21,
-    83.98,
-    80.17,
-    82.05,
-    83.68,
-    83.08,
-    82.4,
-    86.41,
-    86.99,
-    84.36,
-    83.15,
-    81.59,
-    82.29,
-    82.01,
-    81.91,
-    77.2,
-    77.52,
-    76.08,
-    78.34,
-    81.51,
-    81.05
    ]
   },
   {
@@ -264,8 +235,8 @@
   },
   {
    "name": "Ethereum",
-   "price": 1556.05,
-   "chg": 2.74,
+   "price": 1555.98,
+   "chg": 2.73,
    "spark": [
     1395.25,
     1401.26,
@@ -314,13 +285,13 @@
     1542.02,
     1560.75,
     1554.28,
-    1556.24
+    1555.98
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 46772.3,
-   "chg": 2.35,
+   "price": 46875.7,
+   "chg": 2.57,
    "spark": [
     44968.4,
     45045.4,
@@ -369,7 +340,7 @@
     46220.8,
     46981.4,
     46730.9,
-    46770.2
+    46875.7
    ]
   }
  ],
@@ -426,11 +397,11 @@
  "cal_mode": "past",
  "news": [
   {
-   "ts": 1797650211.267071,
+   "ts": 1797651103.221842,
    "title": "Gold drops about 2% for the week as dollar surges on reinforced Fed rate hike bets",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-prices-hold-gains-as-dollar-rally-stalls-tech-stocks-revive-risk-appetite-5094025",
-   "t": "19 Dec \u00b7 08:16 AM"
+   "t": "19 Dec \u00b7 08:31 AM"
   },
   {
    "ts": 1797631433.0,
@@ -646,6 +617,7 @@
   "FXStreet: HTTP Error 403: Forbidden",
   "article: 1/10 no body",
   "ff-tweets https://www.forexfactory.com/rss: HTTP Error 403: Forbidden",
-  "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden"
+  "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden",
+  "ff-tweets google-news: HTTP Error 429: Too Many Requests"
  ]
 }
