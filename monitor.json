@@ -1,14 +1,13 @@
 {
- "updated": "19-12-2026 17:46 PKT",
+ "updated": "19-12-2026 18:01 PKT",
  "gold": {
-  "price": 3654.03,
-  "open": 3656.36,
+  "price": 3654.06,
+  "open": 3656.3,
   "high": 3663.24,
   "low": 3628.54,
   "chg": -0.06,
   "src": "XAUUSD Spot",
   "spark": [
-   3654.03,
    3653.96,
    3654.06,
    3654.07,
@@ -55,7 +54,8 @@
    3654.03,
    3654.07,
    3654.01,
-   3654.03
+   3653.96,
+   3654.06
   ]
  },
  "markets": [
@@ -261,10 +261,9 @@
   },
   {
    "name": "Ethereum",
-   "price": 1560.49,
-   "chg": 3.03,
+   "price": 1562.12,
+   "chg": 3.14,
    "spark": [
-    1445.88,
     1477.37,
     1465.33,
     1479.23,
@@ -311,15 +310,15 @@
     1567.09,
     1568.47,
     1562.19,
-    1560.49
+    1561.79,
+    1562.12
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 47160.2,
-   "chg": 3.19,
+   "price": 47187.9,
+   "chg": 3.26,
    "spark": [
-    45508.9,
     45956.4,
     45478.3,
     45722.9,
@@ -366,7 +365,8 @@
     47038.2,
     47131.2,
     47188.8,
-    47160.2
+    47166.9,
+    47195.1
    ]
   }
  ],
@@ -423,11 +423,11 @@
  "cal_mode": "past",
  "news": [
   {
-   "ts": 1797684410.959893,
+   "ts": 1797685307.845142,
    "title": "Gold drops about 2% for the week as dollar surges on reinforced Fed rate hike bets",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-prices-hold-gains-as-dollar-rally-stalls-tech-stocks-revive-risk-appetite-5094025",
-   "t": "19 Dec \u00b7 05:46 PM"
+   "t": "19 Dec \u00b7 06:01 PM"
   },
   {
    "ts": 1797631433.0,
@@ -643,6 +643,7 @@
   "FXStreet: HTTP Error 403: Forbidden",
   "article: 1/10 no body",
   "ff-tweets https://www.forexfactory.com/rss: HTTP Error 403: Forbidden",
-  "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden"
+  "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden",
+  "ff-tweets google-news: HTTP Error 429: Too Many Requests"
  ]
 }
