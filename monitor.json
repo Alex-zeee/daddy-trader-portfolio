@@ -1,14 +1,13 @@
 {
- "updated": "20-12-2026 17:31 PKT",
+ "updated": "20-12-2026 17:46 PKT",
  "gold": {
-  "price": 3653.96,
+  "price": 3654.03,
   "open": 3653.99,
   "high": 3654.15,
   "low": 3653.93,
-  "chg": -0.0,
+  "chg": 0.0,
   "src": "XAUUSD Spot",
   "spark": [
-   3654.07,
    3654.02,
    3653.96,
    3654.06,
@@ -55,7 +54,8 @@
    3653.96,
    3654.04,
    3654.07,
-   3653.96
+   3654.01,
+   3654.03
   ]
  },
  "markets": [
@@ -114,30 +114,32 @@
    ]
   },
   {
-   "name": "Oil WTI",
-   "price": 80.69,
-   "chg": -1.01,
+   "name": "US 10Y Yield",
+   "price": 4.979,
+   "chg": 0.16,
    "spark": [
-    83.98,
-    80.17,
-    82.05,
-    83.68,
-    83.08,
-    82.4,
-    86.41,
-    86.99,
-    84.36,
-    83.15,
-    81.59,
-    82.29,
-    82.01,
-    81.91,
-    77.2,
-    77.52,
-    76.08,
-    78.34,
-    81.51,
-    80.69
+    5.066,
+    5.052,
+    4.912,
+    4.918,
+    4.904,
+    4.848,
+    4.936,
+    4.923,
+    5.054,
+    5.076,
+    5.076,
+    5.022,
+    5.004,
+    5.004,
+    4.937,
+    4.929,
+    4.883,
+    4.859,
+    4.839,
+    4.895,
+    4.971,
+    4.979
    ]
   },
   {
@@ -229,8 +231,8 @@
   },
   {
    "name": "Ethereum",
-   "price": 1552.85,
-   "chg": -0.65,
+   "price": 1553.54,
+   "chg": -0.6,
    "spark": [
     1425.78,
     1460.67,
@@ -279,13 +281,13 @@
     1548.56,
     1546.5,
     1551.19,
-    1552.85
+    1553.76
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 46497.3,
-   "chg": -1.15,
+   "price": 46471.7,
+   "chg": -1.21,
    "spark": [
     44053.2,
     44727.0,
@@ -334,7 +336,7 @@
     46439.9,
     46354.0,
     46468.4,
-    46497.3
+    46471.7
    ]
   }
  ],
@@ -375,11 +377,11 @@
  "cal_mode": "upcoming",
  "news": [
   {
-   "ts": 1797769904.104637,
+   "ts": 1797770802.478385,
    "title": "Gold drops about 2% for the week as dollar surges on reinforced Fed rate hike bets",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-prices-hold-gains-as-dollar-rally-stalls-tech-stocks-revive-risk-appetite-5094025",
-   "t": "20 Dec \u00b7 05:31 PM"
+   "t": "20 Dec \u00b7 05:46 PM"
   },
   {
    "ts": 1797631433.0,
@@ -601,7 +603,6 @@
   "FXStreet: HTTP Error 403: Forbidden",
   "article: 1/10 no body",
   "ff-tweets https://www.forexfactory.com/rss: HTTP Error 403: Forbidden",
-  "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden",
-  "ff-tweets google-news: HTTP Error 429: Too Many Requests"
+  "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden"
  ]
 }
