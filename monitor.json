@@ -1,14 +1,13 @@
 {
- "updated": "20-12-2026 10:31 PKT",
+ "updated": "20-12-2026 10:46 PKT",
  "gold": {
-  "price": 3654.04,
+  "price": 3654.06,
   "open": 3653.98,
   "high": 3654.62,
   "low": 3652.57,
   "chg": 0.0,
   "src": "XAUUSD Spot",
   "spark": [
-   3654.02,
    3653.96,
    3654.05,
    3654.07,
@@ -55,7 +54,8 @@
    3654.04,
    3654.06,
    3654.03,
-   3654.04
+   3653.96,
+   3654.06
   ]
  },
  "markets": [
@@ -258,8 +258,8 @@
   },
   {
    "name": "Ethereum",
-   "price": 1539.76,
-   "chg": -1.48,
+   "price": 1542.7,
+   "chg": -1.3,
    "spark": [
     1427.95,
     1429.75,
@@ -308,13 +308,13 @@
     1549.51,
     1547.84,
     1543.5,
-    1539.76
+    1542.7
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 46332.8,
-   "chg": -1.5,
+   "price": 46378.7,
+   "chg": -1.41,
    "spark": [
     44785.4,
     44771.5,
@@ -363,68 +363,52 @@
     46628.9,
     46472.6,
     46359.3,
-    46332.8
+    46378.7
    ]
   }
  ],
  "calendar": [
   {
-   "ts": 1797341400.0,
-   "t": "Tue 15 Dec \u00b7 06:30 PM",
-   "title": "PPI m/m",
+   "ts": 1797951600.0,
+   "t": "Tue 22 Dec \u00b7 08:00 PM",
+   "title": "CB Consumer Confidence",
+   "impact": "Medium",
+   "forecast": "101.6",
+   "previous": "103.3"
+  },
+  {
+   "ts": 1798032600.0,
+   "t": "Wed 23 Dec \u00b7 06:30 PM",
+   "title": "Core PCE Price Index m/m",
    "impact": "High",
-   "forecast": "-0.1%",
+   "forecast": "0.2%",
    "previous": "0.3%"
   },
   {
-   "ts": 1797427800.0,
-   "t": "Wed 16 Dec \u00b7 06:30 PM",
-   "title": "Core Retail Sales m/m",
+   "ts": 1798032600.0,
+   "t": "Wed 23 Dec \u00b7 06:30 PM",
+   "title": "Final GDP q/q",
    "impact": "High",
-   "forecast": "-0.1%",
-   "previous": "0.6%"
+   "forecast": "4.3%",
+   "previous": "4.3%"
   },
   {
-   "ts": 1797427800.0,
-   "t": "Wed 16 Dec \u00b7 06:30 PM",
-   "title": "Retail Sales m/m",
-   "impact": "High",
-   "forecast": "0.0%",
-   "previous": "0.2%"
-  },
-  {
-   "ts": 1797514200.0,
-   "t": "Thu 17 Dec \u00b7 06:30 PM",
-   "title": "Philly Fed Manufacturing Index",
+   "ts": 1798032600.0,
+   "t": "Wed 23 Dec \u00b7 06:30 PM",
+   "title": "Final GDP Price Index q/q",
    "impact": "Medium",
-   "forecast": "12.3",
-   "previous": "6.3"
-  },
-  {
-   "ts": 1797606000.0,
-   "t": "Fri 18 Dec \u00b7 08:00 PM",
-   "title": "Revised UoM Consumer Sentiment",
-   "impact": "Medium",
-   "forecast": "55.8",
-   "previous": "55.7"
-  },
-  {
-   "ts": 1797606000.0,
-   "t": "Fri 18 Dec \u00b7 08:00 PM",
-   "title": "Revised UoM Inflation Expectations",
-   "impact": "Medium",
-   "forecast": "",
-   "previous": "3.5%"
+   "forecast": "1.9%",
+   "previous": "1.9%"
   }
  ],
- "cal_mode": "past",
+ "cal_mode": "upcoming",
  "news": [
   {
-   "ts": 1797744707.286585,
+   "ts": 1797745609.655641,
    "title": "Gold drops about 2% for the week as dollar surges on reinforced Fed rate hike bets",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-prices-hold-gains-as-dollar-rally-stalls-tech-stocks-revive-risk-appetite-5094025",
-   "t": "20 Dec \u00b7 10:31 AM"
+   "t": "20 Dec \u00b7 10:46 AM"
   },
   {
    "ts": 1797631433.0,
