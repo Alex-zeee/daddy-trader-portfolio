@@ -1,14 +1,13 @@
 {
- "updated": "21-12-2026 12:57 PKT",
+ "updated": "21-12-2026 13:01 PKT",
  "gold": {
-  "price": 3652.12,
+  "price": 3650.05,
   "open": 3653.98,
   "high": 3687.86,
   "low": 3643.7,
-  "chg": -0.05,
+  "chg": -0.11,
   "src": "XAUUSD Spot",
   "spark": [
-   3653.96,
    3654.07,
    3653.1,
    3654.07,
@@ -55,14 +54,15 @@
    3650.77,
    3651.72,
    3652.07,
-   3652.12
+   3649.62,
+   3650.05
   ]
  },
  "markets": [
   {
    "name": "Silver (fut)",
-   "price": 43.03,
-   "chg": 0.66,
+   "price": 43.045,
+   "chg": 0.7,
    "spark": [
     43.147,
     40.76,
@@ -83,12 +83,12 @@
     41.381,
     43.322,
     42.746,
-    43.03
+    43.045
    ]
   },
   {
    "name": "Dollar Index",
-   "price": 106.333,
+   "price": 106.328,
    "chg": 0.04,
    "spark": [
     104.32,
@@ -110,13 +110,13 @@
     106.62,
     106.05,
     106.29,
-    106.333
+    106.328
    ]
   },
   {
    "name": "Oil WTI",
-   "price": 80.48,
-   "chg": -0.95,
+   "price": 80.46,
+   "chg": -0.97,
    "spark": [
     80.17,
     82.05,
@@ -137,7 +137,7 @@
     78.34,
     81.51,
     81.25,
-    80.48
+    80.46
    ]
   },
   {
@@ -171,8 +171,8 @@
   },
   {
    "name": "EUR/USD",
-   "price": 1.0681,
-   "chg": -0.46,
+   "price": 1.0677,
+   "chg": -0.5,
    "spark": [
     1.0972,
     1.0908,
@@ -194,13 +194,13 @@
     1.076,
     1.0672,
     1.0731,
-    1.0681
+    1.0677
    ]
   },
   {
    "name": "GBP/USD",
-   "price": 1.2767,
-   "chg": -0.2,
+   "price": 1.2765,
+   "chg": -0.22,
    "spark": [
     1.3095,
     1.3035,
@@ -222,12 +222,12 @@
     1.2841,
     1.276,
     1.2792,
-    1.2767
+    1.2765
    ]
   },
   {
    "name": "USD/JPY",
-   "price": 161.732,
+   "price": 161.742,
    "chg": 0.15,
    "spark": [
     158.931,
@@ -250,15 +250,14 @@
     161.793,
     162.144,
     161.496,
-    161.732
+    161.742
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1522.05,
-   "chg": -1.19,
+   "price": 1520.17,
+   "chg": -1.31,
    "spark": [
-    1567.18,
     1567.09,
     1568.47,
     1562.19,
@@ -305,15 +304,15 @@
     1508.8,
     1513.22,
     1517.47,
-    1522.05
+    1522.76,
+    1520.17
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 45935.0,
-   "chg": -1.01,
+   "price": 45902.6,
+   "chg": -1.08,
    "spark": [
-    46992.9,
     47038.2,
     47131.2,
     47188.8,
@@ -360,7 +359,8 @@
     45650.5,
     45733.9,
     45832.0,
-    45935.0
+    45939.1,
+    45902.6
    ]
   }
  ],
@@ -401,18 +401,18 @@
  "cal_mode": "upcoming",
  "news": [
   {
-   "ts": 1797839875.47734,
+   "ts": 1797840108.231405,
    "title": "Oil holds gains as Iran tanker attacks fuel supply disruption concerns",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/oil-rises-as-iran-tanker-attacks-fuel-supply-disruption-concerns-5097436",
-   "t": "21 Dec \u00b7 12:57 PM"
+   "t": "21 Dec \u00b7 01:01 PM"
   },
   {
-   "ts": 1797839875.47734,
+   "ts": 1797840108.231405,
    "title": "Gold edges higher as traders await U.S. inflation data, assess dollar strength",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-edges-higher-as-traders-await-us-inflation-data-assess-dollar-strength-5097375",
-   "t": "21 Dec \u00b7 12:57 PM"
+   "t": "21 Dec \u00b7 01:01 PM"
   },
   {
    "ts": 1797836230.0,
@@ -598,6 +598,7 @@
   "FXStreet: HTTP Error 403: Forbidden",
   "article: 2/10 no body",
   "ff-tweets https://www.forexfactory.com/rss: HTTP Error 403: Forbidden",
-  "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden"
+  "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden",
+  "ff-tweets google-news: HTTP Error 429: Too Many Requests"
  ]
 }
