@@ -1,14 +1,13 @@
 {
- "updated": "21-12-2026 20:31 PKT",
+ "updated": "21-12-2026 20:46 PKT",
  "gold": {
-  "price": 3618.08,
+  "price": 3623.75,
   "open": 3656.08,
   "high": 3687.86,
   "low": 3615.07,
-  "chg": -1.04,
+  "chg": -0.88,
   "src": "XAUUSD Spot",
   "spark": [
-   3657.29,
    3655.48,
    3656.73,
    3665.53,
@@ -55,14 +54,15 @@
    3626.43,
    3621.07,
    3618.18,
-   3618.08
+   3623.13,
+   3623.75
   ]
  },
  "markets": [
   {
    "name": "Silver (fut)",
-   "price": 42.21,
-   "chg": -1.25,
+   "price": 42.245,
+   "chg": -1.17,
    "spark": [
     43.147,
     40.76,
@@ -83,13 +83,13 @@
     41.381,
     43.322,
     42.746,
-    42.21
+    42.245
    ]
   },
   {
    "name": "Dollar Index",
-   "price": 106.143,
-   "chg": -0.14,
+   "price": 106.13,
+   "chg": -0.15,
    "spark": [
     104.32,
     103.81,
@@ -110,13 +110,13 @@
     106.62,
     106.05,
     106.29,
-    106.143
+    106.13
    ]
   },
   {
    "name": "Oil WTI",
-   "price": 81.84,
-   "chg": 0.73,
+   "price": 81.62,
+   "chg": 0.46,
    "spark": [
     80.17,
     82.05,
@@ -137,13 +137,13 @@
     78.34,
     81.51,
     81.25,
-    81.84
+    81.62
    ]
   },
   {
    "name": "US 10Y Yield",
-   "price": 5.024,
-   "chg": 0.9,
+   "price": 5.022,
+   "chg": 0.86,
    "spark": [
     4.918,
     4.904,
@@ -164,13 +164,13 @@
     4.895,
     4.971,
     4.979,
-    5.024
+    5.022
    ]
   },
   {
    "name": "EUR/USD",
-   "price": 1.0708,
-   "chg": -0.21,
+   "price": 1.0712,
+   "chg": -0.17,
    "spark": [
     1.0972,
     1.0908,
@@ -192,13 +192,13 @@
     1.076,
     1.0672,
     1.0731,
-    1.0708
+    1.0712
    ]
   },
   {
    "name": "GBP/USD",
-   "price": 1.2782,
-   "chg": -0.08,
+   "price": 1.2779,
+   "chg": -0.1,
    "spark": [
     1.3095,
     1.3035,
@@ -220,13 +220,13 @@
     1.2841,
     1.276,
     1.2792,
-    1.2782
+    1.2779
    ]
   },
   {
    "name": "USD/JPY",
-   "price": 161.734,
-   "chg": 0.15,
+   "price": 161.653,
+   "chg": 0.1,
    "spark": [
     158.931,
     159.009,
@@ -248,13 +248,13 @@
     161.793,
     162.144,
     161.496,
-    161.734
+    161.653
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1474.64,
-   "chg": -4.27,
+   "price": 1477.26,
+   "chg": -4.1,
    "spark": [
     1561.09,
     1542.52,
@@ -303,13 +303,13 @@
     1485.58,
     1490.88,
     1477.66,
-    1474.64
+    1477.26
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 44960.8,
-   "chg": -3.11,
+   "price": 45105.9,
+   "chg": -2.8,
    "spark": [
     47140.3,
     46802.4,
@@ -358,7 +358,7 @@
     45013.7,
     45125.1,
     45026.7,
-    44960.8
+    45106.0
    ]
   }
  ],
@@ -399,11 +399,11 @@
  "cal_mode": "upcoming",
  "news": [
   {
-   "ts": 1797867113.918781,
+   "ts": 1797868015.946897,
    "title": "Gold dips ahead of fresh U.S. inflation data; hawkish Fed outlook in focus",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-edges-higher-as-traders-await-us-inflation-data-assess-dollar-strength-5097375",
-   "t": "21 Dec \u00b7 08:31 PM"
+   "t": "21 Dec \u00b7 08:46 PM"
   },
   {
    "ts": 1797863628.0,
@@ -635,7 +635,6 @@
   "FXStreet: HTTP Error 403: Forbidden",
   "article: 1/10 no body",
   "ff-tweets https://www.forexfactory.com/rss: HTTP Error 403: Forbidden",
-  "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden",
-  "ff-tweets google-news: HTTP Error 429: Too Many Requests"
+  "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden"
  ]
 }
