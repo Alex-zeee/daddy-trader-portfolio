@@ -1,14 +1,13 @@
 {
- "updated": "21-12-2026 07:01 PKT",
+ "updated": "21-12-2026 07:16 PKT",
  "gold": {
-  "price": 3670.25,
+  "price": 3662.17,
   "open": 3653.98,
   "high": 3687.86,
   "low": 3652.97,
-  "chg": 0.45,
+  "chg": 0.22,
   "src": "XAUUSD Spot",
   "spark": [
-   3656.11,
    3656.05,
    3656.15,
    3656.16,
@@ -55,14 +54,15 @@
    3669.09,
    3669.5,
    3670.53,
-   3670.25
+   3664.34,
+   3662.17
   ]
  },
  "markets": [
   {
    "name": "Silver (fut)",
-   "price": 43.455,
-   "chg": 1.66,
+   "price": 43.32,
+   "chg": 1.34,
    "spark": [
     41.035,
     43.147,
@@ -84,13 +84,13 @@
     41.381,
     43.322,
     42.746,
-    43.455
+    43.32
    ]
   },
   {
    "name": "Dollar Index",
-   "price": 106.245,
-   "chg": -0.04,
+   "price": 106.275,
+   "chg": -0.01,
    "spark": [
     103.81,
     104.32,
@@ -112,13 +112,13 @@
     106.62,
     106.05,
     106.29,
-    106.245
+    106.275
    ]
   },
   {
    "name": "Oil WTI",
-   "price": 81.39,
-   "chg": 0.17,
+   "price": 81.28,
+   "chg": 0.04,
    "spark": [
     83.98,
     80.17,
@@ -140,7 +140,7 @@
     78.34,
     81.51,
     81.25,
-    81.39
+    81.28
    ]
   },
   {
@@ -173,37 +173,9 @@
    ]
   },
   {
-   "name": "EUR/USD",
-   "price": 1.0691,
-   "chg": -0.37,
-   "spark": [
-    1.0972,
-    1.0908,
-    1.0962,
-    1.097,
-    1.0972,
-    1.0933,
-    1.0883,
-    1.0858,
-    1.0844,
-    1.0813,
-    1.0822,
-    1.0871,
-    1.0866,
-    1.0892,
-    1.0762,
-    1.0785,
-    1.0743,
-    1.076,
-    1.0672,
-    1.0731,
-    1.0691
-   ]
-  },
-  {
    "name": "GBP/USD",
-   "price": 1.2789,
-   "chg": -0.03,
+   "price": 1.2786,
+   "chg": -0.05,
    "spark": [
     1.3095,
     1.3035,
@@ -225,12 +197,12 @@
     1.2841,
     1.276,
     1.2792,
-    1.2789
+    1.2786
    ]
   },
   {
    "name": "USD/JPY",
-   "price": 161.716,
+   "price": 161.717,
    "chg": 0.14,
    "spark": [
     158.931,
@@ -253,13 +225,13 @@
     161.793,
     162.144,
     161.496,
-    161.716
+    161.717
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1518.01,
-   "chg": -1.45,
+   "price": 1517.72,
+   "chg": -1.47,
    "spark": [
     1557.05,
     1554.89,
@@ -308,13 +280,13 @@
     1540.48,
     1522.0,
     1518.17,
-    1518.01
+    1517.72
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 46061.6,
-   "chg": -0.74,
+   "price": 46122.2,
+   "chg": -0.61,
    "spark": [
     46893.3,
     46861.6,
@@ -363,7 +335,7 @@
     46404.9,
     45956.8,
     46054.8,
-    46061.6
+    46122.2
    ]
   }
  ],
@@ -404,18 +376,29 @@
  "cal_mode": "upcoming",
  "news": [
   {
-   "ts": 1797818510.413542,
+   "ts": 1797819405.912398,
    "title": "Gold edges higher as traders await U.S. inflation data, assess dollar strength",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-edges-higher-as-traders-await-us-inflation-data-assess-dollar-strength-5097375",
-   "t": "21 Dec \u00b7 07:01 AM"
+   "t": "21 Dec \u00b7 07:16 AM"
   },
   {
-   "ts": 1797818510.413542,
+   "ts": 1797819405.912398,
    "title": "Gold drops about 2% for the week as dollar surges on reinforced Fed rate hike bets",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-prices-hold-gains-as-dollar-rally-stalls-tech-stocks-revive-risk-appetite-5094025",
-   "t": "21 Dec \u00b7 07:01 AM"
+   "t": "21 Dec \u00b7 07:16 AM"
+  },
+  {
+   "ts": 1797815881.0,
+   "title": "PBOC sets USD/ CNY reference rate for today at 6.7083 (vs. estimate at 6.7104)",
+   "src": "investingLive",
+   "link": "https://investinglive.com/central-banks/pboc-sets-usd-cny-reference-rate-for-today-at-6-7083-vs-estimate-at-6-7104/",
+   "t": "21 Dec \u00b7 06:18 AM",
+   "body": [
+    "The PBOC allows the yuan to fluctuate within a +/- 2% range, around this reference rate. More here.",
+    "PBOC injects 396 billion yuan of overnight reverse repurchase operations, rate 1.25%"
+   ]
   },
   {
    "ts": 1797812382.0,
@@ -546,27 +529,6 @@
     "If the buyers can accomplish both, there could be increased upside momentum with the following targets in focus:",
     "0.5468 \u2013 Lower extreme of the old floor on the weekly chart."
    ]
-  },
-  {
-   "ts": 1797566283.0,
-   "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
-   "src": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
-   "t": "18 Dec \u00b7 08:58 AM",
-   "body": [
-    "The Bank of Japan raised its policy rate by 25 basis points to a 31-year high of 1.5%, as core inflation hit its highest level in a year. The vote to hike was 7-2 in favor, with board members Torichiro Asada and Ayano Sato dissenting.",
-    "The widely expected rate hike came as Japan's core inflation rose to 2.6% in November and high oil prices continued to feed through to durable goods in the country.",
-    "The inflation figure was in line with forecasts, while headline inflation climbed to 2.5% from 2.3%. The so called \"core-core\" inflation metric \u2014 which excludes fresh food and energy \u2014 held steady at 2.2%.",
-    "The BOJ said that CPI has been rising as upward pressure on business transactions spread to consumer prices and companies continue to pass on wage increases to selling prices.",
-    "Energy prices jumped 7.7% year on year, appearing to be the largest inflation driver. Durable goods prices climbed 4.3% year on year, their fastest increase since June 2023.",
-    "The high energy inflation also fed through to fuel and utilities bills, which saw a jump of 8.9% from 3.4% in the previous month.",
-    "In a statement, the Bank of Japan flagged developments in the Middle East, rising demand tied to artificial intelligence and shifts in exchange rates as risks to its inflation outlook, which is expected to deviate beyond its 2% target.",
-    "The yen is currently hovering around 161 to the dollar, in what some experts have said is \"intervention territory for Tokyo.\"",
-    "\"The BOJ's challenge is no longer simply bringing inflation to 2%, but preventing it from moving materially beyond that level as a weaker yen and the global AI boom reshape Japan's inflation outlook,\" said Krishna Bhimavarapu, APAC Economist at State Street Investment Management. \"Today's hike to 1.5% reinforces that shift.\"",
-    "Following the decision, the Nikkei 225 was up 1.17%, while the yen strengthened to 161.06 against the greenback. The 10-year yields for Japanese Government Bonds crept up 4.7 basis points to 2.707%.",
-    "\"The Bank of Japan is likely to continue to gradually raise interest rates in 2027 until it reaches a level it considers to be neutral,\" said Sam Jochim, an economist at Swiss asset management firm EFG International.",
-    "Jochim said that a 2% policy rate is a \"natural place\" for the BOJ to pause and take stock of its policy normalization, projecting that two rate hikes in the first half of 2027 are likely before a pause."
-   ]
   }
  ],
  "tweets": [
@@ -615,7 +577,6 @@
   "FXStreet: HTTP Error 403: Forbidden",
   "article: 2/10 no body",
   "ff-tweets https://www.forexfactory.com/rss: HTTP Error 403: Forbidden",
-  "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden",
-  "ff-tweets google-news: HTTP Error 429: Too Many Requests"
+  "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden"
  ]
 }
