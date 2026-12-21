@@ -1,14 +1,13 @@
 {
- "updated": "21-12-2026 08:16 PKT",
+ "updated": "21-12-2026 08:32 PKT",
  "gold": {
-  "price": 3647.7,
+  "price": 3649.57,
   "open": 3653.98,
   "high": 3687.86,
-  "low": 3645.24,
-  "chg": -0.17,
+  "low": 3643.7,
+  "chg": -0.12,
   "src": "XAUUSD Spot",
   "spark": [
-   3656.05,
    3656.16,
    3656.16,
    3656.13,
@@ -55,14 +54,15 @@
    3647.3,
    3651.04,
    3648.44,
-   3647.7
+   3648.53,
+   3649.57
   ]
  },
  "markets": [
   {
    "name": "Silver (fut)",
-   "price": 43.11,
-   "chg": 0.85,
+   "price": 43.055,
+   "chg": 0.72,
    "spark": [
     41.035,
     43.147,
@@ -84,13 +84,41 @@
     41.381,
     43.322,
     42.746,
-    43.11
+    43.055
+   ]
+  },
+  {
+   "name": "Dollar Index",
+   "price": 106.34,
+   "chg": 0.05,
+   "spark": [
+    103.81,
+    104.32,
+    103.81,
+    103.67,
+    104.01,
+    104.39,
+    104.72,
+    104.84,
+    105.04,
+    104.9,
+    104.64,
+    104.74,
+    104.65,
+    105.67,
+    105.51,
+    105.92,
+    105.72,
+    106.62,
+    106.05,
+    106.29,
+    106.34
    ]
   },
   {
    "name": "Oil WTI",
-   "price": 81.08,
-   "chg": -0.21,
+   "price": 80.96,
+   "chg": -0.36,
    "spark": [
     83.98,
     80.17,
@@ -112,7 +140,7 @@
     78.34,
     81.51,
     81.25,
-    81.08
+    80.96
    ]
   },
   {
@@ -146,8 +174,8 @@
   },
   {
    "name": "EUR/USD",
-   "price": 1.0683,
-   "chg": -0.45,
+   "price": 1.0688,
+   "chg": -0.39,
    "spark": [
     1.0972,
     1.0908,
@@ -169,13 +197,13 @@
     1.076,
     1.0672,
     1.0731,
-    1.0683
+    1.0688
    ]
   },
   {
    "name": "GBP/USD",
-   "price": 1.2776,
-   "chg": -0.12,
+   "price": 1.2782,
+   "chg": -0.08,
    "spark": [
     1.3095,
     1.3035,
@@ -197,13 +225,13 @@
     1.2841,
     1.276,
     1.2792,
-    1.2776
+    1.2782
    ]
   },
   {
    "name": "USD/JPY",
-   "price": 161.777,
-   "chg": 0.17,
+   "price": 161.734,
+   "chg": 0.15,
    "spark": [
     158.931,
     159.009,
@@ -225,13 +253,13 @@
     161.793,
     162.144,
     161.496,
-    161.777
+    161.734
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1507.33,
-   "chg": -2.15,
+   "price": 1505.45,
+   "chg": -2.27,
    "spark": [
     1554.89,
     1565.91,
@@ -280,13 +308,13 @@
     1522.0,
     1518.17,
     1497.07,
-    1507.33
+    1505.46
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 45734.5,
-   "chg": -1.44,
+   "price": 45657.7,
+   "chg": -1.61,
    "spark": [
     46861.6,
     47007.1,
@@ -335,7 +363,7 @@
     45956.8,
     46054.8,
     45609.4,
-    45734.5
+    45657.7
    ]
   }
  ],
@@ -376,18 +404,18 @@
  "cal_mode": "upcoming",
  "news": [
   {
-   "ts": 1797823009.966416,
+   "ts": 1797823922.688416,
+   "title": "Oil rises as Iran tanker attacks fuel supply disruption concerns",
+   "src": "Investing.com",
+   "link": "https://www.investing.com/news/commodities-news/oil-rises-as-iran-tanker-attacks-fuel-supply-disruption-concerns-5097436",
+   "t": "21 Dec \u00b7 08:32 AM"
+  },
+  {
+   "ts": 1797823922.688416,
    "title": "Gold edges higher as traders await U.S. inflation data, assess dollar strength",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-edges-higher-as-traders-await-us-inflation-data-assess-dollar-strength-5097375",
-   "t": "21 Dec \u00b7 08:16 AM"
-  },
-  {
-   "ts": 1797823009.966416,
-   "title": "Gold drops about 2% for the week as dollar surges on reinforced Fed rate hike bets",
-   "src": "Investing.com",
-   "link": "https://www.investing.com/news/commodities-news/gold-prices-hold-gains-as-dollar-rally-stalls-tech-stocks-revive-risk-appetite-5094025",
-   "t": "21 Dec \u00b7 08:16 AM"
+   "t": "21 Dec \u00b7 08:32 AM"
   },
   {
    "ts": 1797820375.0,
@@ -522,6 +550,12 @@
  ],
  "tweets": [
   {
+   "ts": 1797817500.0,
+   "title": "China holds lending rates for 19th month, but the overnight rate is now the one to watch",
+   "src": "ForexFactory",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOY0IyRGdaeW9PSndSNnJiRTl1blYtWW96N1N6R2t1ZGVtQnl0ajNUZUFmSjBlZzhuaktyWi1DWkJNYlBjUy01RGc4T2huX2VBV3l3N1lZcW5HamxEUzh4Q0VENjBKeTJzMU11R2NjeEc3RUtXWDVHLUZOZ2RmZF95QmRBLUNwNUhVSl9OWXMtQdIBlAFBVV95cUxNTUpUVWF5UWlLdEdLeHpJemVzYjE3dVNCTVBjeDZlRUxmNFVlcTNPQlJibjlVTGlXTHg2ZHk4aTl3bmNLZWh6MVR0OXlXQW01OUd5RXVjdS1qbmZTOFREbUtJV3JYeHQ1S3RxdC1fR21DS1E5b0NEa21LU1JpVkgzVE9DUnlrNTQ5YVRDQjExcHVsTmFM?oc=5"
+  },
+  {
    "ts": 1797813153.0,
    "title": "AU Financial Aggregates November 2026",
    "src": "ForexFactory",
@@ -550,12 +584,6 @@
    "title": "the price action ribbon",
    "src": "ForexFactory",
    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBibFNVMEphTTRkYnFJZmQyNnRzT2JOVDhHeXhwN3N1RFMwWHBVaDVZSGZSd3oyYlBfdGR2OGpTVkRTbnQxb1czSEdidW41eEhhNEVieWxaNERUZVZGQkE?oc=5"
-  },
-  {
-   "ts": 1797630300.0,
-   "title": "ECB\u2019s Demarco: No Scenario Examined Saw Inflation Returning to Target in Timely Manner Without Rate Hike",
-   "src": "ForexFactory",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQT0h6S0psQlBrQzUwZGZRTnZ1T0VZTllfeW0tVFlLVGdlNURFdEpkckUzMGNQVWlMTnFyaVJyMVk1V01Vb005ZHJvOXlWRDdqWjFwTEpfWm9tZTZJMjdsZktLMUNiZXdpNUFiNEYtZHdYRTJRUFU1SUN5MW5oYUtYTWNBbU9uaGI2dGdaSUxjc0FMdTB0YjY1TmNwczlqZF9L0gGmAUFVX3lxTE9sMzRud0VaV0p0YVVRYTN4MzBWZWM0dThnUTc0bGZBcHU3RVFNSF9sTGR4cFZNbzFoTERWME1fQmZOX1RiczkxeVprNHRWanQybmtyUFBtQnNIdUR3UkJEMnVoOEQzcU9YXzVpd0hoLW42cERjbzY0dGpReGREbDdNUmd2WWlsa3h3RGRxS3RrQnFEQmlEd1ZGUWV5amt1dFlGRmw3WWc?oc=5"
   }
  ],
  "sentiment": {
