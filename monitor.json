@@ -1,14 +1,13 @@
 {
- "updated": "22-12-2026 22:16 PKT",
+ "updated": "22-12-2026 22:31 PKT",
  "gold": {
-  "price": 3593.41,
-  "open": 3620.32,
+  "price": 3586.19,
+  "open": 3624.22,
   "high": 3630.03,
   "low": 3567.61,
-  "chg": -0.74,
+  "chg": -1.05,
   "src": "XAUUSD Spot",
   "spark": [
-   3600.33,
    3607.51,
    3604.22,
    3600.68,
@@ -55,14 +54,15 @@
    3595.39,
    3596.84,
    3593.63,
-   3593.41
+   3586.56,
+   3586.19
   ]
  },
  "markets": [
   {
    "name": "Silver (fut)",
-   "price": 41.475,
-   "chg": -1.07,
+   "price": 41.3,
+   "chg": -1.49,
    "spark": [
     43.147,
     40.76,
@@ -84,13 +84,13 @@
     43.322,
     42.746,
     41.925,
-    41.475
+    41.3
    ]
   },
   {
    "name": "Dollar Index",
-   "price": 106.137,
-   "chg": -0.02,
+   "price": 106.164,
+   "chg": 0.0,
    "spark": [
     104.32,
     103.81,
@@ -112,7 +112,7 @@
     106.05,
     106.29,
     106.16,
-    106.137
+    106.164
    ]
   },
   {
@@ -145,8 +145,8 @@
   },
   {
    "name": "US 10Y Yield",
-   "price": 5.016,
-   "chg": 0.12,
+   "price": 5.011,
+   "chg": 0.02,
    "spark": [
     4.918,
     4.904,
@@ -168,7 +168,7 @@
     4.971,
     4.979,
     5.01,
-    5.016
+    5.011
    ]
   },
   {
@@ -202,8 +202,8 @@
   },
   {
    "name": "GBP/USD",
-   "price": 1.2783,
-   "chg": -0.01,
+   "price": 1.2781,
+   "chg": -0.02,
    "spark": [
     1.3095,
     1.3035,
@@ -226,13 +226,13 @@
     1.276,
     1.2792,
     1.2783,
-    1.2783
+    1.2781
    ]
   },
   {
    "name": "USD/JPY",
-   "price": 161.673,
-   "chg": -0.01,
+   "price": 161.665,
+   "chg": -0.02,
    "spark": [
     158.931,
     159.009,
@@ -255,13 +255,13 @@
     162.144,
     161.496,
     161.691,
-    161.673
+    161.665
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1465.46,
-   "chg": -1.37,
+   "price": 1459.43,
+   "chg": -1.77,
    "spark": [
     1551.81,
     1553.84,
@@ -310,13 +310,13 @@
     1472.68,
     1474.27,
     1468.3,
-    1465.72
+    1459.43
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 45119.2,
-   "chg": 0.27,
+   "price": 45009.1,
+   "chg": 0.03,
    "spark": [
     46833.4,
     46834.4,
@@ -365,7 +365,7 @@
     45438.8,
     45517.7,
     45319.2,
-    45119.3
+    45009.0
    ]
   }
  ],
@@ -406,32 +406,32 @@
  "cal_mode": "upcoming",
  "news": [
   {
-   "ts": 1797959813.638614,
+   "ts": 1797960711.087245,
    "title": "Gold prices fall as dollar steadies ahead of U.S. inflation data",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-prices-hold-losses-as-rising-oil-prices-fuel-inflation-fed-rate-hike-concern-5099265",
-   "t": "22 Dec \u00b7 10:16 PM"
+   "t": "22 Dec \u00b7 10:31 PM"
   },
   {
-   "ts": 1797959813.638614,
+   "ts": 1797960711.087245,
    "title": "Oil spikes amid Middle East shipping attacks, upcoming Trump-Eisenkot meeting",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/oil-holds-gains-as-middle-east-shipping-attacks-fuel-supply-concerns-5099297",
-   "t": "22 Dec \u00b7 10:16 PM"
+   "t": "22 Dec \u00b7 10:31 PM"
   },
   {
-   "ts": 1797959813.638614,
+   "ts": 1797960711.087245,
    "title": "Trump announces 100% tariff on US anthracite coal imports on national security grounds",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/trump-imposes-100-tariff-on-us-anthracite-coal-imports-5098985",
-   "t": "22 Dec \u00b7 10:16 PM"
+   "t": "22 Dec \u00b7 10:31 PM"
   },
   {
-   "ts": 1797959813.638614,
+   "ts": 1797960711.087245,
    "title": "Gold dips to kick off the week as traders eye upcoming inflation data for Fed cues",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-edges-higher-as-traders-await-us-inflation-data-assess-dollar-strength-5097375",
-   "t": "22 Dec \u00b7 10:16 PM"
+   "t": "22 Dec \u00b7 10:31 PM"
   },
   {
    "ts": 1797956899.0,
@@ -593,6 +593,7 @@
   "FXStreet: HTTP Error 403: Forbidden",
   "article: 4/10 no body",
   "ff-tweets https://www.forexfactory.com/rss: HTTP Error 403: Forbidden",
-  "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden"
+  "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden",
+  "ff-tweets google-news: HTTP Error 429: Too Many Requests"
  ]
 }
