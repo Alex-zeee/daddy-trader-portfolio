@@ -1,14 +1,13 @@
 {
- "updated": "23-12-2026 01:02 PKT",
+ "updated": "23-12-2026 01:16 PKT",
  "gold": {
-  "price": 3594.8,
-  "open": 3614.7,
+  "price": 3591.86,
+  "open": 3614.47,
   "high": 3630.03,
   "low": 3567.61,
-  "chg": -0.55,
+  "chg": -0.63,
   "src": "XAUUSD Spot",
   "spark": [
-   3598.5,
    3595.48,
    3600.82,
    3595.44,
@@ -55,14 +54,15 @@
    3593.97,
    3597.02,
    3596.25,
-   3594.8
+   3592.54,
+   3591.86
   ]
  },
  "markets": [
   {
    "name": "Silver (fut)",
-   "price": 41.54,
-   "chg": -0.92,
+   "price": 41.455,
+   "chg": -1.12,
    "spark": [
     43.147,
     40.76,
@@ -84,13 +84,13 @@
     43.322,
     42.746,
     41.925,
-    41.54
+    41.455
    ]
   },
   {
    "name": "Dollar Index",
-   "price": 106.104,
-   "chg": -0.05,
+   "price": 106.12,
+   "chg": -0.04,
    "spark": [
     104.32,
     103.81,
@@ -112,13 +112,13 @@
     106.05,
     106.29,
     106.16,
-    106.104
+    106.12
    ]
   },
   {
    "name": "Oil WTI",
-   "price": 84.46,
-   "chg": 3.08,
+   "price": 84.42,
+   "chg": 3.03,
    "spark": [
     80.17,
     82.05,
@@ -140,13 +140,13 @@
     81.51,
     81.25,
     81.94,
-    84.46
+    84.42
    ]
   },
   {
    "name": "US 10Y Yield",
-   "price": 5.016,
-   "chg": 0.12,
+   "price": 5.011,
+   "chg": 0.02,
    "spark": [
     4.918,
     4.904,
@@ -168,7 +168,7 @@
     4.971,
     4.979,
     5.01,
-    5.016
+    5.011
    ]
   },
   {
@@ -202,8 +202,8 @@
   },
   {
    "name": "GBP/USD",
-   "price": 1.2794,
-   "chg": 0.08,
+   "price": 1.2796,
+   "chg": 0.1,
    "spark": [
     1.3095,
     1.3035,
@@ -226,13 +226,13 @@
     1.276,
     1.2792,
     1.2783,
-    1.2794
+    1.2796
    ]
   },
   {
    "name": "USD/JPY",
-   "price": 161.679,
-   "chg": -0.01,
+   "price": 161.662,
+   "chg": -0.02,
    "spark": [
     158.931,
     159.009,
@@ -255,13 +255,13 @@
     162.144,
     161.496,
     161.691,
-    161.679
+    161.662
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1481.7,
-   "chg": -0.27,
+   "price": 1478.89,
+   "chg": -0.46,
    "spark": [
     1536.39,
     1524.27,
@@ -310,13 +310,13 @@
     1460.01,
     1474.0,
     1481.55,
-    1481.7
+    1478.89
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 45432.8,
-   "chg": 0.97,
+   "price": 45416.0,
+   "chg": 0.93,
    "spark": [
     46371.4,
     45946.5,
@@ -365,33 +365,58 @@
     45000.0,
     45252.6,
     45388.6,
-    45432.9
+    45416.0
    ]
   }
  ],
- "calendar": [],
- "cal_mode": "past",
+ "calendar": [
+  {
+   "ts": 1798032600.0,
+   "t": "Wed 23 Dec \u00b7 06:30 PM",
+   "title": "Core PCE Price Index m/m",
+   "impact": "High",
+   "forecast": "0.2%",
+   "previous": "0.3%"
+  },
+  {
+   "ts": 1798032600.0,
+   "t": "Wed 23 Dec \u00b7 06:30 PM",
+   "title": "Final GDP q/q",
+   "impact": "High",
+   "forecast": "4.3%",
+   "previous": "4.3%"
+  },
+  {
+   "ts": 1798032600.0,
+   "t": "Wed 23 Dec \u00b7 06:30 PM",
+   "title": "Final GDP Price Index q/q",
+   "impact": "Medium",
+   "forecast": "1.9%",
+   "previous": "1.9%"
+  }
+ ],
+ "cal_mode": "upcoming",
  "news": [
   {
-   "ts": 1797969726.633874,
+   "ts": 1797970610.502547,
    "title": "Gold prices fall as dollar steadies ahead of U.S. inflation data",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-prices-hold-losses-as-rising-oil-prices-fuel-inflation-fed-rate-hike-concern-5099265",
-   "t": "23 Dec \u00b7 01:02 AM"
+   "t": "23 Dec \u00b7 01:16 AM"
   },
   {
-   "ts": 1797969726.633874,
+   "ts": 1797970610.502547,
    "title": "Oil spikes amid Middle East shipping attacks, upcoming Trump-Eisenkot meeting",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/oil-holds-gains-as-middle-east-shipping-attacks-fuel-supply-concerns-5099297",
-   "t": "23 Dec \u00b7 01:02 AM"
+   "t": "23 Dec \u00b7 01:16 AM"
   },
   {
-   "ts": 1797969726.633874,
+   "ts": 1797970610.502547,
    "title": "Trump announces 100% tariff on US anthracite coal imports on national security grounds",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/trump-imposes-100-tariff-on-us-anthracite-coal-imports-5098985",
-   "t": "23 Dec \u00b7 01:02 AM"
+   "t": "23 Dec \u00b7 01:16 AM"
   },
   {
    "ts": 1797962710.0,
@@ -572,7 +597,6 @@
   "label": "Extreme Fear"
  },
  "err": [
-  "cal-thisweek: HTTP Error 429: Too Many Requests",
   "FXStreet: HTTP Error 403: Forbidden",
   "article: 3/10 no body",
   "ff-tweets https://www.forexfactory.com/rss: HTTP Error 403: Forbidden",
