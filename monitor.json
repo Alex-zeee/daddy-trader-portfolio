@@ -1,14 +1,13 @@
 {
- "updated": "22-12-2026 07:46 PKT",
+ "updated": "22-12-2026 08:01 PKT",
  "gold": {
-  "price": 3614.13,
-  "open": 3650.65,
+  "price": 3611.58,
+  "open": 3648.33,
   "high": 3670.13,
   "low": 3604.51,
-  "chg": -1.0,
+  "chg": -1.01,
   "src": "XAUUSD Spot",
   "spark": [
-   3621.07,
    3618.18,
    3623.13,
    3630.52,
@@ -55,14 +54,42 @@
    3613.03,
    3617.27,
    3614.07,
-   3614.13
+   3610.48,
+   3611.58
   ]
  },
  "markets": [
   {
+   "name": "Silver (fut)",
+   "price": 42.075,
+   "chg": -1.57,
+   "spark": [
+    43.147,
+    40.76,
+    40.052,
+    43.167,
+    42.918,
+    42.798,
+    44.237,
+    45.926,
+    45.683,
+    44.634,
+    44.924,
+    45.467,
+    43.903,
+    43.292,
+    41.73,
+    42.938,
+    41.381,
+    43.322,
+    42.746,
+    42.075
+   ]
+  },
+  {
    "name": "Dollar Index",
-   "price": 106.252,
-   "chg": -0.04,
+   "price": 106.277,
+   "chg": -0.01,
    "spark": [
     104.32,
     103.81,
@@ -83,13 +110,13 @@
     106.62,
     106.05,
     106.29,
-    106.252
+    106.277
    ]
   },
   {
    "name": "Oil WTI",
-   "price": 81.5,
-   "chg": 0.31,
+   "price": 81.59,
+   "chg": 0.42,
    "spark": [
     80.17,
     82.05,
@@ -110,7 +137,7 @@
     78.34,
     81.51,
     81.25,
-    81.5
+    81.59
    ]
   },
   {
@@ -142,8 +169,8 @@
   },
   {
    "name": "EUR/USD",
-   "price": 1.0693,
-   "chg": 0.12,
+   "price": 1.0691,
+   "chg": 0.09,
    "spark": [
     1.0972,
     1.0908,
@@ -166,13 +193,13 @@
     1.0672,
     1.0731,
     1.0681,
-    1.0693
+    1.0691
    ]
   },
   {
    "name": "GBP/USD",
-   "price": 1.2756,
-   "chg": -0.21,
+   "price": 1.2755,
+   "chg": -0.22,
    "spark": [
     1.3095,
     1.3035,
@@ -195,12 +222,12 @@
     1.276,
     1.2792,
     1.2783,
-    1.2756
+    1.2755
    ]
   },
   {
    "name": "USD/JPY",
-   "price": 161.751,
+   "price": 161.758,
    "chg": 0.04,
    "spark": [
     158.931,
@@ -224,15 +251,14 @@
     162.144,
     161.496,
     161.691,
-    161.751
+    161.758
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1503.59,
-   "chg": 1.2,
+   "price": 1501.21,
+   "chg": 1.04,
    "spark": [
-    1547.84,
     1543.5,
     1544.32,
     1545.95,
@@ -279,15 +305,15 @@
     1485.48,
     1484.15,
     1486.53,
-    1503.59
+    1502.53,
+    1501.21
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 45467.9,
-   "chg": 1.04,
+   "price": 45394.6,
+   "chg": 0.88,
    "spark": [
-    46472.6,
     46359.3,
     46430.4,
     46492.6,
@@ -334,7 +360,8 @@
     44995.7,
     44981.8,
     45032.6,
-    45467.9
+    45420.0,
+    45394.6
    ]
   }
  ],
@@ -375,32 +402,55 @@
  "cal_mode": "upcoming",
  "news": [
   {
-   "ts": 1797907610.191008,
+   "ts": 1797908513.9819,
    "title": "Oil holds gains as Middle East shipping attacks fuel supply concerns",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/oil-holds-gains-as-middle-east-shipping-attacks-fuel-supply-concerns-5099297",
-   "t": "22 Dec \u00b7 07:46 AM"
+   "t": "22 Dec \u00b7 08:01 AM"
   },
   {
-   "ts": 1797907610.191008,
+   "ts": 1797908513.9819,
    "title": "Gold prices hold losses as rising oil prices fuel inflation, Fed rate hike concern",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-prices-hold-losses-as-rising-oil-prices-fuel-inflation-fed-rate-hike-concern-5099265",
-   "t": "22 Dec \u00b7 07:46 AM"
+   "t": "22 Dec \u00b7 08:01 AM"
   },
   {
-   "ts": 1797907610.191008,
+   "ts": 1797908513.9819,
    "title": "Trump announces 100% tariff on US anthracite coal imports on national security grounds",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/trump-imposes-100-tariff-on-us-anthracite-coal-imports-5098985",
-   "t": "22 Dec \u00b7 07:46 AM"
+   "t": "22 Dec \u00b7 08:01 AM"
   },
   {
-   "ts": 1797907610.191008,
+   "ts": 1797908513.9819,
    "title": "Gold dips to kick off the week as traders eye upcoming inflation data for Fed cues",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-edges-higher-as-traders-await-us-inflation-data-assess-dollar-strength-5097375",
-   "t": "22 Dec \u00b7 07:46 AM"
+   "t": "22 Dec \u00b7 08:01 AM"
+  },
+  {
+   "ts": 1797907712.0,
+   "title": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
+   "src": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
+   "t": "22 Dec \u00b7 07:48 AM",
+   "body": [
+    "China's relentless bond rally is flashing an ominous signal for the world's second-largest economy: the risk of a prolonged stagnation similar to the one that haunted Japan for decades.",
+    "The yield on China's benchmark 10-year government bond has fallen to record lows of around 1.5%, with some market forecasts pointing to a further decline to 1.2% in 2027. Bond yields move inversely to prices.",
+    "While policymakers elsewhere are grappling with stubborn inflation and economies staring at higher-for-longer interest rates, Beijing faces an almost opposite situation: households unwilling to spend, businesses reluctant to borrow and a protracted property slump that has eroded consumer confidence.",
+    "\"Investors are increasingly pricing an extended period of subdued nominal growth, low inflation and accommodative monetary conditions,\" said Rushabh Amin, senior portfolio manager at Allspring Global Investments.",
+    "China's bond market underscores a growing imbalance in its economy: while its export machine and advanced manufacturing industries have demonstrated resilience, that strength has yet to generate sufficient employment and income growth to revive domestic consumption.",
+    "With households saving rather than spending and businesses reluctant to borrow, banks and institutional investors are increasingly channeling excess liquidity into government bonds, driving yields lower.",
+    "\"Lower yields signal subdued investment demand and weak long-term growth expectations,\" said Zerlina Zeng, head of Asia credit strategy at credit research and data firm CreditSights.",
+    "The relentless decline in Chinese government bond yields has drawn comparisons with Japan's decades of economic stagnation after its asset bubble burst in the early 1990s.",
+    "\"China's struggle with deflation in the past few years triggered significant debate about whether China was headed down the same path as Japan's Lost Decades,\" Lynn Song, ING's chief economist for Greater China, wrote in a report last month.",
+    "Allspring's Amin said \"the comparison with Japan is relevant, particularly given the combination of property-market weakness, demographic challenges, elevated savings and persistent disinflationary pressures,\" though he cautioned against assuming China would necessarily follow the same trajectory.",
+    "Cheap borrowing costs offer Beijing some fiscal breathing room, but their effectiveness in stimulating an economy in which households and businesses are reluctant to take on debt remains limited. Persistently low rates also threaten to squeeze banks' margins, while their growing holdings of longer-dated government bonds leave them vulnerable to a sudden reversal in yields.",
+    "\"The more significant risk is that prolonged weakness in household confidence and private-sector demand becomes self-reinforcing, leaving monetary easing increasingly ineffective without a broader recovery in domestic incomes and consumption,\" Amin said.",
+    "Drawing lessons from Japan's banking crisis, Nomura economists said in research note that waiting for the property market to recover on its own would be insufficient to repair China's damaged balance sheets.",
+    "The Japanese experience showed that \"prolonged economic stagnation can only be overcome when authorities directly force the recognition, audit and structural disposal of non-performing assets,\" they said."
+   ]
   },
   {
    "ts": 1797904087.0,
@@ -486,26 +536,6 @@
     "As a result, the daily fixing is often interpreted as a policy signal rather than just a technical reference point. A stronger-than-expected CNY midpoint is typically read as a sign the PBOC is leaning against depreciation pressure, while a weaker fixing for the CNY can indicate tolerance for a softer currency, often in response to dollar strength or domestic economic headwinds.",
     "In periods of heightened global volatility, such as shifts in US rate expectations, trade tensions or capital flow pressures, the fixing takes on added significance. For investors, it provides insight into Beijing\u2019s currency priorities, balancing competitiveness, capital stability and financial market confidence."
    ]
-  },
-  {
-   "ts": 1797897524.0,
-   "title": "Iran says it fired missiles at US Patriot site in Kuwait, raising oil supply risks",
-   "src": "investingLive",
-   "link": "https://investinglive.com/commodities/iran-says-it-fired-missiles-at-us-patriot-site-in-kuwait-raising-oil-supply-risks/",
-   "t": "22 Dec \u00b7 04:58 AM",
-   "body": [
-    "Oil is the main channel, and thin pre-Christmas trading could exaggerate any move. Traders have tended to fade attacks that don't stop barrels from flowing, so a lasting rally probably needs damage to energy facilities or a clear drop in exports. Freight and insurance costs could rise first, lifting the delivered price of crude for Asian refiners. If oil does push higher, it would add to inflation concerns and Fed rate hike expectations, which has been a headwind for gold and bonds during this war. The Australian dollar and other risk-sensitive currencies would also be vulnerable to a wider escalation.",
-    "Iran said tensions would rise and then, by its own account, fired missiles at a US air defence site in Kuwait, a reminder that the Gulf war isn't confined to tankers.",
-    "Iran's Revolutionary Guards said on Tuesday that they had fired missiles at a US Patriot air defence system in Kuwait, less than a day after Tehran warned that tensions around the Strait of Hormuz would get worse.",
-    "The target was the Ali Al Salem air base, according to the Guards, who called it a response to a US violation of Iranian airspace and a failed incursion near Jask, on Iran's southern coast, Reuters reported. Iran's account has not been independently confirmed.",
-    "Kuwait's army said it was responding to hostile missiles and drones, and sirens sounded across the country. It did not say who was behind the attack or give any details of damage or casualties.",
-    "The base has been a target before. Earlier this month, the Guards said they hit a communications centre there that was used to guide US drones. In late November, a drone attack in Kuwait killed two Italians. Italy and Kuwait blamed Iran, which denied involvement.",
-    "Iran's foreign ministry had set a confrontational tone on Monday. Spokesman Esmaeil Baghaei said Washington was spending heavily to create an impression of normality in the Strait of Hormuz, but that Tehran expected the situation there to escalate. He also promised a decisive response to any attack on Pickaxe Mountain, an underground site near the Natanz nuclear complex. Iran says there are no nuclear facilities there. President Donald Trump has repeatedly suggested that the US could strike it.",
-    "There was a further flashpoint on the same day. A US strike in southern Iraq on Monday targeted Iranian personnel, Axios reported, citing a US official. Iran's consulate in Basra said three Iranians were killed in a vehicle explosion, and Iraq has ordered an investigation.",
-    "For oil markets, the location matters. Kuwait is a major Gulf producer, and its seaborne exports have to pass through Hormuz. There are no reports so far of damage to Kuwaiti oil facilities, but the attack shows that the conflict extends well beyond the shipping lanes. It follows a week in which at least 13 vessels, mostly oil tankers, were attacked in and around the strait, the highest weekly total since the war began in February.",
-    "Brent settled at around $90.60 on Monday, before the Guards' announcement. Prices have climbed from a four-month low near $83 in mid-December, although gains have been limited because most Gulf oil is still reaching buyers.",
-    "The next questions are whether Washington confirms any operation near Jask, whether it responds to the Kuwait attack, and whether energy facilities are drawn in. Further tit-for-tat strikes would add to the risk premium in oil. Evidence that exports are still flowing would help to contain it."
-   ]
   }
  ],
  "tweets": [
@@ -514,6 +544,12 @@
    "title": "Is Nvidia the Central Bank of AI? w/ Andreas Steno & Mikkel Rosenvold",
    "src": "ForexFactory",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNV0tVcjBSSGxzaVU4WXRqSEZXaXRkclJUWWQ5eHN1Q1BSOXJESkJSN3NoOFJwdmY4VjV4MXJPT0VnQmJlWmJBS0FQdmRIUFBvb3BzUFJzeVA2QjRrNlVibHFqaWJrMFB3dDdoQTdBaGVGQi1VWkdFUV9BVTJ4aEFxV19n0gGHAUFVX3lxTE9MMWhOVHVHYU9QakczQ3Fmc2lvT1d6d1ZyOUwtRzBXMUs3cmRQVXBoWjFvN2VmTmxHTkFOUHVJWHQycE1GRFA1TDdlMmdnZnZmQ21BNHJpc3R0azVLNWZHd3RkRkpxTnhZSF9IbFMtX3hzTmNzYjNVdUF3c1VYSjhsZEViTEJrMA?oc=5"
+  },
+  {
+   "ts": 1797877380.0,
+   "title": "The Credit Market Lens: 11 Charts Worth a Thousand Words",
+   "src": "ForexFactory",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRm05cjdiWGViQmJoNDdiZ1k0SXdzdnAzQ25wSlkyWDZfMURLUXZMaGk0T1QtZ1RtWnA0Wmhka1R2YlliQXdBWXdkbG9PR0F6cmV5NUJNcE1kc0xZdmV0ZjcyLW9sZ1BiMlpjR21YVDlvdl9URnI3akxCTlBTMWR2dkhNNmVGbDBXYVHSAY8BQVVfeXFMTzdQUS1KSFRnay1kSU1rYmYwclBJdE85T1VKOE1CZWhOMTIzWWZ2QkEyV29EZjNyR0Z4S3NDQjBMUEMzakxDQ1FCRnp3TzUyRHU3RUJaajdQbkNpT0hpOXQ1RzVZbjZMR3I2OE1kZEluYnlzamVtRUkwdnV1c2JKSzU5ZkpZZHVRY3gtY2FjWUk?oc=5"
   },
   {
    "ts": 1797875488.0,
@@ -538,12 +574,6 @@
    "title": "Week Ahead: Holiday Liquidity Meets Inflation Data | Dec 20 - 26",
    "src": "ForexFactory",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPV1lzQXZldk1aZU1ialNzbmZMRWlhdWVCbmVNY3NCMHVXRG04SXJwV1o4QUZkM1dxX3BfTjJuS05PYkpfVzNFSWpRbk5RRUxhQTFfYV9qOE53MDV4REtpZzVZejFtRG9iX0VpcmpqZkw0UzhCQzVKRVJPX2FKU2gxeWEzT0J1QmRlWHl2N1ZzVXpha2NwaFHSAZsBQVVfeXFMTTd5TDZCN1ZkYld6ZHBESlk2ZVRhUFV1NDBiTmdqRjZiMXJWQVV6Z2V0c0F3bTloakEzTGZ6cFNFanNfZmlqX3BnV3FrakJlT2RhUjVyakFqOUdXZ0FVdzJ6a2Q0UDk2Wkd2OEdPMjdjTVh5eVV1TWdia2NLRS1WTWZpbG44ZjZRLUVNOVg4clNCSWlNZUdzdFlqeEU?oc=5"
-  },
-  {
-   "ts": 1797775386.0,
-   "title": "What will this trade war cost Canadians?",
-   "src": "ForexFactory",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUy0tTGIwWDFoY0s5RnU0cDVvbXY0eGJHUVRhN0gxMHNzNFF4bU9kSUdIUU5zRUNRX1pYVU1VNDBsR3dQY0NwTlFTZERvSjdTOTd2bFc1bmZtMm9FekRveWkzN1hXZGRlRFRzclVCWGRvWV9WNURtZ2hpXzVnamlXZV9UTHFsYllC0gGOAUFVX3lxTE05ZVBZazVZQ1hoZTZUNDl4dnpqeU9DYXZsTGotUy1uOGd0VHhPc001aW9DLWRBVEl2ck9jd3dQSHhSVzBxek9xenZod3lJb2lzZVFXU1FqWnhpNUswLUFOazdtRVBpOUhZSlc3Uk5xaXJXMGs3NnVPMWlFOHBSTEI5N2FORTRsN2R4dTlXSHc?oc=5"
   }
  ],
  "sentiment": {
