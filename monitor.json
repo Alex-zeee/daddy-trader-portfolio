@@ -1,14 +1,13 @@
 {
- "updated": "22-12-2026 19:01 PKT",
+ "updated": "22-12-2026 19:17 PKT",
  "gold": {
-  "price": 3586.18,
-  "open": 3624.15,
+  "price": 3593.5,
+  "open": 3624.57,
   "high": 3635.17,
   "low": 3567.61,
-  "chg": -1.05,
+  "chg": -0.86,
   "src": "XAUUSD Spot",
   "spark": [
-   3617.27,
    3614.07,
    3610.48,
    3618.27,
@@ -55,14 +54,15 @@
    3582.42,
    3581.45,
    3585.09,
-   3586.18
+   3592.44,
+   3593.5
   ]
  },
  "markets": [
   {
    "name": "Silver (fut)",
-   "price": 40.975,
-   "chg": -2.27,
+   "price": 41.045,
+   "chg": -2.1,
    "spark": [
     43.147,
     40.76,
@@ -84,13 +84,13 @@
     43.322,
     42.746,
     41.925,
-    40.975
+    41.045
    ]
   },
   {
    "name": "Dollar Index",
-   "price": 106.115,
-   "chg": -0.04,
+   "price": 106.131,
+   "chg": -0.03,
    "spark": [
     104.32,
     103.81,
@@ -112,13 +112,13 @@
     106.05,
     106.29,
     106.16,
-    106.115
+    106.131
    ]
   },
   {
    "name": "Oil WTI",
-   "price": 84.94,
-   "chg": 3.66,
+   "price": 84.41,
+   "chg": 3.01,
    "spark": [
     80.17,
     82.05,
@@ -140,13 +140,13 @@
     81.51,
     81.25,
     81.94,
-    84.94
+    84.41
    ]
   },
   {
    "name": "US 10Y Yield",
-   "price": 5.024,
-   "chg": 0.28,
+   "price": 5.028,
+   "chg": 0.36,
    "spark": [
     4.918,
     4.904,
@@ -168,13 +168,13 @@
     4.971,
     4.979,
     5.01,
-    5.024
+    5.028
    ]
   },
   {
    "name": "EUR/USD",
-   "price": 1.0697,
-   "chg": 0.16,
+   "price": 1.07,
+   "chg": 0.18,
    "spark": [
     1.0972,
     1.0908,
@@ -197,13 +197,13 @@
     1.0672,
     1.0731,
     1.0681,
-    1.0697
+    1.07
    ]
   },
   {
    "name": "GBP/USD",
-   "price": 1.2797,
-   "chg": 0.11,
+   "price": 1.28,
+   "chg": 0.13,
    "spark": [
     1.3095,
     1.3035,
@@ -226,13 +226,13 @@
     1.276,
     1.2792,
     1.2783,
-    1.2797
+    1.28
    ]
   },
   {
    "name": "USD/JPY",
-   "price": 161.685,
-   "chg": -0.0,
+   "price": 161.632,
+   "chg": -0.04,
    "spark": [
     158.931,
     159.009,
@@ -255,13 +255,13 @@
     162.144,
     161.496,
     161.691,
-    161.685
+    161.632
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1472.41,
-   "chg": -0.9,
+   "price": 1473.8,
+   "chg": -0.81,
    "spark": [
     1532.51,
     1542.7,
@@ -310,13 +310,13 @@
     1465.96,
     1463.92,
     1465.64,
-    1472.41
+    1473.8
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 45239.9,
-   "chg": 0.54,
+   "price": 45319.9,
+   "chg": 0.72,
    "spark": [
     46339.6,
     46724.1,
@@ -365,7 +365,7 @@
     45223.2,
     45179.8,
     45104.5,
-    45235.2
+    45320.0
    ]
   }
  ],
@@ -406,32 +406,47 @@
  "cal_mode": "upcoming",
  "news": [
   {
-   "ts": 1797948107.93914,
+   "ts": 1797949025.488346,
    "title": "Gold prices fall as dollar steadies ahead of U.S. inflation data",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-prices-hold-losses-as-rising-oil-prices-fuel-inflation-fed-rate-hike-concern-5099265",
-   "t": "22 Dec \u00b7 07:01 PM"
+   "t": "22 Dec \u00b7 07:17 PM"
   },
   {
-   "ts": 1797948107.93914,
+   "ts": 1797949025.488346,
    "title": "Oil rises amid Middle East shipping attacks, upcoming Trump-Eisenkot meeting",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/oil-holds-gains-as-middle-east-shipping-attacks-fuel-supply-concerns-5099297",
-   "t": "22 Dec \u00b7 07:01 PM"
+   "t": "22 Dec \u00b7 07:17 PM"
   },
   {
-   "ts": 1797948107.93914,
+   "ts": 1797949025.488346,
    "title": "Trump announces 100% tariff on US anthracite coal imports on national security grounds",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/trump-imposes-100-tariff-on-us-anthracite-coal-imports-5098985",
-   "t": "22 Dec \u00b7 07:01 PM"
+   "t": "22 Dec \u00b7 07:17 PM"
   },
   {
-   "ts": 1797948107.93914,
+   "ts": 1797949025.488346,
    "title": "Gold dips to kick off the week as traders eye upcoming inflation data for Fed cues",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-edges-higher-as-traders-await-us-inflation-data-assess-dollar-strength-5097375",
-   "t": "22 Dec \u00b7 07:01 PM"
+   "t": "22 Dec \u00b7 07:17 PM"
+  },
+  {
+   "ts": 1797945804.0,
+   "title": "Oil prices jump as Houthis attack Saudi energy and Iran renews shipping attacks",
+   "src": "investingLive",
+   "link": "https://investinglive.com/commodities/oil-prices-jump-as-houthis-attack-saudi-energy-and-iran-renews-shipping-attacks/",
+   "t": "22 Dec \u00b7 06:23 PM",
+   "body": [
+    "Oil prices are jumping today after Yemen's Houthis claimed three attacks:",
+    "At around the same time, Iran's IRGC said four tankers are on fire after being hit by explosions near the Strait of Hormuz since this morning.",
+    "The news appears to be getting traction in a thin market and it's lifted oil prices notably. WTI tested $85 after rising more than $3 on the day while brent is up $3.50 to $94.04.",
+    "Crude has been one of the big stories of 2026 following the US-Israel war in Iran, and Iran's response in the Strait of Hormuz. Flow data shows an impressive number of ships continuing to pass through, while Iran's exports are largely blocked. At the moment, the market appears to think the status quo can keep oil prices around current levels but attacks in Saudi Arabia are increasingly problematic and Houthis have shown some real success in striking targets.",
+    "Ultimately, there needs to be peace but if that unfolds then there is a growing consensus in the market that there will be a glut of oil. Some of that will be absorbed by inventory building but it could weigh heavily on prices later. Of course, there are no signs of any peace or any real negotiations.",
+    "As for the crude chart, you can see it carving out a very wide range. It looks to be bouncing from the recent lows with some upside momentum but it will need to get above $88.09 to confirm a rebound. At this time of year, I would also be wary of drawing an big conclusions as liquidity draws down."
+   ]
   },
   {
    "ts": 1797931707.0,
@@ -535,25 +550,6 @@
     "Economists are divided too. In a Reuters poll taken before the December meeting, 38 of 73 expected another increase in the first quarter, while 34 thought December's would be the last.",
     "The timing adds another twist. Lagarde steps down on February 7, so the meeting that ends on March 18 would be the first under a new president. Spain's Pablo Hern\u00e1ndez de Cos is in line to replace her.",
     "March will also bring a new set of staff forecasts. By then, the ECB should know more about wage deals agreed around the turn of the year and whether energy costs are spreading through the economy. If they are, GSAM's March call will look much stronger."
-   ]
-  },
-  {
-   "ts": 1797902367.0,
-   "title": "Gold price forecasts for 2027: big banks see $4,500 to $5,000 by the end of the year",
-   "src": "investingLive",
-   "link": "https://investinglive.com/commodities/gold-price-forecasts-for-2027-big-banks-see-4-500-to-5-000-by-the-end-of-the-year/",
-   "t": "22 Dec \u00b7 06:19 AM",
-   "body": [
-    "The forecasts point the same way, but they depend heavily on the Federal Reserve. Any sign that US rate increases are ending would support the banks' case for a stronger second half and could bring investors back into gold funds. More increases, or another jump in oil prices, would do the opposite. With most banks already bullish, further forecast cuts are a risk to sentiment. Gold mining shares could swing more than the metal in either direction.",
-    "The big banks agree that gold should recover in 2027, but after months of cutting their forecasts, they are asking investors to be patient until the second half.",
-    "Gold is heading for a poor end to 2026, but the biggest banks have not given up on it. Their latest forecasts put the metal between $4,500 and $5,000 an ounce by late 2027, compared with around $3,620 on Tuesday.",
-    "Even the lowest of those would need a rise of about 24%. The highest would need about 38%, and would still leave gold short of January's record of just under $5,600.",
-    "The averages are lower because several banks expect a difficult start to the year. Citi sees gold at about $3,700 over the next three months, for example, before a stronger second half.",
-    "US interest rates are the main reason. Gold pays no income, so it becomes less attractive when investors can earn more elsewhere. J.P. Morgan's forecast allows for two more Federal Reserve increases, in January and March. Goldman does not expect US rate cuts to begin until December 2027, but thinks private investors will return once they do. It is also counting on steady buying by central banks.",
-    "UBS has an unusual view of what follows. It expects gold to reach $5,000 at the end of 2027, but strategist Joni Teves sees prices later easing and settling at around $4,000 in the long run.",
-    "Readers should treat all these numbers with care, because they have been moving quickly. Goldman's year-end forecast stood at $5,400 before two cuts in November. J.P. Morgan has lowered its average from $4,775, and Morgan Stanley reduced its forecast by 13% this month, although gold remains its favourite commodity for 2027.",
-    "There are also warnings about what could go wrong. Goldman has said gold could finish 2027 at $4,265 if gold funds sell 300 tonnes. State Street Investment Management, a major gold fund manager, sees a 25% chance of prices staying between $3,250 and $4,000 through the end of 2027.",
-    "That leaves the Fed as the biggest influence on whether the banks are right. If US rates stop rising early in 2027, a second-half recovery looks more realistic. If they keep climbing, another round of forecast cuts may not be far away."
    ]
   }
  ],
