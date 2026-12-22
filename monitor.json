@@ -1,14 +1,13 @@
 {
- "updated": "23-12-2026 03:01 PKT",
+ "updated": "23-12-2026 03:16 PKT",
  "gold": {
-  "price": 3599.37,
-  "open": 3617.81,
+  "price": 3599.4,
+  "open": 3617.77,
   "high": 3630.03,
   "low": 3567.61,
   "chg": -0.51,
   "src": "XAUUSD Spot",
   "spark": [
-   3585.81,
    3591.36,
    3588.44,
    3590.82,
@@ -55,14 +54,15 @@
    3599.11,
    3597.43,
    3599.59,
-   3599.37
+   3599.67,
+   3599.4
   ]
  },
  "markets": [
   {
    "name": "Silver (fut)",
-   "price": 41.725,
-   "chg": -0.48,
+   "price": 41.76,
+   "chg": -0.39,
    "spark": [
     43.147,
     40.76,
@@ -84,12 +84,12 @@
     43.322,
     42.746,
     41.925,
-    41.725
+    41.76
    ]
   },
   {
    "name": "Dollar Index",
-   "price": 106.125,
+   "price": 106.133,
    "chg": -0.03,
    "spark": [
     104.32,
@@ -112,13 +112,13 @@
     106.05,
     106.29,
     106.16,
-    106.125
+    106.133
    ]
   },
   {
    "name": "Oil WTI",
-   "price": 84.55,
-   "chg": 3.19,
+   "price": 84.52,
+   "chg": 3.15,
    "spark": [
     80.17,
     82.05,
@@ -140,7 +140,7 @@
     81.51,
     81.25,
     81.94,
-    84.55
+    84.52
    ]
   },
   {
@@ -173,8 +173,8 @@
   },
   {
    "name": "EUR/USD",
-   "price": 1.0707,
-   "chg": 0.24,
+   "price": 1.0701,
+   "chg": 0.19,
    "spark": [
     1.0972,
     1.0908,
@@ -197,13 +197,13 @@
     1.0672,
     1.0731,
     1.0681,
-    1.0707
+    1.0701
    ]
   },
   {
    "name": "GBP/USD",
-   "price": 1.2789,
-   "chg": 0.04,
+   "price": 1.2791,
+   "chg": 0.06,
    "spark": [
     1.3095,
     1.3035,
@@ -226,12 +226,12 @@
     1.276,
     1.2792,
     1.2783,
-    1.2789
+    1.2791
    ]
   },
   {
    "name": "USD/JPY",
-   "price": 161.604,
+   "price": 161.613,
    "chg": -0.05,
    "spark": [
     158.931,
@@ -255,13 +255,13 @@
     162.144,
     161.496,
     161.691,
-    161.604
+    161.613
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1547.7,
-   "chg": 4.17,
+   "price": 1561.7,
+   "chg": 5.11,
    "spark": [
     1540.48,
     1522.0,
@@ -310,13 +310,13 @@
     1481.55,
     1524.0,
     1548.41,
-    1547.7
+    1561.93
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 47922.7,
-   "chg": 6.5,
+   "price": 48554.6,
+   "chg": 7.9,
    "spark": [
     46404.9,
     45956.8,
@@ -365,7 +365,7 @@
     45388.6,
     47005.4,
     47978.9,
-    47922.7
+    48554.6
    ]
   }
  ],
@@ -398,25 +398,39 @@
  "cal_mode": "upcoming",
  "news": [
   {
-   "ts": 1797976906.854972,
+   "ts": 1797977805.690323,
    "title": "Gold set for three-session losing streak a day ahead of key U.S. inflation data",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-prices-hold-losses-as-rising-oil-prices-fuel-inflation-fed-rate-hike-concern-5099265",
-   "t": "23 Dec \u00b7 03:01 AM"
+   "t": "23 Dec \u00b7 03:16 AM"
   },
   {
-   "ts": 1797976906.854972,
-   "title": "Oil spikes amid Middle East shipping attacks, upcoming Trump-Eisenkot meeting",
-   "src": "Investing.com",
-   "link": "https://www.investing.com/news/commodities-news/oil-holds-gains-as-middle-east-shipping-attacks-fuel-supply-concerns-5099297",
-   "t": "23 Dec \u00b7 03:01 AM"
-  },
-  {
-   "ts": 1797976906.854972,
+   "ts": 1797977805.690323,
    "title": "Trump announces 100% tariff on US anthracite coal imports on national security grounds",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/trump-imposes-100-tariff-on-us-anthracite-coal-imports-5098985",
-   "t": "23 Dec \u00b7 03:01 AM"
+   "t": "23 Dec \u00b7 03:16 AM"
+  },
+  {
+   "ts": 1797974541.0,
+   "title": "BOJ minutes preview: three clues on how soon Japan's next rate hike could come",
+   "src": "investingLive",
+   "link": "https://investinglive.com/central-banks/boj-minutes-preview-three-clues-on-how-soon-japan-s-next-rate-hike-could-come/",
+   "t": "23 Dec \u00b7 02:22 AM",
+   "body": [
+    "The bar for a yen reaction looks high. USD/JPY is trading in the high 161s, not far below last week's peak just above 162, its highest since July's intervention, and one-week option volatility has dropped to its low for the year. Evidence of broad support for faster hikes would be yen-positive and could push short-dated Japanese yields higher, while a more hesitant tone would leave the dollar's yield advantage in charge, with the risk of official yen buying a constraint on the upside. Ten-year Japanese yields, around 2.7%, are also responding to plans for heavier bond issuance, so a move there may have little to do with the minutes. Oil matters too: costly energy raises Japan's import bill, adding to inflation while squeezing households. Thin holiday trading could exaggerate any surprise.",
+    "The BOJ has already made the move its October hawks wanted, so the minutes matter mainly for what they reveal about the appetite for the next one.",
+    "The Bank of Japan will publish the minutes of its October 29-30 policy meeting at 23:50 GMT on Tuesday (18:50 US Eastern time), and the first thing to know is which meeting they describe. This is the October hold, not last Friday's rate rise. The BOJ releases minutes only after the board has met again, so the account arrives with the policy rate already a quarter point higher at 1.5%.",
+    "That makes it an old document, but not a useless one. The board left rates at 1.25% in October by an 8-1 vote, then raised them seven weeks later by 7-2. The minutes should help explain how the argument was developing, and where it might go in 2027.",
+    "The BOJ's Summary of Opinions, published on November 10, gave a condensed and anonymous version of the debate. It leaned towards higher rates. Underlying inflation was judged to be broadly in line with the 2% target, and several contributions pressed for a quicker move to neutral, the level of interest rates that neither stimulates nor restrains the economy. One member put neutral considerably above 1%, while another said the next increase should not be held up by excessive caution.",
+    "The other side was also heard. Some preferred to hold while they assessed the effect of earlier hikes, consumption was described as lacking momentum, and there was a warning that a further rise could weigh on the economy as rates approached neutral.",
+    "The first is the head count. The summary lists opinions without showing how widely each was shared. The minutes usually give a better sense of that, using phrases such as \"one member\", \"a few members\" or \"many members\". Broad support for a faster pace would matter more than a forceful comment from one hawk. Hajime Takata was the only dissenter in October, calling for an immediate move to 1.5%, the rate the board adopted in December.",
+    "The second is neutral. The BOJ's estimates run from about 1.1% to 2.5%, so the policy rate is already inside the range. If the discussion suggests members see neutral well above the current rate, there is more room to keep hiking. If more of them thought policy was already close, the case for slowing down gets stronger.",
+    "The third is the cautious camp. Toichiro Asada and Ayano Sato voted against the December increase, with Asada wanting more time to study the delayed effects of past hikes and Sato pointing to greater uncertainty in both directions. Members other than dissenters are not normally named in the minutes, but similar arguments in October would show how much sympathy that view had.",
+    "The BOJ has raised rates in June, September and December, which looks like a quarterly rhythm even though Governor Kazuo Ueda says there is no set pace. A Reuters poll taken before the December decision pointed to 1.75% by the end of March, which would fit the pattern.",
+    "There is a limit to what October can tell us. Data since then have shown core inflation reaching 2.6% in November, and Ueda declined to give any guidance on timing last Friday. Fresher evidence is close behind: the Summary of Opinions from the December meeting is due on December 28, ahead of the next policy meeting on January 21-22. For traders, these minutes are best read as background to that release, unless they show that support for faster hikes was much wider, or much thinner, than the November summary implied.",
+    "The data from China will be published during the afternoon in Beijing."
+   ]
   },
   {
    "ts": 1797972430.0,
@@ -580,12 +594,6 @@
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZ05zTnhvYmJjdEdkZGlpOTdlMWxFdFFGZ0JWVjNKQl9sSjdfRnpaRkRiQnVvQnhiT2szQ1hueWJybS00V0dfM2lBaEgxazZsbHBsSm5NeG9FSGY3dm1rMFhDejhKejlyNVpGdjkxMFNZUzYxYlZySThCaFI5Q2YtdXBiSGxudEZkY2hSS0VxRWFqRHFNUHNWdtIBngFBVV95cUxOeVFWZ1RHODlFaGpmeXJCMzFBeUg1UEJUY0JfUmh1OXZjUjUwSFhPb0YwUkV6OS1CcmJkUnd3S2NpcEYzTFFjOWNkNVNPOENNcTYtSUx5elNLVUNLN0FOVDVua09JMjFvbHowNzRfbVBWNWhjaUVyNm1abU9VVEs1VmR2OFpOLXhjV2lBd21naWhDWTZ4NW93QlYxLVQ4Zw?oc=5"
   },
   {
-   "ts": 1797936960.0,
-   "title": "ECB clears Lagarde for WEF role",
-   "src": "ForexFactory",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9ueFBONXJvSnJ2NE9XcTA2SW9OTkZhbUJlU3Fjd2FPbFZSTk9hT0tmbmJrTUVQR1Z5Q2dHUXZyQmZ0STU3aExiOUVPbFI2c2cwWGdoT3Y5aUhxN1FZRmVaTmlmQ0ZjWWFFNTVObGNsRTloampCeGplVHlnOUV0d9IBgwFBVV95cUxNaGRLM2t6Zy0yZFhYcTg5bl9Xakt0Zl9nYUNLc212QV9aMmVVaGxMV3ZnazZpUjFhenpRbmRjYXkyYlFhRlR1S1lRbUxZbzlRZl9MZEU0LUVLTjMwN3hkeWljWFlvUzJzZWY2UFR2SG9HbEhhQWdlOTA0bUNsTEhuNjMzRQ?oc=5"
-  },
-  {
    "ts": 1797922957.0,
    "title": "Public sector finances, UK: November 2026",
    "src": "ForexFactory",
@@ -596,6 +604,12 @@
    "title": "The Credit Market Lens: 11 Charts Worth a Thousand Words",
    "src": "ForexFactory",
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRm05cjdiWGViQmJoNDdiZ1k0SXdzdnAzQ25wSlkyWDZfMURLUXZMaGk0T1QtZ1RtWnA0Wmhka1R2YlliQXdBWXdkbG9PR0F6cmV5NUJNcE1kc0xZdmV0ZjcyLW9sZ1BiMlpjR21YVDlvdl9URnI3akxCTlBTMWR2dkhNNmVGbDBXYVHSAY8BQVVfeXFMTzdQUS1KSFRnay1kSU1rYmYwclBJdE85T1VKOE1CZWhOMTIzWWZ2QkEyV29EZjNyR0Z4S3NDQjBMUEMzakxDQ1FCRnp3TzUyRHU3RUJaajdQbkNpT0hpOXQ1RzVZbjZMR3I2OE1kZEluYnlzamVtRUkwdnV1c2JKSzU5ZkpZZHVRY3gtY2FjWUk?oc=5"
+  },
+  {
+   "ts": 1797875488.0,
+   "title": "US Carried Attack In Iraq That Targeted Iranian Elements: Axios",
+   "src": "ForexFactory",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOemsxd0Z1ZmQybEQ2VUZZcVZONHRiejZEZk9QWGh2LWJvZUt6d1hBRHUxUVpBZ3EzUld3VG9OdEJDV210UEtWZDAzTTdmZEMxdWVOMU56OHU4ZWJ3bUxPelZSQUpRMzRzUWZ5eUJaQUZOUDZjTlhQbExILVBQcVdaU0hXMlY3NDZkTFluenRTSXE5TDTSAZgBQVVfeXFMTkUxSU01LURXaG5EM2hNWnRyNlNURlozWGV0UEZFeC14SFhQSUI1VDN3OVJPWnVremlIR3pzYUFaaG1pMzVmR1VyNFYtMjdqU1ZwZll1N0M3MEdvRHVvdjEzRm84anBpUy1kQlBMcFUyUkVRX3pjRmllV3VVRUU1YmJPMUVZNG5OQ1B6NUZpM2N5ZWs2YndXY18?oc=5"
   }
  ],
  "sentiment": {
@@ -604,7 +618,7 @@
  },
  "err": [
   "FXStreet: HTTP Error 403: Forbidden",
-  "article: 3/10 no body",
+  "article: 2/10 no body",
   "ff-tweets https://www.forexfactory.com/rss: HTTP Error 403: Forbidden",
   "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden"
  ]
