@@ -1,14 +1,13 @@
 {
- "updated": "23-12-2026 19:46 PKT",
+ "updated": "23-12-2026 20:01 PKT",
  "gold": {
-  "price": 3592.7,
-  "open": 3609.92,
-  "high": 3614.85,
+  "price": 3582.59,
+  "open": 3606.68,
+  "high": 3614.28,
   "low": 3575.26,
-  "chg": -0.48,
+  "chg": -0.67,
   "src": "XAUUSD Spot",
   "spark": [
-   3603.67,
    3601.86,
    3599.24,
    3595.63,
@@ -55,14 +54,15 @@
    3589.55,
    3581.48,
    3590.36,
-   3592.7
+   3582.05,
+   3582.59
   ]
  },
  "markets": [
   {
    "name": "Silver (fut)",
-   "price": 41.11,
-   "chg": 0.32,
+   "price": 41.145,
+   "chg": 0.41,
    "spark": [
     43.147,
     40.76,
@@ -85,13 +85,13 @@
     42.746,
     41.925,
     40.977,
-    41.11
+    41.145
    ]
   },
   {
    "name": "Dollar Index",
-   "price": 106.401,
-   "chg": 0.23,
+   "price": 106.453,
+   "chg": 0.28,
    "spark": [
     104.32,
     103.81,
@@ -113,13 +113,13 @@
     106.05,
     106.29,
     106.16,
-    106.401
+    106.453
    ]
   },
   {
    "name": "Oil WTI",
-   "price": 81.14,
-   "chg": -3.79,
+   "price": 81.2,
+   "chg": -3.72,
    "spark": [
     80.17,
     82.05,
@@ -142,13 +142,13 @@
     81.25,
     81.94,
     84.34,
-    81.14
+    81.2
    ]
   },
   {
    "name": "US 10Y Yield",
-   "price": 5.016,
-   "chg": 0.12,
+   "price": 5.022,
+   "chg": 0.24,
    "spark": [
     4.918,
     4.904,
@@ -170,13 +170,13 @@
     4.971,
     4.979,
     5.01,
-    5.016
+    5.022
    ]
   },
   {
    "name": "EUR/USD",
-   "price": 1.0672,
-   "chg": -0.32,
+   "price": 1.0668,
+   "chg": -0.36,
    "spark": [
     1.0908,
     1.0962,
@@ -199,42 +199,13 @@
     1.0731,
     1.0681,
     1.0707,
-    1.0672
-   ]
-  },
-  {
-   "name": "GBP/USD",
-   "price": 1.2739,
-   "chg": -0.31,
-   "spark": [
-    1.3035,
-    1.3112,
-    1.3113,
-    1.3107,
-    1.3096,
-    1.3041,
-    1.3015,
-    1.3017,
-    1.2966,
-    1.2985,
-    1.2998,
-    1.3016,
-    1.305,
-    1.2908,
-    1.2917,
-    1.2849,
-    1.2841,
-    1.276,
-    1.2792,
-    1.2783,
-    1.2778,
-    1.2739
+    1.0668
    ]
   },
   {
    "name": "USD/JPY",
-   "price": 161.871,
-   "chg": 0.11,
+   "price": 161.922,
+   "chg": 0.14,
    "spark": [
     159.009,
     159.262,
@@ -257,15 +228,14 @@
     161.496,
     161.691,
     161.692,
-    161.871
+    161.922
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1493.88,
-   "chg": -3.29,
+   "price": 1505.68,
+   "chg": -2.53,
    "spark": [
-    1480.1,
     1482.77,
     1478.03,
     1473.26,
@@ -312,15 +282,15 @@
     1518.08,
     1520.19,
     1507.22,
-    1493.88
+    1493.79,
+    1505.37
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 46537.3,
-   "chg": -2.97,
+   "price": 46855.0,
+   "chg": -2.31,
    "spark": [
-    45133.3,
     45188.1,
     44816.7,
     44783.1,
@@ -367,7 +337,8 @@
     47186.6,
     47192.9,
     46839.0,
-    46537.3
+    46539.3,
+    46866.3
    ]
   }
  ],
@@ -400,39 +371,39 @@
  "cal_mode": "upcoming",
  "news": [
   {
-   "ts": 1798037207.649121,
+   "ts": 1798038114.831219,
+   "title": "Oil prices fall after Trump rules out immediate military action against Iran",
+   "src": "Investing.com",
+   "link": "https://www.investing.com/news/commodities-news/oil-prices-fall-slightly-after-trump-says-no-iran-attack-plan-5101838",
+   "t": "23 Dec \u00b7 08:01 PM"
+  },
+  {
+   "ts": 1798038114.831219,
    "title": "Gold prices reverse course after key U.S. inflation rose 3.4% in November",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-prices-hold-near-recent-lows-as-oil-surge-fuels-inflation-fed-rate-concerns-5101887",
-   "t": "23 Dec \u00b7 07:46 PM"
+   "t": "23 Dec \u00b7 08:01 PM"
   },
   {
-   "ts": 1798037207.649121,
-   "title": "Oil prices fall after Trump says no immediate plan on Iran",
-   "src": "Investing.com",
-   "link": "https://www.investing.com/news/commodities-news/oil-prices-fall-slightly-after-trump-says-no-iran-attack-plan-5101838",
-   "t": "23 Dec \u00b7 07:46 PM"
-  },
-  {
-   "ts": 1798037207.649121,
+   "ts": 1798038114.831219,
    "title": "European natural gas prices slip with Trump Iran comments, storage levels in focus",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/european-natural-gas-prices-slip-with-trump-iran-comments-storage-levels-in-focus-5102194",
-   "t": "23 Dec \u00b7 07:46 PM"
+   "t": "23 Dec \u00b7 08:01 PM"
   },
   {
-   "ts": 1798037207.649121,
+   "ts": 1798038114.831219,
    "title": "Oil snaps five-day rally as Trump says no immediate plan to attack Iran",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/oil-steadies-after-3-jump-as-middle-east-attacks-threaten-supplies-5101750",
-   "t": "23 Dec \u00b7 07:46 PM"
+   "t": "23 Dec \u00b7 08:01 PM"
   },
   {
-   "ts": 1798037207.649121,
+   "ts": 1798038114.831219,
    "title": "Gold set for three-session losing streak a day ahead of key U.S. inflation data",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-prices-hold-losses-as-rising-oil-prices-fuel-inflation-fed-rate-hike-concern-5099265",
-   "t": "23 Dec \u00b7 07:46 PM"
+   "t": "23 Dec \u00b7 08:01 PM"
   },
   {
    "ts": 1798035619.0,
@@ -566,6 +537,7 @@
   "FXStreet: HTTP Error 403: Forbidden",
   "article: 5/10 no body",
   "ff-tweets https://www.forexfactory.com/rss: HTTP Error 403: Forbidden",
-  "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden"
+  "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden",
+  "ff-tweets google-news: HTTP Error 429: Too Many Requests"
  ]
 }
