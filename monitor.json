@@ -1,14 +1,13 @@
 {
- "updated": "23-12-2026 05:01 PKT",
+ "updated": "23-12-2026 05:16 PKT",
  "gold": {
-  "price": 3606.07,
-  "open": 3624.54,
+  "price": 3605.86,
+  "open": 3623.31,
   "high": 3627.64,
   "low": 3567.61,
-  "chg": -0.51,
+  "chg": -0.48,
   "src": "XAUUSD Spot",
   "spark": [
-   3588.83,
    3583.04,
    3574.94,
    3575.93,
@@ -55,14 +54,15 @@
    3606.26,
    3604.5,
    3606.61,
-   3606.07
+   3603.85,
+   3605.86
   ]
  },
  "markets": [
   {
    "name": "Silver (fut)",
-   "price": 41.785,
-   "chg": -0.33,
+   "price": 41.745,
+   "chg": -0.43,
    "spark": [
     43.147,
     40.76,
@@ -84,13 +84,13 @@
     43.322,
     42.746,
     41.925,
-    41.785
+    41.745
    ]
   },
   {
    "name": "Dollar Index",
-   "price": 106.126,
-   "chg": -0.03,
+   "price": 106.16,
+   "chg": -0.12,
    "spark": [
     104.32,
     103.81,
@@ -111,14 +111,13 @@
     106.62,
     106.05,
     106.29,
-    106.16,
-    106.126
+    106.16
    ]
   },
   {
    "name": "Oil WTI",
-   "price": 84.31,
-   "chg": 2.89,
+   "price": 84.29,
+   "chg": 2.87,
    "spark": [
     80.17,
     82.05,
@@ -140,7 +139,7 @@
     81.51,
     81.25,
     81.94,
-    84.31
+    84.29
    ]
   },
   {
@@ -173,8 +172,8 @@
   },
   {
    "name": "EUR/USD",
-   "price": 1.0704,
-   "chg": -0.02,
+   "price": 1.0705,
+   "chg": -0.01,
    "spark": [
     1.0908,
     1.0962,
@@ -197,13 +196,13 @@
     1.0731,
     1.0681,
     1.0707,
-    1.0704
+    1.0705
    ]
   },
   {
    "name": "GBP/USD",
-   "price": 1.2796,
-   "chg": 0.14,
+   "price": 1.2794,
+   "chg": 0.12,
    "spark": [
     1.3035,
     1.3112,
@@ -226,13 +225,13 @@
     1.2792,
     1.2783,
     1.2778,
-    1.2796
+    1.2794
    ]
   },
   {
    "name": "USD/JPY",
-   "price": 161.563,
-   "chg": -0.08,
+   "price": 161.512,
+   "chg": -0.11,
    "spark": [
     159.009,
     159.262,
@@ -255,13 +254,13 @@
     161.496,
     161.691,
     161.692,
-    161.563
+    161.512
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1547.33,
-   "chg": 0.17,
+   "price": 1537.81,
+   "chg": -0.45,
    "spark": [
     1518.17,
     1497.07,
@@ -310,13 +309,13 @@
     1548.41,
     1563.71,
     1544.5,
-    1547.33
+    1537.81
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 48067.7,
-   "chg": 0.22,
+   "price": 47795.1,
+   "chg": -0.35,
    "spark": [
     46054.8,
     45609.4,
@@ -365,7 +364,7 @@
     47978.9,
     48696.1,
     47965.6,
-    48059.0
+    47795.1
    ]
   }
  ],
@@ -398,18 +397,36 @@
  "cal_mode": "upcoming",
  "news": [
   {
-   "ts": 1797984117.600326,
+   "ts": 1797985009.553161,
    "title": "Gold set for three-session losing streak a day ahead of key U.S. inflation data",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-prices-hold-losses-as-rising-oil-prices-fuel-inflation-fed-rate-hike-concern-5099265",
-   "t": "23 Dec \u00b7 05:01 AM"
+   "t": "23 Dec \u00b7 05:16 AM"
   },
   {
-   "ts": 1797984117.600326,
+   "ts": 1797985009.553161,
    "title": "Trump announces 100% tariff on US anthracite coal imports on national security grounds",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/trump-imposes-100-tariff-on-us-anthracite-coal-imports-5098985",
-   "t": "23 Dec \u00b7 05:01 AM"
+   "t": "23 Dec \u00b7 05:16 AM"
+  },
+  {
+   "ts": 1797983594.0,
+   "title": "BOJ minutes: board united on more rate hikes in October, but split on how fast to go",
+   "src": "investingLive",
+   "link": "https://investinglive.com/central-banks/boj-minutes-board-united-on-more-rate-hikes-in-october-but-split-on-how-fast-to-go/",
+   "t": "23 Dec \u00b7 04:53 AM",
+   "body": [
+    "There is little here to reprice the yen or Japanese government bonds, as the October debate has already been overtaken by a hike. The more lasting signal is for longer-dated yields: if the board cannot agree where neutral lies, investors have no firm ceiling for rates, and each estimate from a policymaker could move the market. For the yen, support would need to come from evidence that hikes are speeding up, not simply continuing. Energy is the main outside risk, since a sustained rise in crude would strengthen the case for faster tightening while also hurting Japanese households and importers.",
+    "The BOJ's October debate was never about whether to keep raising rates, only how fast and how far, and December's hike has settled neither question.",
+    "Bank of Japan policymakers agreed in October that interest rates should keep rising, but they were divided over how quickly, according to minutes of the October 29-30 meeting released on Wednesday in Tokyo. The account predates the central bank's most recent move: it held at 1.25% in October, then lifted the policy rate to 1.5% on December 18.",
+    "The minutes help explain why the board waited. Many members wanted a little more time to examine the risks and financial conditions after raising the rate in September. Some of them saw no need to act at two meetings in a row, noting that the pickup in consumer inflation was broadly in line with the bank's forecasts and that they considered the risk of a wage-price spiral to be small. That was an argument about timing, not a case against further increases.",
+    "On the pace from here, views diverged. Some members said the policy rate should soon be brought to neutral, the level that neither stimulates nor restrains the economy, because underlying inflation had reached the 2% target. Even within that group there was a call for care, with one member favouring a review of financial conditions over a few months after each increase. Another member argued that underlying inflation could be anchored at around 2% without hurrying to neutral.",
+    "Hajime Takata stood alone in voting for an immediate rise to 1.5%. He argued that the bank should move away from its gradual approach and reach neutral at an early stage, leaving it freer to raise or lower rates as conditions changed.",
+    "The harder question is where neutral lies. One member noted that the rate was already within the bank's estimated range and warned that a future hike could weigh on the economy and pull underlying inflation lower. Others pushed back. One said the lowest estimates were biased downwards by the years of large-scale monetary easing, while another put neutral considerably above 1%. A further view was that the level can only be found by raising rates and watching how financial conditions respond.",
+    "Inflation risks help explain the willingness to keep going. Many members saw a danger that higher oil prices, demand linked to artificial intelligence and currency moves would feed into a wide range of consumer prices, pushing underlying inflation above target.",
+    "The balance has already been tested once since then. December's increase passed by 7-2, with Toichiro Asada and Ayano Sato opposed, a sign that the calls for patience have not gone away. The Summary of Opinions from that meeting, due on December 28, will give a more current reading of the debate before the board next meets on January 21-22."
+   ]
   },
   {
    "ts": 1797978303.0,
@@ -553,21 +570,6 @@
     "The sellers remain in control. The break below the floor today is another victory for the sellers, but there is still work to do to get and stay below the December low.",
     "The good news for traders is that the technical levels are clearly defined. The old floor defines topside resistance, while the December low represents the next hurdle for the sellers.",
     "Remember, breaking a technical level is one thing. Getting and staying beyond that level, and seeing increased momentum in the direction of the break, is what traders want to see."
-   ]
-  },
-  {
-   "ts": 1797945804.0,
-   "title": "Oil prices jump as Houthis attack Saudi energy and Iran renews shipping attacks",
-   "src": "investingLive",
-   "link": "https://investinglive.com/commodities/oil-prices-jump-as-houthis-attack-saudi-energy-and-iran-renews-shipping-attacks/",
-   "t": "22 Dec \u00b7 06:23 PM",
-   "body": [
-    "Oil prices are jumping today after Yemen's Houthis claimed three attacks:",
-    "At around the same time, Iran's IRGC said four tankers are on fire after being hit by explosions near the Strait of Hormuz since this morning.",
-    "The news appears to be getting traction in a thin market and it's lifted oil prices notably. WTI tested $85 after rising more than $3 on the day while brent is up $3.50 to $94.04.",
-    "Crude has been one of the big stories of 2026 following the US-Israel war in Iran, and Iran's response in the Strait of Hormuz. Flow data shows an impressive number of ships continuing to pass through, while Iran's exports are largely blocked. At the moment, the market appears to think the status quo can keep oil prices around current levels but attacks in Saudi Arabia are increasingly problematic and Houthis have shown some real success in striking targets.",
-    "Ultimately, there needs to be peace but if that unfolds then there is a growing consensus in the market that there will be a glut of oil. Some of that will be absorbed by inventory building but it could weigh heavily on prices later. Of course, there are no signs of any peace or any real negotiations.",
-    "As for the crude chart, you can see it carving out a very wide range. It looks to be bouncing from the recent lows with some upside momentum but it will need to get above $88.09 to confirm a rebound. At this time of year, I would also be wary of drawing an big conclusions as liquidity draws down."
    ]
   }
  ],
