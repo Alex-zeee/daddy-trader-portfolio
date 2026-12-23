@@ -1,14 +1,13 @@
 {
- "updated": "23-12-2026 18:31 PKT",
+ "updated": "23-12-2026 18:47 PKT",
  "gold": {
-  "price": 3602.83,
-  "open": 3580.37,
+  "price": 3588.86,
+  "open": 3584.28,
   "high": 3620.7,
-  "low": 3578.63,
-  "chg": 0.63,
+  "low": 3583.2,
+  "chg": 0.13,
   "src": "XAUUSD Spot",
   "spark": [
-   3599.33,
    3607.29,
    3607.02,
    3610.06,
@@ -55,14 +54,15 @@
    3600.01,
    3597.91,
    3602.35,
-   3602.83
+   3588.0,
+   3588.86
   ]
  },
  "markets": [
   {
    "name": "Silver (fut)",
-   "price": 41.475,
-   "chg": 1.22,
+   "price": 41.195,
+   "chg": 0.53,
    "spark": [
     43.147,
     40.76,
@@ -85,13 +85,13 @@
     42.746,
     41.925,
     40.977,
-    41.475
+    41.195
    ]
   },
   {
    "name": "Dollar Index",
-   "price": 106.338,
-   "chg": 0.17,
+   "price": 106.353,
+   "chg": 0.18,
    "spark": [
     104.32,
     103.81,
@@ -113,13 +113,13 @@
     106.05,
     106.29,
     106.16,
-    106.338
+    106.353
    ]
   },
   {
    "name": "Oil WTI",
-   "price": 82.09,
-   "chg": -2.67,
+   "price": 81.93,
+   "chg": -2.86,
    "spark": [
     80.17,
     82.05,
@@ -142,13 +142,13 @@
     81.25,
     81.94,
     84.34,
-    82.09
+    81.93
    ]
   },
   {
    "name": "US 10Y Yield",
-   "price": 5.01,
-   "chg": 0.62,
+   "price": 5.026,
+   "chg": 0.32,
    "spark": [
     4.918,
     4.904,
@@ -169,13 +169,14 @@
     4.895,
     4.971,
     4.979,
-    5.01
+    5.01,
+    5.026
    ]
   },
   {
    "name": "EUR/USD",
-   "price": 1.068,
-   "chg": -0.25,
+   "price": 1.0679,
+   "chg": -0.26,
    "spark": [
     1.0908,
     1.0962,
@@ -198,12 +199,12 @@
     1.0731,
     1.0681,
     1.0707,
-    1.068
+    1.0679
    ]
   },
   {
    "name": "GBP/USD",
-   "price": 1.2755,
+   "price": 1.2756,
    "chg": -0.18,
    "spark": [
     1.3035,
@@ -227,13 +228,13 @@
     1.2792,
     1.2783,
     1.2778,
-    1.2755
+    1.2756
    ]
   },
   {
    "name": "USD/JPY",
-   "price": 161.78,
-   "chg": 0.05,
+   "price": 161.836,
+   "chg": 0.09,
    "spark": [
     159.009,
     159.262,
@@ -256,13 +257,13 @@
     161.496,
     161.691,
     161.692,
-    161.78
+    161.836
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1512.93,
-   "chg": -2.06,
+   "price": 1505.28,
+   "chg": -2.56,
    "spark": [
     1477.66,
     1480.1,
@@ -311,13 +312,13 @@
     1514.89,
     1518.08,
     1520.19,
-    1512.93
+    1505.28
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 47085.8,
-   "chg": -1.82,
+   "price": 46828.8,
+   "chg": -2.36,
    "spark": [
     45026.7,
     45133.3,
@@ -366,7 +367,7 @@
     47154.6,
     47186.6,
     47192.9,
-    47085.8
+    46842.6
    ]
   }
  ],
@@ -399,39 +400,51 @@
  "cal_mode": "upcoming",
  "news": [
   {
-   "ts": 1798032719.035926,
+   "ts": 1798033630.68129,
    "title": "Oil prices fall after Trump says no immediate plan on Iran",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/oil-prices-fall-slightly-after-trump-says-no-iran-attack-plan-5101838",
-   "t": "23 Dec \u00b7 06:31 PM"
+   "t": "23 Dec \u00b7 06:47 PM"
   },
   {
-   "ts": 1798032719.035926,
+   "ts": 1798033630.68129,
    "title": "European natural gas prices slip with Trump Iran comments, storage levels in focus",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/european-natural-gas-prices-slip-with-trump-iran-comments-storage-levels-in-focus-5102194",
-   "t": "23 Dec \u00b7 06:31 PM"
+   "t": "23 Dec \u00b7 06:47 PM"
   },
   {
-   "ts": 1798032719.035926,
+   "ts": 1798033630.68129,
    "title": "Gold prices modestly higher ahead of fresh U.S. inflation reading",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-prices-hold-near-recent-lows-as-oil-surge-fuels-inflation-fed-rate-concerns-5101887",
-   "t": "23 Dec \u00b7 06:31 PM"
+   "t": "23 Dec \u00b7 06:47 PM"
   },
   {
-   "ts": 1798032719.035926,
+   "ts": 1798033630.68129,
    "title": "Oil snaps five-day rally as Trump says no immediate plan to attack Iran",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/oil-steadies-after-3-jump-as-middle-east-attacks-threaten-supplies-5101750",
-   "t": "23 Dec \u00b7 06:31 PM"
+   "t": "23 Dec \u00b7 06:47 PM"
   },
   {
-   "ts": 1798032719.035926,
+   "ts": 1798033630.68129,
    "title": "Gold set for three-session losing streak a day ahead of key U.S. inflation data",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-prices-hold-losses-as-rising-oil-prices-fuel-inflation-fed-rate-hike-concern-5099265",
-   "t": "23 Dec \u00b7 06:31 PM"
+   "t": "23 Dec \u00b7 06:47 PM"
+  },
+  {
+   "ts": 1798033055.0,
+   "title": "Fed's preferred inflation gauge was 3.8% in November, higher than expected, adding to pressure on Fed",
+   "src": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
+   "t": "23 Dec \u00b7 06:37 PM",
+   "body": [
+    "Inflation in November remained elevated, adding pressure on the Federal Reserve to keep raising rates in the new year.",
+    "The personal consumption expenditures price index, the Fed's preferred inflation gauge, showed a seasonally adjusted 3.8% annual inflation rate, higher than the Dow Jones consensus estimate of 3.7%.",
+    "Excluding food and energy, core PCE was 3.4%, the Commerce Department reported Wednesday, up from the 3.3% rate in October. The Dow Jones consensus estimate for core inflation was 3.3%."
+   ]
   },
   {
    "ts": 1798029432.0,
@@ -499,25 +512,6 @@
     "On the flip side, a monthly core reading of 0.3% or higher alongside resilient consumer spending could see traders lean a little bit more towards a third rate hike by June. But all else being equal, I reckon it will take quite a hefty surprise on either side to really move markets.",
     "That being said, there is a bit of a caveat to the reaction function today though. And that is we're now dealing with holiday-thinned liquidity. As such, even a modest surprise could potentially trigger an exacerbated market reaction.",
     "If anything else, keep the focus on 2-year Treasury yields and Fed funds futures after the release. If neither is moving as convincingly alongside the dollar, there might be less substance to the price action than meets the eye."
-   ]
-  },
-  {
-   "ts": 1797999169.0,
-   "title": "investingLive Asia-Pacific market news: Trump eases Iran and chip fears",
-   "src": "investingLive",
-   "link": "https://investinglive.com/news/investinglive-asia-pacific-market-news-trump-eases-iran-and-chip-fears/",
-   "t": "23 Dec \u00b7 09:12 AM",
-   "body": [
-    "Comments from President Trump took some of the heat out of two market worries during the Asian session on Wednesday, but not enough to bring a broad rally. Oil slipped after he played down the prospect of new action against Iran, and his hesitation over a chip export bill helped steady parts of the technology sector. Attention now turns to US inflation data at 13:30 GMT (8:30 US Eastern time).",
-    "Oil gave back a small part of Tuesday's rally of more than 3%. WTI fell about 0.6% to around $84 a barrel and Brent lost about 0.7%. Trump said there was \"no immediate plan\" on Iran after meeting Israeli Prime Minister Gadi Eisenkot in Florida.",
-    "The risks to shipping have not gone away. The UK Maritime Trade Operations agency reported that a tanker was hit by an unknown projectile near Iraq's Basrah Oil Terminal. No casualties or environmental damage were reported.",
-    "Trump said he was still looking at the bill passed by Congress to tighten controls on advanced chip exports to China, and would not commit to signing it. Hong Kong's Hang Seng rose about 2%, led by large internet and technology companies, and Australia's S&P/ASX 200 gained 1.2% to trade near 9,000. The mood was weaker elsewhere: Japan's Nikkei fell 1.1%, Shanghai slipped 0.3% and South Korea's Kospi was up only 0.3%, well off its high. Taiwan was down nearly 3% in early trading. Nasdaq futures fell 0.6%.",
-    "Nvidia stayed in the spotlight. S&P cut its credit rating by one notch to AA-, citing governance and export-control risks. Chief executive Jensen Huang outlined plans to rent out some AI systems and said an interim team was in place in case he was suddenly unavailable. Reuters reported that Intel has won commitments from Chinese customers for more than 2 million AI chips, although its sources differed on whether firm orders exist.",
-    "Minutes of the Bank of Japan's October meeting showed members agreed that rates should keep rising but differed on the pace. They predate this month's increase to 1.5%, and the yen barely moved, with USD/JPY near 161.65. Daiwa expects the next rise in March, to 1.75%, and then a move to 2%. Japan's 10-year yield edged up to about 2.72%.",
-    "Separately, TV Asahi reported that Tokyo will reclaim about 3.5 trillion yen from government funds to help pay for next year's budget, though the money is due to be returned over time.",
-    "The dollar was slightly firmer. EUR/USD eased to around 1.0690 and AUD/USD to just above 0.6490. MUFG said its model showed the dollar more than 4% too expensive against the euro and the pound. Spot gold was little changed just below $3,600. TD Securities expects it to top $5,000 late in 2027 but sees near-term risks from oil and interest rates.",
-    "Bitcoin rose about 3% to around $47,000. ProPublica reported that about $366 million in payouts from World Liberty Financial went to wallets it links to the Trump family, although their ownership has not been confirmed.",
-    "November's US PCE report is expected to show core prices up 0.2% on the month and 3.3% on the year. Forecasts from the big US banks are only hundredths of a point apart, but some are close to rounding up to 0.3%. With the US 10-year yield just above 5% and holiday trading thin, even a small surprise could have an outsized effect."
    ]
   }
  ],
