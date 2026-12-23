@@ -1,14 +1,13 @@
 {
- "updated": "23-12-2026 06:31 PKT",
+ "updated": "23-12-2026 06:46 PKT",
  "gold": {
-  "price": 3599.69,
-  "open": 3616.13,
+  "price": 3595.72,
+  "open": 3613.11,
   "high": 3627.64,
   "low": 3567.61,
-  "chg": -0.45,
+  "chg": -0.48,
   "src": "XAUUSD Spot",
   "spark": [
-   3585.09,
    3592.44,
    3597.7,
    3604.25,
@@ -55,14 +54,43 @@
    3606.55,
    3598.16,
    3600.34,
-   3599.69
+   3597.09,
+   3595.72
   ]
  },
  "markets": [
   {
+   "name": "Silver (fut)",
+   "price": 41.53,
+   "chg": -0.94,
+   "spark": [
+    43.147,
+    40.76,
+    40.052,
+    43.167,
+    42.918,
+    42.798,
+    44.237,
+    45.926,
+    45.683,
+    44.634,
+    44.924,
+    45.467,
+    43.903,
+    43.292,
+    41.73,
+    42.938,
+    41.381,
+    43.322,
+    42.746,
+    41.925,
+    41.53
+   ]
+  },
+  {
    "name": "Dollar Index",
-   "price": 106.169,
-   "chg": 0.01,
+   "price": 106.15,
+   "chg": -0.01,
    "spark": [
     104.32,
     103.81,
@@ -84,13 +112,13 @@
     106.05,
     106.29,
     106.16,
-    106.169
+    106.15
    ]
   },
   {
    "name": "Oil WTI",
-   "price": 84.18,
-   "chg": 2.73,
+   "price": 84.13,
+   "chg": 2.67,
    "spark": [
     80.17,
     82.05,
@@ -112,7 +140,7 @@
     81.51,
     81.25,
     81.94,
-    84.18
+    84.13
    ]
   },
   {
@@ -145,8 +173,8 @@
   },
   {
    "name": "EUR/USD",
-   "price": 1.07,
-   "chg": -0.06,
+   "price": 1.0699,
+   "chg": -0.07,
    "spark": [
     1.0908,
     1.0962,
@@ -169,13 +197,13 @@
     1.0731,
     1.0681,
     1.0707,
-    1.07
+    1.0699
    ]
   },
   {
    "name": "GBP/USD",
-   "price": 1.2785,
-   "chg": 0.05,
+   "price": 1.2786,
+   "chg": 0.07,
    "spark": [
     1.3035,
     1.3112,
@@ -198,13 +226,13 @@
     1.2792,
     1.2783,
     1.2778,
-    1.2785
+    1.2786
    ]
   },
   {
    "name": "USD/JPY",
-   "price": 161.672,
-   "chg": -0.01,
+   "price": 161.652,
+   "chg": -0.02,
    "spark": [
     159.009,
     159.262,
@@ -227,13 +255,13 @@
     161.496,
     161.691,
     161.692,
-    161.672
+    161.652
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1522.07,
-   "chg": -1.47,
+   "price": 1519.34,
+   "chg": -1.64,
    "spark": [
     1497.07,
     1503.48,
@@ -282,13 +310,13 @@
     1563.71,
     1544.5,
     1526.9,
-    1522.07
+    1519.62
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 47297.9,
-   "chg": -1.38,
+   "price": 47166.0,
+   "chg": -1.66,
    "spark": [
     45609.4,
     45546.4,
@@ -337,7 +365,7 @@
     48696.1,
     47965.6,
     47435.5,
-    47297.9
+    47167.5
    ]
   }
  ],
@@ -370,18 +398,18 @@
  "cal_mode": "upcoming",
  "news": [
   {
-   "ts": 1797989505.401276,
+   "ts": 1797990404.332869,
    "title": "Gold set for three-session losing streak a day ahead of key U.S. inflation data",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-prices-hold-losses-as-rising-oil-prices-fuel-inflation-fed-rate-hike-concern-5099265",
-   "t": "23 Dec \u00b7 06:31 AM"
+   "t": "23 Dec \u00b7 06:46 AM"
   },
   {
-   "ts": 1797989505.401276,
+   "ts": 1797990404.332869,
    "title": "Trump announces 100% tariff on US anthracite coal imports on national security grounds",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/trump-imposes-100-tariff-on-us-anthracite-coal-imports-5098985",
-   "t": "23 Dec \u00b7 06:31 AM"
+   "t": "23 Dec \u00b7 06:46 AM"
   },
   {
    "ts": 1797985503.0,
@@ -578,10 +606,10 @@
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPN2paWi0yb2xVd1BxYldTaHdYSFBMZUFtb2Q3RzYxYzBwTk5SU0ZtNFFJMWFMSWdfeDJTYlBMbmNONEEwZFQyUmh6R05PeXctbl9DWng2TE1iWU1URzVndWhVbUUxSXVwYlRyejlJT21hQ3BLektQanBPNENaTF8yTGxTc095a1B10gGOAUFVX3lxTE5pN29Lc0pBR2NvVnFWNlZQc055UjA0dGo4enVtRmEzVUVKeHhZa01wQjNuUWtiMWVFaENPellJUW5EZ281M0p2ck1hQnFBbUR5TS10QmZfZWhZUWU1ZVdOU0lOcmZ5QmQxWExUZDljb0dUVS01NGY4czNSb1Q4bUdUS2xSM0dQRTJWdjNVQUE?oc=5"
   },
   {
-   "ts": 1797911100.0,
-   "title": "How does monetary policy affect my life?",
+   "ts": 1797923211.0,
+   "title": "GDP quarterly national accounts, UK: July to September 2026",
    "src": "ForexFactory",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdjFWclBMZFVZNVhDOFNkLXJXZzYyWDZMRW9hUzFhSmtzVWlNaGtjeEtDbTdkLVdqQ09kSnBvOXFVQ2lIN3hETWdXMlVPR3BfX2VpZEEwbmo2cEVCSmxVSldSdUtISkpmT2x1MTB6c21ZOHllOVlpZ091cEpMVG1Rc0ZJLWt4NWZF0gGOAUFVX3lxTE5qS3dCUUYtR0szamNqTXluaUZPSERQR3NzbnBIODR0WlEzU1d2SlFRRW1DVDhpQ1JscTU5cGt2NEY5bjRBYm5GdmExMWVFM0VPYzlEUzVrZVoxM3VmVzhnbjBOQXNqSFY3TnVtNFplNUVaRHFaT0dNWjd2c1FjT0F5enpYdUl3TlluU1JIZnc?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPT2pENXRKU091d0JwMEc3LVJkN1lDV3JneUFPb2M2RmhfOGFEVnRkeGU0SVkwZjFCbXNIUkhaWG0xbWx6MjdING83V1c2bFBfUUEyM2dlVTVOMEtRV1VtNE1hamlBWHRITFY2aVUycTFsNzRhNTNMTWJGM3h6a1NuaE5BV2xDdkVkdVNFRm9ENzNQWUlZRUk2bWtB0gGfAUFVX3lxTE1HQl9LM2Q0dXh3cjYtaGlsNGg4RG5UTzFpZ2pwOXlYZDQ1NTNTUmF0X2Q2RHRyMjhaTGtlVEtMbC1LZVBSandBRk16MTlNb0s1bS1TY1RERG5EWVM5QlJIUFVnSzdHcU9YTk9hSHJsLVk2RExzX1c1S0s5UGZCOFRFWGs2eE9Tdi1rZjRGOS1nQ0VqVjlfR0lJUzV1MEotYw?oc=5"
   }
  ],
  "sentiment": {
