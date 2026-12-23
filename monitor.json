@@ -1,14 +1,13 @@
 {
- "updated": "23-12-2026 18:01 PKT",
+ "updated": "23-12-2026 18:17 PKT",
  "gold": {
-  "price": 3601.1,
-  "open": 3575.89,
+  "price": 3597.8,
+  "open": 3583.46,
   "high": 3620.7,
-  "low": 3573.85,
-  "chg": 0.71,
+  "low": 3575.64,
+  "chg": 0.4,
   "src": "XAUUSD Spot",
   "spark": [
-   3600.34,
    3597.09,
    3599.33,
    3607.29,
@@ -55,14 +54,44 @@
    3602.6,
    3600.71,
    3600.01,
-   3601.1
+   3597.91,
+   3597.8
   ]
  },
  "markets": [
   {
+   "name": "Silver (fut)",
+   "price": 41.535,
+   "chg": 1.36,
+   "spark": [
+    43.147,
+    40.76,
+    40.052,
+    43.167,
+    42.918,
+    42.798,
+    44.237,
+    45.926,
+    45.683,
+    44.634,
+    44.924,
+    45.467,
+    43.903,
+    43.292,
+    41.73,
+    42.938,
+    41.381,
+    43.322,
+    42.746,
+    41.925,
+    40.977,
+    41.535
+   ]
+  },
+  {
    "name": "Dollar Index",
-   "price": 106.322,
-   "chg": 0.15,
+   "price": 106.313,
+   "chg": 0.14,
    "spark": [
     104.32,
     103.81,
@@ -84,13 +113,13 @@
     106.05,
     106.29,
     106.16,
-    106.322
+    106.313
    ]
   },
   {
    "name": "Oil WTI",
-   "price": 82.1,
-   "chg": -2.66,
+   "price": 81.7,
+   "chg": -3.13,
    "spark": [
     80.17,
     82.05,
@@ -113,7 +142,7 @@
     81.25,
     81.94,
     84.34,
-    82.1
+    81.7
    ]
   },
   {
@@ -145,8 +174,8 @@
   },
   {
    "name": "EUR/USD",
-   "price": 1.068,
-   "chg": -0.25,
+   "price": 1.0681,
+   "chg": -0.23,
    "spark": [
     1.0908,
     1.0962,
@@ -169,13 +198,13 @@
     1.0731,
     1.0681,
     1.0707,
-    1.068
+    1.0681
    ]
   },
   {
    "name": "GBP/USD",
-   "price": 1.276,
-   "chg": -0.14,
+   "price": 1.2758,
+   "chg": -0.16,
    "spark": [
     1.3035,
     1.3112,
@@ -198,13 +227,13 @@
     1.2792,
     1.2783,
     1.2778,
-    1.276
+    1.2758
    ]
   },
   {
    "name": "USD/JPY",
-   "price": 161.743,
-   "chg": 0.03,
+   "price": 161.787,
+   "chg": 0.06,
    "spark": [
     159.009,
     159.262,
@@ -227,13 +256,13 @@
     161.496,
     161.691,
     161.692,
-    161.743
+    161.787
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1520.91,
-   "chg": -1.54,
+   "price": 1519.49,
+   "chg": -1.64,
    "spark": [
     1477.66,
     1480.1,
@@ -282,13 +311,13 @@
     1514.89,
     1518.08,
     1520.19,
-    1520.91
+    1519.49
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 47192.9,
-   "chg": -1.6,
+   "price": 47177.4,
+   "chg": -1.63,
    "spark": [
     45026.7,
     45133.3,
@@ -337,7 +366,7 @@
     47154.6,
     47186.6,
     47192.9,
-    47192.9
+    47177.4
    ]
   }
  ],
@@ -370,39 +399,54 @@
  "cal_mode": "upcoming",
  "news": [
   {
-   "ts": 1798030905.876452,
+   "ts": 1798031821.582221,
    "title": "European natural gas prices slip with Trump Iran comments, storage levels in focus",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/european-natural-gas-prices-slip-with-trump-iran-comments-storage-levels-in-focus-5102194",
-   "t": "23 Dec \u00b7 06:01 PM"
+   "t": "23 Dec \u00b7 06:17 PM"
   },
   {
-   "ts": 1798030905.876452,
+   "ts": 1798031821.582221,
    "title": "Gold prices modestly higher ahead of fresh U.S. inflation reading",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-prices-hold-near-recent-lows-as-oil-surge-fuels-inflation-fed-rate-concerns-5101887",
-   "t": "23 Dec \u00b7 06:01 PM"
+   "t": "23 Dec \u00b7 06:17 PM"
   },
   {
-   "ts": 1798030905.876452,
+   "ts": 1798031821.582221,
    "title": "Oil snaps five-day rally as Trump says no immediate plan to attack Iran",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/oil-steadies-after-3-jump-as-middle-east-attacks-threaten-supplies-5101750",
-   "t": "23 Dec \u00b7 06:01 PM"
+   "t": "23 Dec \u00b7 06:17 PM"
   },
   {
-   "ts": 1798030905.876452,
+   "ts": 1798031821.582221,
    "title": "Oil prices fall after Trump says no immediate plan on Iran",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/oil-prices-fall-slightly-after-trump-says-no-iran-attack-plan-5101838",
-   "t": "23 Dec \u00b7 06:01 PM"
+   "t": "23 Dec \u00b7 06:17 PM"
   },
   {
-   "ts": 1798030905.876452,
+   "ts": 1798031821.582221,
    "title": "Gold set for three-session losing streak a day ahead of key U.S. inflation data",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-prices-hold-losses-as-rising-oil-prices-fuel-inflation-fed-rate-hike-concern-5099265",
-   "t": "23 Dec \u00b7 06:01 PM"
+   "t": "23 Dec \u00b7 06:17 PM"
+  },
+  {
+   "ts": 1798029432.0,
+   "title": "investingLive European session wrap: All eyes on the final US inflation test before Christmas",
+   "src": "investingLive",
+   "link": "https://investinglive.com/news/investinglive-european-session-wrap-all-eyes-on-the-final-us-inflation-test-before-christmas/",
+   "t": "23 Dec \u00b7 05:37 PM",
+   "body": [
+    "It's a relatively steady session for broader markets as traders await the final major economic data hurdle before Christmas.",
+    "The dollar is holding its ground alongside Treasury yields, with EUR/USD down 0.2% to 1.0674. Meanwhile, 10-year Treasury yields are up 2 bps to 5.03% in keeping above the 5% mark.",
+    "European equities are enjoying another decent outing though, with the DAX up by 1.5% and the CAC 40 up by 1.0% so far on the day. Wall Street is looking a little less enthusiastic, with S&P 500 futures up 0.1% and Nasdaq futures down 0.1%.",
+    "In the commodities space, gold is keeping steadier around the $3,600 mark after its recent struggles. Meanwhile, oil is the bigger mover today as WTI crude is down 3% to $82.01.",
+    "The main event to watch out for remains the US PCE inflation report later today. A stronger-than-expected reading could lend further support to the dollar and Treasury yields while messing up the recent recovery mood in equities. On the flip side though, a softer reading could offer some breathing room for gold buyers and help revive the risk appetite on Wall Street.",
+    "But with Christmas just around the corner and liquidity conditions thinning out, I would argue that it'd be best to pay just as much attention to whether the initial market reaction to the data can actually stick. The absence of any follow-through might be just as telling as the data surprise itself at this stage of the year."
+   ]
   },
   {
    "ts": 1798022417.0,
@@ -474,26 +518,6 @@
     "The dollar was slightly firmer. EUR/USD eased to around 1.0690 and AUD/USD to just above 0.6490. MUFG said its model showed the dollar more than 4% too expensive against the euro and the pound. Spot gold was little changed just below $3,600. TD Securities expects it to top $5,000 late in 2027 but sees near-term risks from oil and interest rates.",
     "Bitcoin rose about 3% to around $47,000. ProPublica reported that about $366 million in payouts from World Liberty Financial went to wallets it links to the Trump family, although their ownership has not been confirmed.",
     "November's US PCE report is expected to show core prices up 0.2% on the month and 3.3% on the year. Forecasts from the big US banks are only hundredths of a point apart, but some are close to rounding up to 0.3%. With the US 10-year yield just above 5% and holiday trading thin, even a small surprise could have an outsized effect."
-   ]
-  },
-  {
-   "ts": 1797992378.0,
-   "title": "US PCE preview: 0.2% or 0.3%? Banks' core inflation forecasts sit on a knife edge",
-   "src": "investingLive",
-   "link": "https://investinglive.com/stocks/us-pce-preview-0-2-or-0-3-banks-core-inflation-forecasts-sit-on-a-knife-edge/",
-   "t": "23 Dec \u00b7 07:19 AM",
-   "body": [
-    "The risks look uneven. With a January hike mostly priced in, a 0.2% core reading would probably bring modest relief for Treasuries, gold and rate-sensitive shares, rather than a full rethink. A 0.3% result would shift attention to March, lifting short-dated yields and extending support for a dollar that is already looking stretched. Gold, trading around $3,600, appears especially sensitive. Final third-quarter GDP, durable goods orders and jobless claims arrive at the same moment, so mixed signals could make the first few minutes choppy.",
-    "The big banks broadly agree on US inflation, but the few hundredths of a point between them could decide whether March becomes the Fed's next battleground.",
-    "Wednesday's US inflation report may be decided by the second decimal place. Goldman Sachs expects the core PCE price index, the Federal Reserve's preferred measure of underlying inflation, to have risen by about 0.21% in November. Bank of America and Morgan Stanley are at 0.25%. The gap is tiny, but it could decide whether the published number is 0.2% or 0.3%.",
-    "The report is due at 13:30 GMT (8:30 US Eastern time). The consensus is for a 0.2% monthly rise in core prices, which exclude food and energy, after 0.3% in October. The annual rate is expected to hold at 3.3%, well above the Fed's 2% target.",
-    "JPMorgan is also at about 0.21% and Citi at 0.24%. Goldman and Bank of America both raised their estimates after last week's producer price report, because some of the prices that feed into PCE came in firmer than expected. That leaves the major banks clustered around the consensus, but with more of the risk above it than below.",
-    "The annual rate is finely balanced too. Goldman's forecast works out at 3.32%, so only a few hundredths of a point separate a reading of 3.3% from one of 3.4%.",
-    "Overall PCE prices are expected to be flat on the month, with the annual rate easing to 3.7% from 3.8%. Cheaper gasoline in November is the main reason. That may not last, as oil has climbed again this week after attacks on tankers in the Middle East. It is another reason to concentrate on the core figure.",
-    "The Fed raised rates to a range of 4% to 4.25% on December 9, and markets see a chance of roughly 85% that it moves again in January. Goldman now expects that increase to be the last, having brought its final hike forward from March. UBS disagrees: it sees rises in both January and March.",
-    "That makes March the real point of debate. A 0.2% core reading would support Goldman's view that the Fed is almost done. A 0.3% would give more weight to those expecting two hikes, even if the underlying difference was only a few hundredths of a point.",
-    "Goldman's outlook for 2027, published in November, was more encouraging. It saw core PCE inflation falling to 2.4% as the effects of tariffs, higher energy costs and AI-related price pressures fade. Fed officials are less optimistic, with a median projection of 2.7%.",
-    "One report will not settle that argument. For traders, the practical point is to look past the rounded headline. The unrounded monthly change, which analysts usually calculate within minutes of the release, will say more than whether the first number on the screen is a two or a three. With many desks thinly staffed before Christmas, the first market reaction may not be the most reliable one."
    ]
   }
  ],
