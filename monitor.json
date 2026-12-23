@@ -1,14 +1,13 @@
 {
- "updated": "23-12-2026 21:16 PKT",
+ "updated": "23-12-2026 21:32 PKT",
  "gold": {
-  "price": 3577.48,
-  "open": 3595.0,
+  "price": 3587.72,
+  "open": 3595.43,
   "high": 3612.59,
   "low": 3568.75,
-  "chg": -0.49,
+  "chg": -0.21,
   "src": "XAUUSD Spot",
   "spark": [
-   3587.61,
    3583.76,
    3587.36,
    3585.39,
@@ -55,14 +54,15 @@
    3583.32,
    3578.97,
    3577.57,
-   3577.48
+   3587.36,
+   3587.72
   ]
  },
  "markets": [
   {
    "name": "Silver (fut)",
-   "price": 41.19,
-   "chg": 0.52,
+   "price": 41.27,
+   "chg": 0.72,
    "spark": [
     43.147,
     40.76,
@@ -85,13 +85,13 @@
     42.746,
     41.925,
     40.977,
-    41.19
+    41.27
    ]
   },
   {
    "name": "Dollar Index",
-   "price": 106.424,
-   "chg": 0.25,
+   "price": 106.412,
+   "chg": 0.24,
    "spark": [
     104.32,
     103.81,
@@ -113,13 +113,42 @@
     106.05,
     106.29,
     106.16,
-    106.424
+    106.412
+   ]
+  },
+  {
+   "name": "Oil WTI",
+   "price": 81.45,
+   "chg": -3.43,
+   "spark": [
+    80.17,
+    82.05,
+    83.68,
+    83.08,
+    82.4,
+    86.41,
+    86.99,
+    84.36,
+    83.15,
+    81.59,
+    82.29,
+    82.01,
+    81.91,
+    77.2,
+    77.52,
+    76.08,
+    78.34,
+    81.51,
+    81.25,
+    81.94,
+    84.34,
+    81.45
    ]
   },
   {
    "name": "US 10Y Yield",
-   "price": 5.024,
-   "chg": 0.28,
+   "price": 5.034,
+   "chg": 0.48,
    "spark": [
     4.918,
     4.904,
@@ -141,13 +170,13 @@
     4.971,
     4.979,
     5.01,
-    5.024
+    5.034
    ]
   },
   {
    "name": "EUR/USD",
-   "price": 1.0671,
-   "chg": -0.33,
+   "price": 1.0678,
+   "chg": -0.27,
    "spark": [
     1.0908,
     1.0962,
@@ -170,13 +199,13 @@
     1.0731,
     1.0681,
     1.0707,
-    1.0671
+    1.0678
    ]
   },
   {
    "name": "GBP/USD",
-   "price": 1.274,
-   "chg": -0.3,
+   "price": 1.2748,
+   "chg": -0.24,
    "spark": [
     1.3035,
     1.3112,
@@ -199,13 +228,13 @@
     1.2792,
     1.2783,
     1.2778,
-    1.274
+    1.2748
    ]
   },
   {
    "name": "USD/JPY",
-   "price": 161.945,
-   "chg": 0.16,
+   "price": 161.889,
+   "chg": 0.12,
    "spark": [
     159.009,
     159.262,
@@ -228,13 +257,13 @@
     161.496,
     161.691,
     161.692,
-    161.945
+    161.889
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1497.97,
-   "chg": -3.03,
+   "price": 1501.02,
+   "chg": -2.83,
    "spark": [
     1478.03,
     1473.26,
@@ -283,13 +312,13 @@
     1507.22,
     1493.79,
     1499.14,
-    1498.0
+    1501.02
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 46660.7,
-   "chg": -2.71,
+   "price": 46827.5,
+   "chg": -2.36,
    "spark": [
     44816.7,
     44783.1,
@@ -338,11 +367,19 @@
     46839.0,
     46539.3,
     46619.7,
-    46663.2
+    46828.9
    ]
   }
  ],
  "calendar": [
+  {
+   "ts": 1797951600.0,
+   "t": "Tue 22 Dec \u00b7 08:00 PM",
+   "title": "CB Consumer Confidence",
+   "impact": "Medium",
+   "forecast": "101.6",
+   "previous": "103.3"
+  },
   {
    "ts": 1798032600.0,
    "t": "Wed 23 Dec \u00b7 06:30 PM",
@@ -368,42 +405,42 @@
    "previous": "1.9%"
   }
  ],
- "cal_mode": "upcoming",
+ "cal_mode": "past",
  "news": [
   {
-   "ts": 1798042606.202049,
+   "ts": 1798043528.378892,
    "title": "Oil snaps five-day rally as Trump says no immediate plan to attack Iran",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/oil-steadies-after-3-jump-as-middle-east-attacks-threaten-supplies-5101750",
-   "t": "23 Dec \u00b7 09:16 PM"
+   "t": "23 Dec \u00b7 09:32 PM"
   },
   {
-   "ts": 1798042606.202049,
+   "ts": 1798043528.378892,
    "title": "Oil prices fall after Trump rules out immediate military action against Iran",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/oil-prices-fall-slightly-after-trump-says-no-iran-attack-plan-5101838",
-   "t": "23 Dec \u00b7 09:16 PM"
+   "t": "23 Dec \u00b7 09:32 PM"
   },
   {
-   "ts": 1798042606.202049,
+   "ts": 1798043528.378892,
    "title": "Gold prices reverse course after U.S. inflation hotter than expected in November",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-prices-hold-near-recent-lows-as-oil-surge-fuels-inflation-fed-rate-concerns-5101887",
-   "t": "23 Dec \u00b7 09:16 PM"
+   "t": "23 Dec \u00b7 09:32 PM"
   },
   {
-   "ts": 1798042606.202049,
+   "ts": 1798043528.378892,
    "title": "European natural gas prices slip with Trump Iran comments, storage levels in focus",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/european-natural-gas-prices-slip-with-trump-iran-comments-storage-levels-in-focus-5102194",
-   "t": "23 Dec \u00b7 09:16 PM"
+   "t": "23 Dec \u00b7 09:32 PM"
   },
   {
-   "ts": 1798042606.202049,
+   "ts": 1798043528.378892,
    "title": "Gold set for three-session losing streak a day ahead of key U.S. inflation data",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-prices-hold-losses-as-rising-oil-prices-fuel-inflation-fed-rate-hike-concern-5099265",
-   "t": "23 Dec \u00b7 09:16 PM"
+   "t": "23 Dec \u00b7 09:32 PM"
   },
   {
    "ts": 1798041432.0,
@@ -518,12 +555,6 @@
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbV8yZEhqX1ZPdnNQZ0ZNMGNhM0d5N2pjMXotUkJYTDN2b1RIUkxYNUE2c2ZDMHdPc3pJUm1jQk9FbmdtSnRaMlZtakhnOGprM0pReFJjR09hWi1aSjZWWjdPQUVTcW93ZzAwTzJ0NVVqcUJyeFhuSHdsRVlneEtWcE1GWUZ1TG1aYXNMc0t30gGTAUFVX3lxTE9BUXdzUlN5Z1JxRjdZdU5TaVBXTFdzLUxfQWNHRHBlU1pKckNjUm1ZdGpIdnk1LWxaOXlyMVRXOGJfQ0g3M3M3MGQyeXJFdFBPRTBlVXlyMmhZWFZNb2locUxMN0hNOXVxV2E3aWY1dTZnb3VMM3hpOUZtV0JoVUtHT0hTcHo3cVVzWUlZV3J4MXFGbw?oc=5"
   },
   {
-   "ts": 1798001460.0,
-   "title": "US PCE preview: 0.2% or 0.3%? Banks' core inflation forecasts sit on a knife edge",
-   "src": "ForexFactory",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMFJJd2JMaXVVbG1iaG1nZFl2U1p2aWpEQmpocTJTM1Z5WXNrWldZVTBfbEdmNVd3aDBwS2ZHNEUwWTBLd2YxU0dpZ0FiZW1FWU44UWhsNUg1VV9COUM4azhOWS1sOXFOYU1zYlZSeUhrX3FCUlNBTXV5R2VEdzN6RHVn0gGHAUFVX3lxTE5vMVhJNnJpM0kzTjlJSlByRi01NkxRQXN1R3ljUktOWVZhamJmQ00wM3BiRUFXWEtFUmVoMHVsWjJwSkRMWXVzcFM5cDFGbE5icmNnamhGRm1adTVZN3l6V1ZUeGNHQ3dhdHhQYUVTSnNUTFNlbzNZTEFPeGdOcThjcXpnYy1mMA?oc=5"
-  },
-  {
    "ts": 1797988500.0,
    "title": "Mapped: Where America\u2019s Holiday Job Market Booms",
    "src": "ForexFactory",
@@ -546,6 +577,12 @@
    "title": "US Consumer Confidence Retreated in December",
    "src": "ForexFactory",
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNGYxamRaQ0lLSjljODY1c0tnVEdvQnpNY3R5UTV1NXYwN1ViRmwtMEtYemRKMTZmSnhMaDB4Ti1LQWk1V0s1Q3doaDYzY2xlTnBGMno2V3FVeEFEMzlyRXFIVGJaZ3hiMjBtaUxUa3RjVkFpN1kyVWVfbzRhT2ROdHc1ck1kYWpEUmdGZUdrY9IBlAFBVV95cUxOc0k3TkZ0OU9HTUtrQ2wxSEpKWVRydXpxU2twNTdvcmNWOU9wZ1oyVjVXeTBxMXd4X1IwZ3kwVk12endKaXhzQ2VMSHE2Q3JoZVIyTFRoYzRvdFYtSFdZb09tekdNZmhSaHlNcG9MTmdDVXNNVFFXQkpheVk1WUFCdkJ5Qy1WcnpLQ1QtTFU3Y3VtYVJJ?oc=5"
+  },
+  {
+   "ts": 1797951695.0,
+   "title": "US Fifth District Manufacturing Activity Was Mostly Flat in December",
+   "src": "ForexFactory",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcDNPSTRBU1pNVVIxaUw1cEt4cWpselVaVkU4Tjc4RHhMRzNPYkUzU3ZYaFRyYnJzM1o0alN4MWZScTFSUnFENnBnaEFjLVhTVDhVU1pDVGdkb0poN3FVaTdUcXRPMkkxVlNJTi02MkhqcmpxZURUYUl1dGdjb2ZwTjd5TFRrTHluQmpWRXphSjlUV1FEb0s0cnFyUUNvSTTSAaQBQVVfeXFMTW1tTnRYZzRZQzRsMW0yY19MYXNSOW1tUENqNzQ1bHNvU3hxTG16Uk1rVDdoMWV0Y0ptNGF0V3h0YWw2STgya1lndk9PRWtQOU1sY0h4aGItc1VRbDlRc3VpVXJkLVRwT0otMklvSGJpbmd4YXgyWEdZMlF4M1huYzZfYWMtR1FVV2JhdkNaMERld200dzRtSjZPYm5wT1FwRXVUdVo?oc=5"
   }
  ],
  "sentiment": {
