@@ -1,14 +1,13 @@
 {
- "updated": "23-12-2026 15:46 PKT",
+ "updated": "23-12-2026 16:01 PKT",
  "gold": {
-  "price": 3607.99,
-  "open": 3588.56,
+  "price": 3607.44,
+  "open": 3590.49,
   "high": 3620.7,
   "low": 3567.61,
-  "chg": 0.54,
+  "chg": 0.47,
   "src": "XAUUSD Spot",
   "spark": [
-   3607.96,
    3606.26,
    3604.5,
    3606.61,
@@ -55,14 +54,15 @@
    3608.39,
    3603.61,
    3609.49,
-   3607.99
+   3607.55,
+   3607.44
   ]
  },
  "markets": [
   {
    "name": "Silver (fut)",
-   "price": 41.48,
-   "chg": 1.23,
+   "price": 41.525,
+   "chg": 1.34,
    "spark": [
     43.147,
     40.76,
@@ -85,13 +85,13 @@
     42.746,
     41.925,
     40.977,
-    41.48
+    41.525
    ]
   },
   {
    "name": "Dollar Index",
-   "price": 106.258,
-   "chg": 0.09,
+   "price": 106.284,
+   "chg": 0.12,
    "spark": [
     104.32,
     103.81,
@@ -113,13 +113,13 @@
     106.05,
     106.29,
     106.16,
-    106.258
+    106.284
    ]
   },
   {
    "name": "Oil WTI",
-   "price": 81.62,
-   "chg": -3.23,
+   "price": 81.67,
+   "chg": -3.17,
    "spark": [
     80.17,
     82.05,
@@ -142,40 +142,13 @@
     81.25,
     81.94,
     84.34,
-    81.62
-   ]
-  },
-  {
-   "name": "US 10Y Yield",
-   "price": 5.01,
-   "chg": 0.62,
-   "spark": [
-    4.918,
-    4.904,
-    4.848,
-    4.936,
-    4.923,
-    5.054,
-    5.076,
-    5.076,
-    5.022,
-    5.004,
-    5.004,
-    4.937,
-    4.929,
-    4.883,
-    4.859,
-    4.839,
-    4.895,
-    4.971,
-    4.979,
-    5.01
+    81.67
    ]
   },
   {
    "name": "EUR/USD",
-   "price": 1.0687,
-   "chg": -0.18,
+   "price": 1.0688,
+   "chg": -0.17,
    "spark": [
     1.0908,
     1.0962,
@@ -198,13 +171,13 @@
     1.0731,
     1.0681,
     1.0707,
-    1.0687
+    1.0688
    ]
   },
   {
    "name": "GBP/USD",
-   "price": 1.2762,
-   "chg": -0.13,
+   "price": 1.2764,
+   "chg": -0.11,
    "spark": [
     1.3035,
     1.3112,
@@ -227,13 +200,13 @@
     1.2792,
     1.2783,
     1.2778,
-    1.2762
+    1.2764
    ]
   },
   {
    "name": "USD/JPY",
-   "price": 161.756,
-   "chg": 0.04,
+   "price": 161.719,
+   "chg": 0.02,
    "spark": [
     159.009,
     159.262,
@@ -256,15 +229,14 @@
     161.496,
     161.691,
     161.692,
-    161.756
+    161.719
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1516.52,
-   "chg": -1.83,
+   "price": 1514.71,
+   "chg": -1.94,
    "spark": [
-    1495.69,
     1485.58,
     1490.88,
     1477.66,
@@ -311,15 +283,15 @@
     1526.19,
     1519.46,
     1518.01,
-    1516.52
+    1514.89,
+    1514.71
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 47217.8,
-   "chg": -1.55,
+   "price": 47163.6,
+   "chg": -1.66,
    "spark": [
-    45118.8,
     45013.7,
     45125.1,
     45026.7,
@@ -366,7 +338,8 @@
     47384.7,
     47236.5,
     47114.1,
-    47217.8
+    47154.6,
+    47160.0
    ]
   }
  ],
@@ -399,25 +372,32 @@
  "cal_mode": "upcoming",
  "news": [
   {
-   "ts": 1798022811.82736,
+   "ts": 1798023717.348903,
+   "title": "Oil snaps five-day rally as Trump says no immediate plan to attack Iran",
+   "src": "Investing.com",
+   "link": "https://www.investing.com/news/commodities-news/oil-steadies-after-3-jump-as-middle-east-attacks-threaten-supplies-5101750",
+   "t": "23 Dec \u00b7 04:01 PM"
+  },
+  {
+   "ts": 1798023717.348903,
    "title": "Oil prices fall after Trump says no immediate plan on Iran",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/oil-prices-fall-slightly-after-trump-says-no-iran-attack-plan-5101838",
-   "t": "23 Dec \u00b7 03:46 PM"
+   "t": "23 Dec \u00b7 04:01 PM"
   },
   {
-   "ts": 1798022811.82736,
+   "ts": 1798023717.348903,
    "title": "Gold prices mixed as stronger dollar, Fed rate outlook weigh on bullion",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-prices-hold-near-recent-lows-as-oil-surge-fuels-inflation-fed-rate-concerns-5101887",
-   "t": "23 Dec \u00b7 03:46 PM"
+   "t": "23 Dec \u00b7 04:01 PM"
   },
   {
-   "ts": 1798022811.82736,
+   "ts": 1798023717.348903,
    "title": "Gold set for three-session losing streak a day ahead of key U.S. inflation data",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-prices-hold-losses-as-rising-oil-prices-fuel-inflation-fed-rate-hike-concern-5099265",
-   "t": "23 Dec \u00b7 03:46 PM"
+   "t": "23 Dec \u00b7 04:01 PM"
   },
   {
    "ts": 1798004773.0,
@@ -530,17 +510,6 @@
     "The main risk to the forecast is a turn in the artificial intelligence boom. If higher US rates hit AI-related shares and investment, Japan's exports and business spending could suffer too. The neutral rate, the level that neither stimulates nor restrains the economy, might then fall, and 2% could prove restrictive enough to slow growth.",
     "That leaves the BOJ with an awkward combination to watch: a weak yen arguing for higher rates and a fragile global backdrop arguing for care. The yen is likely to decide how soon the next hike comes, while financial conditions may decide where the hikes end. The next policy decision is due on January 22."
    ]
-  },
-  {
-   "ts": 1797988546.0,
-   "title": "PBOC sets USD/ CNY mid-point today at 6.7081 (vs. estimate at 6.7071)",
-   "src": "investingLive",
-   "link": "https://investinglive.com/central-banks/pboc-sets-usd-cny-mid-point-today-at-6-7081-vs-estimate-at-6-7071/",
-   "t": "23 Dec \u00b7 06:15 AM",
-   "body": [
-    "The PBOC allows the yuan to fluctuate within a +/- 2% range, around this reference rate. More here.",
-    "PBOC injects 117 billion yuan of overnight reverse repurchase operations, rate 1.25%"
-   ]
   }
  ],
  "tweets": [
@@ -587,7 +556,7 @@
  },
  "err": [
   "FXStreet: HTTP Error 403: Forbidden",
-  "article: 3/10 no body",
+  "article: 4/10 no body",
   "ff-tweets https://www.forexfactory.com/rss: HTTP Error 403: Forbidden",
   "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden"
  ]
