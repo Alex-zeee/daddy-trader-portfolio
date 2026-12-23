@@ -1,13 +1,13 @@
 {
- "updated": "23-12-2026 20:31 PKT",
+ "updated": "23-12-2026 20:46 PKT",
  "market": "open",
  "src": "XAUUSD-spot",
  "err": null,
  "bias": {
   "dir": "SELL",
   "strength": 100,
-  "price": 3577.84,
-  "rsi": 33,
+  "price": 3583.32,
+  "rsi": 38,
   "tf": "M15"
  },
  "liq": {
@@ -45,6 +45,18 @@
    "tp": 3620.7,
    "status": "SL Hit",
    "note": "ICT Liquidity Hunt + CISD: ASIA Low liquidity hunt -> CISD"
+  },
+  {
+   "id": "2026-12-23T15:40:00+00:00",
+   "ts": "2026-12-23T15:40:00+00:00",
+   "date": "23-12-2026 20:40 PKT",
+   "pair": "XAUUSD",
+   "type": "SELL",
+   "entry": 3583.2,
+   "sl": 3594.4,
+   "tp": 3560.81,
+   "status": "Active",
+   "note": "ICT Model 1 (HTF POI + BOS + FVG): H1 FVG tap -> BOS -> FVG"
   }
  ],
  "tp_hits": [
