@@ -1,14 +1,13 @@
 {
- "updated": "25-12-2026 01:46 PKT",
+ "updated": "25-12-2026 02:01 PKT",
  "gold": {
-  "price": 3636.91,
-  "open": 3621.49,
+  "price": 3637.03,
+  "open": 3622.84,
   "high": 3663.22,
   "low": 3605.07,
-  "chg": 0.43,
+  "chg": 0.39,
   "src": "XAUUSD Spot",
   "spark": [
-   3660.6,
    3655.88,
    3652.58,
    3654.97,
@@ -55,7 +54,8 @@
    3636.79,
    3637.02,
    3637.05,
-   3636.91
+   3637.02,
+   3637.03
   ]
  },
  "markets": [
@@ -174,8 +174,8 @@
   },
   {
    "name": "EUR/USD",
-   "price": 1.0705,
-   "chg": 0.02,
+   "price": 1.0707,
+   "chg": 0.03,
    "spark": [
     1.0962,
     1.097,
@@ -198,13 +198,13 @@
     1.0681,
     1.0707,
     1.0703,
-    1.0705
+    1.0707
    ]
   },
   {
    "name": "GBP/USD",
-   "price": 1.2791,
-   "chg": -0.05,
+   "price": 1.279,
+   "chg": -0.06,
    "spark": [
     1.3112,
     1.3113,
@@ -227,12 +227,12 @@
     1.2783,
     1.2778,
     1.2798,
-    1.2791
+    1.279
    ]
   },
   {
    "name": "USD/JPY",
-   "price": 161.923,
+   "price": 161.912,
    "chg": 0.19,
    "spark": [
     159.262,
@@ -256,15 +256,14 @@
     161.691,
     161.692,
     161.609,
-    161.923
+    161.912
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1541.51,
-   "chg": 1.11,
+   "price": 1545.33,
+   "chg": 1.36,
    "spark": [
-    1548.41,
     1563.71,
     1544.5,
     1526.9,
@@ -311,15 +310,15 @@
     1571.91,
     1545.08,
     1532.8,
-    1541.51
+    1545.2,
+    1545.07
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 48381.6,
-   "chg": 2.93,
+   "price": 48551.1,
+   "chg": 3.29,
    "spark": [
-    47978.9,
     48696.1,
     47965.6,
     47435.5,
@@ -366,7 +365,8 @@
     49577.2,
     48658.4,
     48350.7,
-    48381.6
+    48569.5,
+    48550.5
    ]
   }
  ],
@@ -407,32 +407,32 @@
  "cal_mode": "past",
  "news": [
   {
-   "ts": 1798145210.96031,
+   "ts": 1798146111.159686,
    "title": "Oil steady as Iran fears ease; crude set for 40% annual gain",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/oil-prices-drop-as-supply-fears-recede-after-trump-rules-out-immediate-iran-action-5103601",
-   "t": "25 Dec \u00b7 01:46 AM"
+   "t": "25 Dec \u00b7 02:01 AM"
   },
   {
-   "ts": 1798145210.96031,
+   "ts": 1798146111.159686,
    "title": "Oil extends losses as resilient Hormuz flows offset shipping risks",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/oil-holds-losses-as-traders-weigh-middle-east-risks-against-resilient-supply-5103605",
-   "t": "25 Dec \u00b7 01:46 AM"
+   "t": "25 Dec \u00b7 02:01 AM"
   },
   {
-   "ts": 1798145210.96031,
+   "ts": 1798146111.159686,
    "title": "Gold prices rise as dollar retreats, investors assess U.S. inflation outlook",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-prices-mixed-as-us-spending-data-fed-rate-outlook-keep-investors-cautious-5103650",
-   "t": "25 Dec \u00b7 01:46 AM"
+   "t": "25 Dec \u00b7 02:01 AM"
   },
   {
-   "ts": 1798145210.96031,
+   "ts": 1798146111.159686,
    "title": "European gas slides to 4-month lows as Trump\u2019s Iran comments",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/european-gas-slides-to-4month-lows-as-trumps-iran-comments-5103722",
-   "t": "25 Dec \u00b7 01:46 AM"
+   "t": "25 Dec \u00b7 02:01 AM"
   },
   {
    "ts": 1798126528.0,
@@ -589,6 +589,7 @@
   "FXStreet: HTTP Error 403: Forbidden",
   "article: 4/10 no body",
   "ff-tweets https://www.forexfactory.com/rss: HTTP Error 403: Forbidden",
-  "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden"
+  "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden",
+  "ff-tweets google-news: HTTP Error 429: Too Many Requests"
  ]
 }
