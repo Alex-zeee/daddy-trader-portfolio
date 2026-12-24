@@ -1,14 +1,13 @@
 {
- "updated": "24-12-2026 21:01 PKT",
+ "updated": "24-12-2026 21:16 PKT",
  "gold": {
-  "price": 3635.57,
-  "open": 3577.36,
+  "price": 3633.29,
+  "open": 3587.04,
   "high": 3663.22,
-  "low": 3575.9,
-  "chg": 1.63,
+  "low": 3586.29,
+  "chg": 1.29,
   "src": "XAUUSD Spot",
   "spark": [
-   3639.25,
    3638.3,
    3641.61,
    3643.86,
@@ -55,14 +54,15 @@
    3642.15,
    3636.97,
    3633.83,
-   3635.57
+   3633.65,
+   3633.29
   ]
  },
  "markets": [
   {
    "name": "Silver (fut)",
-   "price": 42.77,
-   "chg": 3.16,
+   "price": 42.805,
+   "chg": 3.24,
    "spark": [
     40.76,
     40.052,
@@ -85,13 +85,42 @@
     41.925,
     40.977,
     41.461,
-    42.77
+    42.805
+   ]
+  },
+  {
+   "name": "Dollar Index",
+   "price": 106.099,
+   "chg": -0.25,
+   "spark": [
+    103.81,
+    103.67,
+    104.01,
+    104.39,
+    104.72,
+    104.84,
+    105.04,
+    104.9,
+    104.64,
+    104.74,
+    104.65,
+    105.67,
+    105.51,
+    105.92,
+    105.72,
+    106.62,
+    106.05,
+    106.29,
+    106.16,
+    106.11,
+    106.37,
+    106.099
    ]
   },
   {
    "name": "Oil WTI",
-   "price": 80.86,
-   "chg": -0.53,
+   "price": 80.76,
+   "chg": -0.65,
    "spark": [
     82.05,
     83.68,
@@ -114,7 +143,7 @@
     81.94,
     84.34,
     81.29,
-    80.86
+    80.76
    ]
   },
   {
@@ -148,8 +177,8 @@
   },
   {
    "name": "EUR/USD",
-   "price": 1.0708,
-   "chg": 0.04,
+   "price": 1.0709,
+   "chg": 0.06,
    "spark": [
     1.0962,
     1.097,
@@ -172,13 +201,13 @@
     1.0681,
     1.0707,
     1.0703,
-    1.0708
+    1.0709
    ]
   },
   {
    "name": "GBP/USD",
-   "price": 1.2795,
-   "chg": -0.02,
+   "price": 1.28,
+   "chg": 0.01,
    "spark": [
     1.3112,
     1.3113,
@@ -201,12 +230,12 @@
     1.2783,
     1.2778,
     1.2798,
-    1.2795
+    1.28
    ]
   },
   {
    "name": "USD/JPY",
-   "price": 161.99,
+   "price": 162.002,
    "chg": 0.24,
    "spark": [
     159.262,
@@ -230,13 +259,13 @@
     161.691,
     161.692,
     161.609,
-    161.99
+    162.002
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1577.61,
-   "chg": 3.48,
+   "price": 1583.85,
+   "chg": 3.89,
    "spark": [
     1460.01,
     1474.0,
@@ -285,13 +314,13 @@
     1566.75,
     1573.18,
     1577.15,
-    1577.61
+    1583.85
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 49440.1,
-   "chg": 5.18,
+   "price": 49714.7,
+   "chg": 5.77,
    "spark": [
     45000.0,
     45252.6,
@@ -340,7 +369,7 @@
     48539.8,
     48999.6,
     49337.7,
-    49440.1
+    49714.7
    ]
   }
  ],
@@ -381,39 +410,62 @@
  "cal_mode": "past",
  "news": [
   {
-   "ts": 1798128112.319574,
+   "ts": 1798129011.114742,
    "title": "Oil slips as Trump eases Iran fears, but set for big annual gain",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/oil-prices-drop-as-supply-fears-recede-after-trump-rules-out-immediate-iran-action-5103601",
-   "t": "24 Dec \u00b7 09:01 PM"
+   "t": "24 Dec \u00b7 09:16 PM"
   },
   {
-   "ts": 1798128112.319574,
+   "ts": 1798129011.114742,
    "title": "Gold prices rise as dollar retreats, investors assess U.S. inflation outlook",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-prices-mixed-as-us-spending-data-fed-rate-outlook-keep-investors-cautious-5103650",
-   "t": "24 Dec \u00b7 09:01 PM"
+   "t": "24 Dec \u00b7 09:16 PM"
   },
   {
-   "ts": 1798128112.319574,
+   "ts": 1798129011.114742,
    "title": "Oil extends losses as resilient Hormuz flows offset shipping risks",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/oil-holds-losses-as-traders-weigh-middle-east-risks-against-resilient-supply-5103605",
-   "t": "24 Dec \u00b7 09:01 PM"
+   "t": "24 Dec \u00b7 09:16 PM"
   },
   {
-   "ts": 1798128112.319574,
+   "ts": 1798129011.114742,
    "title": "European gas slides to 4-month lows as Trump\u2019s Iran comments",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/european-gas-slides-to-4month-lows-as-trumps-iran-comments-5103722",
-   "t": "24 Dec \u00b7 09:01 PM"
+   "t": "24 Dec \u00b7 09:16 PM"
   },
   {
-   "ts": 1798128112.319574,
+   "ts": 1798129011.114742,
    "title": "Oil snaps five-day rally as Trump says no immediate plan to attack Iran",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/oil-steadies-after-3-jump-as-middle-east-attacks-threaten-supplies-5101750",
-   "t": "24 Dec \u00b7 09:01 PM"
+   "t": "24 Dec \u00b7 09:16 PM"
+  },
+  {
+   "ts": 1798126528.0,
+   "title": "Trump 1.0 vs. Biden vs. Trump 2.0 \u2014 How do GDP growth and inflation stack up?",
+   "src": "investingLive",
+   "link": "https://investinglive.com/news/trump-1-0-vs-biden-vs-trump-2-0-how-do-gdp-growth-and-inflation-stack-up/",
+   "t": "24 Dec \u00b7 08:35 PM",
+   "body": [
+    "The US economy grew at a 4.3% annualized pace in the third quarter. Recall, the US (and some other countries), take the quarter on quarter GDP and annualize it. So 4.3% is really something like 1.07% for the quarter.",
+    "The question from that strong quarter was how much of that momentum would carry into year-end. The latest Atlanta Fed GDPNow estimate released yesterday suggests a good deal of it has faded. bea.gov",
+    "On December 23, the model cut its Q4 growth estimate to 0.8% from 1.5%. The high estimate for the current quarter peaked at 3.7% shortly after the end of the 3rd quarter.",
+    "According to the Atlanta Fed, the estimate for consumer spending growth fell to 1.8% from 2.5%, while the estimate for private domestic investment growth slipped to 8.5% from 9.9%. www.atlantafed.org",
+    "As a comparison, the table below shows the impact on consumer spending and gross private domestic investment for the prior 3 quarters. Note the numbers for each quarter are annualized and adjusted for inflation.",
+    "So what would be the YoY gain if you put that Q4 estimate together with the first three quarters and real GDP?At 0.8% estimate for Q4, the YoY cumulative gains would imply that GDP growth is on pace to finish 2026 about 2.44% above where it ended 2025. That\u2019s up from about 2.0% in 2025 and close to the prior 10-year average of 2.49%. fred.stlouisfed.org",
+    "Using the same Q4-to-Q4 measure, these were the average annual gains in real GDP. fred.stlouisfed.org",
+    "Look at what happened around the pandemic. GDP fell 0.92% in 2020 and rebounded 5.82% in 2021. Trump's loss was Bidens gain. Trump\u2019s first three years before the pandemic averaged 2.82%. Biden\u2019s final three years after the initial rebound averaged 2.43%, right around where 2026 is tracking. fred.stlouisfed.org",
+    "What about an inflation comparison?Headline PCE inflation averaged 1.58% in Trump\u2019s first term below the 2% Fed target. That was helped by the pandemic year when inflation fell to 1.2%. Nevertheless, the first 3 years were still at 1.7%, below the 2% target.",
+    "For Biden his term had inflation at 4.32%. Part of that gap reflects what happened to supply as the economy reopened in the first two years, and part was to overstimulation that kept the pedal to the metal for too long (a Fed and government fault). Demand for goods came back faster than factories and shipping networks could not keep up. Shortages of workers and parts added to the pressure. That imbalance helped push PCE inflation to 6.07% by the end of 2022 and lifted the average for Biden\u2019s term. fred.stlouisfed.org",
+    "Below is a comparison of the Trump 1st term and the Biden term:",
+    "Inflation cooled to 2.52% by the end of 2024. The latest monthly reading for PCE inflation was 3.8% year over year in November 2026, above the Fed\u2019s 2% target. The full Q4 reading is still ahead. The GDP growth rates above are already adjusted for inflation. fred.stlouisfed.orgBelow is the look including Trump's 2nd term. Inflation is moving higher again.",
+    "Morgan Stanley estimated that AI-related investment added 1.2 percentage points to Q3\u2019s 4.3% annualized growth after accounting for imports. Its narrower estimate of investment attributable to the AI boom was 0.7 point. www.xxquant.com",
+    "You would expect that with tariffs imports would slow adding creating less of a deficit. What happened is net exports subtracted 3.14 points from Q3 growth. Some of that drag came from imported equipment for the same AI buildout. A US company\u2019s purchase of an imported server shows up in business investment, and the import is subtracted because GDP measures US production. bankingjournal.aba.com"
+   ]
   },
   {
    "ts": 1798119249.0,
@@ -488,17 +540,6 @@
     "Japan's November unemployment rate is due at the same time and is expected to stay at 2.4%. The ratio of job openings to applicants is forecast to hold at 1.19, meaning 119 jobs for every 100 people looking for work.",
     "Tokyo's stock market is open, but Christmas Day closes markets in Hong Kong, Australia, New Zealand, South Korea, the US and most of Europe. After that, attention turns to the BOJ's summary of opinions from its December meeting, due at 23:50 GMT on Sunday (18:50 US Eastern)."
    ]
-  },
-  {
-   "ts": 1798074940.0,
-   "title": "PBOC sets USD/ CNY reference rate for today at 6.7040 (vs. estimate at 6.7036)",
-   "src": "investingLive",
-   "link": "https://investinglive.com/central-banks/pboc-sets-usd-cny-reference-rate-for-today-at-6-7040-vs-estimate-at-6-7036/",
-   "t": "24 Dec \u00b7 06:15 AM",
-   "body": [
-    "The PBOC allows the yuan to fluctuate within a +/- 2% range, around this reference rate. More here.",
-    "PBOC injects 58.5 billion yuan of overnight reverse repurchase operations, rate 1.25%"
-   ]
   }
  ],
  "tweets": [
@@ -547,7 +588,6 @@
   "FXStreet: HTTP Error 403: Forbidden",
   "article: 5/10 no body",
   "ff-tweets https://www.forexfactory.com/rss: HTTP Error 403: Forbidden",
-  "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden",
-  "ff-tweets google-news: HTTP Error 429: Too Many Requests"
+  "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden"
  ]
 }
