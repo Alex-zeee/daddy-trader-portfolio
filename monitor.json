@@ -1,14 +1,13 @@
 {
- "updated": "24-12-2026 19:31 PKT",
+ "updated": "24-12-2026 19:46 PKT",
  "gold": {
-  "price": 3638.54,
-  "open": 3587.44,
+  "price": 3631.81,
+  "open": 3582.22,
   "high": 3663.22,
   "low": 3568.75,
-  "chg": 1.42,
+  "chg": 1.38,
   "src": "XAUUSD Spot",
   "spark": [
-   3635.05,
    3628.75,
    3632.05,
    3634.76,
@@ -55,14 +54,15 @@
    3644.21,
    3638.03,
    3636.15,
-   3638.54
+   3632.56,
+   3631.81
   ]
  },
  "markets": [
   {
    "name": "Silver (fut)",
-   "price": 41.461,
-   "chg": 1.18,
+   "price": 42.625,
+   "chg": 2.81,
    "spark": [
     40.76,
     40.052,
@@ -84,13 +84,43 @@
     42.746,
     41.925,
     40.977,
-    41.461
+    41.461,
+    42.625
+   ]
+  },
+  {
+   "name": "Dollar Index",
+   "price": 106.073,
+   "chg": -0.28,
+   "spark": [
+    103.81,
+    103.67,
+    104.01,
+    104.39,
+    104.72,
+    104.84,
+    105.04,
+    104.9,
+    104.64,
+    104.74,
+    104.65,
+    105.67,
+    105.51,
+    105.92,
+    105.72,
+    106.62,
+    106.05,
+    106.29,
+    106.16,
+    106.11,
+    106.37,
+    106.073
    ]
   },
   {
    "name": "Oil WTI",
-   "price": 81.29,
-   "chg": -3.62,
+   "price": 80.68,
+   "chg": -0.75,
    "spark": [
     82.05,
     83.68,
@@ -112,7 +142,8 @@
     81.25,
     81.94,
     84.34,
-    81.29
+    81.29,
+    80.68
    ]
   },
   {
@@ -146,8 +177,8 @@
   },
   {
    "name": "EUR/USD",
-   "price": 1.071,
-   "chg": 0.07,
+   "price": 1.0708,
+   "chg": 0.04,
    "spark": [
     1.0962,
     1.097,
@@ -170,13 +201,13 @@
     1.0681,
     1.0707,
     1.0703,
-    1.071
+    1.0708
    ]
   },
   {
    "name": "GBP/USD",
-   "price": 1.2786,
-   "chg": -0.09,
+   "price": 1.2794,
+   "chg": -0.03,
    "spark": [
     1.3112,
     1.3113,
@@ -199,13 +230,13 @@
     1.2783,
     1.2778,
     1.2798,
-    1.2786
+    1.2794
    ]
   },
   {
    "name": "USD/JPY",
-   "price": 161.872,
-   "chg": 0.16,
+   "price": 161.9,
+   "chg": 0.18,
    "spark": [
     159.262,
     159.215,
@@ -228,13 +259,13 @@
     161.691,
     161.692,
     161.609,
-    161.872
+    161.9
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1562.89,
-   "chg": 2.51,
+   "price": 1568.48,
+   "chg": 2.88,
    "spark": [
     1474.27,
     1468.3,
@@ -283,13 +314,13 @@
     1562.19,
     1567.41,
     1566.75,
-    1562.89
+    1568.48
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 48229.2,
-   "chg": 2.61,
+   "price": 48603.6,
+   "chg": 3.4,
    "spark": [
     45517.7,
     45319.2,
@@ -338,7 +369,7 @@
     48271.2,
     48448.2,
     48539.8,
-    48229.2
+    48603.6
    ]
   }
  ],
@@ -379,39 +410,39 @@
  "cal_mode": "past",
  "news": [
   {
-   "ts": 1798122708.946541,
+   "ts": 1798123612.497427,
    "title": "Gold prices rise as dollar retreats, investors assess U.S. inflation outlook",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-prices-mixed-as-us-spending-data-fed-rate-outlook-keep-investors-cautious-5103650",
-   "t": "24 Dec \u00b7 07:31 PM"
+   "t": "24 Dec \u00b7 07:46 PM"
   },
   {
-   "ts": 1798122708.946541,
+   "ts": 1798123612.497427,
    "title": "Oil extends losses as resilient Hormuz flows offset shipping risks",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/oil-holds-losses-as-traders-weigh-middle-east-risks-against-resilient-supply-5103605",
-   "t": "24 Dec \u00b7 07:31 PM"
+   "t": "24 Dec \u00b7 07:46 PM"
   },
   {
-   "ts": 1798122708.946541,
+   "ts": 1798123612.497427,
    "title": "Oil steadies as Trump eases Iran fears amid tanker attacks",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/oil-prices-drop-as-supply-fears-recede-after-trump-rules-out-immediate-iran-action-5103601",
-   "t": "24 Dec \u00b7 07:31 PM"
+   "t": "24 Dec \u00b7 07:46 PM"
   },
   {
-   "ts": 1798122708.946541,
+   "ts": 1798123612.497427,
    "title": "European gas slides to 4-month lows as Trump\u2019s Iran comments",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/european-gas-slides-to-4month-lows-as-trumps-iran-comments-5103722",
-   "t": "24 Dec \u00b7 07:31 PM"
+   "t": "24 Dec \u00b7 07:46 PM"
   },
   {
-   "ts": 1798122708.946541,
+   "ts": 1798123612.497427,
    "title": "Oil snaps five-day rally as Trump says no immediate plan to attack Iran",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/oil-steadies-after-3-jump-as-middle-east-attacks-threaten-supplies-5101750",
-   "t": "24 Dec \u00b7 07:31 PM"
+   "t": "24 Dec \u00b7 07:46 PM"
   },
   {
    "ts": 1798119249.0,
