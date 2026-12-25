@@ -1,14 +1,13 @@
 {
- "updated": "25-12-2026 22:46 PKT",
+ "updated": "25-12-2026 23:01 PKT",
  "gold": {
-  "price": 3639.75,
-  "open": 3629.63,
+  "price": 3639.68,
+  "open": 3631.1,
   "high": 3641.26,
-  "low": 3629.4,
-  "chg": 0.28,
+  "low": 3630.4,
+  "chg": 0.24,
   "src": "XAUUSD Spot",
   "spark": [
-   3639.8,
    3640.18,
    3639.78,
    3639.7,
@@ -55,7 +54,8 @@
    3639.76,
    3639.58,
    3639.81,
-   3639.75
+   3639.81,
+   3639.68
   ]
  },
  "markets": [
@@ -261,10 +261,9 @@
   },
   {
    "name": "Ethereum",
-   "price": 1569.11,
-   "chg": 0.56,
+   "price": 1570.71,
+   "chg": 0.66,
    "spark": [
-    1510.59,
     1513.47,
     1521.19,
     1517.61,
@@ -311,15 +310,15 @@
     1575.12,
     1573.32,
     1577.57,
-    1569.11
+    1570.12,
+    1570.71
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 49363.5,
-   "chg": 0.37,
+   "price": 49380.5,
+   "chg": 0.4,
    "spark": [
-    46866.1,
     47031.5,
     47139.7,
     46913.2,
@@ -366,7 +365,8 @@
     49446.7,
     49432.0,
     49518.3,
-    49363.5
+    49367.8,
+    49380.5
    ]
   }
  ],
@@ -407,32 +407,32 @@
  "cal_mode": "past",
  "news": [
   {
-   "ts": 1798220810.768388,
+   "ts": 1798221710.694511,
    "title": "Gold prices rise as dollar retreats, investors assess U.S. inflation outlook",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-prices-mixed-as-us-spending-data-fed-rate-outlook-keep-investors-cautious-5103650",
-   "t": "25 Dec \u00b7 10:46 PM"
+   "t": "25 Dec \u00b7 11:01 PM"
   },
   {
-   "ts": 1798220810.768388,
+   "ts": 1798221710.694511,
    "title": "Oil steady as Iran fears ease; crude set for 40% annual gain",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/oil-prices-drop-as-supply-fears-recede-after-trump-rules-out-immediate-iran-action-5103601",
-   "t": "25 Dec \u00b7 10:46 PM"
+   "t": "25 Dec \u00b7 11:01 PM"
   },
   {
-   "ts": 1798220810.768388,
+   "ts": 1798221710.694511,
    "title": "Oil extends losses as resilient Hormuz flows offset shipping risks",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/oil-holds-losses-as-traders-weigh-middle-east-risks-against-resilient-supply-5103605",
-   "t": "25 Dec \u00b7 10:46 PM"
+   "t": "25 Dec \u00b7 11:01 PM"
   },
   {
-   "ts": 1798220810.768388,
+   "ts": 1798221710.694511,
    "title": "European gas slides to 4-month lows as Trump\u2019s Iran comments",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/european-gas-slides-to-4month-lows-as-trumps-iran-comments-5103722",
-   "t": "25 Dec \u00b7 10:46 PM"
+   "t": "25 Dec \u00b7 11:01 PM"
   },
   {
    "ts": 1798155284.0,
@@ -595,6 +595,7 @@
   "FXStreet: HTTP Error 403: Forbidden",
   "article: 4/10 no body",
   "ff-tweets https://www.forexfactory.com/rss: HTTP Error 403: Forbidden",
-  "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden"
+  "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden",
+  "ff-tweets google-news: HTTP Error 429: Too Many Requests"
  ]
 }
