@@ -1,14 +1,13 @@
 {
- "updated": "25-12-2026 04:46 PKT",
+ "updated": "25-12-2026 05:01 PKT",
  "gold": {
-  "price": 3636.92,
-  "open": 3616.85,
+  "price": 3636.94,
+  "open": 3618.49,
   "high": 3663.22,
   "low": 3605.07,
-  "chg": 0.55,
+  "chg": 0.51,
   "src": "XAUUSD Spot",
   "spark": [
-   3641.16,
    3638.46,
    3639.65,
    3635.69,
@@ -55,7 +54,8 @@
    3636.88,
    3636.99,
    3636.82,
-   3636.92
+   3636.79,
+   3636.94
   ]
  },
  "markets": [
@@ -174,10 +174,9 @@
   },
   {
    "name": "EUR/USD",
-   "price": 1.07,
-   "chg": -0.03,
+   "price": 1.0708,
+   "chg": 0.31,
    "spark": [
-    1.0962,
     1.097,
     1.0972,
     1.0933,
@@ -198,15 +197,15 @@
     1.0681,
     1.0707,
     1.0703,
-    1.07
+    1.0675,
+    1.0708
    ]
   },
   {
    "name": "GBP/USD",
-   "price": 1.28,
-   "chg": 0.02,
+   "price": 1.2791,
+   "chg": 0.32,
    "spark": [
-    1.3112,
     1.3113,
     1.3107,
     1.3096,
@@ -227,15 +226,15 @@
     1.2783,
     1.2778,
     1.2798,
-    1.28
+    1.275,
+    1.2791
    ]
   },
   {
    "name": "USD/JPY",
-   "price": 161.92,
-   "chg": 0.19,
+   "price": 161.937,
+   "chg": 0.08,
    "spark": [
-    159.262,
     159.215,
     159.281,
     159.561,
@@ -256,15 +255,15 @@
     161.691,
     161.692,
     161.609,
-    161.92
+    161.809,
+    161.937
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1561.43,
-   "chg": 2.42,
+   "price": 1557.51,
+   "chg": -0.19,
    "spark": [
-    1526.9,
     1522.67,
     1526.98,
     1515.98,
@@ -311,15 +310,15 @@
     1545.2,
     1548.21,
     1556.08,
-    1561.43
+    1560.0,
+    1557.51
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 49250.2,
-   "chg": 4.78,
+   "price": 49122.7,
+   "chg": -0.12,
    "spark": [
-    47435.5,
     47175.1,
     47413.2,
     46986.8,
@@ -366,7 +365,8 @@
     48569.5,
     48569.9,
     49012.0,
-    49250.2
+    49183.0,
+    49122.7
    ]
   }
  ],
@@ -407,32 +407,32 @@
  "cal_mode": "past",
  "news": [
   {
-   "ts": 1798156012.615971,
+   "ts": 1798156908.448736,
    "title": "Gold prices rise as dollar retreats, investors assess U.S. inflation outlook",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-prices-mixed-as-us-spending-data-fed-rate-outlook-keep-investors-cautious-5103650",
-   "t": "25 Dec \u00b7 04:46 AM"
+   "t": "25 Dec \u00b7 05:01 AM"
   },
   {
-   "ts": 1798156012.615971,
+   "ts": 1798156908.448736,
    "title": "Oil steady as Iran fears ease; crude set for 40% annual gain",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/oil-prices-drop-as-supply-fears-recede-after-trump-rules-out-immediate-iran-action-5103601",
-   "t": "25 Dec \u00b7 04:46 AM"
+   "t": "25 Dec \u00b7 05:01 AM"
   },
   {
-   "ts": 1798156012.615971,
+   "ts": 1798156908.448736,
    "title": "Oil extends losses as resilient Hormuz flows offset shipping risks",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/oil-holds-losses-as-traders-weigh-middle-east-risks-against-resilient-supply-5103605",
-   "t": "25 Dec \u00b7 04:46 AM"
+   "t": "25 Dec \u00b7 05:01 AM"
   },
   {
-   "ts": 1798156012.615971,
+   "ts": 1798156908.448736,
    "title": "European gas slides to 4-month lows as Trump\u2019s Iran comments",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/european-gas-slides-to-4month-lows-as-trumps-iran-comments-5103722",
-   "t": "25 Dec \u00b7 04:46 AM"
+   "t": "25 Dec \u00b7 05:01 AM"
   },
   {
    "ts": 1798147498.0,
@@ -587,7 +587,7 @@
   }
  ],
  "sentiment": {
-  "value": 13,
+  "value": 15,
   "label": "Extreme Fear"
  },
  "err": [
