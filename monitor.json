@@ -1,14 +1,13 @@
 {
- "updated": "26-12-2026 18:01 PKT",
+ "updated": "26-12-2026 18:16 PKT",
  "gold": {
-  "price": 3639.8,
-  "open": 3639.72,
+  "price": 3639.79,
+  "open": 3639.73,
   "high": 3648.0,
   "low": 3633.84,
   "chg": 0.0,
   "src": "XAUUSD Spot",
   "spark": [
-   3639.78,
    3639.68,
    3639.68,
    3639.77,
@@ -55,7 +54,8 @@
    3639.69,
    3639.79,
    3639.78,
-   3639.8
+   3639.7,
+   3639.79
   ]
  },
  "markets": [
@@ -202,35 +202,6 @@
    ]
   },
   {
-   "name": "GBP/USD",
-   "price": 1.275,
-   "chg": -0.37,
-   "spark": [
-    1.3112,
-    1.3113,
-    1.3107,
-    1.3096,
-    1.3041,
-    1.3015,
-    1.3017,
-    1.2966,
-    1.2985,
-    1.2998,
-    1.3016,
-    1.305,
-    1.2908,
-    1.2917,
-    1.2849,
-    1.2841,
-    1.276,
-    1.2792,
-    1.2783,
-    1.2778,
-    1.2798,
-    1.275
-   ]
-  },
-  {
    "name": "USD/JPY",
    "price": 161.809,
    "chg": 0.12,
@@ -261,8 +232,8 @@
   },
   {
    "name": "Ethereum",
-   "price": 1576.59,
-   "chg": -0.72,
+   "price": 1578.17,
+   "chg": -0.62,
    "spark": [
     1573.18,
     1577.15,
@@ -311,13 +282,13 @@
     1573.27,
     1572.65,
     1572.3,
-    1576.59
+    1578.17
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 49279.2,
-   "chg": -1.17,
+   "price": 49388.7,
+   "chg": -0.95,
    "spark": [
     48999.6,
     49337.7,
@@ -366,40 +337,73 @@
     49337.3,
     49240.1,
     49209.2,
-    49279.2
+    49387.8
    ]
   }
  ],
- "calendar": [],
+ "calendar": [
+  {
+   "ts": 1797951600.0,
+   "t": "Tue 22 Dec \u00b7 08:00 PM",
+   "title": "CB Consumer Confidence",
+   "impact": "Medium",
+   "forecast": "101.6",
+   "previous": "103.3"
+  },
+  {
+   "ts": 1798032600.0,
+   "t": "Wed 23 Dec \u00b7 06:30 PM",
+   "title": "Core PCE Price Index m/m",
+   "impact": "High",
+   "forecast": "0.2%",
+   "previous": "0.3%"
+  },
+  {
+   "ts": 1798032600.0,
+   "t": "Wed 23 Dec \u00b7 06:30 PM",
+   "title": "Final GDP q/q",
+   "impact": "High",
+   "forecast": "4.3%",
+   "previous": "4.3%"
+  },
+  {
+   "ts": 1798032600.0,
+   "t": "Wed 23 Dec \u00b7 06:30 PM",
+   "title": "Final GDP Price Index q/q",
+   "impact": "Medium",
+   "forecast": "1.9%",
+   "previous": "1.9%"
+  }
+ ],
  "cal_mode": "past",
  "news": [
   {
-   "ts": 1798290113.534115,
+   "ts": 1798291010.945336,
    "title": "Iran-backed Iraq militia says it attacked US base in Kuwait",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/iranbacked-iraq-militia-says-it-attacked-us-base-in-kuwait-5104115",
-   "t": "26 Dec \u00b7 06:01 PM"
+   "t": "26 Dec \u00b7 06:16 PM"
   },
   {
-   "ts": 1798290113.534115,
+   "ts": 1798291010.945336,
    "title": "Gold prices rise as dollar retreats, investors assess U.S. inflation outlook",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-prices-mixed-as-us-spending-data-fed-rate-outlook-keep-investors-cautious-5103650",
-   "t": "26 Dec \u00b7 06:01 PM"
+   "t": "26 Dec \u00b7 06:16 PM"
   },
   {
-   "ts": 1798290113.534115,
+   "ts": 1798291010.945336,
    "title": "Oil steady as Iran fears ease; crude set for 40% annual gain",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/oil-prices-drop-as-supply-fears-recede-after-trump-rules-out-immediate-iran-action-5103601",
-   "t": "26 Dec \u00b7 06:01 PM"
+   "t": "26 Dec \u00b7 06:16 PM"
   },
   {
-   "ts": 1798290113.534115,
+   "ts": 1798291010.945336,
    "title": "Oil extends losses as resilient Hormuz flows offset shipping risks",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/oil-holds-losses-as-traders-weigh-middle-east-risks-against-resilient-supply-5103605",
-   "t": "26 Dec \u00b7 06:01 PM"
+   "t": "26 Dec \u00b7 06:16 PM"
   },
   {
    "ts": 1798155284.0,
@@ -559,7 +563,6 @@
   "label": "Extreme Fear"
  },
  "err": [
-  "cal-thisweek: HTTP Error 429: Too Many Requests",
   "FXStreet: HTTP Error 403: Forbidden",
   "article: 4/10 no body",
   "ff-tweets https://www.forexfactory.com/rss: HTTP Error 403: Forbidden",
