@@ -1,14 +1,13 @@
 {
- "updated": "26-12-2026 21:46 PKT",
+ "updated": "26-12-2026 22:01 PKT",
  "gold": {
-  "price": 3639.75,
-  "open": 3639.72,
+  "price": 3639.69,
+  "open": 3639.73,
   "high": 3648.0,
   "low": 3633.84,
-  "chg": 0.0,
+  "chg": -0.0,
   "src": "XAUUSD Spot",
   "spark": [
-   3639.79,
    3639.79,
    3639.76,
    3639.68,
@@ -55,7 +54,8 @@
    3639.74,
    3639.69,
    3639.79,
-   3639.75
+   3639.8,
+   3639.69
   ]
  },
  "markets": [
@@ -173,6 +173,35 @@
    ]
   },
   {
+   "name": "EUR/USD",
+   "price": 1.0675,
+   "chg": -0.26,
+   "spark": [
+    1.0962,
+    1.097,
+    1.0972,
+    1.0933,
+    1.0883,
+    1.0858,
+    1.0844,
+    1.0813,
+    1.0822,
+    1.0871,
+    1.0866,
+    1.0892,
+    1.0762,
+    1.0785,
+    1.0743,
+    1.076,
+    1.0672,
+    1.0731,
+    1.0681,
+    1.0707,
+    1.0703,
+    1.0675
+   ]
+  },
+  {
    "name": "GBP/USD",
    "price": 1.275,
    "chg": -0.37,
@@ -232,10 +261,9 @@
   },
   {
    "name": "Ethereum",
-   "price": 1574.57,
-   "chg": -0.84,
+   "price": 1577.24,
+   "chg": -0.68,
    "spark": [
-    1571.91,
     1545.08,
     1532.8,
     1545.2,
@@ -282,15 +310,15 @@
     1576.68,
     1575.23,
     1573.98,
-    1574.57
+    1575.88,
+    1577.66
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 49292.0,
-   "chg": -1.15,
+   "price": 49365.1,
+   "chg": -1.0,
    "spark": [
-    49577.2,
     48658.4,
     48350.7,
     48569.5,
@@ -337,7 +365,8 @@
     49407.8,
     49289.3,
     49334.9,
-    49292.0
+    49317.4,
+    49365.1
    ]
   }
  ],
@@ -378,25 +407,25 @@
  "cal_mode": "past",
  "news": [
   {
-   "ts": 1798303608.660023,
+   "ts": 1798304508.746971,
    "title": "Iran-backed Iraq militia says it attacked US base in Kuwait",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/iranbacked-iraq-militia-says-it-attacked-us-base-in-kuwait-5104115",
-   "t": "26 Dec \u00b7 09:46 PM"
+   "t": "26 Dec \u00b7 10:01 PM"
   },
   {
-   "ts": 1798303608.660023,
+   "ts": 1798304508.746971,
    "title": "Gold prices rise as dollar retreats, investors assess U.S. inflation outlook",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-prices-mixed-as-us-spending-data-fed-rate-outlook-keep-investors-cautious-5103650",
-   "t": "26 Dec \u00b7 09:46 PM"
+   "t": "26 Dec \u00b7 10:01 PM"
   },
   {
-   "ts": 1798303608.660023,
+   "ts": 1798304508.746971,
    "title": "Oil steady as Iran fears ease; crude set for 40% annual gain",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/oil-prices-drop-as-supply-fears-recede-after-trump-rules-out-immediate-iran-action-5103601",
-   "t": "26 Dec \u00b7 09:46 PM"
+   "t": "26 Dec \u00b7 10:01 PM"
   },
   {
    "ts": 1798155284.0,
@@ -577,6 +606,7 @@
   "FXStreet: HTTP Error 403: Forbidden",
   "article: 3/10 no body",
   "ff-tweets https://www.forexfactory.com/rss: HTTP Error 403: Forbidden",
-  "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden"
+  "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden",
+  "ff-tweets google-news: HTTP Error 429: Too Many Requests"
  ]
 }
