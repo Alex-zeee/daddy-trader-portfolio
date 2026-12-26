@@ -1,14 +1,13 @@
 {
- "updated": "26-12-2026 11:46 PKT",
+ "updated": "26-12-2026 12:01 PKT",
  "gold": {
-  "price": 3639.8,
-  "open": 3639.72,
+  "price": 3639.79,
+  "open": 3639.65,
   "high": 3646.44,
   "low": 3635.39,
   "chg": 0.0,
   "src": "XAUUSD Spot",
   "spark": [
-   3640.29,
    3639.58,
    3639.69,
    3639.6,
@@ -55,7 +54,8 @@
    3639.8,
    3639.79,
    3639.78,
-   3639.8
+   3639.68,
+   3639.79
   ]
  },
  "markets": [
@@ -261,10 +261,9 @@
   },
   {
    "name": "Ethereum",
-   "price": 1557.48,
-   "chg": -1.92,
+   "price": 1557.75,
+   "chg": -1.9,
    "spark": [
-    1552.1,
     1565.54,
     1571.69,
     1566.06,
@@ -311,15 +310,15 @@
     1561.4,
     1560.12,
     1559.82,
-    1557.48
+    1558.3,
+    1557.75
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 48903.5,
-   "chg": -1.93,
+   "price": 48936.9,
+   "chg": -1.86,
    "spark": [
-    47757.9,
     48029.3,
     48197.6,
     48178.5,
@@ -366,7 +365,8 @@
     48981.0,
     49052.6,
     48967.7,
-    48903.5
+    48927.3,
+    48936.9
    ]
   }
  ],
@@ -407,39 +407,39 @@
  "cal_mode": "past",
  "news": [
   {
-   "ts": 1798267606.412725,
+   "ts": 1798268515.380839,
    "title": "Iran-backed Iraq militia says it attacked US base in Kuwait",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/iranbacked-iraq-militia-says-it-attacked-us-base-in-kuwait-5104115",
-   "t": "26 Dec \u00b7 11:46 AM"
+   "t": "26 Dec \u00b7 12:01 PM"
   },
   {
-   "ts": 1798267606.412725,
+   "ts": 1798268515.380839,
    "title": "Gold prices rise as dollar retreats, investors assess U.S. inflation outlook",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-prices-mixed-as-us-spending-data-fed-rate-outlook-keep-investors-cautious-5103650",
-   "t": "26 Dec \u00b7 11:46 AM"
+   "t": "26 Dec \u00b7 12:01 PM"
   },
   {
-   "ts": 1798267606.412725,
+   "ts": 1798268515.380839,
    "title": "Oil steady as Iran fears ease; crude set for 40% annual gain",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/oil-prices-drop-as-supply-fears-recede-after-trump-rules-out-immediate-iran-action-5103601",
-   "t": "26 Dec \u00b7 11:46 AM"
+   "t": "26 Dec \u00b7 12:01 PM"
   },
   {
-   "ts": 1798267606.412725,
+   "ts": 1798268515.380839,
    "title": "Oil extends losses as resilient Hormuz flows offset shipping risks",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/oil-holds-losses-as-traders-weigh-middle-east-risks-against-resilient-supply-5103605",
-   "t": "26 Dec \u00b7 11:46 AM"
+   "t": "26 Dec \u00b7 12:01 PM"
   },
   {
-   "ts": 1798267606.412725,
+   "ts": 1798268515.380839,
    "title": "European gas slides to 4-month lows as Trump\u2019s Iran comments",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/european-gas-slides-to-4month-lows-as-trumps-iran-comments-5103722",
-   "t": "26 Dec \u00b7 11:46 AM"
+   "t": "26 Dec \u00b7 12:01 PM"
   },
   {
    "ts": 1798155284.0,
@@ -584,6 +584,7 @@
   "FXStreet: HTTP Error 403: Forbidden",
   "article: 5/10 no body",
   "ff-tweets https://www.forexfactory.com/rss: HTTP Error 403: Forbidden",
-  "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden"
+  "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden",
+  "ff-tweets google-news: HTTP Error 429: Too Many Requests"
  ]
 }
