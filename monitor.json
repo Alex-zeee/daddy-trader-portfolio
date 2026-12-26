@@ -1,14 +1,13 @@
 {
- "updated": "26-12-2026 04:46 PKT",
+ "updated": "26-12-2026 05:01 PKT",
  "gold": {
-  "price": 3639.8,
-  "open": 3636.81,
+  "price": 3639.75,
+  "open": 3639.5,
   "high": 3646.44,
-  "low": 3636.65,
-  "chg": 0.08,
+  "low": 3637.16,
+  "chg": 0.01,
   "src": "XAUUSD Spot",
   "spark": [
-   3639.7,
    3639.63,
    3639.76,
    3640.28,
@@ -55,7 +54,8 @@
    3639.9,
    3639.76,
    3639.68,
-   3639.8
+   3639.8,
+   3639.75
   ]
  },
  "markets": [
@@ -174,9 +174,10 @@
   },
   {
    "name": "EUR/USD",
-   "price": 1.0704,
-   "chg": 0.28,
+   "price": 1.0675,
+   "chg": -0.26,
    "spark": [
+    1.0962,
     1.097,
     1.0972,
     1.0933,
@@ -197,15 +198,15 @@
     1.0681,
     1.0707,
     1.0703,
-    1.0675,
-    1.0704
+    1.0675
    ]
   },
   {
    "name": "GBP/USD",
-   "price": 1.2796,
-   "chg": 0.36,
+   "price": 1.275,
+   "chg": -0.37,
    "spark": [
+    1.3112,
     1.3113,
     1.3107,
     1.3096,
@@ -226,15 +227,15 @@
     1.2783,
     1.2778,
     1.2798,
-    1.275,
-    1.2796
+    1.275
    ]
   },
   {
    "name": "USD/JPY",
-   "price": 161.8,
-   "chg": -0.01,
+   "price": 161.809,
+   "chg": 0.12,
    "spark": [
+    159.262,
     159.215,
     159.281,
     159.561,
@@ -255,16 +256,14 @@
     161.691,
     161.692,
     161.609,
-    161.809,
-    161.8
+    161.809
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1590.74,
-   "chg": 1.94,
+   "price": 1587.88,
+   "chg": -0.01,
    "spark": [
-    1523.85,
     1529.02,
     1533.33,
     1528.0,
@@ -311,15 +310,15 @@
     1572.87,
     1586.5,
     1588.19,
-    1590.58
+    1587.9,
+    1587.88
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 49966.4,
-   "chg": 1.59,
+   "price": 49845.4,
+   "chg": -0.04,
    "spark": [
-    46971.6,
     47059.1,
     47114.7,
     47112.2,
@@ -366,7 +365,8 @@
     49362.2,
     49790.3,
     49911.3,
-    49943.6
+    49864.7,
+    49845.4
    ]
   }
  ],
@@ -407,39 +407,39 @@
  "cal_mode": "past",
  "news": [
   {
-   "ts": 1798242409.695673,
+   "ts": 1798243310.2568,
    "title": "Iran-backed Iraq militia says it attacked US base in Kuwait",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/iranbacked-iraq-militia-says-it-attacked-us-base-in-kuwait-5104115",
-   "t": "26 Dec \u00b7 04:46 AM"
+   "t": "26 Dec \u00b7 05:01 AM"
   },
   {
-   "ts": 1798242409.695673,
+   "ts": 1798243310.2568,
    "title": "Gold prices rise as dollar retreats, investors assess U.S. inflation outlook",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-prices-mixed-as-us-spending-data-fed-rate-outlook-keep-investors-cautious-5103650",
-   "t": "26 Dec \u00b7 04:46 AM"
+   "t": "26 Dec \u00b7 05:01 AM"
   },
   {
-   "ts": 1798242409.695673,
+   "ts": 1798243310.2568,
    "title": "Oil steady as Iran fears ease; crude set for 40% annual gain",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/oil-prices-drop-as-supply-fears-recede-after-trump-rules-out-immediate-iran-action-5103601",
-   "t": "26 Dec \u00b7 04:46 AM"
+   "t": "26 Dec \u00b7 05:01 AM"
   },
   {
-   "ts": 1798242409.695673,
+   "ts": 1798243310.2568,
    "title": "Oil extends losses as resilient Hormuz flows offset shipping risks",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/oil-holds-losses-as-traders-weigh-middle-east-risks-against-resilient-supply-5103605",
-   "t": "26 Dec \u00b7 04:46 AM"
+   "t": "26 Dec \u00b7 05:01 AM"
   },
   {
-   "ts": 1798242409.695673,
+   "ts": 1798243310.2568,
    "title": "European gas slides to 4-month lows as Trump\u2019s Iran comments",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/european-gas-slides-to-4month-lows-as-trumps-iran-comments-5103722",
-   "t": "26 Dec \u00b7 04:46 AM"
+   "t": "26 Dec \u00b7 05:01 AM"
   },
   {
    "ts": 1798155284.0,
@@ -540,12 +540,6 @@
  ],
  "tweets": [
   {
-   "ts": 1798236039.0,
-   "title": "Trump says he will sign a bill curbing China\u2019s access to advanced U.S. computing chips",
-   "src": "ForexFactory",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUU1kaE5WekN2c2xtUVF1emFyM1Zkc202UXgxUnQzbkx3TXRnMTVIVUFjb3JteW1qdmtORWZETmx1Q1Q2N2c1My1OOFRkVl9aeGJBSFFTOFhTdEMxV0p2WktIZHRYODlDb0JQeHFuVjlkd0RUWjlhNXZiSnZhWXoyNE9jVFYtV0XSAYwBQVVfeXFMT2VCdGpZdk9xUjFxbnByb195SUJSTGNTMm13alppMC10djV6MDZzeFdFUlJTc2V1TTdZR0laZklld19kQTFtVXdzSm14amNPZHQ5dU9Ub19DRGFnZkxGSUJacnlEMHpiTk9sYl92UFpNMWdUanpFQUhUemQ5TkY5WUlKWjJ5Y1NvRXQ2MjY?oc=5"
-  },
-  {
    "ts": 1798179597.0,
    "title": "Takaichi Says Basic Policy Is Not To Rely On Supplementary Budgets",
    "src": "ForexFactory",
@@ -574,6 +568,12 @@
    "title": "Japan to keep annual government bond sales steady at $1 trillion in next fiscal year, document shows",
    "src": "ForexFactory",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPV1M0Ty1SeFBra1lVdHNBbzNhQndtUFBESFlBRF94MV9IQWZGeklWNmlMaDV5RWRQVWJGOEltVWc5WnRrYUhzbEx2Uk1KS0VwbWNXTmVMYm5PQ01zQ2swUnEySE5CX0VtTlh2eW9JRUNfa1c3aE45ODBJRmlOZWJWMEYzTElJQ0hMeHYxQUk0Nzk4dG9CZEHSAZsBQVVfeXFMTy10bXEyVGpYczc2anRUQUwwS2xFVXJVZVNNcjNFcDdMQ0NyY3Nua2xHMkhTWG1nY1lLYmx1Vk90U3NFTWRVQUNidTAyckVKNklrY2IxeG14anpFeDlwWS1oZ0IzQzhCSmxJLU8yMXl4X29QSWk1cHVoMUNLaWVpSjE1eFFYYW5LRVJ6Ti14LUVEWGVreTJ2UjNfSUE?oc=5"
+  },
+  {
+   "ts": 1798103040.0,
+   "title": "US Dollar Retreats as Major Currencies Strengthen Ahead of Christmas",
+   "src": "ForexFactory",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbFJLd0prNG9WbkNkb3RMUVRyaXMya1NMUFlpMGFTcUN0TGEtbmd4OXdmR1BfRmI3TFRvQnJKd0R0MTlfU0NEbEdCWFI2eklTTWtGRnVVbGtnd0NtdzhpbjhSTWtMZWZmYmlOWDJmZkIzWEI5UEwxbW5rZDJmM1pncWk1eUZRTFlmQVA0ZWU1aWxvejVxQkZ2Q183cTdWd9IBowFBVV95cUxPdHo0dUVUZXJUOFZsNGZCVzRjc1RUakdCMnFib0FWLXdlcjVacTJPS1I3Vy1XN2NZWHhjelVvQmNhbm1uZ01aOEhSWFl3UWIta2R6TXZNaDl3QmlSbXJ6N0VUUDNhbmJ2MTk3T25tVmZLZGVNZHEzZE5ENnJnaW05aVNMa0VZVjZjZUM0X1c2MFZVdmMtTnBjdFRkSnpiSURKY2xN?oc=5"
   }
  ],
  "sentiment": {
