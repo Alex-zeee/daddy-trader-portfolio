@@ -1,14 +1,13 @@
 {
- "updated": "26-12-2026 17:46 PKT",
+ "updated": "26-12-2026 18:01 PKT",
  "gold": {
-  "price": 3639.69,
-  "open": 3640.15,
+  "price": 3639.8,
+  "open": 3639.72,
   "high": 3648.0,
   "low": 3633.84,
-  "chg": -0.01,
+  "chg": 0.0,
   "src": "XAUUSD Spot",
   "spark": [
-   3639.99,
    3639.78,
    3639.68,
    3639.68,
@@ -55,7 +54,8 @@
    3639.69,
    3639.69,
    3639.79,
-   3639.69
+   3639.78,
+   3639.8
   ]
  },
  "markets": [
@@ -261,10 +261,9 @@
   },
   {
    "name": "Ethereum",
-   "price": 1571.86,
-   "chg": -1.01,
+   "price": 1576.59,
+   "chg": -0.72,
    "spark": [
-    1566.75,
     1573.18,
     1577.15,
     1580.88,
@@ -311,15 +310,15 @@
     1558.37,
     1573.27,
     1572.65,
-    1571.86
+    1572.3,
+    1576.59
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 49219.9,
-   "chg": -1.29,
+   "price": 49279.2,
+   "chg": -1.17,
    "spark": [
-    48539.8,
     48999.6,
     49337.7,
     49757.3,
@@ -366,73 +365,41 @@
     48800.5,
     49337.3,
     49240.1,
-    49220.0
+    49209.2,
+    49279.2
    ]
   }
  ],
- "calendar": [
-  {
-   "ts": 1797951600.0,
-   "t": "Tue 22 Dec \u00b7 08:00 PM",
-   "title": "CB Consumer Confidence",
-   "impact": "Medium",
-   "forecast": "101.6",
-   "previous": "103.3"
-  },
-  {
-   "ts": 1798032600.0,
-   "t": "Wed 23 Dec \u00b7 06:30 PM",
-   "title": "Core PCE Price Index m/m",
-   "impact": "High",
-   "forecast": "0.2%",
-   "previous": "0.3%"
-  },
-  {
-   "ts": 1798032600.0,
-   "t": "Wed 23 Dec \u00b7 06:30 PM",
-   "title": "Final GDP q/q",
-   "impact": "High",
-   "forecast": "4.3%",
-   "previous": "4.3%"
-  },
-  {
-   "ts": 1798032600.0,
-   "t": "Wed 23 Dec \u00b7 06:30 PM",
-   "title": "Final GDP Price Index q/q",
-   "impact": "Medium",
-   "forecast": "1.9%",
-   "previous": "1.9%"
-  }
- ],
+ "calendar": [],
  "cal_mode": "past",
  "news": [
   {
-   "ts": 1798289219.460609,
+   "ts": 1798290113.534115,
    "title": "Iran-backed Iraq militia says it attacked US base in Kuwait",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/iranbacked-iraq-militia-says-it-attacked-us-base-in-kuwait-5104115",
-   "t": "26 Dec \u00b7 05:46 PM"
+   "t": "26 Dec \u00b7 06:01 PM"
   },
   {
-   "ts": 1798289219.460609,
+   "ts": 1798290113.534115,
    "title": "Gold prices rise as dollar retreats, investors assess U.S. inflation outlook",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-prices-mixed-as-us-spending-data-fed-rate-outlook-keep-investors-cautious-5103650",
-   "t": "26 Dec \u00b7 05:46 PM"
+   "t": "26 Dec \u00b7 06:01 PM"
   },
   {
-   "ts": 1798289219.460609,
+   "ts": 1798290113.534115,
    "title": "Oil steady as Iran fears ease; crude set for 40% annual gain",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/oil-prices-drop-as-supply-fears-recede-after-trump-rules-out-immediate-iran-action-5103601",
-   "t": "26 Dec \u00b7 05:46 PM"
+   "t": "26 Dec \u00b7 06:01 PM"
   },
   {
-   "ts": 1798289219.460609,
+   "ts": 1798290113.534115,
    "title": "Oil extends losses as resilient Hormuz flows offset shipping risks",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/oil-holds-losses-as-traders-weigh-middle-east-risks-against-resilient-supply-5103605",
-   "t": "26 Dec \u00b7 05:46 PM"
+   "t": "26 Dec \u00b7 06:01 PM"
   },
   {
    "ts": 1798155284.0,
@@ -592,6 +559,7 @@
   "label": "Extreme Fear"
  },
  "err": [
+  "cal-thisweek: HTTP Error 429: Too Many Requests",
   "FXStreet: HTTP Error 403: Forbidden",
   "article: 4/10 no body",
   "ff-tweets https://www.forexfactory.com/rss: HTTP Error 403: Forbidden",
