@@ -1,14 +1,13 @@
 {
- "updated": "26-12-2026 18:16 PKT",
+ "updated": "26-12-2026 18:31 PKT",
  "gold": {
-  "price": 3639.79,
-  "open": 3639.73,
+  "price": 3639.77,
+  "open": 3639.72,
   "high": 3648.0,
   "low": 3633.84,
   "chg": 0.0,
   "src": "XAUUSD Spot",
   "spark": [
-   3639.68,
    3639.68,
    3639.77,
    3639.79,
@@ -55,7 +54,8 @@
    3639.79,
    3639.78,
    3639.7,
-   3639.79
+   3639.71,
+   3639.77
   ]
  },
  "markets": [
@@ -113,34 +113,6 @@
     106.11,
     106.37,
     106.06
-   ]
-  },
-  {
-   "name": "Oil WTI",
-   "price": 80.93,
-   "chg": -0.44,
-   "spark": [
-    83.68,
-    83.08,
-    82.4,
-    86.41,
-    86.99,
-    84.36,
-    83.15,
-    81.59,
-    82.29,
-    82.01,
-    81.91,
-    77.2,
-    77.52,
-    76.08,
-    78.34,
-    81.51,
-    81.25,
-    81.94,
-    84.34,
-    81.29,
-    80.93
    ]
   },
   {
@@ -202,6 +174,35 @@
    ]
   },
   {
+   "name": "GBP/USD",
+   "price": 1.275,
+   "chg": -0.37,
+   "spark": [
+    1.3112,
+    1.3113,
+    1.3107,
+    1.3096,
+    1.3041,
+    1.3015,
+    1.3017,
+    1.2966,
+    1.2985,
+    1.2998,
+    1.3016,
+    1.305,
+    1.2908,
+    1.2917,
+    1.2849,
+    1.2841,
+    1.276,
+    1.2792,
+    1.2783,
+    1.2778,
+    1.2798,
+    1.275
+   ]
+  },
+  {
    "name": "USD/JPY",
    "price": 161.809,
    "chg": 0.12,
@@ -232,8 +233,8 @@
   },
   {
    "name": "Ethereum",
-   "price": 1578.17,
-   "chg": -0.62,
+   "price": 1576.41,
+   "chg": -0.73,
    "spark": [
     1573.18,
     1577.15,
@@ -282,13 +283,13 @@
     1573.27,
     1572.65,
     1572.3,
-    1578.17
+    1576.67
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 49388.7,
-   "chg": -0.95,
+   "price": 49343.9,
+   "chg": -1.04,
    "spark": [
     48999.6,
     49337.7,
@@ -337,7 +338,7 @@
     49337.3,
     49240.1,
     49209.2,
-    49387.8
+    49355.0
    ]
   }
  ],
@@ -378,32 +379,32 @@
  "cal_mode": "past",
  "news": [
   {
-   "ts": 1798291010.945336,
+   "ts": 1798291909.609632,
    "title": "Iran-backed Iraq militia says it attacked US base in Kuwait",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/iranbacked-iraq-militia-says-it-attacked-us-base-in-kuwait-5104115",
-   "t": "26 Dec \u00b7 06:16 PM"
+   "t": "26 Dec \u00b7 06:31 PM"
   },
   {
-   "ts": 1798291010.945336,
+   "ts": 1798291909.609632,
    "title": "Gold prices rise as dollar retreats, investors assess U.S. inflation outlook",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-prices-mixed-as-us-spending-data-fed-rate-outlook-keep-investors-cautious-5103650",
-   "t": "26 Dec \u00b7 06:16 PM"
+   "t": "26 Dec \u00b7 06:31 PM"
   },
   {
-   "ts": 1798291010.945336,
+   "ts": 1798291909.609632,
    "title": "Oil steady as Iran fears ease; crude set for 40% annual gain",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/oil-prices-drop-as-supply-fears-recede-after-trump-rules-out-immediate-iran-action-5103601",
-   "t": "26 Dec \u00b7 06:16 PM"
+   "t": "26 Dec \u00b7 06:31 PM"
   },
   {
-   "ts": 1798291010.945336,
+   "ts": 1798291909.609632,
    "title": "Oil extends losses as resilient Hormuz flows offset shipping risks",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/oil-holds-losses-as-traders-weigh-middle-east-risks-against-resilient-supply-5103605",
-   "t": "26 Dec \u00b7 06:16 PM"
+   "t": "26 Dec \u00b7 06:31 PM"
   },
   {
    "ts": 1798155284.0,
@@ -566,6 +567,7 @@
   "FXStreet: HTTP Error 403: Forbidden",
   "article: 4/10 no body",
   "ff-tweets https://www.forexfactory.com/rss: HTTP Error 403: Forbidden",
-  "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden"
+  "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden",
+  "ff-tweets google-news: HTTP Error 429: Too Many Requests"
  ]
 }
