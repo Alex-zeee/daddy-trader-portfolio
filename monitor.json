@@ -1,14 +1,13 @@
 {
- "updated": "27-12-2026 19:31 PKT",
+ "updated": "27-12-2026 19:46 PKT",
  "gold": {
-  "price": 3634.7,
+  "price": 3634.63,
   "open": 3639.72,
   "high": 3642.14,
   "low": 3634.25,
   "chg": -0.14,
   "src": "XAUUSD Spot",
   "spark": [
-   3639.69,
    3639.77,
    3639.8,
    3639.75,
@@ -55,7 +54,8 @@
    3639.79,
    3639.77,
    3634.72,
-   3634.7
+   3634.74,
+   3634.63
   ]
  },
  "markets": [
@@ -228,38 +228,9 @@
    ]
   },
   {
-   "name": "USD/JPY",
-   "price": 161.809,
-   "chg": 0.12,
-   "spark": [
-    159.262,
-    159.215,
-    159.281,
-    159.561,
-    159.611,
-    160.71,
-    160.578,
-    160.935,
-    160.74,
-    160.332,
-    160.734,
-    161.094,
-    161.56,
-    161.41,
-    161.762,
-    161.793,
-    162.144,
-    161.496,
-    161.691,
-    161.692,
-    161.609,
-    161.809
-   ]
-  },
-  {
    "name": "Ethereum",
-   "price": 1594.77,
-   "chg": 1.06,
+   "price": 1596.46,
+   "chg": 1.16,
    "spark": [
     1573.32,
     1577.57,
@@ -308,13 +279,13 @@
     1597.07,
     1591.58,
     1584.91,
-    1594.77
+    1596.46
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 49771.4,
-   "chg": 0.96,
+   "price": 49888.8,
+   "chg": 1.2,
    "spark": [
     49432.0,
     49518.3,
@@ -363,7 +334,7 @@
     49979.3,
     49760.3,
     49561.5,
-    49771.4
+    49888.8
    ]
   }
  ],
@@ -380,25 +351,25 @@
  "cal_mode": "upcoming",
  "news": [
   {
-   "ts": 1798381908.074943,
+   "ts": 1798382812.497309,
    "title": "Iran-backed Iraq militia says it attacked US base in Kuwait",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/iranbacked-iraq-militia-says-it-attacked-us-base-in-kuwait-5104115",
-   "t": "27 Dec \u00b7 07:31 PM"
+   "t": "27 Dec \u00b7 07:46 PM"
   },
   {
-   "ts": 1798381908.074943,
+   "ts": 1798382812.497309,
    "title": "Gold prices rise as dollar retreats, investors assess U.S. inflation outlook",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-prices-mixed-as-us-spending-data-fed-rate-outlook-keep-investors-cautious-5103650",
-   "t": "27 Dec \u00b7 07:31 PM"
+   "t": "27 Dec \u00b7 07:46 PM"
   },
   {
-   "ts": 1798381908.074943,
+   "ts": 1798382812.497309,
    "title": "Oil steady as Iran fears ease; crude set for 40% annual gain",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/oil-prices-drop-as-supply-fears-recede-after-trump-rules-out-immediate-iran-action-5103601",
-   "t": "27 Dec \u00b7 07:31 PM"
+   "t": "27 Dec \u00b7 07:46 PM"
   },
   {
    "ts": 1798367466.0,
@@ -584,6 +555,7 @@
   "FXStreet: HTTP Error 403: Forbidden",
   "article: 3/10 no body",
   "ff-tweets https://www.forexfactory.com/rss: HTTP Error 403: Forbidden",
-  "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden"
+  "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden",
+  "ff-tweets google-news: HTTP Error 429: Too Many Requests"
  ]
 }
