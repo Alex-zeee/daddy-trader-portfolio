@@ -1,14 +1,13 @@
 {
- "updated": "27-12-2026 08:17 PKT",
+ "updated": "27-12-2026 08:31 PKT",
  "gold": {
-  "price": 3639.72,
-  "open": 3639.71,
+  "price": 3639.7,
+  "open": 3639.72,
   "high": 3648.0,
   "low": 3633.84,
-  "chg": 0.0,
+  "chg": -0.0,
   "src": "XAUUSD Spot",
   "spark": [
-   3639.78,
    3639.8,
    3639.74,
    3639.69,
@@ -55,7 +54,8 @@
    3639.76,
    3639.69,
    3639.77,
-   3639.72
+   3639.8,
+   3639.7
   ]
  },
  "markets": [
@@ -202,6 +202,35 @@
    ]
   },
   {
+   "name": "GBP/USD",
+   "price": 1.2796,
+   "chg": 0.36,
+   "spark": [
+    1.3113,
+    1.3107,
+    1.3096,
+    1.3041,
+    1.3015,
+    1.3017,
+    1.2966,
+    1.2985,
+    1.2998,
+    1.3016,
+    1.305,
+    1.2908,
+    1.2917,
+    1.2849,
+    1.2841,
+    1.276,
+    1.2792,
+    1.2783,
+    1.2778,
+    1.2798,
+    1.275,
+    1.2796
+   ]
+  },
+  {
    "name": "USD/JPY",
    "price": 161.809,
    "chg": 0.12,
@@ -232,8 +261,8 @@
   },
   {
    "name": "Ethereum",
-   "price": 1576.84,
-   "chg": -0.08,
+   "price": 1576.95,
+   "chg": -0.07,
    "spark": [
     1563.38,
     1573.05,
@@ -282,13 +311,13 @@
     1575.8,
     1579.23,
     1575.24,
-    1576.84
+    1576.95
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 49220.0,
-   "chg": -0.16,
+   "price": 49205.7,
+   "chg": -0.19,
    "spark": [
     49319.8,
     49661.8,
@@ -337,7 +366,7 @@
     49191.5,
     49245.3,
     49177.3,
-    49220.0
+    49205.7
    ]
   }
  ],
@@ -378,25 +407,25 @@
  "cal_mode": "past",
  "news": [
   {
-   "ts": 1798341420.470534,
+   "ts": 1798342312.494161,
    "title": "Iran-backed Iraq militia says it attacked US base in Kuwait",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/iranbacked-iraq-militia-says-it-attacked-us-base-in-kuwait-5104115",
-   "t": "27 Dec \u00b7 08:17 AM"
+   "t": "27 Dec \u00b7 08:31 AM"
   },
   {
-   "ts": 1798341420.470534,
+   "ts": 1798342312.494161,
    "title": "Gold prices rise as dollar retreats, investors assess U.S. inflation outlook",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-prices-mixed-as-us-spending-data-fed-rate-outlook-keep-investors-cautious-5103650",
-   "t": "27 Dec \u00b7 08:17 AM"
+   "t": "27 Dec \u00b7 08:31 AM"
   },
   {
-   "ts": 1798341420.470534,
+   "ts": 1798342312.494161,
    "title": "Oil steady as Iran fears ease; crude set for 40% annual gain",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/oil-prices-drop-as-supply-fears-recede-after-trump-rules-out-immediate-iran-action-5103601",
-   "t": "27 Dec \u00b7 08:17 AM"
+   "t": "27 Dec \u00b7 08:31 AM"
   },
   {
    "ts": 1798155284.0,
@@ -533,6 +562,12 @@
  ],
  "tweets": [
   {
+   "ts": 1798304160.0,
+   "title": "Fed\u2019s Inflation Dilemma: Economics Vs. Politics",
+   "src": "ForexFactory",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQ3pTd3JQUHozSW91UTd1NndwU0FFVDlqeDlrNnhfZ3duUF9ERGZsT2xyOE44MDZ1NDBZY0Rib3BVbGdibnhGVTk4VWlaYm1JQ0lXS3JYMTFmbHd3Tk1XdFU5MVpySlg0OXVENzZXMnNJTWdhWDJRU1NaUzM3SFU2OC04XzhxZTk3S3UxVGxBNNIBlAFBVV95cUxQWWNrRlRVb0UwU29nRGw0RVJMVnBoRldxZm9OZlMxM3lCOUFMaEFCMzg3MGJZeFJ2Q1VZSGZoWmhBVldRRlpXbmFlRVMzSnI1YXZkb3BKSVdEckVQQVBGVFhxRVZWWTVQUjlnc2ozaF96MTJ3cjBfd2NWY3h5bVdrczJSNndxSTF3eFkta1VYWE5zS2Nk?oc=5"
+  },
+  {
    "ts": 1798239101.0,
    "title": "Trump says he will sign a bill curbing China\u2019s access to advanced U.S. computing chips",
    "src": "ForexFactory",
@@ -561,12 +596,6 @@
    "title": "Which Part of Canada Would You Buy?",
    "src": "ForexFactory",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdk9BSXYyMlhzNnRXRzBHRWQ4SUI1LUxwU0ZXc0dfWV9aX1FKVkJMaFNkd0tBcG1yVHJ5S1V1S1lGdXRJNVJKTk5mVHFQN0N5T09hX0RtbHhOckNDeHMyWDdOR1hyalFZczBPcTZ0dlJKbV90cXRNNnpvdkpEaHp4VUNn0gGHAUFVX3lxTFBqeER5bTU1c2VjTEpDLUVzZHVBMG8xSk5uRm9rQW1aRm9ic3pNTG9vMjBhMzFRZjNkQkpFX2h1Z3o1R1c3WTdMWnYyT1NkM0RsOUtWMkZZU25VUjBaM3E1dXpsWlBPTnNrTDllX3FVQ2Jhc3MwUE5QVVNvVGpuSVZKcWtWMWptcw?oc=5"
-  },
-  {
-   "ts": 1798137955.0,
-   "title": "Trump: Will Figure Out Cuba Plan Within A Few Weeks - NBC",
-   "src": "ForexFactory",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZFhseUxvTVZySkFFQ1puY29zbmtvZnAwYUw2bGNXaUJETVQ5QmVlZmRyX3p6Q0RLWk1aR3Y3ZzkybkJWWk5QU2N6Ul8wdmdycHBmdnFweDVaaDc3SGxINHh5S1Yxd290ZElBZ2h1OTZlVTdRbDF4NkxvSG5nRER4cjk1dy1WT1RzLVHSAY8BQVVfeXFMUDl1bFByZE1wZVB3NWhxRmt3UWktUl9MMFI2dHJGQ1laSEdicjdWb21RYldNWjdfamVlYVE2aFlsR2RtWDNtcGEyaTlBa3V4N2VyMzVXVUx5R3FwOHdBbm1nRlpCVWVMWkhzblZwQk5URUl5WlpuNHNYMHlwNTZEekpqUTRIaGFiWUx4WkVaNWc?oc=5"
   }
  ],
  "sentiment": {
