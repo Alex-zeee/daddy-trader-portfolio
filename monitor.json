@@ -1,14 +1,13 @@
 {
- "updated": "28-12-2026 16:31 PKT",
+ "updated": "28-12-2026 16:46 PKT",
  "gold": {
-  "price": 3597.49,
+  "price": 3597.27,
   "open": 3639.72,
   "high": 3642.91,
   "low": 3585.39,
-  "chg": -1.16,
+  "chg": -1.17,
   "src": "XAUUSD Spot",
   "spark": [
-   3624.75,
    3620.68,
    3619.64,
    3618.42,
@@ -55,14 +54,15 @@
    3600.1,
    3598.78,
    3599.01,
-   3597.49
+   3596.32,
+   3597.27
   ]
  },
  "markets": [
   {
    "name": "Silver (fut)",
-   "price": 42.015,
-   "chg": -0.96,
+   "price": 41.995,
+   "chg": -1.01,
    "spark": [
     42.918,
     42.798,
@@ -83,13 +83,13 @@
     40.977,
     41.461,
     42.424,
-    42.015
+    41.995
    ]
   },
   {
    "name": "Dollar Index",
-   "price": 106.38,
-   "chg": 0.3,
+   "price": 106.404,
+   "chg": 0.32,
    "spark": [
     104.39,
     104.72,
@@ -110,13 +110,13 @@
     106.11,
     106.37,
     106.06,
-    106.38
+    106.404
    ]
   },
   {
    "name": "Oil WTI",
-   "price": 81.15,
-   "chg": 0.27,
+   "price": 81.19,
+   "chg": 0.32,
    "spark": [
     82.4,
     86.41,
@@ -137,7 +137,7 @@
     84.34,
     81.29,
     80.93,
-    81.15
+    81.19
    ]
   },
   {
@@ -197,9 +197,36 @@
    ]
   },
   {
+   "name": "GBP/USD",
+   "price": 1.2771,
+   "chg": 0.16,
+   "spark": [
+    1.3096,
+    1.3041,
+    1.3015,
+    1.3017,
+    1.2966,
+    1.2985,
+    1.2998,
+    1.3016,
+    1.305,
+    1.2908,
+    1.2917,
+    1.2849,
+    1.2841,
+    1.276,
+    1.2792,
+    1.2783,
+    1.2778,
+    1.2798,
+    1.275,
+    1.2771
+   ]
+  },
+  {
    "name": "USD/JPY",
-   "price": 162.718,
-   "chg": 0.56,
+   "price": 162.701,
+   "chg": 0.55,
    "spark": [
     159.561,
     159.611,
@@ -220,13 +247,13 @@
     161.692,
     161.609,
     161.809,
-    162.718
+    162.701
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1537.55,
-   "chg": -2.56,
+   "price": 1532.99,
+   "chg": -2.85,
    "spark": [
     1572.3,
     1576.68,
@@ -275,13 +302,13 @@
     1532.78,
     1535.37,
     1533.45,
-    1537.55
+    1533.08
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 48349.2,
-   "chg": -1.82,
+   "price": 48211.5,
+   "chg": -2.1,
    "spark": [
     49209.2,
     49407.8,
@@ -330,7 +357,7 @@
     48176.4,
     48284.7,
     48155.6,
-    48349.2
+    48211.5
    ]
   }
  ],
@@ -347,25 +374,25 @@
  "cal_mode": "upcoming",
  "news": [
   {
-   "ts": 1798457515.767031,
+   "ts": 1798458415.045103,
    "title": "Iran says no talks with US unless sanctions lifted, naval blockade ended",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/iran-says-no-talks-with-us-unless-sanctions-lifted-naval-blockade-ended-5104322",
-   "t": "28 Dec \u00b7 04:31 PM"
+   "t": "28 Dec \u00b7 04:46 PM"
   },
   {
-   "ts": 1798457515.767031,
+   "ts": 1798458415.045103,
    "title": "Gold prices slip as Fed rate hike bets, firm dollar weigh",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-prices-slip-as-fed-rate-hike-bets-firm-dollar-weigh-5104231",
-   "t": "28 Dec \u00b7 04:31 PM"
+   "t": "28 Dec \u00b7 04:46 PM"
   },
   {
-   "ts": 1798457515.767031,
+   "ts": 1798458415.045103,
    "title": "US asked Iran for direct talks, says senior Iranian official",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/us-asked-iran-for-direct-talks-says-senior-iranian-official-5104236",
-   "t": "28 Dec \u00b7 04:31 PM"
+   "t": "28 Dec \u00b7 04:46 PM"
   },
   {
    "ts": 1798443274.0,
@@ -499,6 +526,12 @@
  ],
  "tweets": [
   {
+   "ts": 1798447380.0,
+   "title": "Iran says it got message from US officials 3 weeks ago, but no talks unless demands met",
+   "src": "ForexFactory",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMTJkQWE1cjFSTGdFclJxRHZXVUFUS0pyS3BNNnlGMmE2Q05QRXh1a0dxY0hjMlduNjc5TG4zNXNkUWJCclF1dFZIRzlSdi1WRmFpWXNheEN6eFRFX2xQR3pQT0IwZTRBWnFCSGN2bjVMWFNueDV2c3VxYl9DWW1lUXJ2Y3VGbThjbVphMNIBkgFBVV95cUxPSlhqZnRmUHRvMFVXYXFVZFBaNjhJTW9zTEE1SjZoS2JRdk1hR3JmSll3NlByQTZzTDU5TVdveVdiOHk0UkRuWnV6V0hQcGoxUFNaTnJWeVNyMUJWUlpOVnd5UWNGYi0xdk9xeFAxUkw1Rmk3ODJPeU1qeUl6NllJbmdSR0N2a25ZLWpwZExZdTRxUQ?oc=5"
+  },
+  {
    "ts": 1798442964.0,
    "title": "Trump: The U.S. military has launched precision strikes against Cuba",
    "src": "ForexFactory",
@@ -527,12 +560,6 @@
    "title": "Australia Sends A Warning On The Economy",
    "src": "ForexFactory",
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOLTdVaGZFUzVQdXd4YXdnaTc1Z0EwRGdBMU1LODNBbTlLZ29PV2toZl9pSWZlMUNLOHNidFVVNkpESDZPY2ZJZGZhN2VpS3hWZ1RZejQyalQ3VjZ6TDVhNVpjRWt2LVhQdDlwWDdaOXZCYjRDdkZydmJPdmZ5alJmTEE2V1dBRXM0VHfSAY8BQVVfeXFMUFl2alA2Wi16MldCVU53U3J4b3dnbDVkLWZROGw2Tnh2VVdidVQyWDRyU2xVZkVscHRVU2dhRmNsRFVwSWJuZzU0bGlpQWdHN1NZMGdGYnV3cnBpUzNoV3pmSm1wRjdlSjhrU1dCa2tHTUljeVFfM2IyYThHS1RrcHUzdFhGWHU2S2REbm9rejA?oc=5"
-  },
-  {
-   "ts": 1798238550.0,
-   "title": "Trump says he will sign a bill curbing China\u2019s access to advanced U.S. computing chips",
-   "src": "ForexFactory",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUU1kaE5WekN2c2xtUVF1emFyM1Zkc202UXgxUnQzbkx3TXRnMTVIVUFjb3JteW1qdmtORWZETmx1Q1Q2N2c1My1OOFRkVl9aeGJBSFFTOFhTdEMxV0p2WktIZHRYODlDb0JQeHFuVjlkd0RUWjlhNXZiSnZhWXoyNE9jVFYtV0XSAYwBQVVfeXFMT2VCdGpZdk9xUjFxbnByb195SUJSTGNTMm13alppMC10djV6MDZzeFdFUlJTc2V1TTdZR0laZklld19kQTFtVXdzSm14amNPZHQ5dU9Ub19DRGFnZkxGSUJacnlEMHpiTk9sYl92UFpNMWdUanpFQUhUemQ5TkY5WUlKWjJ5Y1NvRXQ2MjY?oc=5"
   }
  ],
  "sentiment": {
@@ -543,7 +570,6 @@
   "FXStreet: HTTP Error 403: Forbidden",
   "article: 3/9 no body",
   "ff-tweets https://www.forexfactory.com/rss: HTTP Error 403: Forbidden",
-  "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden",
-  "ff-tweets google-news: HTTP Error 429: Too Many Requests"
+  "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden"
  ]
 }
