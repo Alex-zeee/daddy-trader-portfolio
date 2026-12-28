@@ -1,14 +1,13 @@
 {
- "updated": "28-12-2026 06:16 PKT",
+ "updated": "28-12-2026 06:31 PKT",
  "gold": {
-  "price": 3639.22,
+  "price": 3625.21,
   "open": 3639.72,
   "high": 3642.91,
   "low": 3615.83,
-  "chg": -0.01,
+  "chg": -0.4,
   "src": "XAUUSD Spot",
   "spark": [
-   3639.78,
    3639.79,
    3639.77,
    3634.72,
@@ -55,14 +54,15 @@
    3618.42,
    3634.65,
    3638.94,
-   3639.22
+   3625.32,
+   3625.21
   ]
  },
  "markets": [
   {
    "name": "Silver (fut)",
-   "price": 42.99,
-   "chg": 1.33,
+   "price": 42.715,
+   "chg": 0.69,
    "spark": [
     43.167,
     42.918,
@@ -84,13 +84,13 @@
     40.977,
     41.461,
     42.424,
-    42.99
+    42.715
    ]
   },
   {
    "name": "Dollar Index",
-   "price": 106.124,
-   "chg": 0.06,
+   "price": 106.147,
+   "chg": 0.08,
    "spark": [
     104.01,
     104.39,
@@ -112,13 +112,13 @@
     106.11,
     106.37,
     106.06,
-    106.124
+    106.147
    ]
   },
   {
    "name": "Oil WTI",
-   "price": 80.01,
-   "chg": -1.14,
+   "price": 80.05,
+   "chg": -1.09,
    "spark": [
     83.08,
     82.4,
@@ -140,7 +140,7 @@
     84.34,
     81.29,
     80.93,
-    80.01
+    80.05
    ]
   },
   {
@@ -174,8 +174,8 @@
   },
   {
    "name": "EUR/USD",
-   "price": 1.0702,
-   "chg": 0.26,
+   "price": 1.0704,
+   "chg": 0.28,
    "spark": [
     1.0933,
     1.0883,
@@ -196,13 +196,13 @@
     1.0707,
     1.0703,
     1.0675,
-    1.0702
+    1.0704
    ]
   },
   {
    "name": "GBP/USD",
-   "price": 1.2785,
-   "chg": 0.28,
+   "price": 1.2787,
+   "chg": 0.29,
    "spark": [
     1.3096,
     1.3041,
@@ -223,13 +223,13 @@
     1.2778,
     1.2798,
     1.275,
-    1.2785
+    1.2787
    ]
   },
   {
    "name": "USD/JPY",
-   "price": 162.012,
-   "chg": 0.13,
+   "price": 161.961,
+   "chg": 0.09,
    "spark": [
     159.561,
     159.611,
@@ -250,13 +250,13 @@
     161.692,
     161.609,
     161.809,
-    162.012
+    161.961
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1574.99,
-   "chg": -0.19,
+   "price": 1569.54,
+   "chg": -0.53,
    "spark": [
     1570.58,
     1561.4,
@@ -305,13 +305,13 @@
     1586.01,
     1577.92,
     1575.21,
-    1574.99
+    1569.54
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 49156.7,
-   "chg": -0.18,
+   "price": 48968.4,
+   "chg": -0.56,
    "spark": [
     49499.5,
     48981.0,
@@ -360,7 +360,7 @@
     49536.7,
     49244.1,
     49181.3,
-    49156.7
+    48968.4
    ]
   }
  ],
@@ -377,25 +377,32 @@
  "cal_mode": "upcoming",
  "news": [
   {
-   "ts": 1798420607.886699,
+   "ts": 1798421512.701928,
+   "title": "Oil slips below $90 as Iran rules out talks, Hormuz attacks persist",
+   "src": "Investing.com",
+   "link": "https://www.investing.com/news/commodities-news/oil-slips-below-90-as-iran-rules-out-talks-hormuz-attacks-persist-5104226",
+   "t": "28 Dec \u00b7 06:31 AM"
+  },
+  {
+   "ts": 1798421512.701928,
    "title": "Iran-backed Iraq militia says it attacked US base in Kuwait",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/iranbacked-iraq-militia-says-it-attacked-us-base-in-kuwait-5104115",
-   "t": "28 Dec \u00b7 06:16 AM"
+   "t": "28 Dec \u00b7 06:31 AM"
   },
   {
-   "ts": 1798420607.886699,
+   "ts": 1798421512.701928,
    "title": "Gold prices rise as dollar retreats, investors assess U.S. inflation outlook",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-prices-mixed-as-us-spending-data-fed-rate-outlook-keep-investors-cautious-5103650",
-   "t": "28 Dec \u00b7 06:16 AM"
+   "t": "28 Dec \u00b7 06:31 AM"
   },
   {
-   "ts": 1798420607.886699,
+   "ts": 1798421512.701928,
    "title": "Oil steady as Iran fears ease; crude set for 40% annual gain",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/oil-prices-drop-as-supply-fears-recede-after-trump-rules-out-immediate-iran-action-5103601",
-   "t": "28 Dec \u00b7 06:16 AM"
+   "t": "28 Dec \u00b7 06:31 AM"
   },
   {
    "ts": 1798416135.0,
@@ -525,32 +532,15 @@
     "Morgan Stanley estimated that AI-related investment added 1.2 percentage points to Q3\u2019s 4.3% annualized growth after accounting for imports. Its narrower estimate of investment attributable to the AI boom was 0.7 point. www.xxquant.com",
     "You would expect that with tariffs imports would slow adding creating less of a deficit. What happened is net exports subtracted 3.14 points from Q3 growth. Some of that drag came from imported equipment for the same AI buildout. A US company\u2019s purchase of an imported server shows up in business investment, and the import is subtracted because GDP measures US production. bankingjournal.aba.com"
    ]
-  },
-  {
-   "ts": 1798119249.0,
-   "title": "NA Morning Kickstart: Stocks rise and the USD slips as traders head into Christmas",
-   "src": "investingLive",
-   "link": "https://investinglive.com/technical-analysis/na-morning-kickstart-stocks-rise-and-the-usd-slips-as-traders-head-into-christmas/",
-   "t": "24 Dec \u00b7 06:34 PM",
-   "body": [
-    "The US dollar is starting the North American session on Christmas Eve mostly lower, while US stock futures are pointing to a higher opening as traders enter the traditional Santa Claus rally period.",
-    "There are two fundamental themes helping to frame the price action this morning. Oil prices are moving lower for the second consecutive day after President Trump played down the prospects of immediate further military action against Iran. Meanwhile, the US and China have extended their trade truce by six months.",
-    "Neither development eliminates the underlying risks, but both reduce some of the uncertainty as traders head into the Christmas holiday.",
-    "Crude oil settled sharply lower yesterday, with the February WTI contract falling $3.05 to $81.29.",
-    "This morning, that contract is trading at $80.68, down another $0.61 or 0.75%. Brent crude oil is trading at $90.14, down $0.51 or 0.56%.",
-    "Trump's comments have helped reduce the immediate geopolitical risk premium. However, continued attacks on regional energy infrastructure and shipping underscore that supply disruptions remain a concern.",
-    "For the Fed and the broader financial markets, the question going forward is whether lower oil prices can be sustained. A sustained decline would help alleviate some inflation pressures, while renewed geopolitical escalation could quickly reverse the declines.",
-    "The US and China have agreed to extend their trade truce through July 10, 2027.",
-    "The arrangement reduces the near-term risk of higher tariffs and additional restrictions on China's rare earth exports.",
-    "Rare earth materials are important inputs for manufacturing, electric vehicles, electronics and defense-related industries. The extension reduces the immediate risk of supply-chain disruptions, but it does not resolve the broader trade and technology disagreements between the two countries.",
-    "One hurdle is already on the calendar. President Trump has until January 1 to act on legislation that would tighten restrictions on AI chip and chipmaking equipment exports. China has threatened to respond if those restrictions are imposed.",
-    "The USD is lower against six of the seven major currencies tracked this morning. The GBP is the strongest against the USD, while the JPY is the weakest and the only currency losing ground against the greenback.",
-    "With stocks higher, Bitcoin rebounding, oil lower and Treasury yields little changed, the markets have a modestly more positive tone heading into Christmas.",
-    "Comparing the quoted session highs and lows with the 22-day average trading ranges:"
-   ]
   }
  ],
  "tweets": [
+  {
+   "ts": 1798412789.0,
+   "title": "BOJ: Summary of Opinions at the Monetary Policy Meeting on December 17 and 18, 2026",
+   "src": "ForexFactory",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQm5oeW4tNlE5M0JQN0FETnpXSFp4UDlBeVJBeEg3UHZPcGxJTWlTaHFjUmJoTTNWUkNNdUV5TDZrSGdWWk8yQ2ZfM3B5SFBDWnNxWDM3ZDFYR3ZDRXVMNGRoU2NkS014VXNISXhWcUpZR2lEdTUzM2xFNzFaQmpnQ2l3VVEyZ1hBMDVtM0VKUFFkQdIBlwFBVV95cUxOd0NLS2VLQ0ExOHVGY1dtdUIzZC1GOWNzdkx5NmVrdkJYZlQ5UnR3RW9FVnpXREEyR2haZURnZGwtaVNPX3REdTRhS3BxMnVkbDJKRmJTN29Uc3RobXl1MzRRYlkzV0huTWJ1eEpCbnB3Vzk2VnhKaHhCWmZsRHdZRk9uVHB0dm1FQVpxQW1sS1I1ZFJPZFRJ?oc=5"
+  },
   {
    "ts": 1798403220.0,
    "title": "Trump: I am not going to sign the Export Controls Modernization Act of 2026",
@@ -568,12 +558,6 @@
    "title": "Australia Sends A Warning On The Economy",
    "src": "ForexFactory",
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOLTdVaGZFUzVQdXd4YXdnaTc1Z0EwRGdBMU1LODNBbTlLZ29PV2toZl9pSWZlMUNLOHNidFVVNkpESDZPY2ZJZGZhN2VpS3hWZ1RZejQyalQ3VjZ6TDVhNVpjRWt2LVhQdDlwWDdaOXZCYjRDdkZydmJPdmZ5alJmTEE2V1dBRXM0VHfSAY8BQVVfeXFMUFl2alA2Wi16MldCVU53U3J4b3dnbDVkLWZROGw2Tnh2VVdidVQyWDRyU2xVZkVscHRVU2dhRmNsRFVwSWJuZzU0bGlpQWdHN1NZMGdGYnV3cnBpUzNoV3pmSm1wRjdlSjhrU1dCa2tHTUljeVFfM2IyYThHS1RrcHUzdFhGWHU2S2REbm9rejA?oc=5"
-  },
-  {
-   "ts": 1798308274.0,
-   "title": "The Ecstasy of Gold",
-   "src": "ForexFactory",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9qVnNyVlQzU0dXUXRyeERpUW9GY01rNWR6YkR2QnI0YkVWSjJiQ0tZYjN3TUxkWjRHZXlJamNscF96amMxYUJnM281b25IUWQzWm5YZDVvR3BCWlVvQXc?oc=5"
   },
   {
    "ts": 1798283562.0,
@@ -594,7 +578,7 @@
  },
  "err": [
   "FXStreet: HTTP Error 403: Forbidden",
-  "article: 3/10 no body",
+  "article: 4/10 no body",
   "ff-tweets https://www.forexfactory.com/rss: HTTP Error 403: Forbidden",
   "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden"
  ]
