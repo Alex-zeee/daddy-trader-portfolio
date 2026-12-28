@@ -1,13 +1,13 @@
 {
- "updated": "28-12-2026 18:31 PKT",
+ "updated": "28-12-2026 18:46 PKT",
  "market": "open",
  "src": "XAUUSD-spot",
  "err": null,
  "bias": {
   "dir": "SELL",
   "strength": 100,
-  "price": 3587.58,
-  "rsi": 21,
+  "price": 3593.5,
+  "rsi": 38,
   "tf": "M15"
  },
  "liq": {
@@ -16,9 +16,7 @@
    3603.16,
    3605.25
   ],
-  "below": [
-   3585.39
-  ]
+  "below": []
  },
  "idea": null,
  "signals": [
@@ -31,8 +29,20 @@
    "entry": 3612.54,
    "sl": 3643.81,
    "tp": 3550.0,
-   "status": "Active",
+   "status": "Expired",
    "note": "ICT Liquidity Hunt + CISD: PDH liquidity hunt -> CISD"
+  },
+  {
+   "id": "2026-12-28T13:35:00+00:00",
+   "ts": "2026-12-28T13:35:00+00:00",
+   "date": "28-12-2026 18:35 PKT",
+   "pair": "XAUUSD",
+   "type": "BUY",
+   "entry": 3590.06,
+   "sl": 3581.73,
+   "tp": 3610.38,
+   "status": "Active",
+   "note": "ICT Liquidity Hunt + CISD: ASIA Low liquidity hunt -> CISD"
   }
  ],
  "tp_hits": [
