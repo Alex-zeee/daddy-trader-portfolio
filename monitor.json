@@ -1,14 +1,13 @@
 {
- "updated": "28-12-2026 05:32 PKT",
+ "updated": "28-12-2026 05:46 PKT",
  "gold": {
-  "price": 3621.54,
+  "price": 3617.74,
   "open": 3639.72,
   "high": 3642.14,
   "low": 3615.83,
-  "chg": -0.5,
+  "chg": -0.6,
   "src": "XAUUSD Spot",
   "spark": [
-   3639.78,
    3639.71,
    3639.7,
    3639.78,
@@ -55,14 +54,15 @@
    3624.75,
    3620.68,
    3619.64,
-   3621.54
+   3618.42,
+   3617.74
   ]
  },
  "markets": [
   {
    "name": "Silver (fut)",
-   "price": 42.76,
-   "chg": 0.79,
+   "price": 42.745,
+   "chg": 0.76,
    "spark": [
     43.167,
     42.918,
@@ -84,13 +84,13 @@
     40.977,
     41.461,
     42.424,
-    42.76
+    42.745
    ]
   },
   {
    "name": "Dollar Index",
-   "price": 106.073,
-   "chg": 0.01,
+   "price": 106.163,
+   "chg": 0.1,
    "spark": [
     104.01,
     104.39,
@@ -112,13 +112,13 @@
     106.11,
     106.37,
     106.06,
-    106.073
+    106.163
    ]
   },
   {
    "name": "Oil WTI",
-   "price": 80.17,
-   "chg": -0.94,
+   "price": 80.21,
+   "chg": -0.89,
    "spark": [
     83.08,
     82.4,
@@ -140,7 +140,7 @@
     84.34,
     81.29,
     80.93,
-    80.17
+    80.21
    ]
   },
   {
@@ -174,8 +174,8 @@
   },
   {
    "name": "EUR/USD",
-   "price": 1.0705,
-   "chg": 0.29,
+   "price": 1.0702,
+   "chg": 0.26,
    "spark": [
     1.0933,
     1.0883,
@@ -196,13 +196,13 @@
     1.0707,
     1.0703,
     1.0675,
-    1.0705
+    1.0702
    ]
   },
   {
    "name": "GBP/USD",
-   "price": 1.2792,
-   "chg": 0.33,
+   "price": 1.2788,
+   "chg": 0.29,
    "spark": [
     1.3096,
     1.3041,
@@ -223,13 +223,13 @@
     1.2778,
     1.2798,
     1.275,
-    1.2792
+    1.2788
    ]
   },
   {
    "name": "USD/JPY",
-   "price": 161.969,
-   "chg": 0.1,
+   "price": 161.948,
+   "chg": 0.09,
    "spark": [
     159.561,
     159.611,
@@ -250,13 +250,13 @@
     161.692,
     161.609,
     161.809,
-    161.969
+    161.948
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1574.07,
-   "chg": -0.24,
+   "price": 1571.79,
+   "chg": -0.39,
    "spark": [
     1589.34,
     1570.58,
@@ -305,13 +305,13 @@
     1584.55,
     1586.01,
     1577.92,
-    1574.07
+    1571.79
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 49099.3,
-   "chg": -0.29,
+   "price": 49039.4,
+   "chg": -0.42,
    "spark": [
     49968.8,
     49499.5,
@@ -360,7 +360,7 @@
     49624.0,
     49536.7,
     49244.1,
-    49099.3
+    49039.4
    ]
   }
  ],
@@ -377,25 +377,25 @@
  "cal_mode": "upcoming",
  "news": [
   {
-   "ts": 1798417927.670506,
+   "ts": 1798418809.979963,
    "title": "Iran-backed Iraq militia says it attacked US base in Kuwait",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/iranbacked-iraq-militia-says-it-attacked-us-base-in-kuwait-5104115",
-   "t": "28 Dec \u00b7 05:32 AM"
+   "t": "28 Dec \u00b7 05:46 AM"
   },
   {
-   "ts": 1798417927.670506,
+   "ts": 1798418809.979963,
    "title": "Gold prices rise as dollar retreats, investors assess U.S. inflation outlook",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-prices-mixed-as-us-spending-data-fed-rate-outlook-keep-investors-cautious-5103650",
-   "t": "28 Dec \u00b7 05:32 AM"
+   "t": "28 Dec \u00b7 05:46 AM"
   },
   {
-   "ts": 1798417927.670506,
+   "ts": 1798418809.979963,
    "title": "Oil steady as Iran fears ease; crude set for 40% annual gain",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/oil-prices-drop-as-supply-fears-recede-after-trump-rules-out-immediate-iran-action-5103601",
-   "t": "28 Dec \u00b7 05:32 AM"
+   "t": "28 Dec \u00b7 05:46 AM"
   },
   {
    "ts": 1798405693.0,
@@ -586,7 +586,6 @@
   "FXStreet: HTTP Error 403: Forbidden",
   "article: 3/10 no body",
   "ff-tweets https://www.forexfactory.com/rss: HTTP Error 403: Forbidden",
-  "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden",
-  "ff-tweets google-news: HTTP Error 429: Too Many Requests"
+  "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden"
  ]
 }
