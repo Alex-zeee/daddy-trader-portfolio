@@ -1,14 +1,13 @@
 {
- "updated": "28-12-2026 04:47 PKT",
+ "updated": "28-12-2026 05:01 PKT",
  "gold": {
-  "price": 3628.14,
+  "price": 3622.36,
   "open": 3639.72,
   "high": 3642.14,
-  "low": 3623.45,
-  "chg": -0.32,
+  "low": 3621.34,
+  "chg": -0.48,
   "src": "XAUUSD Spot",
   "spark": [
-   3639.7,
    3639.71,
    3639.79,
    3639.78,
@@ -55,14 +54,15 @@
    3631.7,
    3629.32,
    3627.41,
-   3628.14
+   3624.75,
+   3622.36
   ]
  },
  "markets": [
   {
    "name": "Silver (fut)",
-   "price": 42.68,
-   "chg": 0.6,
+   "price": 42.72,
+   "chg": 0.7,
    "spark": [
     43.167,
     42.918,
@@ -84,13 +84,13 @@
     40.977,
     41.461,
     42.424,
-    42.68
+    42.72
    ]
   },
   {
    "name": "Dollar Index",
-   "price": 106.151,
-   "chg": 0.09,
+   "price": 106.148,
+   "chg": 0.08,
    "spark": [
     104.01,
     104.39,
@@ -112,13 +112,13 @@
     106.11,
     106.37,
     106.06,
-    106.151
+    106.148
    ]
   },
   {
    "name": "Oil WTI",
-   "price": 80.44,
-   "chg": -0.61,
+   "price": 80.32,
+   "chg": -0.75,
    "spark": [
     83.08,
     82.4,
@@ -140,7 +140,7 @@
     84.34,
     81.29,
     80.93,
-    80.44
+    80.32
    ]
   },
   {
@@ -174,11 +174,9 @@
   },
   {
    "name": "EUR/USD",
-   "price": 1.0703,
-   "chg": 0.27,
+   "price": 1.07,
+   "chg": 0.24,
    "spark": [
-    1.097,
-    1.0972,
     1.0933,
     1.0883,
     1.0858,
@@ -198,16 +196,14 @@
     1.0707,
     1.0703,
     1.0675,
-    1.0703
+    1.07
    ]
   },
   {
    "name": "GBP/USD",
-   "price": 1.279,
-   "chg": 0.31,
+   "price": 1.2785,
+   "chg": 0.28,
    "spark": [
-    1.3113,
-    1.3107,
     1.3096,
     1.3041,
     1.3015,
@@ -227,16 +223,14 @@
     1.2778,
     1.2798,
     1.275,
-    1.279
+    1.2785
    ]
   },
   {
    "name": "USD/JPY",
-   "price": 161.921,
+   "price": 161.916,
    "chg": 0.07,
    "spark": [
-    159.215,
-    159.281,
     159.561,
     159.611,
     160.71,
@@ -256,15 +250,14 @@
     161.692,
     161.609,
     161.809,
-    161.921
+    161.916
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1572.45,
-   "chg": -0.36,
+   "price": 1574.94,
+   "chg": -0.19,
    "spark": [
-    1587.22,
     1589.34,
     1570.58,
     1561.4,
@@ -311,15 +304,15 @@
     1589.18,
     1584.55,
     1586.01,
-    1572.45
+    1577.92,
+    1575.18
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 49132.5,
-   "chg": -0.34,
+   "price": 49117.9,
+   "chg": -0.26,
    "spark": [
-    49872.6,
     49968.8,
     49499.5,
     48981.0,
@@ -366,7 +359,8 @@
     49742.9,
     49624.0,
     49536.7,
-    49131.1
+    49244.1,
+    49117.9
    ]
   }
  ],
@@ -383,25 +377,25 @@
  "cal_mode": "upcoming",
  "news": [
   {
-   "ts": 1798415226.42875,
+   "ts": 1798416109.883867,
    "title": "Iran-backed Iraq militia says it attacked US base in Kuwait",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/iranbacked-iraq-militia-says-it-attacked-us-base-in-kuwait-5104115",
-   "t": "28 Dec \u00b7 04:47 AM"
+   "t": "28 Dec \u00b7 05:01 AM"
   },
   {
-   "ts": 1798415226.42875,
+   "ts": 1798416109.883867,
    "title": "Gold prices rise as dollar retreats, investors assess U.S. inflation outlook",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-prices-mixed-as-us-spending-data-fed-rate-outlook-keep-investors-cautious-5103650",
-   "t": "28 Dec \u00b7 04:47 AM"
+   "t": "28 Dec \u00b7 05:01 AM"
   },
   {
-   "ts": 1798415226.42875,
+   "ts": 1798416109.883867,
    "title": "Oil steady as Iran fears ease; crude set for 40% annual gain",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/oil-prices-drop-as-supply-fears-recede-after-trump-rules-out-immediate-iran-action-5103601",
-   "t": "28 Dec \u00b7 04:47 AM"
+   "t": "28 Dec \u00b7 05:01 AM"
   },
   {
    "ts": 1798405693.0,
@@ -585,7 +579,7 @@
   }
  ],
  "sentiment": {
-  "value": 16,
+  "value": 13,
   "label": "Extreme Fear"
  },
  "err": [
