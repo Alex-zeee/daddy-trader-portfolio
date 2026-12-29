@@ -1,14 +1,13 @@
 {
- "updated": "29-12-2026 23:01 PKT",
+ "updated": "29-12-2026 23:16 PKT",
  "gold": {
-  "price": 3549.44,
-  "open": 3589.64,
+  "price": 3551.55,
+  "open": 3590.31,
   "high": 3623.32,
   "low": 3547.7,
-  "chg": -1.12,
+  "chg": -1.08,
   "src": "XAUUSD Spot",
   "spark": [
-   3613.96,
    3618.52,
    3616.15,
    3618.07,
@@ -55,14 +54,15 @@
    3555.68,
    3550.96,
    3549.67,
-   3549.44
+   3552.59,
+   3551.55
   ]
  },
  "markets": [
   {
    "name": "Silver (fut)",
-   "price": 41.43,
-   "chg": -0.3,
+   "price": 41.425,
+   "chg": -0.31,
    "spark": [
     42.918,
     42.798,
@@ -84,13 +84,13 @@
     41.461,
     42.424,
     41.553,
-    41.43
+    41.425
    ]
   },
   {
    "name": "Dollar Index",
-   "price": 106.75,
-   "chg": 0.33,
+   "price": 106.781,
+   "chg": 0.36,
    "spark": [
     104.39,
     104.72,
@@ -112,13 +112,13 @@
     106.37,
     106.06,
     106.4,
-    106.75
+    106.781
    ]
   },
   {
    "name": "Oil WTI",
-   "price": 79.33,
-   "chg": -0.7,
+   "price": 79.21,
+   "chg": -0.85,
    "spark": [
     82.4,
     86.41,
@@ -140,13 +140,13 @@
     81.29,
     80.93,
     79.89,
-    79.33
+    79.21
    ]
   },
   {
    "name": "US 10Y Yield",
-   "price": 5.06,
-   "chg": 0.48,
+   "price": 5.066,
+   "chg": 0.6,
    "spark": [
     4.923,
     5.054,
@@ -168,13 +168,13 @@
     5.028,
     5.028,
     5.036,
-    5.06
+    5.066
    ]
   },
   {
    "name": "EUR/USD",
-   "price": 1.0636,
-   "chg": -0.58,
+   "price": 1.0633,
+   "chg": -0.61,
    "spark": [
     1.0933,
     1.0883,
@@ -196,12 +196,12 @@
     1.0703,
     1.0675,
     1.0698,
-    1.0636
+    1.0633
    ]
   },
   {
    "name": "GBP/USD",
-   "price": 1.2732,
+   "price": 1.2733,
    "chg": -0.42,
    "spark": [
     1.3096,
@@ -224,13 +224,13 @@
     1.2798,
     1.275,
     1.2786,
-    1.2732
+    1.2733
    ]
   },
   {
    "name": "USD/JPY",
-   "price": 162.704,
-   "chg": 0.49,
+   "price": 162.723,
+   "chg": 0.5,
    "spark": [
     159.561,
     159.611,
@@ -252,13 +252,13 @@
     161.609,
     161.809,
     161.907,
-    162.704
+    162.723
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1529.98,
-   "chg": -2.74,
+   "price": 1530.25,
+   "chg": -2.72,
    "spark": [
     1606.38,
     1589.18,
@@ -307,13 +307,13 @@
     1542.99,
     1541.35,
     1532.15,
-    1529.98
+    1530.25
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 47951.4,
-   "chg": -2.08,
+   "price": 47862.3,
+   "chg": -2.26,
    "spark": [
     50156.4,
     49742.9,
@@ -362,7 +362,7 @@
     48239.4,
     48146.6,
     48004.5,
-    47951.4
+    47862.3
    ]
   }
  ],
@@ -379,18 +379,36 @@
  "cal_mode": "upcoming",
  "news": [
   {
-   "ts": 1798567317.359268,
+   "ts": 1798568210.742981,
    "title": "Gold prices fall as firm dollar, Fed rate hike expectations weigh on bullion",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-edges-higher-amid-geopolitical-risks-but-fed-hike-bets-cap-upside-5105690",
-   "t": "29 Dec \u00b7 11:01 PM"
+   "t": "29 Dec \u00b7 11:16 PM"
   },
   {
-   "ts": 1798567317.359268,
+   "ts": 1798568210.742981,
    "title": "Iran says no talks with US unless sanctions lifted, naval blockade ended",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/iran-says-no-talks-with-us-unless-sanctions-lifted-naval-blockade-ended-5104322",
-   "t": "29 Dec \u00b7 11:01 PM"
+   "t": "29 Dec \u00b7 11:16 PM"
+  },
+  {
+   "ts": 1798564133.0,
+   "title": "European stocks close mostly higher as US equities drift lower and yields rise",
+   "src": "investingLive",
+   "link": "https://investinglive.com/stocks/european-stocks-close-mostly-higher-as-us-equities-drift-lower-and-yields-rise/",
+   "t": "29 Dec \u00b7 10:08 PM",
+   "body": [
+    "As London/European traders head for the exits, the major European stock indices are closing mostly higher, although the gains are relatively modest. Italy's FTSE MIB is leading the way, while France's CAC is bucking the trend with a small decline.",
+    "In the European debt market, benchmark 10-year yields are mostly higher, with Italian and UK yields leading the move to the upside.",
+    "In contrast to the mostly positive tone in Europe, the major US stock indices are all trading lower. However, the declines are relatively contained as traders wind down what remains of the 2026 trading year.",
+    "In the US debt market, yields are higher across the curve, with the intermediate maturities experiencing the largest increases.",
+    "The spread between the 2- and 10-year yields has widened to around 19 basis points.",
+    "On the US economic calendar today, the S&P Cotality Case-Shiller national home price index showed an annual gain of 1.9% in October, with the pace of price appreciation slowing.",
+    "More concerning for homeowners is that home prices declined in inflation-adjusted terms for the 17th consecutive month. With 30-year mortgage rates reaching 7.2% at the end of October, affordability remains a significant headwind for the housing market.",
+    "Elsewhere, there is a predominantly bearish bias across the commodity markets, with precious metals leading the declines.",
+    "With just a few trading days remaining in 2026, the market continues to show a degree of caution. European equities are holding their own, but the combination of higher US yields, lower US stocks and declines in commodities and Bitcoin is not exactly providing a ringing endorsement for the Santa Claus rally."
+   ]
   },
   {
    "ts": 1798558467.0,
@@ -520,19 +538,6 @@
     "The case for recovery rests on demand that has held up despite the falling price. Standard Chartered expects central banks to buy more than 700 tonnes of gold in 2026. Holdings in gold-backed exchange-traded products have risen by about 240 tonnes this year to around 4,270 tonnes, close to October's record.",
     "Lower energy prices and slower inflation could help too. During the Iran war, higher oil prices have often been bad for gold because they feed inflation and raise the prospect of higher interest rates. A lasting fall in crude could therefore ease one of the main pressures on the metal.",
     "For gold investors, the bank's message is broadly positive but not simple. Its long-term case remains intact, yet its own rate forecasts suggest the early months of 2027 could be difficult. The Fed's January decision, the direction of the dollar and central bank buying should show whether the recovery is starting on schedule or being pushed further into the year."
-   ]
-  },
-  {
-   "ts": 1798510924.0,
-   "title": "A mystery buyer put $4.2 million into gold tokens in three days",
-   "src": "investingLive",
-   "link": "https://investinglive.com/commodities/a-mystery-buyer-put-4-2-million-into-gold-tokens-in-three-days/",
-   "t": "29 Dec \u00b7 07:22 AM",
-   "body": [
-    "Market impact:A purchase of this size is too small to move gold, and it says little about the direction of BTC or ETH. Rates are the bigger driver: traders put the chance of a January Fed increase at roughly 85%, a headwind for gold and for risk assets. Among listed names, Coinbase and Strategy have no obvious direct exposure to this trade. The clearer comparison is fund demand, with US spot Bitcoin ETFs down a net $7.45 billion for 2026 through 24 December while gold ETFs worldwide gained $41.9 billion by 18 December.",
-    "An unidentified crypto buyer has put around $4.2 million into gold-backed tokens over three days, adding to a market that has grown in 2026 even as gold itself has fallen. Blockchain tracker Lookonchain flagged the purchases on 29 December: about 597 PAX Gold (PAXG) tokens for $2.15 million and 559 Tether Gold (XAUt) tokens for $2.02 million.Each token represents one troy ounce of vaulted gold, so the buyer now has exposure to about 1,155 ounces, or 36 kilograms. The average price was a little over $3,600 an ounce, close to where spot gold traded on Monday. Lookonchain did not identify the buyer, and the reason for the purchases is unknown.",
-    "The timing stands out because gold has struggled. The metal is down about 17% this year and on course for its worst performance since 2013. US rate increases, a stronger dollar and higher bond yields have all raised the cost of holding an asset that pays no interest.Tokenised gold has gone the other way. XAUt and PAXG are now worth a combined $4.3 billion, a 27% increase since early January. Because the gold price fell over that period, higher prices cannot explain the growth. The likely reason is that more tokens have been issued to meet demand.Tether's token has led the way. XAUt's market value is up about 58% to $2.8 billion, while PAXG's is down about 7% to $1.5 billion. Even PAXG's decline is smaller than gold's, which suggests its token count has also risen.",
-    "Crypto buyers are not alone. Gold ETFs added a net 30 tonnes in the first three weeks of December, and central banks bought an estimated 675 tonnes in the first nine months of the year. Next to those figures, 36 kilograms is a curiosity and not a market signal.For gold investors, the appeal of a token is that it can be traded around the clock and in small amounts. The trade-off is trust in the issuer. PAXG comes from US-regulated Paxos, with its gold held in London, while a Tether company licensed in El Salvador issues XAUt against gold in Switzerland. Taking delivery of a physical bar requires at least 430 tokens, and issuers can freeze tokens, even in a private wallet.Large buyers can also be wrong. Lookonchain previously tracked one that spent $53.4 million on XAUt at around $4,786 a token and was later facing a loss of more than $11 million.What to watch next is Wednesday's release of the Federal Reserve's December minutes. Signs of further rate increases would keep pressure on gold and its tokens alike. For tokenised gold, the better test is whether the number of tokens keeps rising if the price does not recover. That would be stronger evidence of lasting demand than any singl"
    ]
   }
  ],
