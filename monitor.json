@@ -1,14 +1,13 @@
 {
- "updated": "29-12-2026 21:46 PKT",
+ "updated": "29-12-2026 22:01 PKT",
  "gold": {
-  "price": 3555.66,
-  "open": 3588.67,
+  "price": 3553.49,
+  "open": 3591.29,
   "high": 3623.32,
-  "low": 3554.92,
-  "chg": -0.92,
+  "low": 3552.65,
+  "chg": -1.05,
   "src": "XAUUSD Spot",
   "spark": [
-   3604.46,
    3605.36,
    3603.92,
    3614.58,
@@ -55,14 +54,15 @@
    3561.93,
    3561.36,
    3557.12,
-   3555.66
+   3552.82,
+   3553.49
   ]
  },
  "markets": [
   {
    "name": "Silver (fut)",
-   "price": 41.625,
-   "chg": 0.17,
+   "price": 41.655,
+   "chg": 0.25,
    "spark": [
     42.918,
     42.798,
@@ -84,13 +84,13 @@
     41.461,
     42.424,
     41.553,
-    41.625
+    41.655
    ]
   },
   {
    "name": "Dollar Index",
-   "price": 106.657,
-   "chg": 0.24,
+   "price": 106.681,
+   "chg": 0.26,
    "spark": [
     104.39,
     104.72,
@@ -112,7 +112,7 @@
     106.37,
     106.06,
     106.4,
-    106.657
+    106.681
    ]
   },
   {
@@ -145,8 +145,8 @@
   },
   {
    "name": "US 10Y Yield",
-   "price": 5.056,
-   "chg": 0.4,
+   "price": 5.064,
+   "chg": 0.56,
    "spark": [
     4.923,
     5.054,
@@ -168,13 +168,13 @@
     5.028,
     5.028,
     5.036,
-    5.056
+    5.064
    ]
   },
   {
    "name": "EUR/USD",
-   "price": 1.0645,
-   "chg": -0.5,
+   "price": 1.0639,
+   "chg": -0.55,
    "spark": [
     1.0933,
     1.0883,
@@ -196,13 +196,13 @@
     1.0703,
     1.0675,
     1.0698,
-    1.0645
+    1.0639
    ]
   },
   {
    "name": "GBP/USD",
-   "price": 1.2748,
-   "chg": -0.3,
+   "price": 1.274,
+   "chg": -0.36,
    "spark": [
     1.3096,
     1.3041,
@@ -224,13 +224,13 @@
     1.2798,
     1.275,
     1.2786,
-    1.2748
+    1.274
    ]
   },
   {
    "name": "USD/JPY",
-   "price": 162.69,
-   "chg": 0.48,
+   "price": 162.711,
+   "chg": 0.5,
    "spark": [
     159.561,
     159.611,
@@ -252,15 +252,14 @@
     161.609,
     161.809,
     161.907,
-    162.69
+    162.711
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1541.81,
-   "chg": -1.99,
+   "price": 1541.01,
+   "chg": -2.04,
    "spark": [
-    1608.75,
     1606.61,
     1606.38,
     1589.18,
@@ -307,15 +306,15 @@
     1545.53,
     1550.06,
     1542.99,
-    1541.81
+    1541.35,
+    1541.01
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 48151.9,
-   "chg": -1.67,
+   "price": 48104.6,
+   "chg": -1.76,
    "spark": [
-    50151.9,
     50172.2,
     50156.4,
     49742.9,
@@ -362,7 +361,8 @@
     48219.5,
     48330.2,
     48239.4,
-    48153.8
+    48146.6,
+    48104.6
    ]
   }
  ],
@@ -379,18 +379,18 @@
  "cal_mode": "upcoming",
  "news": [
   {
-   "ts": 1798562806.089243,
+   "ts": 1798563708.779837,
    "title": "Gold prices fall as firm dollar, Fed rate hike expectations weigh on bullion",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-edges-higher-amid-geopolitical-risks-but-fed-hike-bets-cap-upside-5105690",
-   "t": "29 Dec \u00b7 09:46 PM"
+   "t": "29 Dec \u00b7 10:01 PM"
   },
   {
-   "ts": 1798562806.089243,
+   "ts": 1798563708.779837,
    "title": "Iran says no talks with US unless sanctions lifted, naval blockade ended",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/iran-says-no-talks-with-us-unless-sanctions-lifted-naval-blockade-ended-5104322",
-   "t": "29 Dec \u00b7 09:46 PM"
+   "t": "29 Dec \u00b7 10:01 PM"
   },
   {
    "ts": 1798558467.0,
@@ -538,6 +538,12 @@
  ],
  "tweets": [
   {
+   "ts": 1798559867.0,
+   "title": "Trump Still Weighing Combat Ops In Iran In Next Few Weeks: Axios",
+   "src": "ForexFactory",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbzFCUHZ4VFhlSnpHbU5zSk9uZGNEWHgwR1ZGcU53UTZWRXRhcEIzeEdpOGpUNFE0S0NqX1p2RGs2SUZpTEhtWGdZMkItaVM1UjVnSm5LRm13dUFGTC1DMlVucjNpeGZJWGtYRG84NlJicnhlNEE5U0puYU9meThacTZCRTdDWnVqeUowadIBkgFBVV95cUxOazQ1RXhyVjRBYkQ4dnZ2VnRqbXNRZDZVLTNJNE1jODJfWTEyN1BodkJtaHZYQUEyREh0UndqVW85bUp1NVZjTllIaTJJdTJONy15SlpIUlFsaUsxdUZPZzRDcUpXN1dReUZZbW1sYWxuYlVxODN4aGt3b2VZb3RaWnRMWG5kWlRCQTJ4WTUydHVmZw?oc=5"
+  },
+  {
    "ts": 1798555320.0,
    "title": "The Decline in Foreign Demand for US Treasuries",
    "src": "ForexFactory",
@@ -566,12 +572,6 @@
    "title": "Iran says it got message from US officials 3 weeks ago, but no talks unless demands met",
    "src": "ForexFactory",
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMTJkQWE1cjFSTGdFclJxRHZXVUFUS0pyS3BNNnlGMmE2Q05QRXh1a0dxY0hjMlduNjc5TG4zNXNkUWJCclF1dFZIRzlSdi1WRmFpWXNheEN6eFRFX2xQR3pQT0IwZTRBWnFCSGN2bjVMWFNueDV2c3VxYl9DWW1lUXJ2Y3VGbThjbVphMNIBkgFBVV95cUxPSlhqZnRmUHRvMFVXYXFVZFBaNjhJTW9zTEE1SjZoS2JRdk1hR3JmSll3NlByQTZzTDU5TVdveVdiOHk0UkRuWnV6V0hQcGoxUFNaTnJWeVNyMUJWUlpOVnd5UWNGYi0xdk9xeFAxUkw1Rmk3ODJPeU1qeUl6NllJbmdSR0N2a25ZLWpwZExZdTRxUQ?oc=5"
-  },
-  {
-   "ts": 1798460700.0,
-   "title": "Born2trade removes swaps on Dynamic and Nano accounts for 2027",
-   "src": "ForexFactory",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZGhObVhXaU44N01DbElDckFVSXRPU2M1WHRXRm40Z3R0X0s4LUJOdkZvLTZrX1R5U1pXSldOQTVPSmwxWkh1dGotdU16VXZVcUdJdWpId2kxbXZGcDFHYWxMSnJiUVhfdFFxQnVwVDJYY1Jmc0VLM2FxTGloSWpTZGtpVkh5QzZZTGhCWU1xYVpONGVGdjBMTk1YQdIBoAFBVV95cUxQS09QbVVDYUF5b0pMRlIyc2pHam5PUUNVMlFQeHc1U3FvTTNQS3pURkYzRW5jZjV1X2QyZVVyX3laVi02TklVbGNtc0RHNnVnTlV1Ri1wMkZ1bmdDcUFWTk11b2pCa0ZKNDBWZEpETkVvNnpxNG1EWTN1SE14UFRuU3RiVkcxaG9qT2IyWmZINmxVTDZhYzBvWk5US0pkZnFv?oc=5"
   }
  ],
  "sentiment": {
