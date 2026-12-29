@@ -1,14 +1,13 @@
 {
- "updated": "29-12-2026 23:31 PKT",
+ "updated": "29-12-2026 23:46 PKT",
  "gold": {
-  "price": 3551.77,
-  "open": 3586.39,
+  "price": 3547.02,
+  "open": 3585.95,
   "high": 3623.32,
-  "low": 3547.7,
-  "chg": -0.97,
+  "low": 3546.98,
+  "chg": -1.09,
   "src": "XAUUSD Spot",
   "spark": [
-   3616.15,
    3618.07,
    3619.65,
    3617.2,
@@ -55,14 +54,43 @@
    3549.67,
    3552.59,
    3551.43,
-   3551.77
+   3547.19,
+   3547.02
   ]
  },
  "markets": [
   {
+   "name": "Silver (fut)",
+   "price": 41.4,
+   "chg": -0.37,
+   "spark": [
+    42.918,
+    42.798,
+    44.237,
+    45.926,
+    45.683,
+    44.634,
+    44.924,
+    45.467,
+    43.903,
+    43.292,
+    41.73,
+    42.938,
+    41.381,
+    43.322,
+    42.746,
+    41.925,
+    40.977,
+    41.461,
+    42.424,
+    41.553,
+    41.4
+   ]
+  },
+  {
    "name": "Dollar Index",
-   "price": 106.763,
-   "chg": 0.34,
+   "price": 106.792,
+   "chg": 0.37,
    "spark": [
     104.39,
     104.72,
@@ -84,13 +112,13 @@
     106.37,
     106.06,
     106.4,
-    106.763
+    106.792
    ]
   },
   {
    "name": "Oil WTI",
-   "price": 79.17,
-   "chg": -0.9,
+   "price": 78.96,
+   "chg": -1.16,
    "spark": [
     82.4,
     86.41,
@@ -112,13 +140,13 @@
     81.29,
     80.93,
     79.89,
-    79.17
+    78.96
    ]
   },
   {
    "name": "US 10Y Yield",
-   "price": 5.07,
-   "chg": 0.68,
+   "price": 5.064,
+   "chg": 0.56,
    "spark": [
     4.923,
     5.054,
@@ -140,7 +168,7 @@
     5.028,
     5.028,
     5.036,
-    5.07
+    5.064
    ]
   },
   {
@@ -173,8 +201,8 @@
   },
   {
    "name": "GBP/USD",
-   "price": 1.2734,
-   "chg": -0.41,
+   "price": 1.273,
+   "chg": -0.44,
    "spark": [
     1.3096,
     1.3041,
@@ -196,13 +224,13 @@
     1.2798,
     1.275,
     1.2786,
-    1.2734
+    1.273
    ]
   },
   {
    "name": "USD/JPY",
-   "price": 162.707,
-   "chg": 0.49,
+   "price": 162.71,
+   "chg": 0.5,
    "spark": [
     159.561,
     159.611,
@@ -224,13 +252,13 @@
     161.609,
     161.809,
     161.907,
-    162.707
+    162.71
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1529.92,
-   "chg": -2.74,
+   "price": 1529.36,
+   "chg": -2.78,
    "spark": [
     1606.38,
     1589.18,
@@ -279,13 +307,13 @@
     1542.99,
     1541.35,
     1532.15,
-    1529.92
+    1529.36
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 47815.3,
-   "chg": -2.35,
+   "price": 47808.3,
+   "chg": -2.37,
    "spark": [
     50156.4,
     49742.9,
@@ -334,7 +362,7 @@
     48239.4,
     48146.6,
     48004.5,
-    47815.3
+    47808.3
    ]
   }
  ],
@@ -351,18 +379,18 @@
  "cal_mode": "upcoming",
  "news": [
   {
-   "ts": 1798569103.889501,
+   "ts": 1798570006.330178,
    "title": "Gold prices fall as firm dollar, Fed rate hike expectations weigh on bullion",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-edges-higher-amid-geopolitical-risks-but-fed-hike-bets-cap-upside-5105690",
-   "t": "29 Dec \u00b7 11:31 PM"
+   "t": "29 Dec \u00b7 11:46 PM"
   },
   {
-   "ts": 1798569103.889501,
+   "ts": 1798570006.330178,
    "title": "Iran says no talks with US unless sanctions lifted, naval blockade ended",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/iran-says-no-talks-with-us-unless-sanctions-lifted-naval-blockade-ended-5104322",
-   "t": "29 Dec \u00b7 11:31 PM"
+   "t": "29 Dec \u00b7 11:46 PM"
   },
   {
    "ts": 1798564133.0,
@@ -533,12 +561,6 @@
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQ1UzQUZKcmdQdTZLMXpJRGp3V0VDMnlrMVZLRFZVLVlqMVNRTkFOSHFiclItbjI4a3VFRXF1RHplRlBKekhjejFOWHdhTFRZNzFWZjNLbFZmcjhpZXJVOFFHY0sxMDJsblh4OTJ6bjk5eVFiVTFjSWd6QlRtdzVFatIBhgFBVV95cUxOTWZmdkQ2Tkc3OXV2OWM5SUtuVl9TV2NHaFpYNnNnc0xOZXhlQW5wX3NPZ29KSlllMUhDTzdkYjl2VmRYeFN0MXJCbHRJWGptQmMyZ1Z2WVJKdnR4TnlCN0hHclJtTGU3MlF1NTRXUFRES3pMR0V2b2phbWR6NktxaWlxX01xQQ?oc=5"
   },
   {
-   "ts": 1798523280.0,
-   "title": "Trump says U.S. has \u2018total control\u2019 of Hormuz as Iran questions Washington\u2019s commitment to talks",
-   "src": "ForexFactory",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPM0Jtel9sel9rVG53ZUJFVGNzWEJLbndxUDlocUlLa0N1RnI1QzdvQkV0VlZEcFRqelBIMTZGRXZUd1psYWZGdE0tZ1FoZ2UwZGVuTlg2LUtLbHNUaXJkMlMxVFFEeXNVN19EOVRFemwxVks1WjFCSnZBcEoxZkhuMWFaVlJISTd5Wm5B0gGQAUFVX3lxTE9EdDBvMVRBV3pvb1NVRGMxUjVvU29JV0k2aW5maV9ZUzFQOU1HSWJadEpYUVZ5c1h4NmFQQ0czVVlZcjlOYVdPajJVU0NuYkM0Wll5LTlHSWFYa3VZcF9zZmxrTnRLVk14LXpKQXlHYVpRaHVQMTdGOTNReV85UVVEWHZqalpnVGdMTzZlLVhHUA?oc=5"
-  },
-  {
    "ts": 1798500672.0,
    "title": "CENTCOM: Forces destroyed an Iranian sea drone suspected of attempting to lay mines in the Strait of Hormuz",
    "src": "ForexFactory",
@@ -549,6 +571,12 @@
    "title": "Iran says it got message from US officials 3 weeks ago, but no talks unless demands met",
    "src": "ForexFactory",
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMTJkQWE1cjFSTGdFclJxRHZXVUFUS0pyS3BNNnlGMmE2Q05QRXh1a0dxY0hjMlduNjc5TG4zNXNkUWJCclF1dFZIRzlSdi1WRmFpWXNheEN6eFRFX2xQR3pQT0IwZTRBWnFCSGN2bjVMWFNueDV2c3VxYl9DWW1lUXJ2Y3VGbThjbVphMNIBkgFBVV95cUxPSlhqZnRmUHRvMFVXYXFVZFBaNjhJTW9zTEE1SjZoS2JRdk1hR3JmSll3NlByQTZzTDU5TVdveVdiOHk0UkRuWnV6V0hQcGoxUFNaTnJWeVNyMUJWUlpOVnd5UWNGYi0xdk9xeFAxUkw1Rmk3ODJPeU1qeUl6NllJbmdSR0N2a25ZLWpwZExZdTRxUQ?oc=5"
+  },
+  {
+   "ts": 1798460700.0,
+   "title": "Born2trade removes swaps on Dynamic and Nano accounts for 2027",
+   "src": "ForexFactory",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZGhObVhXaU44N01DbElDckFVSXRPU2M1WHRXRm40Z3R0X0s4LUJOdkZvLTZrX1R5U1pXSldOQTVPSmwxWkh1dGotdU16VXZVcUdJdWpId2kxbXZGcDFHYWxMSnJiUVhfdFFxQnVwVDJYY1Jmc0VLM2FxTGloSWpTZGtpVkh5QzZZTGhCWU1xYVpONGVGdjBMTk1YQdIBoAFBVV95cUxQS09QbVVDYUF5b0pMRlIyc2pHam5PUUNVMlFQeHc1U3FvTTNQS3pURkYzRW5jZjV1X2QyZVVyX3laVi02TklVbGNtc0RHNnVnTlV1Ri1wMkZ1bmdDcUFWTk11b2pCa0ZKNDBWZEpETkVvNnpxNG1EWTN1SE14UFRuU3RiVkcxaG9qT2IyWmZINmxVTDZhYzBvWk5US0pkZnFv?oc=5"
   }
  ],
  "sentiment": {
