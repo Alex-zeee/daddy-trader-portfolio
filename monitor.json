@@ -1,14 +1,13 @@
 {
- "updated": "29-12-2026 18:46 PKT",
+ "updated": "29-12-2026 19:01 PKT",
  "gold": {
-  "price": 3591.75,
-  "open": 3590.95,
+  "price": 3587.75,
+  "open": 3598.56,
   "high": 3623.32,
   "low": 3582.82,
-  "chg": 0.02,
+  "chg": -0.3,
   "src": "XAUUSD Spot",
   "spark": [
-   3597.12,
    3607.17,
    3608.57,
    3610.44,
@@ -55,14 +54,15 @@
    3591.23,
    3590.93,
    3590.88,
-   3591.75
+   3589.11,
+   3587.75
   ]
  },
  "markets": [
   {
    "name": "Silver (fut)",
-   "price": 42.595,
-   "chg": 2.51,
+   "price": 42.46,
+   "chg": 2.18,
    "spark": [
     42.918,
     42.798,
@@ -84,13 +84,13 @@
     41.461,
     42.424,
     41.553,
-    42.595
+    42.46
    ]
   },
   {
    "name": "Dollar Index",
-   "price": 106.47,
-   "chg": 0.07,
+   "price": 106.398,
+   "chg": -0.0,
    "spark": [
     104.39,
     104.72,
@@ -112,13 +112,13 @@
     106.37,
     106.06,
     106.4,
-    106.47
+    106.398
    ]
   },
   {
    "name": "Oil WTI",
-   "price": 79.74,
-   "chg": -0.19,
+   "price": 79.97,
+   "chg": 0.1,
    "spark": [
     82.4,
     86.41,
@@ -140,13 +140,13 @@
     81.29,
     80.93,
     79.89,
-    79.74
+    79.97
    ]
   },
   {
    "name": "US 10Y Yield",
-   "price": 5.06,
-   "chg": 0.48,
+   "price": 5.064,
+   "chg": 0.56,
    "spark": [
     4.923,
     5.054,
@@ -168,7 +168,7 @@
     5.028,
     5.028,
     5.036,
-    5.06
+    5.064
    ]
   },
   {
@@ -228,11 +228,38 @@
    ]
   },
   {
-   "name": "Ethereum",
-   "price": 1543.19,
-   "chg": -1.9,
+   "name": "USD/JPY",
+   "price": 162.731,
+   "chg": 0.51,
    "spark": [
-    1593.19,
+    159.561,
+    159.611,
+    160.71,
+    160.578,
+    160.935,
+    160.74,
+    160.332,
+    160.734,
+    161.094,
+    161.56,
+    161.41,
+    161.762,
+    161.793,
+    162.144,
+    161.496,
+    161.691,
+    161.692,
+    161.609,
+    161.809,
+    161.907,
+    162.731
+   ]
+  },
+  {
+   "name": "Ethereum",
+   "price": 1543.53,
+   "chg": -1.88,
+   "spark": [
     1598.24,
     1594.44,
     1608.75,
@@ -279,15 +306,15 @@
     1547.41,
     1547.1,
     1548.63,
-    1543.19
+    1545.53,
+    1543.53
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 48147.3,
-   "chg": -1.68,
+   "price": 48148.4,
+   "chg": -1.67,
    "spark": [
-    49804.1,
     49894.6,
     49856.5,
     50151.9,
@@ -334,7 +361,8 @@
     48275.8,
     48235.4,
     48319.9,
-    48147.3
+    48219.5,
+    48148.4
    ]
   }
  ],
@@ -351,18 +379,18 @@
  "cal_mode": "upcoming",
  "news": [
   {
-   "ts": 1798552010.78179,
+   "ts": 1798552911.761264,
    "title": "Gold edges higher amid geopolitical risks, but Fed hike bets cap upside",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-edges-higher-amid-geopolitical-risks-but-fed-hike-bets-cap-upside-5105690",
-   "t": "29 Dec \u00b7 06:46 PM"
+   "t": "29 Dec \u00b7 07:01 PM"
   },
   {
-   "ts": 1798552010.78179,
+   "ts": 1798552911.761264,
    "title": "Iran says no talks with US unless sanctions lifted, naval blockade ended",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/iran-says-no-talks-with-us-unless-sanctions-lifted-naval-blockade-ended-5104322",
-   "t": "29 Dec \u00b7 06:46 PM"
+   "t": "29 Dec \u00b7 07:01 PM"
   },
   {
    "ts": 1798534451.0,
@@ -492,12 +520,6 @@
  ],
  "tweets": [
   {
-   "ts": 1798551084.0,
-   "title": "China scoops up U.S. soybeans, nears 25-million-ton purchase target: Reuters exclusive",
-   "src": "ForexFactory",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVi1fU3ZNN29JcUZKN0wwR21VdVFhMTdZRUpBd1l5ZE9iTWFlQkphNDU4WnFOa0dPNTllcGtqOGFySnVBaEt6bE8yMFhUeEZ1RWlhNjBvcndKdUNTT1I2Z2p3WkJQWmVPenZkcnJ3WmQ5LWxuZDJzN2lGV2JCSGVmSGFsdjkxOWxvWmNrMms5MkNCc0VkZ05jLV9RdlNueXZJ0gGmAUFVX3lxTE9Lb1M2V1N3NlUwRlpsQUI0c3RBSGt5bDRzNGtFNzVJRS0yYVI3MTFhTXFDdmcwQmxraUVZTjJOSHEyVjlTcWprRlg2MlNOOEtnblprQzQ1TDhmR3hJUGV4bFk1LU5xNVJIRkowejhLeXN2NnVnVEhmNWdmZzRZa3lKd1pFQlBDcXBXUnlZanhoNDM5ODNBUmxsSEZSUHRyV0pEZkVoS1E?oc=5"
-  },
-  {
    "ts": 1798523280.0,
    "title": "Trump says U.S. has \u2018total control\u2019 of Hormuz as Iran questions Washington\u2019s commitment to talks",
    "src": "ForexFactory",
@@ -510,22 +532,28 @@
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUW5GcW5ZM01ndnlLeTRVRGdub1ZIVHRNbkNzbXVCWFROVzVYUEdzWXFYeWh5b3BqblpvZ0daTEdGOVRsNHFUU3dyMHpNelN3d1gxQ2lNVndRR2R6RVJSblZOWXM1SHN0N0pocUprUEg3ZG9UU0dyOXY1UHZHeWNwWENvMUg2WXNDVnljOUJ0VUEwLU1QRVBKYzZQWS10Z9IBowFBVV95cUxONTRLMVlkUGQybGx3SDJFTWJCWnJNMkR5d2liSmo4b3JIZFVEc3IxcDg0bC0xS1d3UVN4bWhFZURlRzNnYUU2bHplNEs1Z0huaGQyR1NIRm9mc2pHY3hNX3ZHRnpjVHdqb005RWNVUkdJbGNpZ2NMWHJINUcwdzkyc0xJWVRmZkRBcnh0eUZxMTlXdEt6U0hPMkl0aHJGY1d1cl9R?oc=5"
   },
   {
+   "ts": 1798483616.0,
+   "title": "Iran says it got message from US officials 3 weeks ago, but no talks unless demands met",
+   "src": "ForexFactory",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMTJkQWE1cjFSTGdFclJxRHZXVUFUS0pyS3BNNnlGMmE2Q05QRXh1a0dxY0hjMlduNjc5TG4zNXNkUWJCclF1dFZIRzlSdi1WRmFpWXNheEN6eFRFX2xQR3pQT0IwZTRBWnFCSGN2bjVMWFNueDV2c3VxYl9DWW1lUXJ2Y3VGbThjbVphMNIBkgFBVV95cUxPSlhqZnRmUHRvMFVXYXFVZFBaNjhJTW9zTEE1SjZoS2JRdk1hR3JmSll3NlByQTZzTDU5TVdveVdiOHk0UkRuWnV6V0hQcGoxUFNaTnJWeVNyMUJWUlpOVnd5UWNGYi0xdk9xeFAxUkw1Rmk3ODJPeU1qeUl6NllJbmdSR0N2a25ZLWpwZExZdTRxUQ?oc=5"
+  },
+  {
    "ts": 1798473311.0,
    "title": "Broker Discussion",
    "src": "ForexFactory",
    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1MbW5rNnUyR21lOWM3YmhCb3hPNVNwLU1ldWFWaFJzUVB3UWRCczlIVm1lVUZMQjA5NFhLaTdlUkk2cTI5dVdsbjZuTHZsRFFsaDlqaWZnZVpPZE5qVUg2SFBDdlJJUQ?oc=5"
   },
   {
+   "ts": 1798443144.0,
+   "title": "Trump: The U.S. military has launched precision strikes against Cuba",
+   "src": "ForexFactory",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSVd5dkVzdDNXUE9WdzM2RURBV0RoY21XY05oMjdKNFVWcHR3ZTVHa0hObkh0OHVWUWRsUzFTNmNQRGpyRmNtY2R6Q25adGN6TlVpZ2VKNmduM0tub2VIemVPcFpPWG9odzZpTU9zSVR0Z1k1MVJGLWEwckd5MGhyLVU3U1dHSUlId1NnNHFnNXFIYU1PNmlnZDB30gGfAUFVX3lxTE5kUmdiSm8zRkRqWHJhZW43VW53Wkx0MVNSSkMxbWFHQUtMcW15b0YzellyMnVXRmFfcGVoTURNV1hVVmZfc2dMSXdXUXQzZ3BvdDB0S3BWYjF6bVhWT1RIR2swYjE2dnZiMkI4RUhQbzd0TDNVei0yOC1aUmNFMGg2d0MzWHRGNEYzQkZRR1Ita3RodHdlZWFPQkZLY21XYw?oc=5"
+  },
+  {
    "ts": 1798424996.0,
    "title": "Asia\u2019s year in review: Who had it best \u2014 and who had it worst \u2014 in 2026",
    "src": "ForexFactory",
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMml2OGF3VmdtRHFXRzVFYnFwQzFtOFpneEZzVG8tbUFQZEpPaEV0NHJTQ0tHLTZ2cG5INWh4WHpSLXZHSFVzMTNTOElodkhMdUxkRTdpX0VvaGdGcHAwcnl4bFVCRkEzNjNoSTF0ZmRrNGd3T0R6Wm5XbjJfLVNNZVN5OGPSAYoBQVVfeXFMT2htWE9EaGpPRG9hNTkxQW9aQWVZOEk2THZfNnpQLWtjaTZuUzFIamt5c0s3dnJwSzV2aUc0VklaaHNPUUs5Ri16eURPbzlVUUJhTXdRZVM0TkRrQ25NUHVpcVVWcC1vOFh4VVJsNDRhQnU4bUNyVXNOTTRlMDZwcHJnVTNCeUxPOGNB?oc=5"
-  },
-  {
-   "ts": 1798405225.0,
-   "title": "Week Ahead: One Last Look Before 2027 | Dec 27 - Jan 2",
-   "src": "ForexFactory",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWkp2enYybm9reVZEdXlqLVRncW8wZG1hd0VGTlYxa055eWpZR3NZdjE2aElLOE4tR1BpOHA3NEpWZkl2NFlPUUU3MmN1XzZkd1JMQ3VVVkFtQjlNZWVpb09XVjlHa0Z2UHZlMFF0dWhRZ0tWbzhYbldXV0pQeFhlblpVRTHSAYoBQVVfeXFMT0p5cTNkY1p0Y0o0aGZ2cjNzdjEtM25rWVlzbERYX1A4WWE3bXU1WWctdWFVb3ViYUFfTWxyT3lNRDBoaXV6Y05XZ3Q0b3d2NzlUSnh4djR2TEFzWWstN1pRQmRtQW1ZVW1uZmtxVjgwR2dGMjg3Y1BMbFpRNzJFNHpaNGNOWks1ZEdB?oc=5"
   }
  ],
  "sentiment": {
