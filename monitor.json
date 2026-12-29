@@ -1,14 +1,13 @@
 {
- "updated": "29-12-2026 17:31 PKT",
+ "updated": "29-12-2026 17:46 PKT",
  "gold": {
-  "price": 3591.13,
-  "open": 3592.73,
+  "price": 3587.97,
+  "open": 3597.93,
   "high": 3623.32,
   "low": 3582.43,
-  "chg": -0.04,
+  "chg": -0.28,
   "src": "XAUUSD Spot",
   "spark": [
-   3604.44,
    3604.87,
    3613.05,
    3614.08,
@@ -55,14 +54,15 @@
    3589.26,
    3590.23,
    3591.93,
-   3591.13
+   3588.56,
+   3587.97
   ]
  },
  "markets": [
   {
    "name": "Silver (fut)",
-   "price": 42.605,
-   "chg": 2.53,
+   "price": 42.64,
+   "chg": 2.62,
    "spark": [
     42.918,
     42.798,
@@ -84,13 +84,13 @@
     41.461,
     42.424,
     41.553,
-    42.605
+    42.64
    ]
   },
   {
    "name": "Dollar Index",
-   "price": 106.416,
-   "chg": 0.02,
+   "price": 106.445,
+   "chg": 0.04,
    "spark": [
     104.39,
     104.72,
@@ -112,13 +112,13 @@
     106.37,
     106.06,
     106.4,
-    106.416
+    106.445
    ]
   },
   {
    "name": "Oil WTI",
-   "price": 80.01,
-   "chg": 0.15,
+   "price": 79.93,
+   "chg": 0.05,
    "spark": [
     82.4,
     86.41,
@@ -140,7 +140,7 @@
     81.29,
     80.93,
     79.89,
-    80.01
+    79.93
    ]
   },
   {
@@ -172,8 +172,8 @@
   },
   {
    "name": "EUR/USD",
-   "price": 1.0675,
-   "chg": -0.22,
+   "price": 1.0669,
+   "chg": -0.28,
    "spark": [
     1.0933,
     1.0883,
@@ -195,13 +195,13 @@
     1.0703,
     1.0675,
     1.0698,
-    1.0675
+    1.0669
    ]
   },
   {
    "name": "GBP/USD",
-   "price": 1.2791,
-   "chg": 0.04,
+   "price": 1.2788,
+   "chg": 0.02,
    "spark": [
     1.3096,
     1.3041,
@@ -223,12 +223,12 @@
     1.2798,
     1.275,
     1.2786,
-    1.2791
+    1.2788
    ]
   },
   {
    "name": "USD/JPY",
-   "price": 162.759,
+   "price": 162.758,
    "chg": 0.53,
    "spark": [
     159.561,
@@ -251,13 +251,13 @@
     161.609,
     161.809,
     161.907,
-    162.759
+    162.758
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1550.2,
-   "chg": -1.46,
+   "price": 1547.0,
+   "chg": -1.66,
    "spark": [
     1584.91,
     1593.19,
@@ -306,13 +306,13 @@
     1556.8,
     1547.41,
     1547.1,
-    1550.2
+    1547.0
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 48371.5,
-   "chg": -1.22,
+   "price": 48304.2,
+   "chg": -1.36,
    "spark": [
     49561.5,
     49804.1,
@@ -361,7 +361,7 @@
     48608.3,
     48275.8,
     48235.4,
-    48371.5
+    48304.3
    ]
   }
  ],
@@ -378,25 +378,18 @@
  "cal_mode": "upcoming",
  "news": [
   {
-   "ts": 1798547514.684268,
+   "ts": 1798548408.648922,
    "title": "Gold edges higher amid geopolitical risks, but Fed hike bets cap upside",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-edges-higher-amid-geopolitical-risks-but-fed-hike-bets-cap-upside-5105690",
-   "t": "29 Dec \u00b7 05:31 PM"
+   "t": "29 Dec \u00b7 05:46 PM"
   },
   {
-   "ts": 1798547514.684268,
+   "ts": 1798548408.648922,
    "title": "Iran says no talks with US unless sanctions lifted, naval blockade ended",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/iran-says-no-talks-with-us-unless-sanctions-lifted-naval-blockade-ended-5104322",
-   "t": "29 Dec \u00b7 05:31 PM"
-  },
-  {
-   "ts": 1798547514.684268,
-   "title": "Gold prices slip as Fed rate hike bets, firm dollar weigh",
-   "src": "Investing.com",
-   "link": "https://www.investing.com/news/commodities-news/gold-prices-slip-as-fed-rate-hike-bets-firm-dollar-weigh-5104231",
-   "t": "29 Dec \u00b7 05:31 PM"
+   "t": "29 Dec \u00b7 05:46 PM"
   },
   {
    "ts": 1798534451.0,
@@ -507,6 +500,21 @@
     "Goldman's record is a reason for caution. The bank began 2026 expecting two rate cuts, but the Fed raised rates instead. Inflation could also pick up early in 2027 before it slows, which would test the forecast almost immediately.",
     "For traders, that makes the early inflation reports as important as the January decision itself. A hike would fit both Goldman's view and the market's. The real split comes afterwards, over whether the Fed stops there or keeps going."
    ]
+  },
+  {
+   "ts": 1798503996.0,
+   "title": "PBOC is expected to set the USD/CNY reference rate at 6.6821 \u2013 Reuters estimate",
+   "src": "investingLive",
+   "link": "https://investinglive.com/central-banks/pboc-is-expected-to-set-the-usd-cny-reference-rate-at-6-6821-reuters-estimate/",
+   "t": "29 Dec \u00b7 05:26 AM",
+   "body": [
+    "The People\u2019s Bank of China is due to set the daily USD/CNY reference rate at around 0115 GMT (2115 US Eastern time), a fixing that remains one of the most closely watched signals in Asian foreign exchange markets.",
+    "China operates a managed floating exchange rate system, under which the renminbi (yuan) is allowed to trade within a prescribed band around a central reference rate, or midpoint, set each trading day by the PBOC. The current trading band permits the currency to move plus or minus 2% from the official midpoint during onshore trading hours.",
+    "Each morning, the PBOC determines the midpoint based on a range of inputs. These include the previous day\u2019s closing price, movements in major currencies, particularly the US dollar, broader international FX conditions, and domestic economic considerations such as capital flows, growth momentum and financial stability objectives. The midpoint is not a purely mechanical calculation, allowing policymakers discretion to guide market expectations.",
+    "Once the midpoint is announced, onshore USD/CNY is free to trade within the allowable band. If market pressures push the yuan toward either edge of that range, the central bank may step in to smooth volatility. Intervention can take the form of direct buying or selling of yuan, adjustments to liquidity conditions, or guidance through state-owned banks.",
+    "As a result, the daily fixing is often interpreted as a policy signal rather than just a technical reference point. A stronger-than-expected CNY midpoint is typically read as a sign the PBOC is leaning against depreciation pressure, while a weaker fixing for the CNY can indicate tolerance for a softer currency, often in response to dollar strength or domestic economic headwinds.",
+    "In periods of heightened global volatility, such as shifts in US rate expectations, trade tensions or capital flow pressures, the fixing takes on added significance. For investors, it provides insight into Beijing\u2019s currency priorities, balancing competitiveness, capital stability and financial market confidence."
+   ]
   }
  ],
  "tweets": [
@@ -553,7 +561,7 @@
  },
  "err": [
   "FXStreet: HTTP Error 403: Forbidden",
-  "article: 3/10 no body",
+  "article: 2/10 no body",
   "ff-tweets https://www.forexfactory.com/rss: HTTP Error 403: Forbidden",
   "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden"
  ]
