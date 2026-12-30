@@ -1,20 +1,20 @@
 {
- "updated": "30-12-2026 20:31 PKT",
+ "updated": "30-12-2026 20:46 PKT",
  "market": "open",
  "src": "XAUUSD-spot",
  "err": null,
  "bias": {
-  "dir": "NEUTRAL",
-  "strength": 33,
-  "price": 3549.59,
-  "rsi": 65,
+  "dir": "SELL",
+  "strength": 66,
+  "price": 3541.12,
+  "rsi": 54,
   "tf": "M15"
  },
  "liq": {
   "above": [
+   3558.59,
    3568.12,
-   3571.94,
-   3582.61
+   3571.94
   ],
   "below": [
    3521.39
@@ -44,6 +44,18 @@
    "sl": 3532.24,
    "tp": 3582.61,
    "status": "SL Hit",
+   "note": "ICT Unicorn (Breaker + FVG): Breaker + FVG overlap"
+  },
+  {
+   "id": "2026-12-30T15:40:00+00:00",
+   "ts": "2026-12-30T15:40:00+00:00",
+   "date": "30-12-2026 20:40 PKT",
+   "pair": "XAUUSD",
+   "type": "SELL",
+   "entry": 3543.8,
+   "sl": 3559.36,
+   "tp": 3512.7,
+   "status": "Active",
    "note": "ICT Unicorn (Breaker + FVG): Breaker + FVG overlap"
   }
  ],
