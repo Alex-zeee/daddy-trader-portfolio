@@ -1,14 +1,13 @@
 {
- "updated": "30-12-2026 09:46 PKT",
+ "updated": "30-12-2026 10:01 PKT",
  "gold": {
-  "price": 3549.99,
-  "open": 3606.63,
+  "price": 3556.5,
+  "open": 3604.52,
   "high": 3623.32,
   "low": 3533.04,
-  "chg": -1.57,
+  "chg": -1.33,
   "src": "XAUUSD Spot",
   "spark": [
-   3558.01,
    3555.68,
    3550.96,
    3549.67,
@@ -55,14 +54,15 @@
    3548.28,
    3548.04,
    3549.67,
-   3549.99
+   3555.22,
+   3556.5
   ]
  },
  "markets": [
   {
    "name": "Silver (fut)",
-   "price": 41.185,
-   "chg": -0.89,
+   "price": 41.133,
+   "chg": -1.01,
    "spark": [
     42.918,
     42.798,
@@ -84,13 +84,13 @@
     41.461,
     42.424,
     41.553,
-    41.185
+    41.133
    ]
   },
   {
    "name": "Dollar Index",
-   "price": 106.799,
-   "chg": 0.38,
+   "price": 106.81,
+   "chg": 0.39,
    "spark": [
     104.39,
     104.72,
@@ -112,13 +112,13 @@
     106.37,
     106.06,
     106.4,
-    106.799
+    106.81
    ]
   },
   {
    "name": "Oil WTI",
-   "price": 77.94,
-   "chg": -2.44,
+   "price": 78.93,
+   "chg": -1.2,
    "spark": [
     82.4,
     86.41,
@@ -140,7 +140,7 @@
     81.29,
     80.93,
     79.89,
-    77.94
+    78.93
    ]
   },
   {
@@ -173,8 +173,8 @@
   },
   {
    "name": "EUR/USD",
-   "price": 1.0627,
-   "chg": -0.46,
+   "price": 1.0629,
+   "chg": -0.44,
    "spark": [
     1.0933,
     1.0883,
@@ -197,13 +197,13 @@
     1.0675,
     1.0698,
     1.0676,
-    1.0627
+    1.0629
    ]
   },
   {
    "name": "GBP/USD",
-   "price": 1.2728,
-   "chg": -0.39,
+   "price": 1.2729,
+   "chg": -0.38,
    "spark": [
     1.3096,
     1.3041,
@@ -226,13 +226,13 @@
     1.275,
     1.2786,
     1.2778,
-    1.2728
+    1.2729
    ]
   },
   {
    "name": "USD/JPY",
-   "price": 162.501,
-   "chg": -0.05,
+   "price": 162.382,
+   "chg": -0.12,
    "spark": [
     159.561,
     159.611,
@@ -255,15 +255,14 @@
     161.809,
     161.907,
     162.583,
-    162.501
+    162.382
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1541.59,
-   "chg": 0.35,
+   "price": 1545.45,
+   "chg": 0.6,
    "spark": [
-    1555.74,
     1548.11,
     1529.85,
     1532.78,
@@ -310,15 +309,15 @@
     1539.03,
     1543.46,
     1537.35,
-    1541.59
+    1542.01,
+    1545.45
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 47882.8,
-   "chg": -0.29,
+   "price": 47975.9,
+   "chg": -0.1,
    "spark": [
-    48366.8,
     48351.0,
     47972.8,
     48176.4,
@@ -365,7 +364,8 @@
     48125.9,
     48176.0,
     47848.1,
-    47882.8
+    47883.7,
+    47975.9
    ]
   }
  ],
@@ -382,25 +382,25 @@
  "cal_mode": "upcoming",
  "news": [
   {
-   "ts": 1798606018.902089,
+   "ts": 1798606909.705738,
    "title": "Gold holds losses as investors await Fed minutes amid rate-hike concerns",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-holds-losses-as-investors-await-fed-minutes-amid-ratehike-concerns-5106998",
-   "t": "30 Dec \u00b7 09:46 AM"
+   "t": "30 Dec \u00b7 10:01 AM"
   },
   {
-   "ts": 1798606018.902089,
+   "ts": 1798606909.705738,
    "title": "Oil falls as US stockpile build offsets Hormuz risks, renewed Iran tensions",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/oil-falls-as-us-stockpile-build-offsets-hormuz-risks-renewed-iran-tensions-5106980",
-   "t": "30 Dec \u00b7 09:46 AM"
+   "t": "30 Dec \u00b7 10:01 AM"
   },
   {
-   "ts": 1798606018.902089,
+   "ts": 1798606909.705738,
    "title": "Gold prices fall as firm dollar, Fed rate hike expectations weigh on bullion",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-edges-higher-amid-geopolitical-risks-but-fed-hike-bets-cap-upside-5105690",
-   "t": "30 Dec \u00b7 09:46 AM"
+   "t": "30 Dec \u00b7 10:01 AM"
   },
   {
    "ts": 1798593390.0,
@@ -585,6 +585,7 @@
   "FXStreet: HTTP Error 403: Forbidden",
   "article: 3/10 no body",
   "ff-tweets https://www.forexfactory.com/rss: HTTP Error 403: Forbidden",
-  "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden"
+  "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden",
+  "ff-tweets google-news: HTTP Error 429: Too Many Requests"
  ]
 }
