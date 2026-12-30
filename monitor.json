@@ -1,14 +1,13 @@
 {
- "updated": "30-12-2026 19:01 PKT",
+ "updated": "30-12-2026 19:16 PKT",
  "gold": {
-  "price": 3539.4,
-  "open": 3588.99,
+  "price": 3548.42,
+  "open": 3588.29,
   "high": 3591.68,
   "low": 3521.39,
-  "chg": -1.38,
+  "chg": -1.11,
   "src": "XAUUSD Spot",
   "spark": [
-   3553.3,
    3549.55,
    3554.39,
    3552.26,
@@ -55,43 +54,44 @@
    3523.77,
    3527.6,
    3536.24,
-   3539.4
+   3547.09,
+   3548.42
   ]
  },
  "markets": [
   {
-   "name": "Silver (fut)",
-   "price": 41.19,
-   "chg": 0.14,
+   "name": "Dollar Index",
+   "price": 106.867,
+   "chg": 0.05,
    "spark": [
-    42.918,
-    42.798,
-    44.237,
-    45.926,
-    45.683,
-    44.634,
-    44.924,
-    45.467,
-    43.903,
-    43.292,
-    41.73,
-    42.938,
-    41.381,
-    43.322,
-    42.746,
-    41.925,
-    40.977,
-    41.461,
-    42.424,
-    41.553,
-    41.133,
-    41.19
+    104.39,
+    104.72,
+    104.84,
+    105.04,
+    104.9,
+    104.64,
+    104.74,
+    104.65,
+    105.67,
+    105.51,
+    105.92,
+    105.72,
+    106.62,
+    106.05,
+    106.29,
+    106.16,
+    106.11,
+    106.37,
+    106.06,
+    106.4,
+    106.81,
+    106.867
    ]
   },
   {
    "name": "Oil WTI",
-   "price": 76.86,
-   "chg": -2.62,
+   "price": 77.14,
+   "chg": -2.27,
    "spark": [
     82.4,
     86.41,
@@ -114,13 +114,13 @@
     80.93,
     79.89,
     78.93,
-    76.86
+    77.14
    ]
   },
   {
    "name": "US 10Y Yield",
-   "price": 5.08,
-   "chg": 0.32,
+   "price": 5.072,
+   "chg": 0.16,
    "spark": [
     4.923,
     5.054,
@@ -143,7 +143,7 @@
     5.028,
     5.036,
     5.064,
-    5.08
+    5.072
    ]
   },
   {
@@ -178,7 +178,7 @@
   {
    "name": "GBP/USD",
    "price": 1.2715,
-   "chg": -0.5,
+   "chg": -0.49,
    "spark": [
     1.3096,
     1.3041,
@@ -206,8 +206,8 @@
   },
   {
    "name": "USD/JPY",
-   "price": 162.445,
-   "chg": -0.08,
+   "price": 162.428,
+   "chg": -0.1,
    "spark": [
     159.561,
     159.611,
@@ -230,13 +230,13 @@
     161.809,
     161.907,
     162.583,
-    162.445
+    162.428
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1578.19,
-   "chg": 2.73,
+   "price": 1592.08,
+   "chg": 3.64,
    "spark": [
     1539.82,
     1546.08,
@@ -285,13 +285,13 @@
     1578.07,
     1576.33,
     1579.04,
-    1578.19
+    1592.08
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 48743.5,
-   "chg": 1.5,
+   "price": 48985.3,
+   "chg": 2.0,
    "spark": [
     48498.3,
     48590.6,
@@ -340,7 +340,7 @@
     48625.0,
     48628.9,
     48760.0,
-    48743.5
+    48985.3
    ]
   }
  ],
@@ -357,18 +357,41 @@
  "cal_mode": "upcoming",
  "news": [
   {
-   "ts": 1798639312.647446,
+   "ts": 1798640211.308123,
    "title": "Iraq says progress made at prime minister\u2019s crisis talks with Iran-backed militia",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/iraqs-kataib-hezbollah-reaffirms-commitment-to-weapons-agreement-with-government-amid-tensions-5106960",
-   "t": "30 Dec \u00b7 07:01 PM"
+   "t": "30 Dec \u00b7 07:16 PM"
   },
   {
-   "ts": 1798639312.647446,
+   "ts": 1798640211.308123,
    "title": "Gold edges higher after two-session slide; Fed minutes in focus",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-holds-losses-as-investors-await-fed-minutes-amid-ratehike-concerns-5106998",
-   "t": "30 Dec \u00b7 07:01 PM"
+   "t": "30 Dec \u00b7 07:16 PM"
+  },
+  {
+   "ts": 1798636951.0,
+   "title": "Morning Kickstart: US dollar mostly higher as markets await the Fed minutes",
+   "src": "investingLive",
+   "link": "https://investinglive.com/news/morning-kickstart-us-dollar-mostly-higher-as-markets-await-the-fed-minutes/",
+   "t": "30 Dec \u00b7 06:22 PM",
+   "body": [
+    "The US dollar is mostly higher to start the North American session, with the AUD the weakest of the major currencies and the JPY the strongest.",
+    "US stock futures are implying a mixed opening, with the Nasdaq 100 leading the way higher after two consecutive days of broader market declines. US Treasury yields are also mixed, with the shorter-term yields marginally lower and longer-term yields higher.",
+    "The highlight on the economic calendar today will be the release of the Fed minutes from the December 8\u20139 meeting at 2 PM ET.",
+    "Vice President JD Vance met with Israeli national security adviser Nitzan Alon on Tuesday as President Trump weighs whether to resume major military operations against Iran, according to Axios.",
+    "The discussions follow last week's meeting between Trump and Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago.",
+    "Any escalation involving Iran could threaten energy supplies from the Middle East and add to inflationary pressures at a time when the Federal Reserve is already raising rates.",
+    "Interestingly, despite the geopolitical uncertainty, crude oil is trading down 2.43% at $76.83 this morning.",
+    "Google disclosed that a hacker obtained copies of code from two of its publicly available Gemini AI models over the Christmas holiday.",
+    "The AI investment story has come under increased scrutiny from a number of angles:",
+    "The cost of financing in a rising interest rate environment.",
+    "Add another variable to the AI equation. While artificial intelligence can improve productivity, it can also increase costs and create new risks for corporations.",
+    "On the flip side, the increased threat of cyberattacks could be a positive for companies specializing in cybersecurity.",
+    "The US dollar is higher against five of the seven major currencies, unchanged against the CHF and lower against the JPY.",
+    "Looking at today's trading ranges compared with their 22-day averages:"
+   ]
   },
   {
    "ts": 1798617652.0,
@@ -465,29 +488,15 @@
     "The opposite outcome would matter just as much. If Iran accepts direct talks, some of the risk built into crude could disappear quickly, especially with forecasts pointing to ample supply in 2027.",
     "The next signals to watch are any joint US-Israeli plan from the Cincinnati talks, Tehran's response to the offer of negotiations and Israeli Foreign Minister Yair Lapid's visit to Washington next week. Until one of those changes the picture, predictions that the war is nearly over deserve the same caution as warnings that it is about to escalate."
    ]
-  },
-  {
-   "ts": 1798579675.0,
-   "title": "Fed minutes preview: three things to watch as markets bet on a January rate hike",
-   "src": "investingLive",
-   "link": "https://investinglive.com/central-banks/fed-minutes-preview-three-things-to-watch-as-markets-bet-on-a-january-rate-hike/",
-   "t": "30 Dec \u00b7 02:27 AM",
-   "body": [
-    "Market impact: Bonds go into the release on the back foot, with the US 10-year yield above 5% after weak demand at this week's Treasury auctions. A more hawkish tone could push yields and the dollar higher and weigh on gold, which has slipped below $3,600. Signs of doubt about further hikes could bring relief, especially for shorter-dated Treasuries. Holiday trading is thin, so first moves may be exaggerated and quick to reverse.",
-    "January's hike is largely in the price, so the Fed minutes will earn their keep only if they reveal what comes after it.",
-    "The Federal Reserve will publish the minutes of its December meeting on Wednesday, December 30 at 1900 GMT (2 pm US Eastern time). With another rate hike in January already widely expected, the bigger question is how much further officials think they may need to go.",
-    "The Fed raised its target range by 25 basis points to 4% to 4.25% on December 9, its second increase of 2026. The vote was unanimous at 12-0. Minutes give a fuller account of the discussion behind such a decision, although they do not name who said what.",
-    "Markets put the chance of another hike at the January 26-27 meeting at around 83%. That limits how much a simple nod towards January could surprise traders. Three details may matter more.",
-    "A unanimous vote can hide real differences. The Fed's projections showed nine officials expecting two hikes in 2027, eight expecting three and just one looking for lower rates. Before the meeting, Governor Christopher Waller had argued for a half-point move, while New York Fed President John Williams favoured a more gradual pace. Any sign that several officials considered a larger increase would sound hawkish, meaning more inclined towards higher rates.",
-    "The median forecast puts the policy rate at about 4.6% by the end of 2027, equal to roughly two more hikes. Core inflation is expected to slow to 2.7% over the same period. Traders will look for clues on how much progress officials need to see before pausing. That matters for forecasts such as Goldman Sachs's, which has the Fed stopping after January and cutting in November.",
-    "US payrolls fell by 6,000 in November, yet the Fed pressed ahead. If officials treated the drop as noise, inflation remains the clear priority. Greater concern about hiring would suggest the bar for further increases is higher than markets think.",
-    "There is an important catch: the minutes are already three weeks old. They will not reflect November inflation figures released after the meeting, including the 3.4% annual rise in the Fed's preferred core measure, or the recent rise in geopolitical tension. Voting rights among regional Fed presidents also rotate in January.",
-    "Fresh data could therefore quickly overtake the message. The December jobs report is due on January 8 and consumer inflation on January 13, both before the next decision. The minutes can show how officials were thinking, but those two reports are likely to have a bigger say in what they do.",
-    "The economic and event calendar in Asia today has nothing of note. Eyes on the Fed minutes."
-   ]
   }
  ],
  "tweets": [
+  {
+   "ts": 1798638631.0,
+   "title": "Trump: just spoke to President Putin concerning the War; I get the strong feeling that President Putin would like to end the War, and see peace",
+   "src": "ForexFactory",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQLWg4LWRZZ1gyWkdyNmJxeGlQd2RWOElpYVpjWXdmTV9tT2lLRVNiN3hKTTh3emcyNmg3aUFSOEY2Sll2S0VObWRtMmRySEQ4R190WTYxV0NOSkU5MXRZRHp3d2FPUTJadFBYN0liLUxFRnpvZ3A2Z3B4RFhPa0FlanBTZFFQMHpiYXc1b0h2cGlLNDR2UnZn0gGcAUFVX3lxTE03T2xReUFLb0d4bzl1Q1BpT2Z6djk5Q0VVa3pMRUVJczNFM2RzYnQxYU1SUUVkaXJORkc3aWJKR1FyRlNfei1LRzk5d3JzdVB2TnhGZzl3WjNFaldhSlM3U2gySU8wX0gzWDFIcnM2UFVSekwtOHVRcEh1NHAtQVVrRVFHQVRCTmU2dlozeXktUVBhT3U2eXR1bXJDTw?oc=5"
+  },
   {
    "ts": 1798619888.0,
    "title": "Spain: Flash estimate of the Consumer Price Index (CPI)",
@@ -517,12 +526,6 @@
    "title": "BoC\u2019s Macklem \u2018more comfortable\u2019 with current rates as inflation cools",
    "src": "ForexFactory",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZFYxU0tCUU9oMDhocWpRYllOQUdNcDRKVW1qX21HSDFkOHNXdnNBRWpJVnpNd01xUVA1S1JnUXg2VDhrTmc2SWNWY0UydmhkQWkzZjljQ1M1ZFdTQ01pdHNxY0I2VlV1SV9panlBV1EyVERkT05OVGhYaml3bUFUdUZCNzZYc2JMXzFzN0g2UUlSMzFxT1luWtIBngFBVV95cUxNeFg1aFQ3SElWcmZ5V2JKZ2VOdUNXR2tScGFJNUNxQzRfWnlMU0RkMnVackVhQTJfcm8wdWdOZUhVRnpEbHRuZE1oenJmTk44ZnVheW04VUxERTI5cTdueVE1NXMwLXNMSGFuc2VZTHN1Y1pka1pmSFZsSy0zZDlnQXVPSUJZdE01M3hORlZfQjVsUjNEdXVIY1hGamRVUQ?oc=5"
-  },
-  {
-   "ts": 1798460700.0,
-   "title": "Born2trade removes swaps on Dynamic and Nano accounts for 2027",
-   "src": "ForexFactory",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZGhObVhXaU44N01DbElDckFVSXRPU2M1WHRXRm40Z3R0X0s4LUJOdkZvLTZrX1R5U1pXSldOQTVPSmwxWkh1dGotdU16VXZVcUdJdWpId2kxbXZGcDFHYWxMSnJiUVhfdFFxQnVwVDJYY1Jmc0VLM2FxTGloSWpTZGtpVkh5QzZZTGhCWU1xYVpONGVGdjBMTk1YQdIBoAFBVV95cUxQS09QbVVDYUF5b0pMRlIyc2pHam5PUUNVMlFQeHc1U3FvTTNQS3pURkYzRW5jZjV1X2QyZVVyX3laVi02TklVbGNtc0RHNnVnTlV1Ri1wMkZ1bmdDcUFWTk11b2pCa0ZKNDBWZEpETkVvNnpxNG1EWTN1SE14UFRuU3RiVkcxaG9qT2IyWmZINmxVTDZhYzBvWk5US0pkZnFv?oc=5"
   }
  ],
  "sentiment": {
