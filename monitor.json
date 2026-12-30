@@ -1,14 +1,13 @@
 {
- "updated": "30-12-2026 20:02 PKT",
+ "updated": "30-12-2026 20:16 PKT",
  "gold": {
-  "price": 3557.78,
-  "open": 3575.66,
-  "high": 3582.61,
+  "price": 3550.56,
+  "open": 3560.65,
+  "high": 3571.94,
   "low": 3521.39,
-  "chg": -0.5,
+  "chg": -0.28,
   "src": "XAUUSD Spot",
   "spark": [
-   3548.97,
    3550.16,
    3549.71,
    3548.28,
@@ -55,14 +54,15 @@
    3546.09,
    3547.69,
    3556.23,
-   3557.78
+   3549.76,
+   3550.56
   ]
  },
  "markets": [
   {
    "name": "Silver (fut)",
-   "price": 41.37,
-   "chg": 0.58,
+   "price": 41.45,
+   "chg": 0.77,
    "spark": [
     42.918,
     42.798,
@@ -85,12 +85,12 @@
     42.424,
     41.553,
     41.133,
-    41.37
+    41.45
    ]
   },
   {
    "name": "Dollar Index",
-   "price": 106.832,
+   "price": 106.83,
    "chg": 0.02,
    "spark": [
     104.39,
@@ -114,13 +114,13 @@
     106.06,
     106.4,
     106.81,
-    106.832
+    106.83
    ]
   },
   {
    "name": "Oil WTI",
-   "price": 76.88,
-   "chg": -2.6,
+   "price": 76.83,
+   "chg": -2.66,
    "spark": [
     82.4,
     86.41,
@@ -143,13 +143,13 @@
     80.93,
     79.89,
     78.93,
-    76.88
+    76.83
    ]
   },
   {
    "name": "US 10Y Yield",
-   "price": 5.064,
-   "chg": 0.0,
+   "price": 5.066,
+   "chg": 0.04,
    "spark": [
     4.923,
     5.054,
@@ -172,13 +172,13 @@
     5.028,
     5.036,
     5.064,
-    5.064
+    5.066
    ]
   },
   {
    "name": "EUR/USD",
-   "price": 1.0618,
-   "chg": -0.54,
+   "price": 1.0615,
+   "chg": -0.57,
    "spark": [
     1.0933,
     1.0883,
@@ -201,13 +201,13 @@
     1.0675,
     1.0698,
     1.0676,
-    1.0618
+    1.0615
    ]
   },
   {
    "name": "GBP/USD",
-   "price": 1.2719,
-   "chg": -0.46,
+   "price": 1.2716,
+   "chg": -0.48,
    "spark": [
     1.3096,
     1.3041,
@@ -230,13 +230,13 @@
     1.275,
     1.2786,
     1.2778,
-    1.2719
+    1.2716
    ]
   },
   {
    "name": "USD/JPY",
-   "price": 162.283,
-   "chg": -0.18,
+   "price": 162.349,
+   "chg": -0.14,
    "spark": [
     159.561,
     159.611,
@@ -259,13 +259,13 @@
     161.809,
     161.907,
     162.583,
-    162.283
+    162.349
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1582.95,
-   "chg": 3.04,
+   "price": 1581.24,
+   "chg": 2.93,
    "spark": [
     1546.08,
     1542.34,
@@ -314,13 +314,13 @@
     1576.33,
     1579.04,
     1584.37,
-    1582.95
+    1581.07
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 49001.1,
-   "chg": 2.04,
+   "price": 48841.2,
+   "chg": 1.7,
    "spark": [
     48590.6,
     48564.7,
@@ -369,7 +369,7 @@
     48628.9,
     48760.0,
     49068.1,
-    49010.8
+    48841.2
    ]
   }
  ],
@@ -386,18 +386,64 @@
  "cal_mode": "upcoming",
  "news": [
   {
-   "ts": 1798642928.777766,
+   "ts": 1798643811.467845,
    "title": "Iraq says progress made at prime minister\u2019s crisis talks with Iran-backed militia",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/iraqs-kataib-hezbollah-reaffirms-commitment-to-weapons-agreement-with-government-amid-tensions-5106960",
-   "t": "30 Dec \u00b7 08:02 PM"
+   "t": "30 Dec \u00b7 08:16 PM"
   },
   {
-   "ts": 1798642928.777766,
+   "ts": 1798643811.467845,
    "title": "Gold edges higher after two-session slide; Fed minutes in focus",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-holds-losses-as-investors-await-fed-minutes-amid-ratehike-concerns-5106998",
-   "t": "30 Dec \u00b7 08:02 PM"
+   "t": "30 Dec \u00b7 08:16 PM"
+  },
+  {
+   "ts": 1798642077.0,
+   "title": "USDJPY spikes lower. The 100-hour MA is the next battle.",
+   "src": "investingLive",
+   "link": "https://investinglive.com/technical-analysis/usdjpy-spikes-lower-the-100-hour-ma-is-the-next-battle/",
+   "t": "30 Dec \u00b7 07:47 PM",
+   "body": [
+    "The USDJPY took a tumble lower overnight, falling from 162.79 to 162.05 (74 pips) in a short time before bouncing back higher. The sharp move fueled speculation that Japanese authorities may have intervened to support the yen. However, there has been no confirmation of intervention.",
+    "The move comes at a time when liquidity is thin heading into year-end. Reported USDJPY options trading volume was 72% below comparable recent Wednesday levels. Add in profit-taking after the pair reached its highest level since July earlier this week, memories of the coordinated US-Japanese intervention in July, and Japanese markets heading into the New Year holiday, and there are reasons for traders to be nervous.",
+    "The relatively modest size of the decline and the subsequent rebound are consistent with position squaring in a thin market, although they do not rule out intervention.",
+    "Fundamentally, the US-Japanese 10-year yield differential remains around 230 basis points in favor of the dollar, providing underlying support for the USDJPY.",
+    "Looking at the daily chart, earlier this month, the USDJPY broke away from a key swing area between 160.043 and 160.706 (see green numbered circles on the chart above). The price moved back down to retest that area (on December 18) before finding willing buyers and extending to new cycle highs this week.",
+    "The next upside target on the daily chart was near 162.759, a level that was tested and modestly exceeded (the high reached 162.90 this week). However, the buyers ran out of steam near that level today.",
+    "A move back above that level would have traders looking toward the week's high at 162.904. Get above that high with momentum, and the July high at 163.981 becomes a more significant upside target.",
+    "Drilling down to the hourly chart below, the price had been consolidating near the highs in a narrowing triangle. The break below the lower trend line gave sellers the technical go-ahead to push the price lower.",
+    "The selling took the price below the rising 100-hour MA, but the momentum stalled ahead of the rising 200-hour MA at 161.966, and the price bounced back higher.",
+    "The price has since rotated back down and is testing the 100-hour MA once again. That MA comes in at 162.329.",
+    "Move below the 100-hour MA and the nearby swing level at 162.274 with momentum, and sellers would be looking back toward the overnight low near 162.05, followed by the 200-hour MA at 161.966.",
+    "Move below that MA, and sellers would gain more control, with the swing level at 161.470 and the 38.2% retracement of the move up from the November low at 161.187 as the next downside targets. A deeper correction would bring the key December breakout area at 160.043\u2013160.706 back into focus.",
+    "Conversely, if buyers can hold the 100-hour MA and push the price back above the broken trend line, they would take back more short-term control. The daily swing level at 162.759 and the week's high at 162.904 are the levels to get to and through.",
+    "The technical ladder provides traders with a roadmap for the price action going forward. Each rung on the ladder represents a potential decision point where buyers and sellers may battle for control."
+   ]
+  },
+  {
+   "ts": 1798639889.0,
+   "title": "EURUSD breaks the floor. Sellers take control.",
+   "src": "investingLive",
+   "link": "https://investinglive.com/technical-analysis/eurusd-breaks-the-floor-sellers-take-control/",
+   "t": "30 Dec \u00b7 07:11 PM",
+   "body": [
+    "The EURUSD moved higher yesterday, but the rally stalled against the falling 200-hour MA (green line on the chart below). The buyers had their opportunity to take back some control. They could not get the job done.",
+    "The subsequent move lower took the price back toward the floor that had been developed near 1.0662 going back to December 16 (see the green numbered circles on the hourly chart).",
+    "There had been five separate tests of that floor. This time, the sellers overwhelmed the buyers, broke through the support and pushed the price to a low today of 1.05953. The pair is currently trading near 1.0607.",
+    "The broken floor near 1.0662 now becomes resistance. The falling 100-hour MA at 1.06671 is just above that level, followed by the 200-hour MA at 1.06830. The former ceiling of the December trading range at 1.07210 is another upside target should the buyers start to take back more control.",
+    "Moving out to the daily chart, the EURUSD is now testing the lower extreme of a swing area between 1.06007 and 1.06620 that has a history going back to April 2024 through March 2025 (see the lower yellow area on the chart).",
+    "The price has already dipped below the lower extreme of that swing area today but has moved back above it. The question now is whether the sellers can get below the 1.0600 level and stay below.",
+    "If they can, the next downside target comes in near 1.0530. That level has a history of swing highs from late 2024 and early 2025 (see the green numbered circles on the daily chart).",
+    "Below that, the daily chart points toward 1.02537 and ultimately the 2025 low area near 1.0177\u20131.0179. Those are longer-term targets, however. There is work to do before bringing them into play.",
+    "The technical ladder provides traders with a roadmap for the price action going forward. Each rung on the ladder represents a potential decision point where buyers and sellers may battle for control.",
+    "As the price moves higher and breaks through a resistance level, that level can become support, with the next rung on the ladder becoming the upside target. Conversely, as the price breaks below a support level, that level can become resistance, with the next rung lower becoming the downside target.",
+    "In the EURUSD, yesterday's break of 1.0662 shifted the focus to the daily support near 1.0600. If the sellers can break below that level and stay below, the focus shifts to 1.0530. On the topside, a move back above the broken hourly floor at 1.0662 and the 100-hour MA at 1.06671 would give the buyers some breathing room.",
+    "The advantage of the technical ladder is that it allows traders to define bias, define risk and define targets without having to predict where the market will ultimately go.",
+    "Remember, traders do not need to know the final destination. They need to understand what the market is telling them as the price moves from one rung to the next.",
+    "The temptation is to sell after yesterday's break of the floor. However, with the price now testing an important support level on the daily chart, the risk of chasing the move lower is increased."
+   ]
   },
   {
    "ts": 1798636951.0,
@@ -498,25 +544,6 @@
     "There are costs. A stronger yuan makes Chinese goods more expensive abroad and squeezes exporters' profits. It also lowers import prices, which is less welcome when domestic demand is weak and inflation low. On the other hand, it makes dollar-priced oil and other commodities cheaper for Chinese buyers.",
     "Most big banks expect further gains. The median forecast in a December Reuters survey was 6.45 per dollar by the end of 2027, while Goldman Sachs and Deutsche Bank both see 6.30. The main risks are weaker exports, new trade tensions with Washington, or a central bank that decides the yuan has risen far enough."
    ]
-  },
-  {
-   "ts": 1798580729.0,
-   "title": "Trump weighs return to major Iran combat, but oil slips below $90",
-   "src": "investingLive",
-   "link": "https://investinglive.com/commodities/trump-weighs-return-to-major-iran-combat-but-oil-slips-below-90/",
-   "t": "30 Dec \u00b7 02:45 AM",
-   "body": [
-    "Market impact: With so little fear in the price, oil looks more exposed to bad news than good. A confirmed return to combat could send Brent sharply higher, particularly in thin holiday trade, and lift shipping and insurance costs. Dearer crude would also complicate the inflation outlook just as markets weigh another Fed hike in January. That could support the dollar and push bond yields up, leaving gold under pressure rather than benefiting as a haven.",
-    "Trump says the Iran war is nearly over while considering more of it, and oil traders seem unconvinced by either message.",
-    "US President Donald Trump is still weighing a return to major combat operations against Iran in the coming weeks, according to an Axios report, yet oil fell on Tuesday as Middle Eastern crude kept flowing despite attacks on ships.",
-    "The report, which cited unnamed US sources, came as Vice President JD Vance was due to meet Israeli national security adviser Nitzan Alon in Cincinnati on Tuesday to discuss the next steps in the war. No decision on renewed combat has been announced, and a US official described the meeting as routine.",
-    "The prospect sits awkwardly with Trump's own message. On Monday he said the conflict was in its \"final period\" and that the US had total control of the Strait of Hormuz. Traders have reason to treat that with caution. Trump has been saying the war was close to finished almost since it began on February 28. He first gave a timeline of four to five weeks, and on March 9, only 10 days in, said it would be over very soon. Ten months after the first strikes, the conflict is unresolved.",
-    "Diplomacy has not closed the gap. Vance and Treasury Secretary Scott Bessent have sent Tehran a written proposal for direct talks, but Iran had not replied, Axios said. Tehran has said it will not negotiate unless sanctions are lifted and a US naval blockade ends.",
-    "Oil's response has been relaxed. February Brent closed near $89 a barrel on Tuesday, after trading above $91 earlier in the day, while WTI fell 1.2% to settle just below $79. Steady flows from the Middle East outweighed the latest attacks on vessels, in quiet year-end trade. That suggests traders want to see lost barrels, not just warnings, before paying more for crude.",
-    "The calm could be tested quickly if fighting resumes. Before the war, Hormuz carried nearly one-fifth of global crude oil supplies. Shipping there is already under attack, with two tankers struck by unknown projectiles on Monday. The US has less of a cushion too, after its emergency crude reserve fell to the lowest level in records going back to 1982.",
-    "The opposite outcome would matter just as much. If Iran accepts direct talks, some of the risk built into crude could disappear quickly, especially with forecasts pointing to ample supply in 2027.",
-    "The next signals to watch are any joint US-Israeli plan from the Cincinnati talks, Tehran's response to the offer of negotiations and Israeli Foreign Minister Yair Lapid's visit to Washington next week. Until one of those changes the picture, predictions that the war is nearly over deserve the same caution as warnings that it is about to escalate."
-   ]
   }
  ],
  "tweets": [
@@ -563,7 +590,7 @@
  },
  "err": [
   "FXStreet: HTTP Error 403: Forbidden",
-  "article: 2/9 no body",
+  "article: 2/10 no body",
   "ff-tweets https://www.forexfactory.com/rss: HTTP Error 403: Forbidden",
   "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden"
  ]
