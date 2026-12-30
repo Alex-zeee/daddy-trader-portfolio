@@ -1,14 +1,13 @@
 {
- "updated": "30-12-2026 06:01 PKT",
+ "updated": "30-12-2026 06:16 PKT",
  "gold": {
-  "price": 3548.58,
-  "open": 3606.07,
+  "price": 3538.55,
+  "open": 3612.2,
   "high": 3623.32,
-  "low": 3537.44,
-  "chg": -1.59,
+  "low": 3534.32,
+  "chg": -2.04,
   "src": "XAUUSD Spot",
   "spark": [
-   3590.93,
    3590.88,
    3589.11,
    3589.17,
@@ -55,14 +54,15 @@
    3543.61,
    3545.95,
    3547.95,
-   3548.58
+   3536.13,
+   3538.55
   ]
  },
  "markets": [
   {
    "name": "Silver (fut)",
-   "price": 41.43,
-   "chg": -0.3,
+   "price": 41.12,
+   "chg": -1.04,
    "spark": [
     42.918,
     42.798,
@@ -84,7 +84,7 @@
     41.461,
     42.424,
     41.553,
-    41.43
+    41.12
    ]
   },
   {
@@ -117,8 +117,8 @@
   },
   {
    "name": "Oil WTI",
-   "price": 78.69,
-   "chg": -1.5,
+   "price": 78.44,
+   "chg": -1.81,
    "spark": [
     82.4,
     86.41,
@@ -140,41 +140,13 @@
     81.29,
     80.93,
     79.89,
-    78.69
-   ]
-  },
-  {
-   "name": "US 10Y Yield",
-   "price": 5.064,
-   "chg": 0.56,
-   "spark": [
-    4.923,
-    5.054,
-    5.076,
-    5.076,
-    5.022,
-    5.004,
-    5.004,
-    4.937,
-    4.929,
-    4.883,
-    4.859,
-    4.839,
-    4.895,
-    4.971,
-    4.979,
-    5.01,
-    5.011,
-    5.028,
-    5.028,
-    5.036,
-    5.064
+    78.44
    ]
   },
   {
    "name": "EUR/USD",
-   "price": 1.0635,
-   "chg": -0.38,
+   "price": 1.0633,
+   "chg": -0.4,
    "spark": [
     1.0933,
     1.0883,
@@ -197,13 +169,13 @@
     1.0675,
     1.0698,
     1.0676,
-    1.0635
+    1.0633
    ]
   },
   {
    "name": "GBP/USD",
-   "price": 1.2734,
-   "chg": -0.35,
+   "price": 1.2731,
+   "chg": -0.36,
    "spark": [
     1.3096,
     1.3041,
@@ -226,13 +198,42 @@
     1.275,
     1.2786,
     1.2778,
-    1.2734
+    1.2731
+   ]
+  },
+  {
+   "name": "USD/JPY",
+   "price": 162.688,
+   "chg": 0.06,
+   "spark": [
+    159.561,
+    159.611,
+    160.71,
+    160.578,
+    160.935,
+    160.74,
+    160.332,
+    160.734,
+    161.094,
+    161.56,
+    161.41,
+    161.762,
+    161.793,
+    162.144,
+    161.496,
+    161.691,
+    161.692,
+    161.609,
+    161.809,
+    161.907,
+    162.583,
+    162.688
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1535.28,
-   "chg": -0.06,
+   "price": 1535.13,
+   "chg": -0.07,
    "spark": [
     1557.73,
     1563.52,
@@ -281,13 +282,13 @@
     1537.35,
     1536.01,
     1539.53,
-    1535.28
+    1535.13
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 48017.7,
-   "chg": -0.01,
+   "price": 48013.6,
+   "chg": -0.02,
    "spark": [
     48481.0,
     48556.3,
@@ -336,7 +337,7 @@
     48110.1,
     48023.0,
     48144.9,
-    48017.7
+    48013.6
    ]
   }
  ],
@@ -353,11 +354,35 @@
  "cal_mode": "upcoming",
  "news": [
   {
-   "ts": 1798592507.298595,
+   "ts": 1798593406.318359,
+   "title": "Oil falls as US stockpile build offsets Hormuz risks, renewed Iran tensions",
+   "src": "Investing.com",
+   "link": "https://www.investing.com/news/commodities-news/oil-falls-as-us-stockpile-build-offsets-hormuz-risks-renewed-iran-tensions-5106980",
+   "t": "30 Dec \u00b7 06:16 AM"
+  },
+  {
+   "ts": 1798593406.318359,
    "title": "Gold prices fall as firm dollar, Fed rate hike expectations weigh on bullion",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-edges-higher-amid-geopolitical-risks-but-fed-hike-bets-cap-upside-5105690",
-   "t": "30 Dec \u00b7 06:01 AM"
+   "t": "30 Dec \u00b7 06:16 AM"
+  },
+  {
+   "ts": 1798590929.0,
+   "title": "PBOC is expected to set the USD/CNY reference rate at 6.6802 \u2013 Reuters estimate",
+   "src": "investingLive",
+   "link": "https://investinglive.com/central-banks/pboc-is-expected-to-set-the-usd-cny-reference-rate-at-6-6802-reuters-estimate/",
+   "t": "30 Dec \u00b7 05:35 AM",
+   "body": [
+    "Chinese yuan heads for a gain of almost 5% in 2026, even against a strong dollar",
+    "The Chinese yuan is ending 2026 with one of the more surprising gains in currency markets. It has risen almost 5% against the US dollar, even though the dollar itself has been strong. A year when both climb is unusual, as a rising yuan has more often come with a falling dollar.",
+    "The onshore yuan began the year near 7.00 per dollar and traded around 6.67 this week. Measured against a broader basket of trading partners' currencies, it is up about 8%, which gives a fuller picture of its strength.",
+    "Trade is the main reason. China's goods surplus reached around $1.16 trillion in the first 11 months of 2026. Exporters earn much of that money in dollars, and more of them have been converting it into yuan. As the currency rose, holding dollars became less appealing, which encouraged further conversion.",
+    "That demand outweighed a clear disadvantage. US interest rates are well above China's, and two Federal Reserve hikes this year added to the appeal of holding dollars.",
+    "The People's Bank of China has allowed the rise but tried to slow it. On Tuesday, it set its daily reference rate at 6.7002, the strongest since July 2022. For much of the year, however, those settings were weaker than markets expected, a sign that Beijing wants steady gains and not a surge.",
+    "There are costs. A stronger yuan makes Chinese goods more expensive abroad and squeezes exporters' profits. It also lowers import prices, which is less welcome when domestic demand is weak and inflation low. On the other hand, it makes dollar-priced oil and other commodities cheaper for Chinese buyers.",
+    "Most big banks expect further gains. The median forecast in a December Reuters survey was 6.45 per dollar by the end of 2027, while Goldman Sachs and Deutsche Bank both see 6.30. The main risks are weaker exports, new trade tensions with Washington, or a central bank that decides the yuan has risen far enough."
+   ]
   },
   {
    "ts": 1798580729.0,
@@ -507,54 +532,9 @@
     "As the price moves higher and breaks through a resistance level, that level can become support, with the next rung on the ladder becoming the upside target. Conversely, as the price breaks below a support level, that level can become resistance, with the next rung lower becoming the downside target.",
     "In the EURUSD, the two key rungs that define the immediate battle are the 200-hour moving average at 1.06899 and the floor at 1.0662. A sustained break higher would have traders looking to 1.07210. A break lower would shift the focus to the lower end of the daily swing area near 1.0600."
    ]
-  },
-  {
-   "ts": 1798553885.0,
-   "title": "Goldman Sachs: AI is adding half a point to US core inflation but it won't last",
-   "src": "investingLive",
-   "link": "https://investinglive.com/stocks/goldman-sachs-ai-is-adding-half-a-point-to-us-core-inflation-but-it-won-t-last/",
-   "t": "29 Dec \u00b7 07:18 PM",
-   "body": [
-    "The AI boom is showing up in consumer prices but it will fade by this time next year and that's another reason to be optimistic abotu Fed rate cuts. Goldman Sachs estimates it's currently adding about 0.5 percentage points to core PCE inflation, with 0.3pp of that genuine and 0.2pp a statistical quirk.",
-    "The mismeasurement is in computer software and accessories, where the PCE methodology exaggerates the effect of rising memory prices. The real pressure is in computers and consumer electronics, electricity and industrial metals.",
-    "It all comes down to memory but is something you've noticed if you have tried to buy computer hardware over the holidays. Spot and alternative data point to more increases in the next few months, but at a much slower pace. After that, equity analysts see prices rising 10-15% in 2027 (Q4/Q4), then falling about 15% in 2028 as new capacity arrives. Shares of the memory companies have been a good leading indicator and they've already fallen sharply.",
-    "Watch the monthly numbers. Goldman sees AI adding an average of 0.03pp per month in the near term, but with a smaller hit in December and larger ones in Q1. That's due to seasonality in electronics components that the BLS doesn't adjust for, so there's a risk of some hot prints early in the year.",
-    "This matters for the Fed because it's the main example right now of inflation coming from demand outrunning supply, rather than a one-time policy shock. Officials are worried it will persist but Goldman economists think it won't.",
-    "\"Industry analysts expect a gentle version of the boom-bust cycle often seen in the tech hardware industry as producers chasing high prices end up expanding supply too much,\" Goldman writes.",
-    "That highlights the possibility of a true memory glut and downside risks to memory prices late this decade if it's not 'gentle'."
-   ]
-  },
-  {
-   "ts": 1798551132.0,
-   "title": "Kickstarting the NA session: Yields move higher as the markets face a growing wall of worry",
-   "src": "investingLive",
-   "link": "https://investinglive.com/news/kickstarting-the-na-session-yields-move-higher-as-the-markets-face-a-growing-wall-of-worry/",
-   "t": "29 Dec \u00b7 06:32 PM",
-   "body": [
-    "As North American traders enter the final three trading days of 2026 (the holiday markets will continue to influence trading) , the markets continue to climb a wall of worry. US stocks are mixed in premarket trading, the US dollar is modestly higher against most of the major currencies, and Treasury yields are moving higher across the curve. The move back above 5% in the 10-year yield is perhaps one of the more important barometers for the markets this morning.",
-    "The situation between the US and Cuba remains a concern after Cuba severed diplomatic ties with Washington following the US strikes. The markets have not reacted in a big way, but the potential for further escalation (I don't think they will lob bombs but diplomatically escalating the US agreession) adds another layer of uncertainty as traders look to close the books on 2026.",
-    "Meanwhile, the chip stocks remain in the crosshairs as the US moves toward tighter export restrictions on advanced AI chips to China. President Trump has indicated he will allow the legislation to become law without his signature. China, in turn, has threatened retaliation. How far will China go, and could the retaliation extend beyond the chip sector? Will the US attack on Cuba, give China a further nudge toward Taiwan? There are consequences to your actions.",
-    "For the AI companies, the concerns are twofold. What impact will the restrictions have on future revenues and earnings? And with yields moving back higher, what will be the cost of financing the massive capital expenditures associated with the AI buildout?",
-    "Adding to the geopolitical concerns are renewed attacks on shipping in the Strait of Hormuz. Crude oil moved higher earlier in the Asian session, but those gains have since been erased, with US crude currently trading at $79.97, down $0.14 or 0.17%. A sustained move higher in oil would add another wrinkle to the inflation story at a time when the Fed is already in tightening mode.",
-    "That brings us to the Fed. The minutes from the December meeting will be released tomorrow at 2 PM ET. Recall that the Fed raised rates by 25 basis points at that meeting and opened the door for additional hikes in 2027 (3 priced in the dot plot). The market is currently pricing in an 85% probability of another 25-basis-point hike in January, and 64% probability of another in March.",
-    "Will the minutes give the markets the go-ahead to price in even more tightening, or will there be signs of greater concern among Fed officials about the impact of higher rates on the economy?",
-    "The rise in yields is generally a positive for the USD, but not necessarily a positive for stocks. Higher yields increase borrowing costs and make future earnings less valuable in today's dollars. That is especially important for technology and growth stocks, where much of the valuation is tied to earnings expectations further out into the future.",
-    "The markets are dealing with all of this during a holiday-shortened week when liquidity can be lacking. The Santa Claus rally has some headwinds to overcome.",
-    "The USD is higher against five of the seven major currencies, but the changes are relatively modest. The dollar is strongest against the CAD and weakest against the GBP.",
-    "Despite the move higher in US yields, dollar buyers have not been particularly aggressive.",
-    "The USDJPY has the most room to roam, with the EURUSD and USDCHF also trading less than half of their average daily ranges.",
-    "The larger increases at the longer end of the yield curve are noteworthy, with the 10-year yield moving back above the key 5% level.",
-    "The US economic calendar is relatively light, with the Case-Shiller home price index scheduled for release at 9 AM ET today. Tomorrow, the Chicago Business Barometer will be released at 9:45 AM ET, followed by the Fed meeting minutes at 2 PM ET. Weekly initial jobless claims will be released on Thursday."
-   ]
   }
  ],
  "tweets": [
-  {
-   "ts": 1798590206.0,
-   "title": "Trump on Cuba: US patience with Cuban 'dictatorship' is not unlimited",
-   "src": "ForexFactory",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSkROZldVd2p0YTFoUHJ1eE85NjNwQUR4dFlxOUVIY2RaOEhQMXYxWnVveDBrdmJaZ2N4ck9vZk5VeHBGdUY2MkpIYmFrSURaOXAyT3FHYWhSd2E5aGR6TDFyOHNRcGVFTF96YW10VHB5Q0JkOEVuYnp4VWt1eDdnN1E0RjZCNmRoYVBQSnlQTmxQbmdzN2fSAZsBQVVfeXFMT0dLbDBhQzFHems3bDVxUmhoQlloRmY5TldjNlRkdVlXNmdXeVotb2dMdXBPOUNrOGYyOGh2SlRLWFllUVc0VzJUcTdNNjZ1ai1WQzBCZjJIeklZZTRBaE45ZDlRam1RMmVjRmVRQW5iaE12YzB2bFFwUUowU0F6QjJqOGViVC1zV0d4MW8xMTJDelNqU1dmdzF5U0E?oc=5"
-  },
   {
    "ts": 1798583474.0,
    "title": "OANDA Europe CEO Lucian Lauerman departs",
@@ -584,6 +564,12 @@
    "title": "Iran says it got message from US officials 3 weeks ago, but no talks unless demands met",
    "src": "ForexFactory",
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMTJkQWE1cjFSTGdFclJxRHZXVUFUS0pyS3BNNnlGMmE2Q05QRXh1a0dxY0hjMlduNjc5TG4zNXNkUWJCclF1dFZIRzlSdi1WRmFpWXNheEN6eFRFX2xQR3pQT0IwZTRBWnFCSGN2bjVMWFNueDV2c3VxYl9DWW1lUXJ2Y3VGbThjbVphMNIBkgFBVV95cUxPSlhqZnRmUHRvMFVXYXFVZFBaNjhJTW9zTEE1SjZoS2JRdk1hR3JmSll3NlByQTZzTDU5TVdveVdiOHk0UkRuWnV6V0hQcGoxUFNaTnJWeVNyMUJWUlpOVnd5UWNGYi0xdk9xeFAxUkw1Rmk3ODJPeU1qeUl6NllJbmdSR0N2a25ZLWpwZExZdTRxUQ?oc=5"
+  },
+  {
+   "ts": 1798460700.0,
+   "title": "Born2trade removes swaps on Dynamic and Nano accounts for 2027",
+   "src": "ForexFactory",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZGhObVhXaU44N01DbElDckFVSXRPU2M1WHRXRm40Z3R0X0s4LUJOdkZvLTZrX1R5U1pXSldOQTVPSmwxWkh1dGotdU16VXZVcUdJdWpId2kxbXZGcDFHYWxMSnJiUVhfdFFxQnVwVDJYY1Jmc0VLM2FxTGloSWpTZGtpVkh5QzZZTGhCWU1xYVpONGVGdjBMTk1YQdIBoAFBVV95cUxQS09QbVVDYUF5b0pMRlIyc2pHam5PUUNVMlFQeHc1U3FvTTNQS3pURkYzRW5jZjV1X2QyZVVyX3laVi02TklVbGNtc0RHNnVnTlV1Ri1wMkZ1bmdDcUFWTk11b2pCa0ZKNDBWZEpETkVvNnpxNG1EWTN1SE14UFRuU3RiVkcxaG9qT2IyWmZINmxVTDZhYzBvWk5US0pkZnFv?oc=5"
   }
  ],
  "sentiment": {
@@ -592,7 +578,7 @@
  },
  "err": [
   "FXStreet: HTTP Error 403: Forbidden",
-  "article: 1/10 no body",
+  "article: 2/10 no body",
   "ff-tweets https://www.forexfactory.com/rss: HTTP Error 403: Forbidden",
   "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden"
  ]
