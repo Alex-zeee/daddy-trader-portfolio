@@ -1,14 +1,13 @@
 {
- "updated": "31-12-2026 22:02 PKT",
+ "updated": "31-12-2026 22:16 PKT",
  "gold": {
-  "price": 3577.17,
-  "open": 3521.1,
+  "price": 3578.27,
+  "open": 3517.82,
   "high": 3593.63,
   "low": 3509.26,
-  "chg": 1.59,
+  "chg": 1.72,
   "src": "XAUUSD Spot",
   "spark": [
-   3565.25,
    3562.52,
    3570.07,
    3566.36,
@@ -55,14 +54,15 @@
    3572.23,
    3575.6,
    3577.88,
-   3577.17
+   3579.14,
+   3578.27
   ]
  },
  "markets": [
   {
    "name": "Silver (fut)",
-   "price": 42.595,
-   "chg": 5.76,
+   "price": 42.77,
+   "chg": 6.2,
    "spark": [
     42.798,
     44.237,
@@ -85,13 +85,13 @@
     41.553,
     41.133,
     40.274,
-    42.595
+    42.77
    ]
   },
   {
    "name": "Dollar Index",
-   "price": 107.368,
-   "chg": 0.34,
+   "price": 107.376,
+   "chg": 0.35,
    "spark": [
     104.72,
     104.84,
@@ -114,13 +114,13 @@
     106.4,
     106.81,
     107.0,
-    107.368
+    107.376
    ]
   },
   {
    "name": "Oil WTI",
-   "price": 81.16,
-   "chg": 6.29,
+   "price": 80.94,
+   "chg": 6.0,
    "spark": [
     86.41,
     86.99,
@@ -143,13 +143,13 @@
     79.89,
     78.93,
     76.36,
-    81.16
+    80.94
    ]
   },
   {
    "name": "US 10Y Yield",
-   "price": 5.183,
-   "chg": 2.51,
+   "price": 5.181,
+   "chg": 2.47,
    "spark": [
     5.054,
     5.076,
@@ -172,13 +172,13 @@
     5.036,
     5.064,
     5.056,
-    5.183
+    5.181
    ]
   },
   {
    "name": "EUR/USD",
-   "price": 1.0556,
-   "chg": -0.69,
+   "price": 1.0551,
+   "chg": -0.74,
    "spark": [
     1.0883,
     1.0858,
@@ -201,13 +201,13 @@
     1.0698,
     1.0676,
     1.0629,
-    1.0556
+    1.0551
    ]
   },
   {
    "name": "GBP/USD",
-   "price": 1.2686,
-   "chg": -0.37,
+   "price": 1.2681,
+   "chg": -0.4,
    "spark": [
     1.3041,
     1.3015,
@@ -230,12 +230,12 @@
     1.2786,
     1.2778,
     1.2732,
-    1.2686
+    1.2681
    ]
   },
   {
    "name": "USD/JPY",
-   "price": 162.884,
+   "price": 162.882,
    "chg": 0.09,
    "spark": [
     159.611,
@@ -259,13 +259,13 @@
     161.907,
     162.583,
     162.736,
-    162.884
+    162.882
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1583.25,
-   "chg": -0.71,
+   "price": 1582.45,
+   "chg": -0.76,
    "spark": [
     1531.99,
     1529.52,
@@ -314,13 +314,13 @@
     1632.58,
     1608.04,
     1585.75,
-    1583.25
+    1582.45
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 49062.7,
-   "chg": -1.77,
+   "price": 49082.3,
+   "chg": -1.73,
    "spark": [
     47915.8,
     47791.4,
@@ -369,7 +369,7 @@
     50678.0,
     49582.5,
     49104.2,
-    49062.7
+    49082.3
    ]
   }
  ],
@@ -394,39 +394,79 @@
  "cal_mode": "past",
  "news": [
   {
-   "ts": 1798736528.869727,
+   "ts": 1798737408.842299,
+   "title": "Oil surges 7% as Trump weighs resuming Iran strikes",
+   "src": "Investing.com",
+   "link": "https://www.investing.com/news/commodities-news/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-on-riyadh-5108417",
+   "t": "31 Dec \u00b7 10:16 PM"
+  },
+  {
+   "ts": 1798737408.842299,
    "title": "Oil prices jump over 6% as Houthi threats and Iran strike risk revive supply fears",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/oil-mixed-as-us-stockpile-surge-offsets-fresh-hormuz-shipping-attacks-5108403",
-   "t": "31 Dec \u00b7 10:02 PM"
+   "t": "31 Dec \u00b7 10:16 PM"
   },
   {
-   "ts": 1798736528.869727,
-   "title": "Oil prices up over 5% after report that US is weighing new Iran strikes",
-   "src": "Investing.com",
-   "link": "https://www.investing.com/news/commodities-news/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-on-riyadh-5108417",
-   "t": "31 Dec \u00b7 10:02 PM"
-  },
-  {
-   "ts": 1798736528.869727,
+   "ts": 1798737408.842299,
    "title": "Europe gas jumps on fresh Iran strike reports, capping 130% annual surge",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/europe-gas-jumps-on-fresh-iran-strike-reports-capping-130-annual-surge-5108537",
-   "t": "31 Dec \u00b7 10:02 PM"
+   "t": "31 Dec \u00b7 10:16 PM"
   },
   {
-   "ts": 1798736528.869727,
+   "ts": 1798737408.842299,
    "title": "Gold heads for 4th monthly loss on hawkish Fed outlook, set for annual drop",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-heads-for-4th-monthly-loss-on-hawkish-fed-outlook-set-for-annual-drops-5108418",
-   "t": "31 Dec \u00b7 10:02 PM"
+   "t": "31 Dec \u00b7 10:16 PM"
   },
   {
-   "ts": 1798736528.869727,
+   "ts": 1798737408.842299,
    "title": "Gold holds losses after Fed minutes show more interest rate hikes likely",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-holds-losses-as-investors-await-fed-minutes-amid-ratehike-concerns-5106998",
-   "t": "31 Dec \u00b7 10:02 PM"
+   "t": "31 Dec \u00b7 10:16 PM"
+  },
+  {
+   "ts": 1798735270.0,
+   "title": "EURUSD extends the break lower. Sellers target levels from 2024 and 2025",
+   "src": "investingLive",
+   "link": "https://investinglive.com/technical-analysis/eurusd-extends-the-break-lower-sellers-target-levels-from-2024-and-2025/",
+   "t": "31 Dec \u00b7 09:41 PM",
+   "body": [
+    "The EURUSD continues to trend lower on the last trading day of 2026, with the price reaching a new low of 1.05538.",
+    "Recall, the pair spent nine trading days consolidating, with most of the price action between 1.0662 and 1.0721 (the two horizontal red lines on the chart above). After the final test on Tuesday, sellers leaned against the falling 200-hour moving average on the corrective bounce before breaking below the floor of that consolidation area with momentum. That momentum has led to more trend-like selling once again.",
+    "For traders, that break - after days of consolidtaion - gave the sellers the technical go-ahead to push lower (see hourly chart above).",
+    "After reaching a new low for the year today, the corrective move higher stalled just ahead of the 38.2% retracement of the most recent move lower (from the high from last Friday) at 1.0616. When corrections cannot get to or through the 38.2% retracement, it is indicative of a market where sellers remain firmly in control. That is what is happening. Sellers are in firm control and it would take a move above the 38.2% to give the buyers some hope.",
+    "Moving out to the daily chart above, the next downside target comes in near 1.0530. That level was a ceiling for the pair between December 2024 and March 2025 or nearly 3 months (see the green numbered circles on the daily chart).",
+    "A break below that level would increase the bearish bias and open the door for a potential move toward 1.0254, followed by the 2025 low near 1.0177.",
+    "On the topside, a sustained move back above 1.0600\u20131.0616 would be needed to start to muddy the bearish technical waters. Ultimately, it would take a move back above the old floor at 1.0662 to give buyers more confidence on the daily chart.",
+    "The technical ladder provides traders with a roadmap for the price action going forward. Each rung represents a potential decision point where buyers and sellers may battle for control.",
+    "In the EURUSD, what was support at 1.0662 has now become resistance. The next battle is shaping up near 1.0530.",
+    "The advantage of the technical ladder is that it allows traders to define bias, define risk and define targets without having to predict where the market will ultimately go.",
+    "A correction higher: A corrective move toward 1.0600\u20131.0616 that attracts sellers would provide a closer technical level against which risk could be defined.",
+    "A fresh break lower: A sustained break below 1.0530, followed by a failed attempt to move back above it, would establish a new risk-defining level and open the door to longer-term downside targets.",
+    "Remember, having the right directional bias is only part of being a successful prop trader. Where you enter the trade and how you define your risk are just as important.",
+    "Don't chase the horse. Wait for the next opportunity to define and limit risk, especially in thin year-end trading conditions."
+   ]
+  },
+  {
+   "ts": 1798733267.0,
+   "title": "What Trump's copper tariffs mean for the market, and why he's doing it",
+   "src": "investingLive",
+   "link": "https://investinglive.com/commodities/what-trump-s-copper-tariffs-mean-for-the-market-and-why-he-s-doing-it/",
+   "t": "31 Dec \u00b7 09:07 PM",
+   "body": [
+    "Today President Trump signed a 15% tariff on refined copper imports that kicks in tomorrow and rises to 30% at the start of 2028. COMEX copper jumped as much as 18.6% on the headlines and London briefly traded near $13,000 before giving some of it back.",
+    "It's a shock because of the timing. The same rates were floated in July 2025 and then nothing happened. By November, the US premium had flipped to a discount and metal was being shipped back out of the country becaus the White House went quiet on the possibility of the tariffs.",
+    "So why do it? The official line is national security. The White House wants more US refining so it's not reliant on foreign countries for imports of finished copper. In response to the tariff talk, there was a massive wave of inventory stockpiling.",
+    "I don't see how this gets a refinery built any time soon but it certainly brought in supply. Refineries take years to build, and nobody can be sure these tariffs will outlast the 2028 election. In the meantime, US manufacturers are going to pay more for copper which is inflationary at the margins but not meaningful in the macro sense, except to signal that Trump is undeterred on tariffs.",
+    "The more interesting part is what it does to everyone else. Deutsche Bank highlights that the step up to 30% is a reason to keep shipping copper to the US all through 2027. That drains metal from a market that was already tight, and it's why the bank sees this as bullish for LME copper as well.",
+    "There's a catch though. The US is already sitting on more than 1.6 million tonnes of refined copper, or about a year of consumption. Deutsche says that could keep US prices from reflecting the full 15%.",
+    "There's also the usual Trump wrinkle: everything is negotiable. Countries that strike a trade deal by January 1, 2028 could get relief, and Deutsche is watching Chile and Indonesia. A carve-out for Chile would take a big bite out of this, given that it's the world's largest producer.",
+    "I've long said that miners are the best way to bet on copper, and the obvious winner here is Freeport-McMoRan which has a large part of its production in the USA. Most of its US copper is sold at COMEX prices and Deutsche estimates that a 15% tariff would add about 8% to 2027 EBITDA, rising to 15% with a 30% tariff. That assumes the tariff is fully priced in."
+   ]
   },
   {
    "ts": 1798708552.0,
@@ -471,43 +511,15 @@
     "WTI crude is back up around 2.7% to $79.50 levels today, with the situation in the strait continuing to pose a key upside risk to oil prices.",
     "For oil traders, the thing to watch isn't just the headlines coming out of Iran but also whether there is any meaningful deterioration in actual tanker traffic through the strait. The latter is something that I have been highlighting all through the conflict this year. And that will offer a better indication of whether or not supply risks are intensifying in the region."
    ]
-  },
-  {
-   "ts": 1798685628.0,
-   "title": "investingLive Asia-Pacific market: US to put 15% tariff on refined copper from January 1",
-   "src": "investingLive",
-   "link": "https://investinglive.com/news/investinglive-asia-pacific-market-us-to-put-15-tariff-on-refined-copper-from-january-1/",
-   "t": "31 Dec \u00b7 07:53 AM",
-   "body": [
-    "The United States will impose a 15% tariff on refined copper imports from January 1, a late decision that could shake up the metals market as the new year begins.",
-    "Oil climbed around 3% in thin New Year's Eve trade on Thursday after a Houthi missile was fired at the Saudi capital. Bitcoin rose above $50,000, while shares in Australia and Hong Kong slipped.",
-    "Japan and South Korea were closed, and Hong Kong and Australia had shortened sessions.",
-    "The White House said it had taken action to adjust copper imports. The 15% tariff on refined copper starts on January 1, 2027, and President Donald Trump plans to raise it to 30% from January 1, 2028.",
-    "Refined copper is the basic metal used to make wire, pipes and electrical parts. It was left out when Trump put a 50% tariff on semi-finished copper products in 2025. The Commerce Department had recommended the same 15% and 30% steps, but no decision had been confirmed.",
-    "The market looked unprepared. US copper futures normally trade above London prices when traders expect a tariff, but that gap had recently disappeared. In response to the news LME copper jumped 5%.",
-    "A tariff would usually push US prices up compared with those in London. One thing may soften the effect: companies rushed copper into the US ahead of a possible tariff, and stocks in US exchange warehouses passed 1 million tonnes in November.",
-    "Brent crude traded near $86.90 a barrel and US West Texas Intermediate around $78.80, recovering nearly all of Wednesday's fall of around 3%.",
-    "The Saudi-led coalition said it had destroyed a ballistic missile aimed at a commercial tower in Riyadh. The Houthis had earlier told people to leave Al Majdoul Tower, calling it a target. There were no immediate reports of damage or casualties.",
-    "The attack kept attention on Saudi supplies. A tanker was hit at Aramco's Jazan refinery on Wednesday, and the Houthis say they have attacked a pumping station east of Yanbu, the kingdom's main Red Sea oil export hub. No loss of Saudi exports has been confirmed.",
-    "China's factories shrank for a third month in December. The official manufacturing PMI edged up to 49.5 from 49.4, in line with forecasts but below the 50 mark that separates growth from contraction.",
-    "High-tech and equipment makers grew, while energy-intensive industries lagged. The non-manufacturing PMI rose to 50.0 from 49.7, and the composite, which covers both, rose to 50.4 from 50.0.",
-    "The Shanghai Composite was little changed. The private-sector RatingDog manufacturing survey is due on Monday, January 4.",
-    "Australia's S&P/ASX 200 fell about 1.1% and Hong Kong's Hang Seng lost around 0.4%. S&P 500 futures were down about 0.1%, with Nasdaq 100 futures also slightly lower."
-   ]
-  },
-  {
-   "ts": 1798679847.0,
-   "title": "PBOC sets USD/ CNY reference rate for today at 6.6988 (vs. estimate at 6.6659)",
-   "src": "investingLive",
-   "link": "https://investinglive.com/central-banks/pboc-sets-usd-cny-reference-rate-for-today-at-6-6988-vs-estimate-at-6-6659/",
-   "t": "31 Dec \u00b7 06:17 AM",
-   "body": [
-    "The PBOC allows the yuan to fluctuate within a +/- 2% range, around this reference rate. More here.",
-    "PBOC injects 993.5 billion yuan of overnight reverse repurchase operations, rate 1.25%"
-   ]
   }
  ],
  "tweets": [
+  {
+   "ts": 1798731660.0,
+   "title": "US: The Year Nobody Got Fired: Jobless Claims End 2026 With Lowest Annual Average Since 1969",
+   "src": "ForexFactory",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONldIejJ2NzVhbWZ5ek85THAySmdBempSRUFqN3Jib294UXNKcXNOQ1ZCTmxCNGxPaWZrUTlGeDZHOEh0b2VoNFJ5SHpXa19NVkhWem5xSHAwUU1DTmlERkw5RDZoVW9iZWo2UmxuY2dkTDIwWjAxay1YdjZOZWh6WXNTQWg1NkFjSktkaVhB0gGTAUFVX3lxTE1oRVRFY0tiSGxyWWo1V1ZTSHJTMkhHNzZ6MHVKXzl1VkFhVnVrc2UyN3cwYjc5QjhVSk9Rd2h0V3BxYi1NTkExZ3R6LXNoN1J3ZnhsSzZwZzByYTRIa0xlWGdrSlp6NUJfZUp4RWRrQWFteDJEY3FvU3U3aFJfMnlIdmVGYmJpTmFNMU9UMGlsRWc2QQ?oc=5"
+  },
   {
    "ts": 1798730252.0,
    "title": "US unemployment insurance weekly claims",
@@ -537,12 +549,6 @@
    "title": "Broker Discussion",
    "src": "ForexFactory",
    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1MbW5rNnUyR21lOWM3YmhCb3hPNVNwLU1ldWFWaFJzUVB3UWRCczlIVm1lVUZMQjA5NFhLaTdlUkk2cTI5dVdsbjZuTHZsRFFsaDlqaWZnZVpPZE5qVUg2SFBDdlJJUQ?oc=5"
-  },
-  {
-   "ts": 1798616520.0,
-   "title": "Gold\u2019s Rate-Hike Hangover: Can Bullion Reclaim Its Shine in 2027?",
-   "src": "ForexFactory",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQUZSdU91TEZPWFFKeVVXZzV6anBHcmpVbTFFTkRCMTVFbkdaV2xPZ0Q0QjNkdjY5TFJCMTV4TGFYY3ZISUFIM0xrUFNSZ3d5REZzRFFvdTRVQnBRaHJyMkJ3a0xVNG5RdGJEVXhHVWZSUmRsUWd1Qm9KSFE3bEdDdDg5RUl0NE5VR1RaWjlva1B4Qnd6S1czNGNwcmTSAaIBQVVfeXFMT21Ka09qWUZ2c2tuNGVNTDRlVUFZZ2xEVm51Zlg0Vm5LU19HM1VvV1FyODRUOGJhZ1RxVk5fWklpd3YtUUEwXzJvVGVwSVBiV1BNMWR0TVVrZ1RCaVpKY1B6bW1BTzkzUkJZSVlBU3lUNlBTekdtcjc2SEJIU2tLZXlTb2NxNHp1azdjdkhPbk9vZTBkX2ZvT2ZoUFJhSnNWYWJn?oc=5"
   }
  ],
  "sentiment": {
