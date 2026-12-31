@@ -1,14 +1,13 @@
 {
- "updated": "31-12-2026 05:46 PKT",
+ "updated": "31-12-2026 06:01 PKT",
  "gold": {
-  "price": 3524.24,
-  "open": 3548.23,
+  "price": 3517.36,
+  "open": 3536.51,
   "high": 3571.94,
   "low": 3513.83,
-  "chg": -0.68,
+  "chg": -0.54,
   "src": "XAUUSD Spot",
   "spark": [
-   3526.11,
    3523.77,
    3527.6,
    3536.24,
@@ -55,14 +54,44 @@
    3519.59,
    3520.5,
    3524.75,
-   3524.24
+   3520.71,
+   3517.36
   ]
  },
  "markets": [
   {
+   "name": "Silver (fut)",
+   "price": 40.565,
+   "chg": -1.38,
+   "spark": [
+    42.918,
+    42.798,
+    44.237,
+    45.926,
+    45.683,
+    44.634,
+    44.924,
+    45.467,
+    43.903,
+    43.292,
+    41.73,
+    42.938,
+    41.381,
+    43.322,
+    42.746,
+    41.925,
+    40.977,
+    41.461,
+    42.424,
+    41.553,
+    41.133,
+    40.565
+   ]
+  },
+  {
    "name": "Dollar Index",
-   "price": 106.981,
-   "chg": 0.16,
+   "price": 106.95,
+   "chg": 0.13,
    "spark": [
     104.39,
     104.72,
@@ -85,7 +114,7 @@
     106.06,
     106.4,
     106.81,
-    106.981
+    106.95
    ]
   },
   {
@@ -148,8 +177,8 @@
   },
   {
    "name": "EUR/USD",
-   "price": 1.0604,
-   "chg": -0.23,
+   "price": 1.06,
+   "chg": -0.28,
    "spark": [
     1.0883,
     1.0858,
@@ -172,13 +201,13 @@
     1.0698,
     1.0676,
     1.0629,
-    1.0604
+    1.06
    ]
   },
   {
    "name": "GBP/USD",
-   "price": 1.2702,
-   "chg": -0.24,
+   "price": 1.2697,
+   "chg": -0.28,
    "spark": [
     1.3041,
     1.3015,
@@ -201,12 +230,12 @@
     1.2786,
     1.2778,
     1.2732,
-    1.2702
+    1.2697
    ]
   },
   {
    "name": "USD/JPY",
-   "price": 162.336,
+   "price": 162.323,
    "chg": -0.25,
    "spark": [
     159.611,
@@ -230,15 +259,14 @@
     161.907,
     162.583,
     162.736,
-    162.336
+    162.323
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1623.66,
-   "chg": 1.82,
+   "price": 1646.44,
+   "chg": 3.25,
    "spark": [
-    1571.21,
     1572.61,
     1581.2,
     1579.5,
@@ -285,15 +313,15 @@
     1567.65,
     1578.21,
     1594.31,
-    1624.24
+    1633.38,
+    1646.44
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 50804.9,
-   "chg": 1.72,
+   "price": 51373.0,
+   "chg": 2.85,
    "spark": [
-    48913.5,
     48841.8,
     49090.2,
     49138.7,
@@ -340,7 +368,8 @@
     48833.4,
     49594.4,
     49944.1,
-    50804.8
+    50983.6,
+    51373.0
    ]
   }
  ],
@@ -365,18 +394,18 @@
  "cal_mode": "past",
  "news": [
   {
-   "ts": 1798678011.919451,
+   "ts": 1798678910.843131,
    "title": "Gold holds losses after Fed minutes show more interest rate hikes likely",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-holds-losses-as-investors-await-fed-minutes-amid-ratehike-concerns-5106998",
-   "t": "31 Dec \u00b7 05:46 AM"
+   "t": "31 Dec \u00b7 06:01 AM"
   },
   {
-   "ts": 1798678011.919451,
+   "ts": 1798678910.843131,
    "title": "Iraq says progress made at prime minister\u2019s crisis talks with Iran-backed militia",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/iraqs-kataib-hezbollah-reaffirms-commitment-to-weapons-agreement-with-government-amid-tensions-5106960",
-   "t": "31 Dec \u00b7 05:46 AM"
+   "t": "31 Dec \u00b7 06:01 AM"
   },
   {
    "ts": 1798672629.0,
@@ -590,6 +619,7 @@
   "FXStreet: HTTP Error 403: Forbidden",
   "article: 2/10 no body",
   "ff-tweets https://www.forexfactory.com/rss: HTTP Error 403: Forbidden",
-  "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden"
+  "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden",
+  "ff-tweets google-news: HTTP Error 429: Too Many Requests"
  ]
 }
