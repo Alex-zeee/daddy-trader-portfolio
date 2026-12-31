@@ -1,14 +1,13 @@
 {
- "updated": "31-12-2026 13:31 PKT",
+ "updated": "31-12-2026 13:46 PKT",
  "gold": {
-  "price": 3566.67,
-  "open": 3556.69,
+  "price": 3560.5,
+  "open": 3553.65,
   "high": 3578.33,
   "low": 3509.26,
-  "chg": 0.28,
+  "chg": 0.19,
   "src": "XAUUSD Spot",
   "spark": [
-   3521.07,
    3522.85,
    3523.11,
    3523.18,
@@ -55,7 +54,8 @@
    3563.02,
    3559.84,
    3566.32,
-   3566.67
+   3559.97,
+   3560.5
   ]
  },
  "markets": [
@@ -90,8 +90,8 @@
   },
   {
    "name": "Dollar Index",
-   "price": 107.17,
-   "chg": 0.16,
+   "price": 107.182,
+   "chg": 0.17,
    "spark": [
     104.72,
     104.84,
@@ -114,7 +114,7 @@
     106.4,
     106.81,
     107.0,
-    107.17
+    107.182
    ]
   },
   {
@@ -177,8 +177,8 @@
   },
   {
    "name": "EUR/USD",
-   "price": 1.0581,
-   "chg": -0.45,
+   "price": 1.0579,
+   "chg": -0.48,
    "spark": [
     1.0883,
     1.0858,
@@ -201,13 +201,13 @@
     1.0698,
     1.0676,
     1.0629,
-    1.0581
+    1.0579
    ]
   },
   {
    "name": "GBP/USD",
    "price": 1.2687,
-   "chg": -0.35,
+   "chg": -0.36,
    "spark": [
     1.3041,
     1.3015,
@@ -235,8 +235,8 @@
   },
   {
    "name": "USD/JPY",
-   "price": 162.49,
-   "chg": -0.15,
+   "price": 162.561,
+   "chg": -0.11,
    "spark": [
     159.611,
     160.71,
@@ -259,13 +259,13 @@
     161.907,
     162.583,
     162.736,
-    162.49
+    162.561
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1639.81,
-   "chg": 2.84,
+   "price": 1637.49,
+   "chg": 2.69,
    "spark": [
     1556.8,
     1547.41,
@@ -314,13 +314,13 @@
     1652.36,
     1640.98,
     1643.81,
-    1639.81
+    1637.49
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 51092.3,
-   "chg": 2.29,
+   "price": 51030.1,
+   "chg": 2.17,
    "spark": [
     48608.3,
     48275.8,
@@ -369,7 +369,7 @@
     51358.5,
     50919.4,
     51212.4,
-    51092.3
+    51028.6
    ]
   }
  ],
@@ -394,32 +394,32 @@
  "cal_mode": "past",
  "news": [
   {
-   "ts": 1798705905.543942,
+   "ts": 1798706804.872482,
    "title": "Oil prices up over 4% after report that US is weighing new Iran strikes",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-on-riyadh-5108417",
-   "t": "31 Dec \u00b7 01:31 PM"
+   "t": "31 Dec \u00b7 01:46 PM"
   },
   {
-   "ts": 1798705905.543942,
+   "ts": 1798706804.872482,
    "title": "Gold heads for 4th monthly loss on hawkish Fed outlook, set for annual drop",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-heads-for-4th-monthly-loss-on-hawkish-fed-outlook-set-for-annual-drops-5108418",
-   "t": "31 Dec \u00b7 01:31 PM"
+   "t": "31 Dec \u00b7 01:46 PM"
   },
   {
-   "ts": 1798705905.543942,
+   "ts": 1798706804.872482,
    "title": "Oil prices jump 4% as Houthi threats and Iran strike risk revive supply fears",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/oil-mixed-as-us-stockpile-surge-offsets-fresh-hormuz-shipping-attacks-5108403",
-   "t": "31 Dec \u00b7 01:31 PM"
+   "t": "31 Dec \u00b7 01:46 PM"
   },
   {
-   "ts": 1798705905.543942,
+   "ts": 1798706804.872482,
    "title": "Gold holds losses after Fed minutes show more interest rate hikes likely",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-holds-losses-as-investors-await-fed-minutes-amid-ratehike-concerns-5106998",
-   "t": "31 Dec \u00b7 01:31 PM"
+   "t": "31 Dec \u00b7 01:46 PM"
   },
   {
    "ts": 1798699291.0,
@@ -539,6 +539,12 @@
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSmZSbzF0dVpTS3dPS3MtOGlrbXpySzNlZk9GMGM4dnBmNG1mbEY4d25Cb1p3WjljcHZuUHV3V3BLQ2wzTlc1cmRDa3FJTkRQMml3eTA3ckRQV09ZMWNXWVJXcWVkdm9GR0I2VXVPeDRiMWYtZ201bkgtTm4zT0lPUnJqWEVtVjTSAYwBQVVfeXFMTnkwREc2S2lvYWtvREpxVTg3NzE0aGUxUHdPcDFBbnJucDF3eGpRclI5LWJvTno5dHBDdkVKM3ZxZzJpWlZjTnQ2Ti1RSEhzX2pFc0EwOUZFNmtqYThINThSLWFHN0lkVlhFNjkxRUc2bVY2eFpPdXc5WHNVcXJWMmtpVGY5RWozSklTaEw?oc=5"
   },
   {
+   "ts": 1798678348.0,
+   "title": "Forex Factory | Global markets for the smart money.",
+   "src": "ForexFactory",
+   "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5NcWd2U01TN3MtWlQ3V1JsalhydV9KRFlQVzB4d0hOMTdZUVp1ZVViRDRGMTEwYTFqbDdod3gySUJhSW8?oc=5"
+  },
+  {
    "ts": 1798675954.0,
    "title": "How much room for error do you really have in a prop trading challenge?",
    "src": "ForexFactory",
@@ -561,12 +567,6 @@
    "title": "The Ecstasy of Gold",
    "src": "ForexFactory",
    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAxa2JQR1lKaXhBcmN0S0ZNY2NzQy0xN2tCYXAydWxHbkR2eElEVFlORlhEV1VqMDdLMDlKMHgwN281VHdYbEl5S1FHNlJDZG1xeEVyLUZQNmY0NXFZaUE?oc=5"
-  },
-  {
-   "ts": 1798622007.0,
-   "title": "Broker Discussion",
-   "src": "ForexFactory",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1MbW5rNnUyR21lOWM3YmhCb3hPNVNwLU1ldWFWaFJzUVB3UWRCczlIVm1lVUZMQjA5NFhLaTdlUkk2cTI5dVdsbjZuTHZsRFFsaDlqaWZnZVpPZE5qVUg2SFBDdlJJUQ?oc=5"
   }
  ],
  "sentiment": {
