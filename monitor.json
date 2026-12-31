@@ -1,14 +1,13 @@
 {
- "updated": "31-12-2026 11:46 PKT",
+ "updated": "31-12-2026 12:01 PKT",
  "gold": {
-  "price": 3569.68,
-  "open": 3567.73,
+  "price": 3569.46,
+  "open": 3564.92,
   "high": 3578.33,
   "low": 3509.26,
-  "chg": 0.05,
+  "chg": 0.13,
   "src": "XAUUSD Spot",
   "spark": [
-   3533.5,
    3528.91,
    3526.48,
    3521.12,
@@ -55,7 +54,8 @@
    3566.36,
    3567.23,
    3569.38,
-   3569.68
+   3569.72,
+   3569.46
   ]
  },
  "markets": [
@@ -90,8 +90,8 @@
   },
   {
    "name": "Dollar Index",
-   "price": 107.033,
-   "chg": 0.03,
+   "price": 107.044,
+   "chg": 0.04,
    "spark": [
     104.72,
     104.84,
@@ -114,7 +114,7 @@
     106.4,
     106.81,
     107.0,
-    107.033
+    107.044
    ]
   },
   {
@@ -177,8 +177,8 @@
   },
   {
    "name": "EUR/USD",
-   "price": 1.0592,
-   "chg": -0.35,
+   "price": 1.059,
+   "chg": -0.37,
    "spark": [
     1.0883,
     1.0858,
@@ -201,13 +201,13 @@
     1.0698,
     1.0676,
     1.0629,
-    1.0592
+    1.059
    ]
   },
   {
    "name": "GBP/USD",
-   "price": 1.2698,
-   "chg": -0.27,
+   "price": 1.2696,
+   "chg": -0.28,
    "spark": [
     1.3041,
     1.3015,
@@ -230,12 +230,12 @@
     1.2786,
     1.2778,
     1.2732,
-    1.2698
+    1.2696
    ]
   },
   {
    "name": "USD/JPY",
-   "price": 162.42,
+   "price": 162.434,
    "chg": -0.19,
    "spark": [
     159.611,
@@ -259,15 +259,14 @@
     161.907,
     162.583,
     162.736,
-    162.42
+    162.434
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1646.6,
-   "chg": 3.26,
+   "price": 1639.77,
+   "chg": 2.84,
    "spark": [
-    1554.3,
     1558.96,
     1556.8,
     1547.41,
@@ -314,15 +313,15 @@
     1642.92,
     1646.27,
     1652.36,
-    1646.6
+    1640.98,
+    1639.77
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 51147.7,
-   "chg": 2.4,
+   "price": 50858.6,
+   "chg": 1.82,
    "spark": [
-    48461.3,
     48645.7,
     48608.3,
     48275.8,
@@ -369,7 +368,8 @@
     51062.6,
     51296.2,
     51358.5,
-    51147.7
+    50919.4,
+    50858.6
    ]
   }
  ],
@@ -394,32 +394,32 @@
  "cal_mode": "past",
  "news": [
   {
-   "ts": 1798699606.489498,
+   "ts": 1798700513.53385,
    "title": "Gold heads for 4th monthly loss on hawkish Fed outlook, set for annual drop",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-heads-for-4th-monthly-loss-on-hawkish-fed-outlook-set-for-annual-drops-5108418",
-   "t": "31 Dec \u00b7 11:46 AM"
+   "t": "31 Dec \u00b7 12:01 PM"
   },
   {
-   "ts": 1798699606.489498,
+   "ts": 1798700513.53385,
    "title": "Oil prices jump 4% as Houthi threats and Iran strike risk revive supply fears",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/oil-mixed-as-us-stockpile-surge-offsets-fresh-hormuz-shipping-attacks-5108403",
-   "t": "31 Dec \u00b7 11:46 AM"
+   "t": "31 Dec \u00b7 12:01 PM"
   },
   {
-   "ts": 1798699606.489498,
+   "ts": 1798700513.53385,
    "title": "Oil prices up nearly 4% following report that US is weighing new Iran strikes",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-on-riyadh-5108417",
-   "t": "31 Dec \u00b7 11:46 AM"
+   "t": "31 Dec \u00b7 12:01 PM"
   },
   {
-   "ts": 1798699606.489498,
+   "ts": 1798700513.53385,
    "title": "Gold holds losses after Fed minutes show more interest rate hikes likely",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-holds-losses-as-investors-await-fed-minutes-amid-ratehike-concerns-5106998",
-   "t": "31 Dec \u00b7 11:46 AM"
+   "t": "31 Dec \u00b7 12:01 PM"
   },
   {
    "ts": 1798685628.0,
@@ -585,6 +585,7 @@
   "FXStreet: HTTP Error 403: Forbidden",
   "article: 4/10 no body",
   "ff-tweets https://www.forexfactory.com/rss: HTTP Error 403: Forbidden",
-  "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden"
+  "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden",
+  "ff-tweets google-news: HTTP Error 429: Too Many Requests"
  ]
 }
