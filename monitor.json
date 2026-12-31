@@ -1,14 +1,13 @@
 {
- "updated": "31-12-2026 10:01 PKT",
+ "updated": "31-12-2026 10:16 PKT",
  "gold": {
-  "price": 3577.01,
-  "open": 3563.52,
-  "high": 3578.2,
+  "price": 3572.86,
+  "open": 3559.97,
+  "high": 3578.33,
   "low": 3509.26,
-  "chg": 0.38,
+  "chg": 0.36,
   "src": "XAUUSD Spot",
   "spark": [
-   3518.11,
    3516.24,
    3515.61,
    3519.09,
@@ -55,16 +54,16 @@
    3573.5,
    3574.55,
    3577.49,
-   3577.01
+   3572.57,
+   3572.86
   ]
  },
  "markets": [
   {
    "name": "Silver (fut)",
-   "price": 40.274,
-   "chg": -2.09,
+   "price": 42.355,
+   "chg": 5.17,
    "spark": [
-    42.918,
     42.798,
     44.237,
     45.926,
@@ -85,15 +84,15 @@
     42.424,
     41.553,
     41.133,
-    40.274
+    40.274,
+    42.355
    ]
   },
   {
    "name": "Dollar Index",
-   "price": 107.0,
-   "chg": 0.18,
+   "price": 107.004,
+   "chg": 0.0,
    "spark": [
-    104.39,
     104.72,
     104.84,
     105.04,
@@ -114,15 +113,15 @@
     106.06,
     106.4,
     106.81,
-    107.0
+    107.0,
+    107.004
    ]
   },
   {
    "name": "Oil WTI",
-   "price": 76.36,
-   "chg": -3.26,
+   "price": 79.19,
+   "chg": 3.71,
    "spark": [
-    82.4,
     86.41,
     86.99,
     84.36,
@@ -143,7 +142,8 @@
     80.93,
     79.89,
     78.93,
-    76.36
+    76.36,
+    79.19
    ]
   },
   {
@@ -177,8 +177,8 @@
   },
   {
    "name": "EUR/USD",
-   "price": 1.0597,
-   "chg": -0.31,
+   "price": 1.0594,
+   "chg": -0.33,
    "spark": [
     1.0883,
     1.0858,
@@ -201,13 +201,13 @@
     1.0698,
     1.0676,
     1.0629,
-    1.0597
+    1.0594
    ]
   },
   {
    "name": "GBP/USD",
-   "price": 1.2697,
-   "chg": -0.27,
+   "price": 1.2695,
+   "chg": -0.29,
    "spark": [
     1.3041,
     1.3015,
@@ -230,13 +230,13 @@
     1.2786,
     1.2778,
     1.2732,
-    1.2697
+    1.2695
    ]
   },
   {
    "name": "USD/JPY",
-   "price": 162.384,
-   "chg": -0.22,
+   "price": 162.404,
+   "chg": -0.2,
    "spark": [
     159.611,
     160.71,
@@ -259,13 +259,13 @@
     161.907,
     162.583,
     162.736,
-    162.384
+    162.404
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1645.97,
-   "chg": 3.22,
+   "price": 1644.38,
+   "chg": 3.12,
    "spark": [
     1570.17,
     1554.3,
@@ -314,13 +314,13 @@
     1647.04,
     1642.92,
     1646.27,
-    1645.97
+    1644.38
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 51252.2,
-   "chg": 2.61,
+   "price": 51218.5,
+   "chg": 2.54,
    "spark": [
     48887.7,
     48461.3,
@@ -369,7 +369,7 @@
     50956.0,
     51062.6,
     51296.2,
-    51252.2
+    51218.5
    ]
   }
  ],
@@ -394,25 +394,32 @@
  "cal_mode": "past",
  "news": [
   {
-   "ts": 1798693311.892894,
+   "ts": 1798694204.299315,
+   "title": "Oil prices jump 4% as Houthi threats and Iran strike risk revive supply fears",
+   "src": "Investing.com",
+   "link": "https://www.investing.com/news/commodities-news/oil-mixed-as-us-stockpile-surge-offsets-fresh-hormuz-shipping-attacks-5108403",
+   "t": "31 Dec \u00b7 10:16 AM"
+  },
+  {
+   "ts": 1798694204.299315,
    "title": "Oil prices up nearly 4% following report that US is weighing new Iran strikes",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-on-riyadh-5108417",
-   "t": "31 Dec \u00b7 10:01 AM"
+   "t": "31 Dec \u00b7 10:16 AM"
   },
   {
-   "ts": 1798693311.892894,
+   "ts": 1798694204.299315,
    "title": "Gold heads for 4th monthly loss on hawkish Fed outlook, set for annual drop",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-heads-for-4th-monthly-loss-on-hawkish-fed-outlook-set-for-annual-drops-5108418",
-   "t": "31 Dec \u00b7 10:01 AM"
+   "t": "31 Dec \u00b7 10:16 AM"
   },
   {
-   "ts": 1798693311.892894,
+   "ts": 1798694204.299315,
    "title": "Gold holds losses after Fed minutes show more interest rate hikes likely",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-holds-losses-as-investors-await-fed-minutes-amid-ratehike-concerns-5106998",
-   "t": "31 Dec \u00b7 10:01 AM"
+   "t": "31 Dec \u00b7 10:16 AM"
   },
   {
    "ts": 1798685628.0,
@@ -530,24 +537,6 @@
     "That may be the most useful point for investors. When almost everyone expects a gentle outcome, there is less good news left to surprise markets, and more room for disappointment.",
     "Some, but not too much. Sixteen cycles is a small sample, and each had different causes. Recessions can also begin long after rates peak. The record is a reason for caution, not a forecast."
    ]
-  },
-  {
-   "ts": 1798665969.0,
-   "title": "Trump weighs resuming major Iran strikes in days as security team meets",
-   "src": "investingLive",
-   "link": "https://investinglive.com/commodities/trump-weighs-resuming-major-iran-strikes-in-days-as-security-team-meets/",
-   "t": "31 Dec \u00b7 02:26 AM",
-   "body": [
-    "Market impact: Oil is the market most exposed to the outcome, and the risks look uneven. Crude had already fallen before any result emerged, so a decision to strike could prompt a fast rebound, made worse by thin year-end volumes. A meeting that ends without news may bring little reaction, since traders have seen several come and go. Higher oil would also revive inflation worries, which could lift bond yields and weigh on gold, as it has through much of this conflict.",
-    "Trump's advisers are meeting on Iran again, but an oil market that has seen this before is waiting for a decision, not another discussion.",
-    "US President Donald Trump is weighing whether to resume major combat operations against Iran in the coming days, Axios reported, as he prepared to gather his national security team at Mar-a-Lago on Wednesday evening.",
-    "Vice President JD Vance, Secretary of State Marco Rubio, Defense Secretary Pete Hegseth, Joint Chiefs Chairman General Dan Caine and CIA Director John Ratcliffe were among those expected. CBS News first reported the planned meeting. No decision had been reported at the time of writing.",
-    "The shift in timing is what makes it notable. Only a day earlier, the same outlet reported that Trump was considering such a move in the coming weeks. Also on Tuesday, Vance spent around three hours in Ohio with Israel's national security adviser, Nitzan Alon, in talks on the next steps in the war. Trump had previously pointed to January for a decision.",
-    "There are good reasons not to read the meeting as a countdown. Trump said last week that he was in no rush, and he has been here before. He met his national security team on Iran in early November and said afterwards that a decision would come soon. Almost two months later, the question is still open.",
-    "Diplomacy has not filled the gap. Tehran this week turned down a US offer of direct talks, saying the naval blockade and sanctions must be part of any discussion. Iran's navy, meanwhile, says several tankers have hit mines near the Strait of Hormuz since Tuesday. Those claims have not been independently confirmed, and an earlier maritime security advisory pointed to projectiles rather than mines in previous incidents.",
-    "Oil traders were looking elsewhere on Wednesday. Brent settled around 2.6% lower near $87 a barrel after a surprise rise in US crude stocks, with expectations of a supply surplus in 2027 also weighing.",
-    "That leaves crude with two very different paths into January. If the meeting produces nothing new, attention is likely to stay on inventories and the expected surplus. If it leads to a decision to resume major operations, the first questions for the market will be whether Gulf energy facilities become targets, and whether the oil still leaving the region by pipeline and ship-to-ship transfer can keep moving."
-   ]
   }
  ],
  "tweets": [
@@ -558,7 +547,7 @@
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBJUzN4M2FodXAyM2M5MmVpR1diaDhobzU1dktmS1BBeVJiNUxhNGl6d2Ffd0NJLUpsVnl6TkE1N08tRS1FZHJNbW92TENuREMwb2FuTjVUOE5qcjhzYUs2OHdlSTE3SGRIam5FRGItb0lXbnM?oc=5"
   },
   {
-   "ts": 1798639695.0,
+   "ts": 1798639588.0,
    "title": "Trump: just spoke to President Putin concerning the War; I get the strong feeling that President Putin would like to end the War, and see peace",
    "src": "ForexFactory",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQLWg4LWRZZ1gyWkdyNmJxeGlQd2RWOElpYVpjWXdmTV9tT2lLRVNiN3hKTTh3emcyNmg3aUFSOEY2Sll2S0VObWRtMmRySEQ4R190WTYxV0NOSkU5MXRZRHp3d2FPUTJadFBYN0liLUxFRnpvZ3A2Z3B4RFhPa0FlanBTZFFQMHpiYXc1b0h2cGlLNDR2UnZn0gGcAUFVX3lxTE03T2xReUFLb0d4bzl1Q1BpT2Z6djk5Q0VVa3pMRUVJczNFM2RzYnQxYU1SUUVkaXJORkc3aWJKR1FyRlNfei1LRzk5d3JzdVB2TnhGZzl3WjNFaldhSlM3U2gySU8wX0gzWDFIcnM2UFVSekwtOHVRcEh1NHAtQVVrRVFHQVRCTmU2dlozeXktUVBhT3U2eXR1bXJDTw?oc=5"
@@ -594,7 +583,7 @@
  },
  "err": [
   "FXStreet: HTTP Error 403: Forbidden",
-  "article: 3/10 no body",
+  "article: 4/10 no body",
   "ff-tweets https://www.forexfactory.com/rss: HTTP Error 403: Forbidden",
   "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden"
  ]
