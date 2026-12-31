@@ -1,14 +1,13 @@
 {
- "updated": "31-12-2026 07:01 PKT",
+ "updated": "31-12-2026 07:16 PKT",
  "gold": {
-  "price": 3531.84,
-  "open": 3548.06,
+  "price": 3529.75,
+  "open": 3553.25,
   "high": 3571.94,
   "low": 3509.26,
-  "chg": -0.46,
+  "chg": -0.66,
   "src": "XAUUSD Spot",
   "spark": [
-   3546.09,
    3547.69,
    3556.23,
    3549.76,
@@ -55,14 +54,15 @@
    3524.55,
    3527.73,
    3530.64,
-   3531.84
+   3530.0,
+   3529.75
   ]
  },
  "markets": [
   {
    "name": "Silver (fut)",
-   "price": 40.34,
-   "chg": -1.93,
+   "price": 40.66,
+   "chg": -1.15,
    "spark": [
     42.918,
     42.798,
@@ -85,13 +85,13 @@
     42.424,
     41.553,
     41.133,
-    40.34
+    40.66
    ]
   },
   {
    "name": "Dollar Index",
-   "price": 107.003,
-   "chg": 0.18,
+   "price": 107.031,
+   "chg": 0.21,
    "spark": [
     104.39,
     104.72,
@@ -114,13 +114,13 @@
     106.06,
     106.4,
     106.81,
-    107.003
+    107.031
    ]
   },
   {
    "name": "Oil WTI",
-   "price": 77.74,
-   "chg": -1.51,
+   "price": 78.49,
+   "chg": -0.56,
    "spark": [
     82.4,
     86.41,
@@ -143,7 +143,7 @@
     80.93,
     79.89,
     78.93,
-    77.74
+    78.49
    ]
   },
   {
@@ -177,8 +177,8 @@
   },
   {
    "name": "EUR/USD",
-   "price": 1.0595,
-   "chg": -0.32,
+   "price": 1.0589,
+   "chg": -0.38,
    "spark": [
     1.0883,
     1.0858,
@@ -201,13 +201,13 @@
     1.0698,
     1.0676,
     1.0629,
-    1.0595
+    1.0589
    ]
   },
   {
    "name": "GBP/USD",
-   "price": 1.2692,
-   "chg": -0.32,
+   "price": 1.2687,
+   "chg": -0.36,
    "spark": [
     1.3041,
     1.3015,
@@ -230,13 +230,13 @@
     1.2786,
     1.2778,
     1.2732,
-    1.2692
+    1.2687
    ]
   },
   {
    "name": "USD/JPY",
-   "price": 162.362,
-   "chg": -0.23,
+   "price": 162.353,
+   "chg": -0.24,
    "spark": [
     159.611,
     160.71,
@@ -259,13 +259,13 @@
     161.907,
     162.583,
     162.736,
-    162.362
+    162.353
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1638.62,
-   "chg": 2.76,
+   "price": 1644.48,
+   "chg": 3.13,
    "spark": [
     1581.2,
     1579.5,
@@ -314,13 +314,13 @@
     1594.31,
     1633.38,
     1639.83,
-    1638.62
+    1644.48
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 50727.5,
-   "chg": 1.56,
+   "price": 50861.0,
+   "chg": 1.83,
    "spark": [
     49090.2,
     49138.7,
@@ -369,7 +369,7 @@
     49944.1,
     50983.6,
     50807.0,
-    50733.4
+    50856.0
    ]
   }
  ],
@@ -394,18 +394,29 @@
  "cal_mode": "past",
  "news": [
   {
-   "ts": 1798682513.804719,
+   "ts": 1798683409.461382,
+   "title": "Gold heads for 4th monthly loss on hawkish Fed outlook, set for annual drops",
+   "src": "Investing.com",
+   "link": "https://www.investing.com/news/commodities-news/gold-heads-for-4th-monthly-loss-on-hawkish-fed-outlook-set-for-annual-drops-5108418",
+   "t": "31 Dec \u00b7 07:16 AM"
+  },
+  {
+   "ts": 1798683409.461382,
    "title": "Gold holds losses after Fed minutes show more interest rate hikes likely",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-holds-losses-as-investors-await-fed-minutes-amid-ratehike-concerns-5106998",
-   "t": "31 Dec \u00b7 07:01 AM"
+   "t": "31 Dec \u00b7 07:16 AM"
   },
   {
-   "ts": 1798682513.804719,
-   "title": "Iraq says progress made at prime minister\u2019s crisis talks with Iran-backed militia",
-   "src": "Investing.com",
-   "link": "https://www.investing.com/news/commodities-news/iraqs-kataib-hezbollah-reaffirms-commitment-to-weapons-agreement-with-government-amid-tensions-5106960",
-   "t": "31 Dec \u00b7 07:01 AM"
+   "ts": 1798679847.0,
+   "title": "PBOC sets USD/ CNY reference rate for today at 6.6988 (vs. estimate at 6.6659)",
+   "src": "investingLive",
+   "link": "https://investinglive.com/central-banks/pboc-sets-usd-cny-reference-rate-for-today-at-6-6988-vs-estimate-at-6-6659/",
+   "t": "31 Dec \u00b7 06:17 AM",
+   "body": [
+    "The PBOC allows the yuan to fluctuate within a +/- 2% range, around this reference rate. More here.",
+    "PBOC injects 993.5 billion yuan of overnight reverse repurchase operations, rate 1.25%"
+   ]
   },
   {
    "ts": 1798675721.0,
@@ -548,29 +559,6 @@
     "The Australian dollar is often sensitive to surprises in Chinese data. Holiday-thinned trade could exaggerate any move, with Japanese and South Korean share markets closed and Australia and Hong Kong finishing early.",
     "Still to come: the private-sector RatingDog manufacturing PMI for December is due on Monday, January 4. It is expected at 51.1, down from 51.6 in November. Unlike the official survey, it has been signalling expansion."
    ]
-  },
-  {
-   "ts": 1798661092.0,
-   "title": "AUDUSD Technicals: AUDUSD sellers take back control",
-   "src": "investingLive",
-   "link": "https://investinglive.com/technical-analysis/audusd-technicals-audusd-sellers-take-back-control/",
-   "t": "31 Dec \u00b7 01:04 AM",
-   "body": [
-    "The AUDUSD is moving lower today, with the technicals tilting more in favor of the sellers.",
-    "Looking at the hourly chart above, the rebound off the December 16 low saw the price move back above the 100- and 200-hour moving averages. However, the buyers ran into problems at the 50% midpoint of the move down from the November 27 high. That level comes in at 0.65280.",
-    "The buyers tried to extend above that level on two occasions but failed quickly on both attempts.",
-    "Fast forward to late yesterday, the price moved back below the 100 hour moving average (blue line), but in the the early trading today, a corrective move higher in the Asian sessino stalled against the 100-hour moving average (blue line), currently at 0.65023. The price decliine from there, subsequently broke below the 200-hour moving average (green line) and the 38.2% retracement at 0.64918. A corrective move back higher stalled against that area as well in the NA session kept the sellers in control.",
-    "The price has also moved below the lower end of the nearby swing area at 0.64815 (see the yellow area on the chart). The price on the chart is trading at 0.64697.",
-    "On the downside, the next target comes in at a modest swing level near 0.6453. A move below that level would increase the downside bias and have traders looking toward the December 16 low area again (down to 0.6380)",
-    "On the topside, getting back above 0.64815, followed by the 200-hour moving average and 38.2% retracement at 0.64918, would erode some of the bearish bias. The 100-hour moving average at 0.65023 would then be the next target to get to and through.",
-    "Above that, the 50% midpoint at 0.65280, the swing area at 0.65500\u20130.65584 and the 61.8% retracement at 0.65641 would come into play.",
-    "The technical ladder provides traders with a roadmap for the price action going forward. Each rung on the ladder represents a potential decision point where buyers and sellers may battle for control.",
-    "As the price moves higher and breaks through a resistance level, that level can become support, with the next rung on the ladder becoming the upside target. Conversely, as the price breaks below a support level, that level can become resistance, with the next rung lower becoming the downside target.",
-    "For the AUDUSD, the 0.64815\u20130.64918 area is now a key barometer for the sellers. Stay below and the bearish bias remains intact. Get back above the area and the buyers start to take back some control.",
-    "The advantage of the technical ladder is that it allows traders to define bias, define risk and define targets without having to predict where the market will ultimately go.",
-    "Remember, traders do not need to know the final destination. They need to understand what the market is telling them as the price moves from one rung to the next.",
-    "A corrective move back toward 0.64815\u20130.64918 that stalls could give sellers a technical level to lean against. Risk could be defined above the 200-hour moving average and the 38.2% retracement at 0.64918, with the 0.6453 swing level as a downside target."
-   ]
   }
  ],
  "tweets": [
@@ -587,7 +575,7 @@
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBJUzN4M2FodXAyM2M5MmVpR1diaDhobzU1dktmS1BBeVJiNUxhNGl6d2Ffd0NJLUpsVnl6TkE1N08tRS1FZHJNbW92TENuREMwb2FuTjVUOE5qcjhzYUs2OHdlSTE3SGRIam5FRGItb0lXbnM?oc=5"
   },
   {
-   "ts": 1798639420.0,
+   "ts": 1798639567.0,
    "title": "Trump: just spoke to President Putin concerning the War; I get the strong feeling that President Putin would like to end the War, and see peace",
    "src": "ForexFactory",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQLWg4LWRZZ1gyWkdyNmJxeGlQd2RWOElpYVpjWXdmTV9tT2lLRVNiN3hKTTh3emcyNmg3aUFSOEY2Sll2S0VObWRtMmRySEQ4R190WTYxV0NOSkU5MXRZRHp3d2FPUTJadFBYN0liLUxFRnpvZ3A2Z3B4RFhPa0FlanBTZFFQMHpiYXc1b0h2cGlLNDR2UnZn0gGcAUFVX3lxTE03T2xReUFLb0d4bzl1Q1BpT2Z6djk5Q0VVa3pMRUVJczNFM2RzYnQxYU1SUUVkaXJORkc3aWJKR1FyRlNfei1LRzk5d3JzdVB2TnhGZzl3WjNFaldhSlM3U2gySU8wX0gzWDFIcnM2UFVSekwtOHVRcEh1NHAtQVVrRVFHQVRCTmU2dlozeXktUVBhT3U2eXR1bXJDTw?oc=5"
