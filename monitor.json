@@ -1,14 +1,13 @@
 {
- "updated": "31-12-2026 15:01 PKT",
+ "updated": "31-12-2026 15:16 PKT",
  "gold": {
-  "price": 3565.71,
-  "open": 3550.56,
+  "price": 3559.35,
+  "open": 3546.68,
   "high": 3578.33,
   "low": 3509.26,
-  "chg": 0.43,
+  "chg": 0.36,
   "src": "XAUUSD Spot",
   "spark": [
-   3537.6,
    3537.25,
    3537.35,
    3524.72,
@@ -55,14 +54,15 @@
    3572.61,
    3567.39,
    3565.36,
-   3565.71
+   3561.32,
+   3559.35
   ]
  },
  "markets": [
   {
    "name": "Silver (fut)",
-   "price": 42.48,
-   "chg": 5.48,
+   "price": 42.53,
+   "chg": 5.6,
    "spark": [
     42.798,
     44.237,
@@ -85,13 +85,42 @@
     41.553,
     41.133,
     40.274,
-    42.48
+    42.53
+   ]
+  },
+  {
+   "name": "Dollar Index",
+   "price": 106.969,
+   "chg": -0.03,
+   "spark": [
+    104.72,
+    104.84,
+    105.04,
+    104.9,
+    104.64,
+    104.74,
+    104.65,
+    105.67,
+    105.51,
+    105.92,
+    105.72,
+    106.62,
+    106.05,
+    106.29,
+    106.16,
+    106.11,
+    106.37,
+    106.06,
+    106.4,
+    106.81,
+    107.0,
+    106.969
    ]
   },
   {
    "name": "Oil WTI",
-   "price": 80.64,
-   "chg": 5.61,
+   "price": 80.55,
+   "chg": 5.49,
    "spark": [
     86.41,
     86.99,
@@ -114,7 +143,7 @@
     79.89,
     78.93,
     76.36,
-    80.64
+    80.55
    ]
   },
   {
@@ -148,8 +177,8 @@
   },
   {
    "name": "EUR/USD",
-   "price": 1.0607,
-   "chg": -0.21,
+   "price": 1.06,
+   "chg": -0.28,
    "spark": [
     1.0883,
     1.0858,
@@ -172,13 +201,13 @@
     1.0698,
     1.0676,
     1.0629,
-    1.0607
+    1.06
    ]
   },
   {
    "name": "GBP/USD",
-   "price": 1.2722,
-   "chg": -0.08,
+   "price": 1.2712,
+   "chg": -0.16,
    "spark": [
     1.3041,
     1.3015,
@@ -201,12 +230,12 @@
     1.2786,
     1.2778,
     1.2732,
-    1.2722
+    1.2712
    ]
   },
   {
    "name": "USD/JPY",
-   "price": 162.542,
+   "price": 162.538,
    "chg": -0.12,
    "spark": [
     159.611,
@@ -230,13 +259,13 @@
     161.907,
     162.583,
     162.736,
-    162.542
+    162.538
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1632.71,
-   "chg": 2.39,
+   "price": 1635.54,
+   "chg": 2.57,
    "spark": [
     1547.1,
     1548.63,
@@ -285,13 +314,13 @@
     1643.81,
     1634.39,
     1632.61,
-    1632.71
+    1635.54
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 50847.8,
-   "chg": 1.8,
+   "price": 50918.5,
+   "chg": 1.94,
    "spark": [
     48235.4,
     48319.9,
@@ -340,7 +369,7 @@
     51212.4,
     50939.3,
     50827.9,
-    50847.8
+    50918.5
    ]
   }
  ],
@@ -365,32 +394,54 @@
  "cal_mode": "past",
  "news": [
   {
-   "ts": 1798711304.293044,
+   "ts": 1798712207.754135,
+   "title": "Europe gas jumps on fresh Iran strike reports, capping 130% annual surge",
+   "src": "Investing.com",
+   "link": "https://www.investing.com/news/commodities-news/europe-gas-jumps-on-fresh-iran-strike-reports-capping-130-annual-surge-5108537",
+   "t": "31 Dec \u00b7 03:16 PM"
+  },
+  {
+   "ts": 1798712207.754135,
    "title": "Oil prices up 5% after report that US is weighing new Iran strikes",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-on-riyadh-5108417",
-   "t": "31 Dec \u00b7 03:01 PM"
+   "t": "31 Dec \u00b7 03:16 PM"
   },
   {
-   "ts": 1798711304.293044,
+   "ts": 1798712207.754135,
    "title": "Gold heads for 4th monthly loss on hawkish Fed outlook, set for annual drop",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-heads-for-4th-monthly-loss-on-hawkish-fed-outlook-set-for-annual-drops-5108418",
-   "t": "31 Dec \u00b7 03:01 PM"
+   "t": "31 Dec \u00b7 03:16 PM"
   },
   {
-   "ts": 1798711304.293044,
+   "ts": 1798712207.754135,
    "title": "Oil prices jump 4% as Houthi threats and Iran strike risk revive supply fears",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/oil-mixed-as-us-stockpile-surge-offsets-fresh-hormuz-shipping-attacks-5108403",
-   "t": "31 Dec \u00b7 03:01 PM"
+   "t": "31 Dec \u00b7 03:16 PM"
   },
   {
-   "ts": 1798711304.293044,
+   "ts": 1798712207.754135,
    "title": "Gold holds losses after Fed minutes show more interest rate hikes likely",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-holds-losses-as-investors-await-fed-minutes-amid-ratehike-concerns-5106998",
-   "t": "31 Dec \u00b7 03:01 PM"
+   "t": "31 Dec \u00b7 03:16 PM"
+  },
+  {
+   "ts": 1798708552.0,
+   "title": "Oil prices surge as Iran warns against fresh US military strikes",
+   "src": "investingLive",
+   "link": "https://investinglive.com/commodities/oil-prices-surge-as-iran-warns-against-fresh-us-military-strikes/",
+   "t": "31 Dec \u00b7 02:15 PM",
+   "body": [
+    "Just when it looked like we might quietly see out the year, geopolitical tensions are turning up the heat on oil prices again.",
+    "Iranian foreign minister, Abbas Araqchi, is out warning today that any renewed US attack on Iran would put the wider Middle East at risk and jeopardise efforts to bring an end to the war. His remarks come after the New York Times reported that US president Trump is seriously considering another round of military strikes against Iran.",
+    "Now, no final decision has been made just yet but the Pentagon has reportedly prepared several options. Meanwhile, Tehran insists that it is ready to respond to any further aggression and have made that clear with what is happening in the Strait of Hormuz this week.",
+    "As for oil, WTI crude is now up by around 5% on the day to trade above $80. The weekly decline is pretty much all but erased, with oil prices keeping within the larger triangle/flag pattern seen in recent months still:",
+    "As mentioned, the latest developments come on top of renewed concerns surrounding safe passage through the Strait of Hormuz and escalating tensions between the Houthis and Saudi Arabia. In short, there is little comfort for markets on the oil supply front heading into the new year.",
+    "Of course, thinner year-end liquidity could also be exaggerating the extent of the price jump today. As such, oil traders will have to watch for how prices respond when trading conditions start to normalise next week as well as any confirmation from Washington on the reported plans and further developments concerning shipping through the Strait of Hormuz."
+   ]
   },
   {
    "ts": 1798707401.0,
@@ -454,44 +505,6 @@
     "The PBOC allows the yuan to fluctuate within a +/- 2% range, around this reference rate. More here.",
     "PBOC injects 993.5 billion yuan of overnight reverse repurchase operations, rate 1.25%"
    ]
-  },
-  {
-   "ts": 1798675721.0,
-   "title": "PBOC is expected to set the USD/CNY reference rate at 6.6659 \u2013 Reuters estimate",
-   "src": "investingLive",
-   "link": "https://investinglive.com/central-banks/pboc-is-expected-to-set-the-usd-cny-reference-rate-at-6-6659-reuters-estimate/",
-   "t": "31 Dec \u00b7 05:08 AM",
-   "body": [
-    "The People\u2019s Bank of China is due to set the daily USD/CNY reference rate at around 0115 GMT (2115 US Eastern time), a fixing that remains one of the most closely watched signals in Asian foreign exchange markets.",
-    "China operates a managed floating exchange rate system, under which the renminbi (yuan) is allowed to trade within a prescribed band around a central reference rate, or midpoint, set each trading day by the PBOC. The current trading band permits the currency to move plus or minus 2% from the official midpoint during onshore trading hours.",
-    "Each morning, the PBOC determines the midpoint based on a range of inputs. These include the previous day\u2019s closing price, movements in major currencies, particularly the US dollar, broader international FX conditions, and domestic economic considerations such as capital flows, growth momentum and financial stability objectives. The midpoint is not a purely mechanical calculation, allowing policymakers discretion to guide market expectations.",
-    "Once the midpoint is announced, onshore USD/CNY is free to trade within the allowable band. If market pressures push the yuan toward either edge of that range, the central bank may step in to smooth volatility. Intervention can take the form of direct buying or selling of yuan, adjustments to liquidity conditions, or guidance through state-owned banks.",
-    "As a result, the daily fixing is often interpreted as a policy signal rather than just a technical reference point. A stronger-than-expected CNY midpoint is typically read as a sign the PBOC is leaning against depreciation pressure, while a weaker fixing for the CNY can indicate tolerance for a softer currency, often in response to dollar strength or domestic economic headwinds.",
-    "In periods of heightened global volatility, such as shifts in US rate expectations, trade tensions or capital flow pressures, the fixing takes on added significance. For investors, it provides insight into Beijing\u2019s currency priorities, balancing competitiveness, capital stability and financial market confidence."
-   ]
-  },
-  {
-   "ts": 1798675283.0,
-   "title": "US companies plan 4% price rises in 2027. Why the Fed fears it\u2019s becoming a habit",
-   "src": "investingLive",
-   "link": "https://investinglive.com/central-banks/us-companies-plan-4-price-rises-in-2027-why-the-fed-fears-it-s-becoming-a-habit/",
-   "t": "31 Dec \u00b7 05:01 AM",
-   "body": [
-    "Market impact: This gives traders a different set of clues to follow. If the Fed is watching how companies behave, January's earnings season could matter for interest rates as well as shares. Firms that show they can raise prices may please shareholders while adding to the case for higher rates. That would tend to support the US dollar and short-dated Treasury yields, and weigh on gold. Signs that shoppers are refusing to pay would point the other way.",
-    "The Fed can wait for an oil shock to pass, but it is harder to wait out companies that have learned customers will keep paying.",
-    "US companies plan to raise prices by about 4% in 2027, matching this year's increase. That helps to explain a growing worry at the Federal Reserve: after years of rising costs, putting prices up may be turning into a habit.",
-    "The 4% figure is the median from a survey of 488 finance chiefs by Duke University and the Federal Reserve Banks of Richmond and Atlanta. The Fed's inflation target is 2%.",
-    "Minutes of the December meeting, released on Wednesday, said many officials feared that high inflation may be becoming entrenched, meaning hard to get rid of. They pointed to a shift in the way companies set prices.",
-    "The wording matters. In October, only some officials raised the concern, and they described it as a risk. By December it was many, and it sounded less like a possibility and more like something already under way.",
-    "It starts with a genuine shock, such as higher fuel costs or tariffs. Companies raise prices to protect their profits. If customers keep buying, managers learn that they can do it again, and rivals follow.",
-    "The original shock can then fade while prices carry on rising. Officials noted that companies have become more confident that shoppers will accept increases.",
-    "Customers could. A few officials said shoppers' sensitivity to prices was still an important limit, especially for businesses serving lower and middle-income households.",
-    "The other brake is higher interest rates, which make borrowing dearer and slow spending. The Fed has raised rates twice this year, to a range of 4% to 4.25%.",
-    "There is also some reassurance. Officials generally thought longer-term inflation expectations still fitted with the 2% goal. If people believe inflation will come down, it is easier to bring it down.",
-    "Barclays expects quarter-point rises in January and March, taking the range to 4.5% to 4.75%. Its chief US economist, Marc Giannoni, says officials seem increasingly uneasy about how persistent and widespread price pressures have become. Most big banks also expect at least one more increase, and markets put the chance of a move in January at about 85%.",
-    "Three things could show whether the habit is taking hold: price announcements from big companies in January, how many shoppers trade down to cheaper brands, and whether profit margins hold up in the next round of results.",
-    "If companies raise prices and lose customers, the problem may start to fix itself. If they raise prices and keep them, the Fed's job gets harder."
-   ]
   }
  ],
  "tweets": [
@@ -538,7 +551,7 @@
  },
  "err": [
   "FXStreet: HTTP Error 403: Forbidden",
-  "article: 4/10 no body",
+  "article: 5/10 no body",
   "ff-tweets https://www.forexfactory.com/rss: HTTP Error 403: Forbidden",
   "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden"
  ]
