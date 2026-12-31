@@ -1,14 +1,13 @@
 {
- "updated": "31-12-2026 04:47 PKT",
+ "updated": "31-12-2026 05:01 PKT",
  "gold": {
-  "price": 3521.33,
-  "open": 3541.5,
+  "price": 3521.2,
+  "open": 3541.28,
   "high": 3571.94,
   "low": 3513.83,
   "chg": -0.57,
   "src": "XAUUSD Spot",
   "spark": [
-   3535.49,
    3528.74,
    3528.88,
    3527.96,
@@ -55,7 +54,8 @@
    3524.72,
    3522.07,
    3521.27,
-   3521.33
+   3521.79,
+   3521.2
   ]
  },
  "markets": [
@@ -118,6 +118,35 @@
    ]
   },
   {
+   "name": "Oil WTI",
+   "price": 77.42,
+   "chg": -1.91,
+   "spark": [
+    82.4,
+    86.41,
+    86.99,
+    84.36,
+    83.15,
+    81.59,
+    82.29,
+    82.01,
+    81.91,
+    77.2,
+    77.52,
+    76.08,
+    78.34,
+    81.51,
+    81.25,
+    81.94,
+    84.34,
+    81.29,
+    80.93,
+    79.89,
+    78.93,
+    77.42
+   ]
+  },
+  {
    "name": "US 10Y Yield",
    "price": 5.056,
    "chg": -0.16,
@@ -148,10 +177,9 @@
   },
   {
    "name": "EUR/USD",
-   "price": 1.0601,
-   "chg": -0.7,
+   "price": 1.06,
+   "chg": -0.28,
    "spark": [
-    1.0933,
     1.0883,
     1.0858,
     1.0844,
@@ -172,44 +200,15 @@
     1.0675,
     1.0698,
     1.0676,
-    1.0601
-   ]
-  },
-  {
-   "name": "GBP/USD",
-   "price": 1.2701,
-   "chg": -0.6,
-   "spark": [
-    1.3096,
-    1.3041,
-    1.3015,
-    1.3017,
-    1.2966,
-    1.2985,
-    1.2998,
-    1.3016,
-    1.305,
-    1.2908,
-    1.2917,
-    1.2849,
-    1.2841,
-    1.276,
-    1.2792,
-    1.2783,
-    1.2778,
-    1.2798,
-    1.275,
-    1.2786,
-    1.2778,
-    1.2701
+    1.0629,
+    1.06
    ]
   },
   {
    "name": "USD/JPY",
-   "price": 162.426,
-   "chg": -0.1,
+   "price": 162.404,
+   "chg": -0.2,
    "spark": [
-    159.561,
     159.611,
     160.71,
     160.578,
@@ -230,15 +229,15 @@
     161.809,
     161.907,
     162.583,
-    162.426
+    162.736,
+    162.404
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1590.5,
-   "chg": 3.54,
+   "price": 1596.87,
+   "chg": 0.14,
    "spark": [
-    1567.71,
     1571.21,
     1572.61,
     1581.2,
@@ -285,15 +284,15 @@
     1557.41,
     1567.65,
     1578.21,
-    1590.5
+    1594.31,
+    1596.87
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 49927.0,
-   "chg": 3.96,
+   "price": 49970.8,
+   "chg": 0.05,
    "spark": [
-    48888.1,
     48913.5,
     48841.8,
     49090.2,
@@ -340,7 +339,8 @@
     48227.3,
     48833.4,
     49594.4,
-    49927.0
+    49944.1,
+    49962.0
    ]
   }
  ],
@@ -365,18 +365,18 @@
  "cal_mode": "past",
  "news": [
   {
-   "ts": 1798674420.701522,
+   "ts": 1798675311.64145,
    "title": "Gold holds losses after Fed minutes show more interest rate hikes likely",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-holds-losses-as-investors-await-fed-minutes-amid-ratehike-concerns-5106998",
-   "t": "31 Dec \u00b7 04:47 AM"
+   "t": "31 Dec \u00b7 05:01 AM"
   },
   {
-   "ts": 1798674420.701522,
+   "ts": 1798675311.64145,
    "title": "Iraq says progress made at prime minister\u2019s crisis talks with Iran-backed militia",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/iraqs-kataib-hezbollah-reaffirms-commitment-to-weapons-agreement-with-government-amid-tensions-5106960",
-   "t": "31 Dec \u00b7 04:47 AM"
+   "t": "31 Dec \u00b7 05:01 AM"
   },
   {
    "ts": 1798671456.0,
@@ -558,12 +558,6 @@
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQLWg4LWRZZ1gyWkdyNmJxeGlQd2RWOElpYVpjWXdmTV9tT2lLRVNiN3hKTTh3emcyNmg3aUFSOEY2Sll2S0VObWRtMmRySEQ4R190WTYxV0NOSkU5MXRZRHp3d2FPUTJadFBYN0liLUxFRnpvZ3A2Z3B4RFhPa0FlanBTZFFQMHpiYXc1b0h2cGlLNDR2UnZn0gGcAUFVX3lxTE03T2xReUFLb0d4bzl1Q1BpT2Z6djk5Q0VVa3pMRUVJczNFM2RzYnQxYU1SUUVkaXJORkc3aWJKR1FyRlNfei1LRzk5d3JzdVB2TnhGZzl3WjNFaldhSlM3U2gySU8wX0gzWDFIcnM2UFVSekwtOHVRcEh1NHAtQVVrRVFHQVRCTmU2dlozeXktUVBhT3U2eXR1bXJDTw?oc=5"
   },
   {
-   "ts": 1798622389.0,
-   "title": "The Ecstasy of Gold",
-   "src": "ForexFactory",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAxa2JQR1lKaXhBcmN0S0ZNY2NzQy0xN2tCYXAydWxHbkR2eElEVFlORlhEV1VqMDdLMDlKMHgwN281VHdYbEl5S1FHNlJDZG1xeEVyLUZQNmY0NXFZaUE?oc=5"
-  },
-  {
    "ts": 1798619729.0,
    "title": "Broker Discussion",
    "src": "ForexFactory",
@@ -580,10 +574,16 @@
    "title": "Gold with No Drama",
    "src": "ForexFactory",
    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1PU2N2SXFpYWZlMUVTYkNpUWUyYXRKN3ZNQkVJRE1iYzlqYm5XekhVODJ0aF9fb3NsUzJTV3VWQ0J2bTY0T3ZQZENQQjhGOWlkcWxmN2RkMmtWNzBvUUE?oc=5"
+  },
+  {
+   "ts": 1798590206.0,
+   "title": "Trump on Cuba: US patience with Cuban 'dictatorship' is not unlimited",
+   "src": "ForexFactory",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSkROZldVd2p0YTFoUHJ1eE85NjNwQUR4dFlxOUVIY2RaOEhQMXYxWnVveDBrdmJaZ2N4ck9vZk5VeHBGdUY2MkpIYmFrSURaOXAyT3FHYWhSd2E5aGR6TDFyOHNRcGVFTF96YW10VHB5Q0JkOEVuYnp4VWt1eDdnN1E0RjZCNmRoYVBQSnlQTmxQbmdzN2fSAZsBQVVfeXFMT0dLbDBhQzFHems3bDVxUmhoQlloRmY5TldjNlRkdVlXNmdXeVotb2dMdXBPOUNrOGYyOGh2SlRLWFllUVc0VzJUcTdNNjZ1ai1WQzBCZjJIeklZZTRBaE45ZDlRam1RMmVjRmVRQW5iaE12YzB2bFFwUUowU0F6QjJqOGViVC1zV0d4MW8xMTJDelNqU1dmdzF5U0E?oc=5"
   }
  ],
  "sentiment": {
-  "value": 10,
+  "value": 19,
   "label": "Extreme Fear"
  },
  "err": [
