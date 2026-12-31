@@ -1,14 +1,13 @@
 {
- "updated": "31-12-2026 08:16 PKT",
+ "updated": "31-12-2026 08:31 PKT",
  "gold": {
-  "price": 3564.22,
-  "open": 3549.39,
+  "price": 3570.32,
+  "open": 3550.46,
   "high": 3571.94,
   "low": 3509.26,
-  "chg": 0.42,
+  "chg": 0.56,
   "src": "XAUUSD Spot",
   "spark": [
-   3541.12,
    3537.47,
    3528.1,
    3526.18,
@@ -55,7 +54,8 @@
    3540.97,
    3567.72,
    3565.38,
-   3564.22
+   3571.8,
+   3570.32
   ]
  },
  "markets": [
@@ -90,8 +90,8 @@
   },
   {
    "name": "Dollar Index",
-   "price": 106.978,
-   "chg": 0.16,
+   "price": 106.967,
+   "chg": 0.15,
    "spark": [
     104.39,
     104.72,
@@ -114,7 +114,7 @@
     106.06,
     106.4,
     106.81,
-    106.978
+    106.967
    ]
   },
   {
@@ -205,38 +205,9 @@
    ]
   },
   {
-   "name": "GBP/USD",
-   "price": 1.27,
-   "chg": -0.26,
-   "spark": [
-    1.3041,
-    1.3015,
-    1.3017,
-    1.2966,
-    1.2985,
-    1.2998,
-    1.3016,
-    1.305,
-    1.2908,
-    1.2917,
-    1.2849,
-    1.2841,
-    1.276,
-    1.2792,
-    1.2783,
-    1.2778,
-    1.2798,
-    1.275,
-    1.2786,
-    1.2778,
-    1.2732,
-    1.27
-   ]
-  },
-  {
    "name": "USD/JPY",
-   "price": 162.388,
-   "chg": -0.21,
+   "price": 162.308,
+   "chg": -0.26,
    "spark": [
     159.611,
     160.71,
@@ -259,13 +230,13 @@
     161.907,
     162.583,
     162.736,
-    162.388
+    162.308
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1639.41,
-   "chg": 2.81,
+   "price": 1639.55,
+   "chg": 2.82,
    "spark": [
     1579.5,
     1575.91,
@@ -314,13 +285,13 @@
     1633.38,
     1639.83,
     1647.04,
-    1639.41
+    1639.55
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 50792.3,
-   "chg": 1.69,
+   "price": 50825.4,
+   "chg": 1.76,
    "spark": [
     49138.7,
     48986.5,
@@ -369,7 +340,7 @@
     50983.6,
     50807.0,
     50956.0,
-    50792.3
+    50825.4
    ]
   }
  ],
@@ -394,18 +365,18 @@
  "cal_mode": "past",
  "news": [
   {
-   "ts": 1798687015.897347,
+   "ts": 1798687913.966713,
    "title": "Gold heads for 4th monthly loss on hawkish Fed outlook, set for annual drop",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-heads-for-4th-monthly-loss-on-hawkish-fed-outlook-set-for-annual-drops-5108418",
-   "t": "31 Dec \u00b7 08:16 AM"
+   "t": "31 Dec \u00b7 08:31 AM"
   },
   {
-   "ts": 1798687015.897347,
+   "ts": 1798687913.966713,
    "title": "Gold holds losses after Fed minutes show more interest rate hikes likely",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-holds-losses-as-investors-await-fed-minutes-amid-ratehike-concerns-5106998",
-   "t": "31 Dec \u00b7 08:16 AM"
+   "t": "31 Dec \u00b7 08:31 AM"
   },
   {
    "ts": 1798685628.0,
@@ -612,6 +583,7 @@
   "FXStreet: HTTP Error 403: Forbidden",
   "article: 2/10 no body",
   "ff-tweets https://www.forexfactory.com/rss: HTTP Error 403: Forbidden",
-  "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden"
+  "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden",
+  "ff-tweets google-news: HTTP Error 429: Too Many Requests"
  ]
 }
