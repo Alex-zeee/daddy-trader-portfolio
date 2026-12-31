@@ -1,14 +1,13 @@
 {
- "updated": "31-12-2026 09:47 PKT",
+ "updated": "31-12-2026 10:01 PKT",
  "gold": {
-  "price": 3574.15,
-  "open": 3554.72,
+  "price": 3577.01,
+  "open": 3563.52,
   "high": 3578.2,
   "low": 3509.26,
-  "chg": 0.55,
+  "chg": 0.38,
   "src": "XAUUSD Spot",
   "spark": [
-   3521.2,
    3518.11,
    3516.24,
    3515.61,
@@ -55,14 +54,15 @@
    3576.9,
    3573.5,
    3574.55,
-   3574.15
+   3577.49,
+   3577.01
   ]
  },
  "markets": [
   {
    "name": "Silver (fut)",
-   "price": 42.235,
-   "chg": 2.68,
+   "price": 40.274,
+   "chg": -2.09,
    "spark": [
     42.918,
     42.798,
@@ -85,7 +85,7 @@
     42.424,
     41.553,
     41.133,
-    42.235
+    40.274
    ]
   },
   {
@@ -119,8 +119,8 @@
   },
   {
    "name": "Oil WTI",
-   "price": 79.18,
-   "chg": 0.32,
+   "price": 76.36,
+   "chg": -3.26,
    "spark": [
     82.4,
     86.41,
@@ -143,7 +143,7 @@
     80.93,
     79.89,
     78.93,
-    79.18
+    76.36
    ]
   },
   {
@@ -176,8 +176,37 @@
    ]
   },
   {
+   "name": "EUR/USD",
+   "price": 1.0597,
+   "chg": -0.31,
+   "spark": [
+    1.0883,
+    1.0858,
+    1.0844,
+    1.0813,
+    1.0822,
+    1.0871,
+    1.0866,
+    1.0892,
+    1.0762,
+    1.0785,
+    1.0743,
+    1.076,
+    1.0672,
+    1.0731,
+    1.0681,
+    1.0707,
+    1.0703,
+    1.0675,
+    1.0698,
+    1.0676,
+    1.0629,
+    1.0597
+   ]
+  },
+  {
    "name": "GBP/USD",
-   "price": 1.2698,
+   "price": 1.2697,
    "chg": -0.27,
    "spark": [
     1.3041,
@@ -201,13 +230,13 @@
     1.2786,
     1.2778,
     1.2732,
-    1.2698
+    1.2697
    ]
   },
   {
    "name": "USD/JPY",
-   "price": 162.394,
-   "chg": -0.21,
+   "price": 162.384,
+   "chg": -0.22,
    "spark": [
     159.611,
     160.71,
@@ -230,15 +259,14 @@
     161.907,
     162.583,
     162.736,
-    162.394
+    162.384
    ]
   },
   {
    "name": "Ethereum",
-   "price": 1645.31,
-   "chg": 3.18,
+   "price": 1645.97,
+   "chg": 3.22,
    "spark": [
-    1575.91,
     1570.17,
     1554.3,
     1558.96,
@@ -285,15 +313,15 @@
     1639.83,
     1647.04,
     1642.92,
-    1645.31
+    1646.27,
+    1645.97
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 51218.0,
-   "chg": 2.54,
+   "price": 51252.2,
+   "chg": 2.61,
    "spark": [
-    48986.5,
     48887.7,
     48461.3,
     48645.7,
@@ -340,7 +368,8 @@
     50807.0,
     50956.0,
     51062.6,
-    51218.0
+    51296.2,
+    51252.2
    ]
   }
  ],
@@ -365,18 +394,25 @@
  "cal_mode": "past",
  "news": [
   {
-   "ts": 1798692421.293603,
+   "ts": 1798693311.892894,
+   "title": "Oil prices up nearly 4% following report that US is weighing new Iran strikes",
+   "src": "Investing.com",
+   "link": "https://www.investing.com/news/commodities-news/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-on-riyadh-5108417",
+   "t": "31 Dec \u00b7 10:01 AM"
+  },
+  {
+   "ts": 1798693311.892894,
    "title": "Gold heads for 4th monthly loss on hawkish Fed outlook, set for annual drop",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-heads-for-4th-monthly-loss-on-hawkish-fed-outlook-set-for-annual-drops-5108418",
-   "t": "31 Dec \u00b7 09:47 AM"
+   "t": "31 Dec \u00b7 10:01 AM"
   },
   {
-   "ts": 1798692421.293603,
+   "ts": 1798693311.892894,
    "title": "Gold holds losses after Fed minutes show more interest rate hikes likely",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-holds-losses-as-investors-await-fed-minutes-amid-ratehike-concerns-5106998",
-   "t": "31 Dec \u00b7 09:47 AM"
+   "t": "31 Dec \u00b7 10:01 AM"
   },
   {
    "ts": 1798685628.0,
@@ -512,29 +548,6 @@
     "Oil traders were looking elsewhere on Wednesday. Brent settled around 2.6% lower near $87 a barrel after a surprise rise in US crude stocks, with expectations of a supply surplus in 2027 also weighing.",
     "That leaves crude with two very different paths into January. If the meeting produces nothing new, attention is likely to stay on inventories and the expected surplus. If it leads to a decision to resume major operations, the first questions for the market will be whether Gulf energy facilities become targets, and whether the oil still leaving the region by pipeline and ship-to-ship transfer can keep moving."
    ]
-  },
-  {
-   "ts": 1798665707.0,
-   "title": "investingLive Americas FX news wrap 30 Dec: It's a Wrap: Hawkish Fed minutes add to stock market woes",
-   "src": "investingLive",
-   "link": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-30-dec-it-s-a-wrap-hawkish-fed-minutes-add-to-stock-market-woes/",
-   "t": "31 Dec \u00b7 02:21 AM",
-   "body": [
-    "The major US stock indices closed lower today, with the hawkish minutes from the December FOMC meeting doing little to help the prospects for a Santa Claus rally. Stocks were already under pressure ahead of the release and extended their losses afterward. The Dow industrial average closed back below the 50,000 level, while the small-cap Russell 2000 led the declines.",
-    "Interestingly, the reaction in the US debt and forex markets was more subdued. Shorter-term Treasury yields edged lower following the release, while the USD gave up some of its gains before ending the North American session mostly higher. Much of the Fed's hawkishness appears to be priced into those markets.",
-    "Heading into the release, the market was already pricing in approximately an 85% probability of another 25-basis-point hike in January.",
-    "The USD is mostly higher, with the largest gain vs. the AUD and the only decline vs. the JPY. The weaker tone in stocks and the decline in shorter-term Treasury yields helped support the yen.",
-    "A snapshot of the USD's approximate percentage changes vs. the major currencies shows:",
-    "The yield curve steepened, with shorter-term yields lower and the 30-year yield higher.",
-    "Despite the hawkish Fed minutes, the 2-year yield did not extend higher. Meanwhile, the 10-year yield remains comfortably above 5%, and the 30-year yield is approaching 5.50%.",
-    "The major US stock indices closed lower for the third consecutive trading day:",
-    "Dow industrial average: \u2212493.05 points or \u22120.98% at 49,967.99",
-    "The selling was broad-based today, with all 11 S&P 500 sectors moving lower.",
-    "Although the AI and semiconductor stocks remained under pressure, today's selling went well beyond those shares.",
-    "The outsized decline in the Russell 2000 was also consistent with the pressure on smaller companies operating in a higher-interest-rate environment.",
-    "In contrast to the weakness on Wall Street, European shares ended the day modestly higher, led by the German DAX.",
-    "Today's session was the final trading day of the year in Germany and Italy."
-   ]
   }
  ],
  "tweets": [
@@ -581,7 +594,7 @@
  },
  "err": [
   "FXStreet: HTTP Error 403: Forbidden",
-  "article: 2/10 no body",
+  "article: 3/10 no body",
   "ff-tweets https://www.forexfactory.com/rss: HTTP Error 403: Forbidden",
   "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden"
  ]
