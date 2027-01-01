@@ -1,14 +1,13 @@
 {
- "updated": "01-01-2027 21:46 PKT",
+ "updated": "01-01-2027 22:01 PKT",
  "gold": {
-  "price": 3575.97,
-  "open": 3577.69,
+  "price": 3575.93,
+  "open": 3579.4,
   "high": 3588.47,
   "low": 3569.96,
-  "chg": -0.05,
+  "chg": -0.1,
   "src": "XAUUSD Spot",
   "spark": [
-   3575.87,
    3575.97,
    3575.98,
    3575.93,
@@ -55,7 +54,8 @@
    3575.97,
    3575.92,
    3575.87,
-   3575.97
+   3575.96,
+   3575.93
   ]
  },
  "markets": [
@@ -147,35 +147,6 @@
    ]
   },
   {
-   "name": "US 10Y Yield",
-   "price": 5.2,
-   "chg": 2.85,
-   "spark": [
-    5.054,
-    5.076,
-    5.076,
-    5.022,
-    5.004,
-    5.004,
-    4.937,
-    4.929,
-    4.883,
-    4.859,
-    4.839,
-    4.895,
-    4.971,
-    4.979,
-    5.01,
-    5.011,
-    5.028,
-    5.028,
-    5.036,
-    5.064,
-    5.056,
-    5.2
-   ]
-  },
-  {
    "name": "EUR/USD",
    "price": 1.0552,
    "chg": -0.43,
@@ -264,10 +235,9 @@
   },
   {
    "name": "Ethereum",
-   "price": 1612.36,
-   "chg": 0.93,
+   "price": 1614.32,
+   "chg": 1.05,
    "spark": [
-    1556.7,
     1557.68,
     1558.94,
     1557.41,
@@ -314,15 +284,15 @@
     1619.75,
     1605.45,
     1615.03,
-    1612.06
+    1614.37,
+    1614.32
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 49030.0,
-   "chg": -0.61,
+   "price": 49092.4,
+   "chg": -0.48,
    "spark": [
-    48365.0,
     48277.6,
     48362.7,
     48227.3,
@@ -369,7 +339,8 @@
     49470.5,
     48895.9,
     49036.8,
-    49030.0
+    49097.8,
+    49092.4
    ]
   }
  ],
@@ -394,39 +365,39 @@
  "cal_mode": "past",
  "news": [
   {
-   "ts": 1798822003.453415,
+   "ts": 1798822903.368733,
    "title": "Gold prices see worst year since 2013, with spot prices down 36% from record high",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-heads-for-4th-monthly-loss-on-hawkish-fed-outlook-set-for-annual-drops-5108418",
-   "t": "01 Jan \u00b7 09:46 PM"
+   "t": "01 Jan \u00b7 10:01 PM"
   },
   {
-   "ts": 1798822003.453415,
+   "ts": 1798822903.368733,
    "title": "Oil surges 7% as Trump weighs resuming Iran strikes",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-on-riyadh-5108417",
-   "t": "01 Jan \u00b7 09:46 PM"
+   "t": "01 Jan \u00b7 10:01 PM"
   },
   {
-   "ts": 1798822003.453415,
+   "ts": 1798822903.368733,
    "title": "US sugar consumers worry about higher prices from proposed tariff increase",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/us-sugar-consumers-worry-about-higher-prices-from-proposed-tariff-increase-5109001",
-   "t": "01 Jan \u00b7 09:46 PM"
+   "t": "01 Jan \u00b7 10:01 PM"
   },
   {
-   "ts": 1798822003.453415,
+   "ts": 1798822903.368733,
    "title": "Oil prices jump over 6% as Houthi threats and Iran strike risk revive supply fears",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/oil-mixed-as-us-stockpile-surge-offsets-fresh-hormuz-shipping-attacks-5108403",
-   "t": "01 Jan \u00b7 09:46 PM"
+   "t": "01 Jan \u00b7 10:01 PM"
   },
   {
-   "ts": 1798822003.453415,
+   "ts": 1798822903.368733,
    "title": "Europe gas jumps on fresh Iran strike reports, capping 130% annual surge",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/europe-gas-jumps-on-fresh-iran-strike-reports-capping-130-annual-surge-5108537",
-   "t": "01 Jan \u00b7 09:46 PM"
+   "t": "01 Jan \u00b7 10:01 PM"
   },
   {
    "ts": 1798812624.0,
@@ -587,6 +558,7 @@
   "FXStreet: HTTP Error 403: Forbidden",
   "article: 5/10 no body",
   "ff-tweets https://www.forexfactory.com/rss: HTTP Error 403: Forbidden",
-  "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden"
+  "ff-tweets https://www.forexfactory.com/news/rss: HTTP Error 403: Forbidden",
+  "ff-tweets google-news: HTTP Error 429: Too Many Requests"
  ]
 }
