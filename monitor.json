@@ -1,14 +1,13 @@
 {
- "updated": "02-01-2027 04:01 PKT",
+ "updated": "02-01-2027 04:16 PKT",
  "gold": {
-  "price": 3575.98,
+  "price": 3575.89,
   "open": 3575.9,
   "high": 3578.42,
   "low": 3574.6,
-  "chg": 0.0,
+  "chg": -0.0,
   "src": "XAUUSD Spot",
   "spark": [
-   3575.86,
    3575.97,
    3575.97,
    3575.95,
@@ -55,7 +54,8 @@
    3575.98,
    3575.93,
    3575.87,
-   3575.98
+   3575.88,
+   3575.89
   ]
  },
  "markets": [
@@ -205,6 +205,35 @@
    ]
   },
   {
+   "name": "GBP/USD",
+   "price": 1.2677,
+   "chg": -0.19,
+   "spark": [
+    1.3015,
+    1.3017,
+    1.2966,
+    1.2985,
+    1.2998,
+    1.3016,
+    1.305,
+    1.2908,
+    1.2917,
+    1.2849,
+    1.2841,
+    1.276,
+    1.2792,
+    1.2783,
+    1.2778,
+    1.2798,
+    1.275,
+    1.2786,
+    1.2778,
+    1.2732,
+    1.2701,
+    1.2677
+   ]
+  },
+  {
    "name": "USD/JPY",
    "price": 162.55,
    "chg": 0.08,
@@ -235,8 +264,8 @@
   },
   {
    "name": "Ethereum",
-   "price": 1557.93,
-   "chg": -2.48,
+   "price": 1547.43,
+   "chg": -3.13,
    "spark": [
     1633.38,
     1639.83,
@@ -285,13 +314,13 @@
     1603.55,
     1570.38,
     1560.93,
-    1557.93
+    1547.43
    ]
   },
   {
    "name": "Bitcoin",
-   "price": 47423.0,
-   "chg": -3.87,
+   "price": 47167.7,
+   "chg": -4.39,
    "spark": [
     50983.6,
     50807.0,
@@ -340,7 +369,7 @@
     48799.3,
     47793.8,
     47518.7,
-    47423.0
+    47178.8
    ]
   }
  ],
@@ -365,39 +394,57 @@
  "cal_mode": "past",
  "news": [
   {
-   "ts": 1798844498.803672,
+   "ts": 1798845404.225848,
    "title": "Gold prices see worst year since 2013, with spot prices down 36% from record high",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/gold-heads-for-4th-monthly-loss-on-hawkish-fed-outlook-set-for-annual-drops-5108418",
-   "t": "02 Jan \u00b7 04:01 AM"
+   "t": "02 Jan \u00b7 04:16 AM"
   },
   {
-   "ts": 1798844498.803672,
+   "ts": 1798845404.225848,
    "title": "Oil surges 7% as Trump weighs resuming Iran strikes",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-on-riyadh-5108417",
-   "t": "02 Jan \u00b7 04:01 AM"
+   "t": "02 Jan \u00b7 04:16 AM"
   },
   {
-   "ts": 1798844498.803672,
+   "ts": 1798845404.225848,
    "title": "US sugar consumers worry about higher prices from proposed tariff increase",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/us-sugar-consumers-worry-about-higher-prices-from-proposed-tariff-increase-5109001",
-   "t": "02 Jan \u00b7 04:01 AM"
+   "t": "02 Jan \u00b7 04:16 AM"
   },
   {
-   "ts": 1798844498.803672,
+   "ts": 1798845404.225848,
    "title": "Oil prices jump over 6% as Houthi threats and Iran strike risk revive supply fears",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/oil-mixed-as-us-stockpile-surge-offsets-fresh-hormuz-shipping-attacks-5108403",
-   "t": "02 Jan \u00b7 04:01 AM"
+   "t": "02 Jan \u00b7 04:16 AM"
   },
   {
-   "ts": 1798844498.803672,
+   "ts": 1798845404.225848,
    "title": "Europe gas jumps on fresh Iran strike reports, capping 130% annual surge",
    "src": "Investing.com",
    "link": "https://www.investing.com/news/commodities-news/europe-gas-jumps-on-fresh-iran-strike-reports-capping-130-annual-surge-5108537",
-   "t": "02 Jan \u00b7 04:01 AM"
+   "t": "02 Jan \u00b7 04:16 AM"
+  },
+  {
+   "ts": 1798843016.0,
+   "title": "Trump expected to authorize more strikes on Iran - report",
+   "src": "investingLive",
+   "link": "https://investinglive.com/news/trump-expected-to-authorize-more-strikes-on-iran-report/",
+   "t": "02 Jan \u00b7 03:36 AM",
+   "body": [
+    "The New York Post writes that Trump has made up his mind to punish Iran and \"is expected to authorize aggressive new airstrikes\" according to three sources cited.",
+    "The report does note that he has changed his mind previously at the last second. Adding creedence to this report is news that the UK has pulled diplomatic staff from Iran.",
+    "The Post cites one source who said Trump intended a devastating round of strikes against the Islamic Republic\" suggesting it won't be limited. Tempering that is that Trump often exaggerates.",
+    "Just now, the WSJ reports that Trump is meeting with his national security team and Iran's Fars also notes that three explosions were heard in the Northeastern city of Mashad.",
+    "The timinig of the decision might be notable and suggest a more-limited action. It comes on a Thursday night ahead of a long weekend, leaving for the possibility of it wrapping up before markets open Monday. It's also notable that the new Congress -- now controlled by Democrats -- will be seated at noon on Sunday.",
+    "Another sign that Trump was tilting towards action was a call with Israeli Prime Minister Gadi Eisenkot today. Axios reports that Israel is expected to join strikes if they should occur.",
+    "Finally, Trump spoke with the emir of Qatar, Sheikh Tamim bin Hamad Al Thani and Axios reported that he spoke harshly of Iran and its strikes on shipping, saying it needed to be punished.",
+    "Iran's Supreme National Security Council secretary Mohsen Rezaei wrote in a post on X Friday night local time:",
+    "Iran has repeatedly overstated its capabilities but has been hinting at striking US bases in Europe and has often threatened stirking Gulf oil infrastructure should its energy industry be targeted."
+   ]
   },
   {
    "ts": 1798812624.0,
@@ -486,29 +533,6 @@
     "The year started with optimism that mortgage rates would move below 6%. In fact, the 30-year rate dipped to 5.98% on February 26. However, rising inflation concerns, geopolitical tensions and the reversal in Fed monetary policy pushed rates considerably higher.",
     "With the 10-year Treasury yield rising approximately 103 basis points in 2026, the 30-year mortgage rate largely mirrored that move, rising 110 basis points.",
     "The result is another significant headwind for housing affordability heading into 2027."
-   ]
-  },
-  {
-   "ts": 1798735270.0,
-   "title": "EURUSD extends the break lower. Sellers target levels from 2024 and 2025",
-   "src": "investingLive",
-   "link": "https://investinglive.com/technical-analysis/eurusd-extends-the-break-lower-sellers-target-levels-from-2024-and-2025/",
-   "t": "31 Dec \u00b7 09:41 PM",
-   "body": [
-    "The EURUSD continues to trend lower on the last trading day of 2026, with the price reaching a new low of 1.05538.",
-    "Recall, the pair spent nine trading days consolidating, with most of the price action between 1.0662 and 1.0721 (the two horizontal red lines on the chart above). After the final test on Tuesday, sellers leaned against the falling 200-hour moving average on the corrective bounce before breaking below the floor of that consolidation area with momentum. That momentum has led to more trend-like selling once again.",
-    "For traders, that break - after days of consolidtaion - gave the sellers the technical go-ahead to push lower (see hourly chart above).",
-    "After reaching a new low for the year today, the corrective move higher stalled just ahead of the 38.2% retracement of the most recent move lower (from the high from last Friday) at 1.0616. When corrections cannot get to or through the 38.2% retracement, it is indicative of a market where sellers remain firmly in control. That is what is happening. Sellers are in firm control and it would take a move above the 38.2% to give the buyers some hope.",
-    "Moving out to the daily chart above, the next downside target comes in near 1.0530. That level was a ceiling for the pair between December 2024 and March 2025 or nearly 3 months (see the green numbered circles on the daily chart).",
-    "A break below that level would increase the bearish bias and open the door for a potential move toward 1.0254, followed by the 2025 low near 1.0177.",
-    "On the topside, a sustained move back above 1.0600\u20131.0616 would be needed to start to muddy the bearish technical waters. Ultimately, it would take a move back above the old floor at 1.0662 to give buyers more confidence on the daily chart.",
-    "The technical ladder provides traders with a roadmap for the price action going forward. Each rung represents a potential decision point where buyers and sellers may battle for control.",
-    "In the EURUSD, what was support at 1.0662 has now become resistance. The next battle is shaping up near 1.0530.",
-    "The advantage of the technical ladder is that it allows traders to define bias, define risk and define targets without having to predict where the market will ultimately go.",
-    "A correction higher: A corrective move toward 1.0600\u20131.0616 that attracts sellers would provide a closer technical level against which risk could be defined.",
-    "A fresh break lower: A sustained break below 1.0530, followed by a failed attempt to move back above it, would establish a new risk-defining level and open the door to longer-term downside targets.",
-    "Remember, having the right directional bias is only part of being a successful prop trader. Where you enter the trade and how you define your risk are just as important.",
-    "Don't chase the horse. Wait for the next opportunity to define and limit risk, especially in thin year-end trading conditions."
    ]
   }
  ],
